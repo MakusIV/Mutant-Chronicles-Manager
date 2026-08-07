@@ -20,7 +20,7 @@ DATABASE_RELIQUIE = {
         "nome": "Dai-Sho Degli Antichi Imperatori",
         "valore": 0,
         "tipo": "",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": ["Mishima"],
             "corporazioni_specifiche": [],
@@ -110,7 +110,7 @@ DATABASE_RELIQUIE = {
         "nome": "Codice Di Percezione Occulta",
         "valore": 0,
         "tipo": "",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": ["Fratellanza"],
             "corporazioni_specifiche": [],
@@ -151,7 +151,7 @@ DATABASE_RELIQUIE = {
         "nome": "Armatura Del Vero Assassino",
         "valore": 0,
         "tipo": "",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": DOOMTROOPER,
             "corporazioni_specifiche": [],
@@ -200,7 +200,7 @@ DATABASE_RELIQUIE = {
         "nome": "Guanto Dell'Esorcista",
         "valore": 0,
         "tipo": "",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": [],
             "corporazioni_specifiche": [],
@@ -270,7 +270,7 @@ DATABASE_RELIQUIE = {
         "nome": "Il Portale Nero",
         "valore": "5D",
         "tipo": "",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": ["Oscura Legione"],
             "corporazioni_specifiche": [],
@@ -311,7 +311,7 @@ DATABASE_RELIQUIE = {
         "nome": "Shillelagh",
         "valore": 0,
         "tipo": "",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": [],
             "corporazioni_specifiche": [],
@@ -360,7 +360,7 @@ DATABASE_RELIQUIE = {
         "nome": "Frammento Del Vero Chip",
         "valore": 0,
         "tipo": "",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": ["Cybertronic"],
             "corporazioni_specifiche": [],
@@ -420,7 +420,7 @@ DATABASE_RELIQUIE = {
         "nome": "Arsenale Infame",
         "valore": 0,
         "tipo": "",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": ["Oscura Legione"],
             "corporazioni_specifiche": [],
@@ -461,7 +461,7 @@ DATABASE_RELIQUIE = {
         "nome": "Teschio Di Krynston",
         "valore": 0,
         "tipo": "",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": ["Oscura Legione"],
             "corporazioni_specifiche": [],
@@ -500,7 +500,7 @@ DATABASE_RELIQUIE = {
         "nome": "Globo Dei Servi Minori",
         "valore": 0,
         "tipo": "",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": ["Oscura Legione"],
             "corporazioni_specifiche": [],
@@ -560,7 +560,7 @@ DATABASE_RELIQUIE = {
         "nome": "Maschera Delle Vestali",
         "valore": 0,
         "tipo": "",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": ["Fratellanza"],
             "corporazioni_specifiche": [],
@@ -601,7 +601,7 @@ DATABASE_RELIQUIE = {
         "nome": "Portatore Di Luce",
         "valore": 0,
         "tipo": "",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": ["Fratellanza"],
             "corporazioni_specifiche": [],
@@ -666,7 +666,7 @@ DATABASE_RELIQUIE = {
         "nome": "Missione Modificata",
         "valore": 0,
         "tipo": "",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": ["Capitol"],
             "corporazioni_specifiche": [],
@@ -707,7 +707,7 @@ DATABASE_RELIQUIE = {
         "nome": "Armatura Di Empieta",
         "valore": 0,
         "tipo": "",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": ["Oscura Legione"],
             "corporazioni_specifiche": [],
@@ -765,7 +765,7 @@ DATABASE_RELIQUIE = {
         "nome": "Pergamena D'Invocazione Sacrilega",
         "valore": 0,
         "tipo": "",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": ["Oscura Legione"],
             "corporazioni_specifiche": [],
@@ -808,7 +808,7 @@ DATABASE_RELIQUIE = {
         "nome": "Liber Ereticus",
         "valore": 0,
         "tipo": "",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": ["Fratellanza"],
             "corporazioni_specifiche": ["Assegnabile a guerrieri con V <= 6"],

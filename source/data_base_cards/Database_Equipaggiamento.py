@@ -99,7 +99,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Corpo a Corpo",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 1,
             "sparare": 0,
@@ -152,7 +152,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Mitragliatrice",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 3,
@@ -206,7 +206,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Granata",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 4,
             "sparare": 4,
@@ -375,7 +375,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Spada",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 2,
             "sparare": 0,
@@ -437,7 +437,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Aeronave",
         "tipo_armatura": None,
         "tipo_veicolo": "Aeronave",
-        "rarity": "Common",
+        "rarity": "Rare",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -490,7 +490,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Arma Speciale",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 2,
             "sparare": 0,
@@ -536,7 +536,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Arma Speciale",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Rare",
         "statistiche": {
             "combattimento": 0,
             "sparare": 1,
@@ -590,7 +590,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Lama",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 1,
             "sparare": 0,
@@ -651,7 +651,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Mitragliatrice",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 2,
@@ -697,7 +697,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Aeronave",
         "tipo_armatura": None,
         "tipo_veicolo": "Aeronave",
-        "rarity": "Common",
+        "rarity": "Rare",
         "statistiche": {
             "combattimento": 0,
             "sparare": 4,
@@ -751,7 +751,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Mitragliatrice",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 3,
             "sparare": 3,
@@ -797,7 +797,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Pistola",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 2,
             "sparare": 2,
@@ -851,7 +851,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Corpo a Corpo",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Rare",
         "statistiche": {
             "combattimento": 6,
             "sparare": 0,
@@ -943,7 +943,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Strumento",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -997,7 +997,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Strumento",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Rare",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -1151,7 +1151,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Fucile",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 3,
@@ -1297,7 +1297,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Armatura",
         "tipo_armatura": "Pesante",
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Rare",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -1350,7 +1350,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Spada",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 1,
             "sparare": 0,
@@ -1396,7 +1396,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Fucile",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Rare",
         "statistiche": {
             "combattimento": 0,
             "sparare": 3,
@@ -1442,7 +1442,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Scanner",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Rare",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -1496,7 +1496,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Pistola",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 1,
             "sparare": 1,
@@ -1606,7 +1606,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Carro Armato",
         "tipo_armatura": None,
         "tipo_veicolo": "Carro Armato",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 5,
             "sparare": 5,
@@ -1660,7 +1660,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Mitragliatrice",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 5,
@@ -1706,7 +1706,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Mitragliatrice Pesante",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 8,
@@ -1760,7 +1760,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Arma Speciale",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -1814,7 +1814,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Fucile d'Assalto",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 4,
@@ -1923,7 +1923,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Accessorio",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 7,
@@ -1984,7 +1984,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Strumento",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 8,
             "sparare": 8,
@@ -2084,7 +2084,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Mitragliatrice Pesante",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 5,
@@ -2345,7 +2345,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Arma Pesante d'Assalto",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 4,
@@ -2515,7 +2515,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Mitragliatrice Pesante",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 4,
@@ -2723,7 +2723,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Aeronave",
         "tipo_armatura": None,
         "tipo_veicolo": "Aeronave",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 5,
@@ -2837,7 +2837,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Lancia Razzi",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 6,
@@ -2891,7 +2891,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Generico",
         "tipo_armatura": None,
         "tipo_veicolo": "Generico",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 5,
             "sparare": 0,
@@ -3201,7 +3201,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Aeronave",
         "tipo_armatura": None,
         "tipo_veicolo": "Aeronave",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 3,
@@ -3247,7 +3247,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Aeronave",
         "tipo_armatura": None,
         "tipo_veicolo": "Aeronave",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -3301,7 +3301,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Generico",
         "tipo_armatura": None,
         "tipo_veicolo": "Generico",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -3409,7 +3409,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Aeronave",
         "tipo_armatura": None,
         "tipo_veicolo": "Aeronave",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -3463,7 +3463,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Sottomarino",
         "tipo_armatura": None,
         "tipo_veicolo": "Sottomarino",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -3524,7 +3524,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Carro Armato",
         "tipo_armatura": None,
         "tipo_veicolo": "Carro Armato",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -3578,7 +3578,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Artiglieria",
         "tipo_armatura": None,
         "tipo_veicolo": "Artiglieria",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -3632,7 +3632,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Generico",
         "tipo_armatura": None,
         "tipo_veicolo": "Generico",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 4,
             "sparare": 4,
@@ -3786,7 +3786,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Arma Speciale",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 4,
@@ -3847,7 +3847,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Carro Armato",
         "tipo_armatura": None,
         "tipo_veicolo": "Carro Armato",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 2,
@@ -3955,7 +3955,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Generico",
         "tipo_armatura": None,
         "tipo_veicolo": "Generico",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 12,
@@ -4008,7 +4008,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Generico",
         "tipo_armatura": None,
         "tipo_veicolo": "Generico",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,

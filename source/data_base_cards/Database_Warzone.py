@@ -356,7 +356,7 @@ DATABASE_WARZONE = {
         "costo_azione": 0,
         "tipo": "",
         "terreno": "",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Warzone",
         "numero_carta": "",
         "stats": {
@@ -475,7 +475,7 @@ DATABASE_WARZONE = {
         "costo_azione": 0,
         "tipo": "",
         "terreno": "",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Warzone",
         "numero_carta": "",
         "stats": {
@@ -614,7 +614,7 @@ DATABASE_WARZONE = {
         "costo_azione": 0,
         "tipo": "",
         "terreno": "",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Warzone",
         "numero_carta": "",
         "stats": {

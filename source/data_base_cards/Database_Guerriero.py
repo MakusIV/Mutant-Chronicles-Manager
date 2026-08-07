@@ -213,7 +213,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Maresciallo Venusiano",
         "fazione": "Bauhaus", 
         "tipo": "Normale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Inquisition",
         "numero_carta": "",
         "stats": {
@@ -511,7 +511,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Generale Michael Kell",
         "fazione": "Capitol", 
         "tipo": "Personalita",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Warzone",
         "numero_carta": "",
         "stats": {
@@ -657,7 +657,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Mitch Hunter",
         "fazione": "Capitol", 
         "tipo": "Personalita",
-        "rarity": "Common",
+        "rarity": "Rare",
         "set_espansione": "Base",
         "numero_carta": "",
         "stats": {
@@ -879,7 +879,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Cyril Dent",
         "fazione": "Cybertronic", 
         "tipo": "Personalita",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Warzone",
         "numero_carta": "",
         "stats": {
@@ -1004,7 +1004,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Fay & Klaus",
         "fazione": "Cybertronic", 
         "tipo": "Personalita",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Base",
         "numero_carta": "",
         "stats": {
@@ -1138,7 +1138,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Chemiman",
         "fazione": "Cybertronic", 
         "tipo": "Normale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Base",
         "numero_carta": "",
         "stats": {
@@ -1185,7 +1185,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Droide Eradicator",
         "fazione": "Cybertronic", 
         "tipo": "Normale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Inquisition",
         "numero_carta": "",
         "stats": {
@@ -1302,7 +1302,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Vince Diamond",
         "fazione": "Cybertronic", 
         "tipo": "Personalita",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Inquisition",
         "numero_carta": "",
         "stats": {
@@ -1513,7 +1513,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Charles Sykes",
         "fazione": "Cybertronic", 
         "tipo": "Personalita",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Warzone",
         "numero_carta": "",
         "stats": {
@@ -1561,7 +1561,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Il Diciannovesimo Executive",
         "fazione": "Cybertronic", 
         "tipo": "Personalita",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Warzone",
         "numero_carta": "",
         "stats": {
@@ -1823,7 +1823,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Sgt McBride",
         "fazione": "Imperiale",
         "tipo": "Personalita",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Base",
         "numero_carta": "",
         "stats": {
@@ -1892,7 +1892,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Farabutto",
         "fazione": "Imperiale",
         "tipo": "Normale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Base",
         "numero_carta": "",
         "stats": {
@@ -1922,7 +1922,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Sean Gallagher",
         "fazione": "Imperiale",
         "tipo": "Personalita",
-        "rarity": "Common",
+        "rarity": "Rare",
         "set_espansione": "Base",
         "numero_carta": "",
         "stats": {
@@ -1959,7 +1959,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Cavalleria Aerea",
         "fazione": "Imperiale", 
         "tipo": "Normale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Base",
         "numero_carta": "",
         "stats": {
@@ -1989,7 +1989,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Pilota Trevor Bartholomew",
         "fazione": "Imperiale", 
         "tipo": "Personalita",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Base",
         "numero_carta": "",
         "stats": {
@@ -2026,7 +2026,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Cavalleria Leggera Wolfbane",
         "fazione": "Imperiale", 
         "tipo": "Normale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Base",
         "numero_carta": "",
         "stats": {
@@ -2238,7 +2238,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Artefatto Di Combattimento",
         "fazione": "Mishima", 
         "tipo": "Normale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Base",
         "numero_carta": "",
         "stats": {
@@ -2277,7 +2277,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Tatsu",
         "fazione": "Mishima", 
         "tipo": "Personalita",
-        "rarity": "Common",
+        "rarity": "Rare",
         "set_espansione": "Base",
         "numero_carta": "",
         "stats": {
@@ -2317,7 +2317,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Artefatto Suicida",
         "fazione": "Mishima", 
         "tipo": "Normale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Base",
         "numero_carta": "",
         "stats": {
@@ -2592,7 +2592,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Lord Nozaki",
         "fazione": "Mishima", 
         "tipo": "Personalita",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Warzone",
         "numero_carta": "",
         "stats": {
@@ -2627,7 +2627,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Laura Vestale Benedetta",
         "fazione": "Fratellanza", 
         "tipo": "Personalita",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Base",
         "numero_carta": "",
         "stats": {
@@ -2730,7 +2730,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "L'Inquisitore Massimo",
         "fazione": "Fratellanza", 
         "tipo": "Personalita",
-        "rarity": "Common",
+        "rarity": "Rare",
         "set_espansione": "Base",
         "numero_carta": "",
         "stats": {
@@ -2809,7 +2809,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Mistico",
         "fazione": "Fratellanza", 
         "tipo": "Normale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Base",
         "numero_carta": "",
         "stats": {
@@ -3004,7 +3004,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Custode dell'Arte",
         "fazione": "Fratellanza", 
         "tipo": "Normale",
-        "rarity": "Common",
+        "rarity": "Rare",
         "set_espansione": "Base",
         "numero_carta": "",
         "stats": {
@@ -3051,7 +3051,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "L'Arcinquisitore Nikodemus",
         "fazione": "Fratellanza", 
         "tipo": "Personalita",
-        "rarity": "Common",
+        "rarity": "Rare",
         "set_espansione": "Base",
         "numero_carta": "",
         "stats": {
@@ -3177,7 +3177,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Cardinale Durand",
         "fazione": "Fratellanza", 
         "tipo": "Personalita",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Inquisition",
         "numero_carta": "",
         "stats": {
@@ -3339,7 +3339,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Centurion",
         "fazione": "Oscura Legione",
         "tipo": "Normale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Base",
         "numero_carta": "",
         "stats": {
@@ -3516,7 +3516,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Destroyer",
         "fazione": "Oscura Legione", 
         "tipo": "Seguace",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Warzone",
         "numero_carta": "",
         "stats": {
@@ -3616,7 +3616,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Eaonian Justifier",
         "fazione": "Oscura Legione", 
         "tipo": "Seguace",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Warzone",
         "numero_carta": "",
         "stats": {
@@ -3713,7 +3713,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Bio Gigante",
         "fazione": "Oscura Legione", 
         "tipo": "Seguace",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Warzone",
         "numero_carta": "",
         "stats": {
@@ -3743,7 +3743,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Necromagus Supremo",
         "fazione": "Oscura Legione",
         "tipo": "Seguace",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Warzone",
         "numero_carta": "",
         "stats": {
@@ -3773,7 +3773,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Algeroth-Apostolo della Guerra",
         "fazione": "Oscura Legione", 
         "tipo": "Personalita",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Inquisition",
         "numero_carta": "",
         "stats": {
@@ -3853,7 +3853,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Valpurgius",
         "fazione": "Oscura Legione", 
         "tipo": "Personalita",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Inquisition",
         "numero_carta": "",
         "stats": {
@@ -3898,7 +3898,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Tekron",
         "fazione": "Oscura Legione", 
         "tipo": "Seguace",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Inquisition",
         "numero_carta": "",
         "stats": {
@@ -3935,7 +3935,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Cacciatore Oscuro",
         "fazione": "Oscura Legione", 
         "tipo": "Seguace",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Inquisition",
         "numero_carta": "",
         "stats": {
@@ -4138,7 +4138,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Zenithiano Assassino dell'Anima",
         "fazione": "Oscura Legione",
         "tipo": "Seguace",
-        "rarity": "Rare",
+        "rarity": "Uncommon",
         "set_espansione": "Base",
         "numero_carta": "",
         "stats": {
@@ -4333,7 +4333,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Tutore",
         "fazione": "Oscura Legione",
         "tipo": "Seguace",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Base",
         "numero_carta": "",
         "stats": {
@@ -4693,7 +4693,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Semai-Signore dell'Odio",
         "fazione": "Oscura Legione", 
         "tipo": "Personalita",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Inquisition",
         "numero_carta": "",
         "stats": {
@@ -4770,7 +4770,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Conquistatore Callistoniano",
         "fazione": "Oscura Legione", 
         "tipo": "Seguace",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Inquisition",
         "numero_carta": "",
         "stats": {
@@ -4967,7 +4967,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Apostata",
         "fazione": "Oscura Legione", 
         "tipo": "Eretico",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Inquisition",
         "numero_carta": "",
         "stats": {
@@ -5134,7 +5134,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Apostata Rinnegato",
         "fazione": "Mercenario", 
         "tipo": "Normale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Inquisition",
         "numero_carta": "",
         "stats": {
