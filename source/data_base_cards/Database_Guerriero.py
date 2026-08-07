@@ -3300,7 +3300,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Billy",
         "fazione": "Oscura Legione",
         "tipo": "Personalita",
-        "rarity": "Rare",
+        "rarity": "Common",
         "set_espansione": "Base",
         "numero_carta": "",
         "stats": {
