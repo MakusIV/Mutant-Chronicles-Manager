@@ -89,6 +89,26 @@ FALSI_SCOSTAMENTI = {
         "«UN DOOMTROOPER O UN ERETICO» è un'alternativa",
     ("Missione", "Cospirazione Eretica", "ERETICO"):
         "«UN DOOMTROOPER O UN ERETICO» è un'alternativa",
+    ("Equipaggiamento", "Dispositivo Di Disturbo", "DOOMTROOPER"):
+        "«QUALSIASI DOOMTROOPER O ERETICO» è un'alternativa: chi la riceve ne soddisfa una",
+    ("Equipaggiamento", "Dispositivo Di Disturbo", "ERETICO"):
+        "«QUALSIASI DOOMTROOPER O ERETICO» è un'alternativa: chi la riceve ne soddisfa una",
+    ("Speciale", "Martire", "DOOMTROOPER"):
+        "il Doomtrooper è la Personalità la cui morte scatena l'effetto, non chi riceve la carta",
+    ("Speciale", "Martire", "PERSONALITÀ"):
+        "la Personalità è chi muore scatenando l'effetto, non chi riceve la carta",
+    ("Speciale", "Soccorso Estremo", "DOOMTROOPER"):
+        "il Doomtrooper è il guerriero di un altro giocatore la cui morte scatena l'effetto; la carta si riassegna a lui stesso, già Doomtrooper per definizione",
+    ("Speciale", "Yahoo!", "DOOMTROOPER"):
+        "«QUALSIASI DOOMTROOPER O ERETICO» è un'alternativa: chi la riceve ne soddisfa una",
+    ("Speciale", "Yahoo!", "ERETICO"):
+        "«QUALSIASI DOOMTROOPER O ERETICO» è un'alternativa: chi la riceve ne soddisfa una",
+    ("Speciale", "Santo Protettore", "DOOMTROOPER"):
+        "il Doomtrooper è il compagno coinvolto nel combattimento, la carta è giocata sul Mortificator",
+    ("Speciale", "Assicurazione Sulla Vita", "DOOMTROOPER"):
+        "il Doomtrooper è il guerriero ucciso che scatena l'effetto sul giocatore, non un guerriero ricevente",
+    ("Speciale", "Pazzia Temporanea", "DOOMTROOPER"):
+        "il Doomtrooper è l'attaccante da cui ci si difende, la carta resta assegnata a un guerriero dell'Oscura Legione",
 }
 
 
@@ -164,7 +184,7 @@ def test_i_vincoli_non_imposti_sono_ancora_tali(chiave, causa):
 # Sono elencate perché l'esclusione resti una scelta visibile e non una dimenticanza:
 # il giorno che una di queste ritrova la propria espansione, i suoi vincoli vanno
 # verificati come tutti gli altri.
-ESPANSIONI_NOTE = {"Base", "Inquisition", "Warzone", "Golgotha"}
+ESPANSIONI_NOTE = {"Base", "Inquisition", "Warzone", "Golgotha", "Mortificator"}
 
 
 def test_le_carte_fuori_espansione_restano_note():

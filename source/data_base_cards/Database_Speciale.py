@@ -6437,6 +6437,4635 @@ DATABASE_SPECIALI = {
         "fondamentale": False
     },
 
+    "Bauhaus": {
+        "nome": "Bauhaus",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Bauhaus"
+        ],
+        "bersaglio": "Giocatore",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Bauhaus",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "CARTA ALLEANZA. Fai riferimento alla CARTA DELLE REGOLE DELL'ALLEANZA. Le carte Equipaggiamento assegnate ai tuoi guerrieri Bauhaus non possono essere scartate fino a quando lo stesso guerriero non viene scartato.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "CARTA ALLEANZA. Fai riferimento alla CARTA DELLE REGOLE DELL'ALLEANZA. Le carte Equipaggiamento assegnate ai tuoi guerrieri Bauhaus non possono essere scartate fino a quando lo stesso guerriero non viene scartato.",
+        "flavour_text": "",
+        "keywords": [
+            "Alleanza"
+        ],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Capitol": {
+        "nome": "Capitol",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Capitol"
+        ],
+        "bersaglio": "Giocatore",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Capitol",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "CARTA ALLEANZA. Fai riferimento alla CARTA DELLE REGOLE DELL'ALLEANZA. Puoi aggiungere in ogni momento guerrieri Capitol alla tua Squadra senza nessun costo in azioni. Devi comunque pagare il loro valore V in D.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "CARTA ALLEANZA. Fai riferimento alla CARTA DELLE REGOLE DELL'ALLEANZA. Puoi aggiungere in ogni momento guerrieri Capitol alla tua Squadra senza nessun costo in azioni. Devi comunque pagare il loro valore V in D.",
+        "flavour_text": "",
+        "keywords": [
+            "Alleanza"
+        ],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Cybertronic": {
+        "nome": "Cybertronic",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Cybertronic"
+        ],
+        "bersaglio": "Giocatore",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Cybertronic",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "CARTA ALLEANZA. Fai riferimento alla CARTA DELLE REGOLE DELL'ALLEANZA. Tutti i tuoi guerrieri Cybertronic possono usare qualsiasi carta Equipaggiamento e qualsiasi carta Reliquia ad eccezione di quelle specifiche per l'Oscura Legione.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "CARTA ALLEANZA. Fai riferimento alla CARTA DELLE REGOLE DELL'ALLEANZA. Tutti i tuoi guerrieri Cybertronic possono usare qualsiasi carta Equipaggiamento e qualsiasi carta Reliquia ad eccezione di quelle specifiche per l'Oscura Legione.",
+        "flavour_text": "",
+        "keywords": [
+            "Alleanza"
+        ],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "La Fratellanza": {
+        "nome": "La Fratellanza",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Fratellanza"
+        ],
+        "bersaglio": "Giocatore",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "La Fratellanza",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "CARTA ALLEANZA. Fai riferimento alla CARTA DELLE REGOLE DELL'ALLEANZA. Tutti i tuoi guerrieri della Fratellanza possono utilizzare tutte le carte degli incantesimi dell'Arte, considerando ogni INCANTESIMO PERSONALE DI COMBATTIMENTO come INCANTESIMO DI COMBATTIMENTO.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "CARTA ALLEANZA. Fai riferimento alla CARTA DELLE REGOLE DELL'ALLEANZA. Tutti i tuoi guerrieri della Fratellanza possono utilizzare tutte le carte degli incantesimi dell'Arte, considerando ogni INCANTESIMO PERSONALE DI COMBATTIMENTO come INCANTESIMO DI COMBATTIMENTO.",
+        "flavour_text": "",
+        "keywords": [
+            "Alleanza"
+        ],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Imperiali": {
+        "nome": "Imperiali",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Imperiale"
+        ],
+        "bersaglio": "Giocatore",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Imperiali",
+                "tipo_effetto": "Guarigione",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "CARTA ALLEANZA. Fai riferimento alla CARTA DELLE REGOLE DELL'ALLEANZA. Se uno dei tuoi guerrieri Imperiali viene ferito nel corso di un combattimento contro un guerriero dell'Oscura Legione, viene immediatamente guarito a meno che la ferita causi automaticamente la morte.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "CARTA ALLEANZA. Fai riferimento alla CARTA DELLE REGOLE DELL'ALLEANZA. Se uno dei tuoi guerrieri Imperiali viene ferito nel corso di un combattimento contro un guerriero dell'Oscura Legione, viene immediatamente guarito a meno che la ferita causi automaticamente la morte.",
+        "flavour_text": "",
+        "keywords": [
+            "Alleanza"
+        ],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Mishima": {
+        "nome": "Mishima",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Mishima"
+        ],
+        "bersaglio": "Giocatore",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Mishima",
+                "tipo_effetto": "Modificatore",
+                "valore": 5,
+                "statistica_target": "combattimento, sparare e armatura",
+                "descrizione_effetto": "CARTA ALLEANZA. Fai riferimento alla CARTA DELLE REGOLE DELL'ALLEANZA. I tuoi guerrieri Mishima guadagnano un +5 in C, S e A nel combattimento contro i guerrieri dell'Oscura Legione.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "CARTA ALLEANZA. Fai riferimento alla CARTA DELLE REGOLE DELL'ALLEANZA. I tuoi guerrieri Mishima guadagnano un +5 in C, S e A nel combattimento contro i guerrieri dell'Oscura Legione.",
+        "flavour_text": "",
+        "keywords": [
+            "Alleanza"
+        ],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "L'Oscura Legione": {
+        "nome": "L'Oscura Legione",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Oscura Legione"
+        ],
+        "bersaglio": "Giocatore",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "L'Oscura Legione",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "CARTA ALLEANZA. Fai riferimento alla CARTA DELLE REGOLE DELL'ALLEANZA. Puoi assegnare qualsiasi carta dell'Oscura Simmetria ai tuoi guerrieri dell'Oscura Legione, in qualunque momento e senza nessun costo sia in D che in azioni.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "CARTA ALLEANZA. Fai riferimento alla CARTA DELLE REGOLE DELL'ALLEANZA. Puoi assegnare qualsiasi carta dell'Oscura Simmetria ai tuoi guerrieri dell'Oscura Legione, in qualunque momento e senza nessun costo sia in D che in azioni.",
+        "flavour_text": "",
+        "keywords": [
+            "Alleanza"
+        ],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Illuminato": {
+        "nome": "Illuminato",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Eretico",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Illuminato",
+                "tipo_effetto": "Controllo",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE SU QUALSIASI ERETICO IN OGNI MOMENTO. Questo guerriero è stato convertito alla forza del Bene e viene ora considerato un Doomtrooper non affiliato. Tutte le carte dell'Oscura Legione assegnate vengono scartate. Questa carta cancella l'effetto di CORROTTO DALL'OSCURITÀ e CORROTTO DAL MALE.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE SU QUALSIASI ERETICO IN OGNI MOMENTO. Questo guerriero è stato convertito alla forza del Bene e viene ora considerato un Doomtrooper non affiliato. Tutte le carte dell'Oscura Legione assegnate vengono scartate. Questa carta cancella l'effetto di CORROTTO DALL'OSCURITÀ e CORROTTO DAL MALE.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": ["Solo Eretici"],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Inquisizione": {
+        "nome": "Inquisizione",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero della Fratellanza",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Inquisizione",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "ASSEGNABILE AD OGNI GUERRIERO DELLA FRATELLANZA AL COSTO DI UN'AZIONE. Questo guerriero potrà forzare ogni CULTISTA in gioco a modificare l'affiliazione dichiarata (Doomtrooper o Eretico) in qualunque momento. Questo ha la precedenza sulla volontà del CULTISTA.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ASSEGNABILE AD OGNI GUERRIERO DELLA FRATELLANZA AL COSTO DI UN'AZIONE. Questo guerriero potrà forzare ogni CULTISTA in gioco a modificare l'affiliazione dichiarata (Doomtrooper o Eretico) in qualunque momento. Questo ha la precedenza sulla volontà del CULTISTA.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": ["Solo Fratellanza"],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Insuccesso Della Simmetria": {
+        "nome": "Insuccesso Della Simmetria",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Tutti i Guerrieri",
+        "durata": "Istantanea",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Insuccesso Della Simmetria",
+                "tipo_effetto": "Scarto_Carte",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE IN OGNI MOMENTO. Tutte la carte dell'Oscura Simmetria in gioco vengono scartate.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO. Tutte la carte dell'Oscura Simmetria in gioco vengono scartate.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Affaticato Dal Combattimento": {
+        "nome": "Affaticato Dal Combattimento",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Tutti i Guerrieri",
+        "durata": "Fino Prossimo Turno",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Affaticato Dal Combattimento",
+                "tipo_effetto": "Modificatore",
+                "valore": 0,
+                "statistica_target": "combattimento e sparare",
+                "descrizione_effetto": "GIOCABILE SU QUALSIASI SQUADRA O SCHIERAMENTO AL COSTO DI UN'AZIONE. Tutti i guerrieri appartenenti alla Squadra/Schieramento bersaglio dimezzano i loro valori base di C, S e A (arrotondati per eccesso) fino all'inizio del tuo prossimo turno.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE SU QUALSIASI SQUADRA O SCHIERAMENTO AL COSTO DI UN'AZIONE. Tutti i guerrieri appartenenti alla Squadra/Schieramento bersaglio dimezzano i loro valori base di C, S e A (arrotondati per eccesso) fino all'inizio del tuo prossimo turno.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Collasso Economico": {
+        "nome": "Collasso Economico",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Tutti i Guerrieri",
+        "durata": "Istantanea",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Collasso Economico",
+                "tipo_effetto": "Modificatore",
+                "valore": 0,
+                "statistica_target": "punti_destino",
+                "descrizione_effetto": "GIOCABILE IN OGNI MOMENTO. Tutti i giocatori perdono la metà dei loro punti D (arrotondati per eccesso). Tutte le FABBRICHE e i COMPLESSI INDUSTRIALI in gioco vengono coperti e considerati in disarmo. Dovete spendere due azioni per riattivare una FABBRICA e tre azioni per riattivare un COMPLESSO INDUSTRIALE.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO. Tutti i giocatori perdono la metà dei loro punti D (arrotondati per eccesso). Tutte le FABBRICHE e i COMPLESSI INDUSTRIALI in gioco vengono coperti e considerati in disarmo. Dovete spendere due azioni per riattivare una FABBRICA e tre azioni per riattivare un COMPLESSO INDUSTRIALE.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Convoglio": {
+        "nome": "Convoglio",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Tutti i Guerrieri Propri",
+        "durata": "Fino Fine Turno",
+        "timing": "Turno Proprio",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Convoglio",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE DURANTE IL TUO TURNO, SOLO NELLE PARTITE A SQUADRE. Tutti i membri della tua squadra possono trasferire carte Equipaggiamento fra i guerrieri in gioco al costo di un'azione. Le carte possono essere trasferite fra Squadre e Schieramento.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE DURANTE IL TUO TURNO, SOLO NELLE PARTITE A SQUADRE. Tutti i membri della tua squadra possono trasferire carte Equipaggiamento fra i guerrieri in gioco al costo di un'azione. Le carte possono essere trasferite fra Squadre e Schieramento.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Disperso In Azione": {
+        "nome": "Disperso In Azione",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Disperso In Azione",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "ASSEGNABILE DA OGNI DOOMTROOPER IN QUALUNQUE MOMENTO. Mentre si trova in gioco il guerriero viene considerato DISPERSO IN AZIONE. Il guerriero non può eseguire azioni, essere attaccato o utilizzare gli Incantesimi dell'Arte. I guerrieri dispersi non possono proteggere il GIOCATORE da eventuali attacchi.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ASSEGNABILE DA OGNI DOOMTROOPER IN QUALUNQUE MOMENTO. Mentre si trova in gioco il guerriero viene considerato DISPERSO IN AZIONE. Il guerriero non può eseguire azioni, essere attaccato o utilizzare gli Incantesimi dell'Arte. I guerrieri dispersi non possono proteggere il GIOCATORE da eventuali attacchi.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": ["Solo Doomtrooper"],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Eclissi Totale": {
+        "nome": "Eclissi Totale",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Tutti i Guerrieri",
+        "durata": "Fino Prossimo Turno",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Eclissi Totale",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE IN OGNI MOMENTO. Copri TUTTE le carte in gioco. Le carte coperte non hanno NESSUN effetto sul gioco (ad eccezione dei guerrieri, considerati in copertura). Un giocatore deve spendere un'azione per SCOPRIRE una qualsiasi carta. Le carte equipaggiamento non vengono girate insieme con le carte alle quali sono state assegnate, ma devono essere girate individualmente per avere ancora effetto.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO. Copri TUTTE le carte in gioco. Le carte coperte non hanno NESSUN effetto sul gioco (ad eccezione dei guerrieri, considerati in copertura). Un giocatore deve spendere un'azione per SCOPRIRE una qualsiasi carta. Le carte equipaggiamento non vengono girate insieme con le carte alle quali sono state assegnate, ma devono essere girate individualmente per avere ancora effetto.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Eguaglianza Di Diritti": {
+        "nome": "Eguaglianza Di Diritti",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Tutti i Giocatori",
+        "durata": "Fino Prossimo Turno",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Eguaglianza Di Diritti",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE AL COSTO DI UN'AZIONE. Mentre si trova in gioco nessun giocatore può eseguire più di una azione di attacco tra una fase Pescare e l'altra.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE AL COSTO DI UN'AZIONE. Mentre si trova in gioco nessun giocatore può eseguire più di una azione di attacco tra una fase Pescare e l'altra.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Estorsione": {
+        "nome": "Estorsione",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore Avversario",
+        "durata": "Istantanea",
+        "timing": "Turno Avversario",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Estorsione",
+                "tipo_effetto": "Modificatore",
+                "valore": 0,
+                "statistica_target": "azioni",
+                "descrizione_effetto": "GIOCABILE SU QUALSIASI GIOCATORE DURANTE IL SUO TURNO, PRIMA CHE VENGANO COMPIUTE AZIONI. Per ogni 4D che spendi, l'avversario perde un'azione. Non puoi mai privare un avversario della sua ultima azione.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE SU QUALSIASI GIOCATORE DURANTE IL SUO TURNO, PRIMA CHE VENGANO COMPIUTE AZIONI. Per ogni 4D che spendi, l'avversario perde un'azione. Non puoi mai privare un avversario della sua ultima azione.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Ferite Infette": {
+        "nome": "Ferite Infette",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Tutti i Guerrieri",
+        "durata": "Istantanea",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Ferite Infette",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE IN OGNI MOMENTO. Tutti i guerrieri feriti vengono scartati senza ricevere punti.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO. Tutti i guerrieri feriti vengono scartati senza ricevere punti.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Forzatura": {
+        "nome": "Forzatura",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore",
+        "durata": "Continua",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Forzatura",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "ASSOCIABILE ALLA PARTITA IN OGNI MOMENTO. Questa carta non può essere scartata. Mentre questa carta è in gioco, anche se vengono uccisi guerrieri della tua Squadra o Schieramento, il giocatore avversario può guadagnare solo punti D.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ASSOCIABILE ALLA PARTITA IN OGNI MOMENTO. Questa carta non può essere scartata. Mentre questa carta è in gioco, anche se vengono uccisi guerrieri della tua Squadra o Schieramento, il giocatore avversario può guadagnare solo punti D.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Inversione Del Momentum": {
+        "nome": "Inversione Del Momentum",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore",
+        "durata": "Istantanea",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Inversione Del Momentum",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE IN OGNI MOMENTO. Questa carta può avere effetto solo una volta nel corso di una partita. Se giocata senza successo, altre copie della stessa carta possono essere giocate. La direzione di gioco si inverte dopo il turno del giocatore che utilizza questa carta.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO. Questa carta può avere effetto solo una volta nel corso di una partita. Se giocata senza successo, altre copie della stessa carta possono essere giocate. La direzione di gioco si inverte dopo il turno del giocatore che utilizza questa carta.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "L'Oro Degli Sciocchi": {
+        "nome": "L'Oro Degli Sciocchi",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Istantanea",
+        "timing": "In Risposta",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "L'Oro Degli Sciocchi",
+                "tipo_effetto": "Modificatore",
+                "valore": 0,
+                "statistica_target": "punti_destino",
+                "descrizione_effetto": "GIOCABILE IMMEDIATAMENTE DOPO CHE UN GUERRIERO E' STATO INTRODOTTO IN GIOCO PAGANDO IL SUO VALORE IN D. I D spesi erano falsi e devono essere ripagati. Se non vengono ripagati, il guerriero deve essere scartato.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IMMEDIATAMENTE DOPO CHE UN GUERRIERO E' STATO INTRODOTTO IN GIOCO PAGANDO IL SUO VALORE IN D. I D spesi erano falsi e devono essere ripagati. Se non vengono ripagati, il guerriero deve essere scartato.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Lealta": {
+        "nome": "Lealta",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Lealta",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "ASSEGNABILE AD OGNI DOOMTROOPER AL COSTO DI UN'AZIONE. Fintanto che questa carta rimane in gioco il guerriero non potrà mai cambiare l'icona di legame, diventare un Eretico o venire reclutato in un'altra. Se il guerriero ha già modificato la sua affiliazione ritornerà al suo status originario.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ASSEGNABILE AD OGNI DOOMTROOPER AL COSTO DI UN'AZIONE. Fintanto che questa carta rimane in gioco il guerriero non potrà mai cambiare l'icona di legame, diventare un Eretico o venire reclutato in un'altra. Se il guerriero ha già modificato la sua affiliazione ritornerà al suo status originario.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": ["Solo Doomtrooper"],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Logorio": {
+        "nome": "Logorio",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore",
+        "durata": "Continua",
+        "timing": "Turno Proprio",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Logorio",
+                "tipo_effetto": "Modificatore",
+                "valore": 0,
+                "statistica_target": "punti_destino",
+                "descrizione_effetto": "GIOCABILE AL COSTO DI DUE AZIONI. Questa carta rimane in gioco. All'inizio del turno di ogni giocatore, prima che altre carte abbiano effetto, il giocatore deve pagare 1D per ogni sua carta guerriero, equipaggiamento, fortificazione, reliquia e Warzone in gioco. Le carte che non vengono pagate sono scartate.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE AL COSTO DI DUE AZIONI. Questa carta rimane in gioco. All'inizio del turno di ogni giocatore, prima che altre carte abbiano effetto, il giocatore deve pagare 1D per ogni sua carta guerriero, equipaggiamento, fortificazione, reliquia e Warzone in gioco. Le carte che non vengono pagate sono scartate.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Mancanza Di Fede": {
+        "nome": "Mancanza Di Fede",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero della Fratellanza",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Mancanza Di Fede",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "ASSEGNABILE A OGNI GUERRIERO DELLA FRATELLANZA AL COSTO DI UN'AZIONE. Questo guerriero non potrà più attaccare o usare gli incantesimi dell'Arte fintanto che ha questa carta assegnata. Il guerriero può essere attaccato normalmente.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ASSEGNABILE A OGNI GUERRIERO DELLA FRATELLANZA AL COSTO DI UN'AZIONE. Questo guerriero non potrà più attaccare o usare gli incantesimi dell'Arte fintanto che ha questa carta assegnata. Il guerriero può essere attaccato normalmente.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": ["Solo Fratellanza"],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Martire": {
+        "nome": "Martire",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Tutti i Guerrieri Propri",
+        "durata": "Permanente",
+        "timing": "Quando Ucciso",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Martire",
+                "tipo_effetto": "Modificatore",
+                "valore": 2,
+                "statistica_target": "combattimento e sparare",
+                "descrizione_effetto": "GIOCABILE IMMEDIATAMENTE DOPO LA MORTE DI UNA PERSONALITÀ DOOMTROOPER. La morte della Personalità ispira tutti i Doomtrooper con la stessa icona di legame in gioco, modificando con un +2 i loro valori di C, S e A. Questa carta rimane in gioco fino a quando la Personalità ispiratrice non ritorna in gioco.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IMMEDIATAMENTE DOPO LA MORTE DI UNA PERSONALITÀ DOOMTROOPER. La morte della Personalità ispira tutti i Doomtrooper con la stessa icona di legame in gioco, modificando con un +2 i loro valori di C, S e A. Questa carta rimane in gioco fino a quando la Personalità ispiratrice non ritorna in gioco.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Missione Di Salvataggio": {
+        "nome": "Missione Di Salvataggio",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Tutti i Guerrieri Propri",
+        "durata": "Istantanea",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Missione Di Salvataggio",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE AL COSTO DI UN'AZIONE. Tutti i tuoi guerrieri CATTURATI o considerati DISPERSI IN AZIONE vengono riportati nella Squadra o Schieramento.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE AL COSTO DI UN'AZIONE. Tutti i tuoi guerrieri CATTURATI o considerati DISPERSI IN AZIONE vengono riportati nella Squadra o Schieramento.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Niente E' Sacro": {
+        "nome": "Niente E' Sacro",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore",
+        "durata": "Istantanea",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Niente E' Sacro",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE AL COSTO DI UN'AZIONE. Una volta utilizzata elimina questa carta dal gioco. Puoi immediatamente cambiare posto con un altro giocatore. Viene modificata solo la posizione dei giocatori (i giocatori mantengono il possesso delle proprie carte). Non può essere usato nelle partite con solo 2 giocatori.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE AL COSTO DI UN'AZIONE. Una volta utilizzata elimina questa carta dal gioco. Puoi immediatamente cambiare posto con un altro giocatore. Viene modificata solo la posizione dei giocatori (i giocatori mantengono il possesso delle proprie carte). Non può essere usato nelle partite con solo 2 giocatori.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Primo Emendamento": {
+        "nome": "Primo Emendamento",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Tutti i Guerrieri",
+        "durata": "Continua",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Primo Emendamento",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "ASSOCIABILE ALLA PARTITA IN OGNI MOMENTO. Questa carta non può essere scartata. Tutti i guerrieri che sono \"considerati\" come qualcosa (es: considerato un Eretico) potranno utilizzare tutte le abilità speciali scritte sulla carta alla quale fanno riferimento solo se una di queste carte è effettivamente in gioco.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ASSOCIABILE ALLA PARTITA IN OGNI MOMENTO. Questa carta non può essere scartata. Tutti i guerrieri che sono \"considerati\" come qualcosa (es: considerato un Eretico) potranno utilizzare tutte le abilità speciali scritte sulla carta alla quale fanno riferimento solo se una di queste carte è effettivamente in gioco.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Raddoppio": {
+        "nome": "Raddoppio",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore",
+        "durata": "Istantanea",
+        "timing": "Turno Proprio",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Raddoppio",
+                "tipo_effetto": "Scarto_Carte",
+                "valore": 2,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE AL COSTO DI DUE AZIONI. Con questa carta in gioco puoi scartare fino a due carte nella tua fase scartare. Giocare RADDOPPIO ti obbliga a scartare la carta MANIFESTAZIONE DEL DESTINO (e viceversa).",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE AL COSTO DI DUE AZIONI. Con questa carta in gioco puoi scartare fino a due carte nella tua fase scartare. Giocare RADDOPPIO ti obbliga a scartare la carta MANIFESTAZIONE DEL DESTINO (e viceversa).",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Recupero Crediti": {
+        "nome": "Recupero Crediti",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Istantanea",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Recupero Crediti",
+                "tipo_effetto": "Modificatore",
+                "valore": 0,
+                "statistica_target": "punti_destino",
+                "descrizione_effetto": "GIOCABILE AL COSTO DI UN'AZIONE. Una volta utilizzata elimina questa carta dal gioco. Scarta uno dei tuoi guerrieri in gioco per guadagnare il doppio del suo attuale valore V in D.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE AL COSTO DI UN'AZIONE. Una volta utilizzata elimina questa carta dal gioco. Scarta uno dei tuoi guerrieri in gioco per guadagnare il doppio del suo attuale valore V in D.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Retribuzione": {
+        "nome": "Retribuzione",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore Avversario",
+        "durata": "Istantanea",
+        "timing": "In Risposta",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Retribuzione",
+                "tipo_effetto": "Modificatore",
+                "valore": 0,
+                "statistica_target": "punti_promozione",
+                "descrizione_effetto": "GIOCABILE IMMEDIATAMENTE DOPO CHE UN GIOCATORE DECIDE DI GUADAGNARE PUNTI PROMOZIONE ATTACCANDO UNO DEI TUOI GUERRIERI. Il giocatore deve pagarti 2D per ogni Punto Promozione ottenuto. Se il giocatore non è in grado di pagare TUTTI i Punti Promozione, non ne guadagna nessuno. Ogni D guadagnato viene mantenuto e può essere usato per convertire punti D in punti P.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IMMEDIATAMENTE DOPO CHE UN GIOCATORE DECIDE DI GUADAGNARE PUNTI PROMOZIONE ATTACCANDO UNO DEI TUOI GUERRIERI. Il giocatore deve pagarti 2D per ogni Punto Promozione ottenuto. Se il giocatore non è in grado di pagare TUTTI i Punti Promozione, non ne guadagna nessuno. Ogni D guadagnato viene mantenuto e può essere usato per convertire punti D in punti P.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Richiamo": {
+        "nome": "Richiamo",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Istantanea",
+        "timing": "In Risposta",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Richiamo",
+                "tipo_effetto": "Carte",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE IMMEDIATAMENTE DOPO CHE UNA DELLE TUE CARTE SPECIALI CON CARATTERISTICA \"QUESTA CARTA RIMANE IN GIOCO\" VIENE SCARTATA. Una volta utilizzata elimina questa carta. Puoi immediatamente riprendere in mano la carta appena scartata. Puoi avere una sola carta \"RICHIAMO\" nel tuo mazzo.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IMMEDIATAMENTE DOPO CHE UNA DELLE TUE CARTE SPECIALI CON CARATTERISTICA \"QUESTA CARTA RIMANE IN GIOCO\" VIENE SCARTATA. Una volta utilizzata elimina questa carta. Puoi immediatamente riprendere in mano la carta appena scartata. Puoi avere una sola carta \"RICHIAMO\" nel tuo mazzo.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Ripensamento": {
+        "nome": "Ripensamento",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Entrambi i Combattenti",
+        "durata": "Istantanea",
+        "timing": "In Combattimento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Ripensamento",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE DURANTE IL COMBATTIMENTO. Una volta utilizzata elimina questa carta dal gioco. Il combattimento cessa immediatamente e tutti i guerrieri partecipanti ritornano in mano ai legittimi Giocatori. Tutte le carte assegnate a questi guerrieri vengono scartate.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE DURANTE IL COMBATTIMENTO. Una volta utilizzata elimina questa carta dal gioco. Il combattimento cessa immediatamente e tutti i guerrieri partecipanti ritornano in mano ai legittimi Giocatori. Tutte le carte assegnate a questi guerrieri vengono scartate.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Risorse Limitate": {
+        "nome": "Risorse Limitate",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Tutti i Giocatori",
+        "durata": "Continua",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Risorse Limitate",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "ASSOCIABILE ALLA PARTITA IN OGNI MOMENTO. Questa carta non può essere scartata. Mentre si trova in gioco ogni guerriero che attacca con successo un GIOCATORE guadagna solo Punti Destino. Non vengono guadagnati Punti Promozione.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ASSOCIABILE ALLA PARTITA IN OGNI MOMENTO. Questa carta non può essere scartata. Mentre si trova in gioco ogni guerriero che attacca con successo un GIOCATORE guadagna solo Punti Destino. Non vengono guadagnati Punti Promozione.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Ritorsione": {
+        "nome": "Ritorsione",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Avversario",
+        "durata": "Durante questo Combattimento",
+        "timing": "In Combattimento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Ritorsione",
+                "tipo_effetto": "Modificatore",
+                "valore": 0,
+                "statistica_target": "combattimento e sparare",
+                "descrizione_effetto": "GIOCABILE DURANTE IL COMBATTIMENTO SU UN GUERRIERO AL QUALE E' STATA ASSEGNATA UNA CARTA DELL'OSCURA SIMMETRIA. Tutti i modificatori positivi a C, S o A relativi alla carta dell'Oscura Simmetria diventano negativi nel corso di questo combattimento. I valori non possono comunque scendere al di sotto di 0.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE DURANTE IL COMBATTIMENTO SU UN GUERRIERO AL QUALE E' STATA ASSEGNATA UNA CARTA DELL'OSCURA SIMMETRIA. Tutti i modificatori positivi a C, S o A relativi alla carta dell'Oscura Simmetria diventano negativi nel corso di questo combattimento. I valori non possono comunque scendere al di sotto di 0.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Scambi": {
+        "nome": "Scambi",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Tutti i Guerrieri Propri",
+        "durata": "Fino Fine Turno",
+        "timing": "Turno Proprio",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Scambi",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE DURANTE IL TUO TURNO SOLO NELLE PARTITE A SQUADRE. Giocatori della stessa squadra possono scambiarsi liberamente i guerrieri della squadra/schieramento al costo di un'azione per guerriero. Non è consentito trasferire un guerriero da una squadra ad uno schieramento.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE DURANTE IL TUO TURNO SOLO NELLE PARTITE A SQUADRE. Giocatori della stessa squadra possono scambiarsi liberamente i guerrieri della squadra/schieramento al costo di un'azione per guerriero. Non è consentito trasferire un guerriero da una squadra ad uno schieramento.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Senza Carburante": {
+        "nome": "Senza Carburante",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Tutti i Guerrieri",
+        "durata": "Istantanea",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Senza Carburante",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE AL COSTO DI UN'AZIONE. Una volta utilizzata elimina questa carta dal gioco. Tutti i VEICOLI in gioco e tutte le carte considerate VEICOLI vengono scartate. I guerrieri scartati in questo modo non fanno guadagnare punti.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE AL COSTO DI UN'AZIONE. Una volta utilizzata elimina questa carta dal gioco. Tutti i VEICOLI in gioco e tutte le carte considerate VEICOLI vengono scartate. I guerrieri scartati in questo modo non fanno guadagnare punti.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Soccorso Estremo": {
+        "nome": "Soccorso Estremo",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Avversario",
+        "durata": "Permanente",
+        "timing": "Quando Ucciso",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Soccorso Estremo",
+                "tipo_effetto": "Guarigione",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE IMMEDIATAMENTE DOPO LA MORTE DI UN DOOMTROOPER DI UN ALTRO GIOCATORE. Il guerriero dell'altro giocatore viene miracolosamente salvato e ripristinato allo status che aveva prima del combattimento. Assegna questa carta al Doomtrooper: nel periodo in cui questa carta rimane assegnata, il guerriero non potrà attaccare i tuoi Doomtrooper.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IMMEDIATAMENTE DOPO LA MORTE DI UN DOOMTROOPER DI UN ALTRO GIOCATORE. Il guerriero dell'altro giocatore viene miracolosamente salvato e ripristinato allo status che aveva prima del combattimento. Assegna questa carta al Doomtrooper: nel periodo in cui questa carta rimane assegnata, il guerriero non potrà attaccare i tuoi Doomtrooper.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Surplus": {
+        "nome": "Surplus",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore",
+        "durata": "Continua",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Surplus",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE IN OGNI MOMENTO. Questa carta rimane in gioco. Mentre questa carta è in gioco sei immune agli effetti delle carte COLLASSO ECONOMICO e LOGORIO.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO. Questa carta rimane in gioco. Mentre questa carta è in gioco sei immune agli effetti delle carte COLLASSO ECONOMICO e LOGORIO.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Sviluppi Ostili": {
+        "nome": "Sviluppi Ostili",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore Avversario",
+        "durata": "Istantanea",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Sviluppi Ostili",
+                "tipo_effetto": "Carte",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE AL COSTO DI UN'AZIONE. Puoi immediatamente eliminare dal gioco qualsiasi carta ALLEANZA.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE AL COSTO DI UN'AZIONE. Puoi immediatamente eliminare dal gioco qualsiasi carta ALLEANZA.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Tabula Rasa": {
+        "nome": "Tabula Rasa",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Tutti i Guerrieri",
+        "durata": "Istantanea",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Tabula Rasa",
+                "tipo_effetto": "Scarto_Carte",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE AL COSTO DI TRE AZIONI. Una volta utilizzata elimina questa carta dal gioco. Tutte le carte in gioco ad eccezione dei guerrieri vengono scartate. Puoi avere una sola TABULA RASA nel tuo mazzo.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE AL COSTO DI TRE AZIONI. Una volta utilizzata elimina questa carta dal gioco. Tutte le carte in gioco ad eccezione dei guerrieri vengono scartate. Puoi avere una sola TABULA RASA nel tuo mazzo.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Tenuto Al Guinzaglio": {
+        "nome": "Tenuto Al Guinzaglio",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero dell'Oscura Legione",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Tenuto Al Guinzaglio",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "ASSEGNABILE A OGNI GUERRIERO DELL'OSCURA LEGIONE AL COSTO DI UN'AZIONE. Il guerriero bersaglio non può attaccare a meno che il giocatore non paghi 5D.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ASSEGNABILE A OGNI GUERRIERO DELL'OSCURA LEGIONE AL COSTO DI UN'AZIONE. Il guerriero bersaglio non può attaccare a meno che il giocatore non paghi 5D.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": ["Solo Oscura Legione"],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Vantaggio Strategico": {
+        "nome": "Vantaggio Strategico",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Attaccante",
+        "durata": "Durante questo Combattimento",
+        "timing": "In Combattimento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Vantaggio Strategico",
+                "tipo_effetto": "Modificatore",
+                "valore": 0,
+                "statistica_target": "combattimento, sparare e armatura",
+                "descrizione_effetto": "GIOCABILE DURANTE UN COMBATTIMENTO SU UN GUERRIERO IN ATTACCO CONTRO UN GUERRIERO CHE UTILIZZA UNA WARZONE. L'attaccante guadagna TUTTI i modificatori positivi OPPURE tutti i modificatori negativi a C, S, A, e V elencati nella carta Warzone (puoi scegliere quali modificatori considerare). Il difensore guadagna normalmente i modificatori della Warzone.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE DURANTE UN COMBATTIMENTO SU UN GUERRIERO IN ATTACCO CONTRO UN GUERRIERO CHE UTILIZZA UNA WARZONE. L'attaccante guadagna TUTTI i modificatori positivi OPPURE tutti i modificatori negativi a C, S, A, e V elencati nella carta Warzone (puoi scegliere quali modificatori considerare). Il difensore guadagna normalmente i modificatori della Warzone.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Vicino Ma Non Troppo": {
+        "nome": "Vicino Ma Non Troppo",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore Avversario",
+        "durata": "Istantanea",
+        "timing": "In Risposta",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Vicino Ma Non Troppo",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE IMMEDIATAMENTE DOPO CHE L'AVVERSARIO HA VINTO IL GIOCO. Può essere giocata solo una volta per ogni partita, e non può essere annullata. La condizione di vittoria viene aumentata di 3 Punti Promozione rispetto al numero di Punti Promozione raggiunti dall'avversario.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IMMEDIATAMENTE DOPO CHE L'AVVERSARIO HA VINTO IL GIOCO. Può essere giocata solo una volta per ogni partita, e non può essere annullata. La condizione di vittoria viene aumentata di 3 Punti Promozione rispetto al numero di Punti Promozione raggiunti dall'avversario.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Warzone Fortificata": {
+        "nome": "Warzone Fortificata",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Warzone Fortificata",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE SU UNA TUA WARZONE IN OGNI MOMENTO. I guerrieri non possono più attaccarTI anche se sei senza guerrieri e guadagnare Punti Promozione. Possono ancora attaccarti per guadagnare Punti Destino. Elimina questa carta quando un guerriero viene introdotto nella tua Squadra o Schieramento.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE SU UNA TUA WARZONE IN OGNI MOMENTO. I guerrieri non possono più attaccarTI anche se sei senza guerrieri e guadagnare Punti Promozione. Possono ancora attaccarti per guadagnare Punti Destino. Elimina questa carta quando un guerriero viene introdotto nella tua Squadra o Schieramento.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Ammutinamento": {
+        "nome": "Ammutinamento",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Avversario",
+        "durata": "Istantanea",
+        "timing": "In Combattimento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Ammutinamento",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE AL COSTO DI UN'AZIONE DI ATTACCO SU UN GUERRIERO NEMICO DELL'OSCURA LEGIONE CHE PUO' PARTECIPARE AL COMBATTIMENTO. UNA VOLTA UTILIZZATA ELIMINA QUESTA CARTA DAL GIOCO. Il guerriero attacca il proprio controllore e tu guadagni la metà del suo attuale valore V (arrotondato per difetto) in Punti Promozione.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE AL COSTO DI UN'AZIONE DI ATTACCO SU UN GUERRIERO NEMICO DELL'OSCURA LEGIONE CHE PUO' PARTECIPARE AL COMBATTIMENTO. UNA VOLTA UTILIZZATA ELIMINA QUESTA CARTA DAL GIOCO. Il guerriero attacca il proprio controllore e tu guadagni la metà del suo attuale valore V (arrotondato per difetto) in Punti Promozione.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": ["Solo Oscura Legione"],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Impalato": {
+        "nome": "Impalato",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero dell'Oscura Legione",
+        "durata": "Permanente",
+        "timing": "In Combattimento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Impalato",
+                "tipo_effetto": "Modificatore",
+                "valore": 0,
+                "statistica_target": "armatura",
+                "descrizione_effetto": "GIOCABILE SU UN GUERRIERO DELL'OSCURA LEGIONE DURANTE IL COMBATTIMENTO CORPO A CORPO. Il guerriero impala permanentemente il suo avversario se decide di ferirlo (non vengono guadagnati punti). Posiziona l'avversario sotto la carta del guerriero dell'Oscura Legione. Il guerriero impalato modifica di +X la caratteristica A dell'impalatore, dove X è il valore base V dell'impalato. Un guerriero può impalare un solo avversario.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE SU UN GUERRIERO DELL'OSCURA LEGIONE DURANTE IL COMBATTIMENTO CORPO A CORPO. Il guerriero impala permanentemente il suo avversario se decide di ferirlo (non vengono guadagnati punti). Posiziona l'avversario sotto la carta del guerriero dell'Oscura Legione. Il guerriero impalato modifica di +X la caratteristica A dell'impalatore, dove X è il valore base V dell'impalato. Un guerriero può impalare un solo avversario.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": ["Solo Oscura Legione"],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Gettale Via!": {
+        "nome": "Gettale Via!",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore",
+        "durata": "Istantanea",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Gettale Via!",
+                "tipo_effetto": "Carte",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE IN OGNI MOMENTO SU QUALSIASI GIOCATORE. Il giocatore deve sostituire tutte le carte in mano con un identico numero di carte prelevate dal fondo del suo mazzo di carte da pescare (le carte sostituite devono essere messe in fondo al mazzo di carte da pescare).",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO SU QUALSIASI GIOCATORE. Il giocatore deve sostituire tutte le carte in mano con un identico numero di carte prelevate dal fondo del suo mazzo di carte da pescare (le carte sostituite devono essere messe in fondo al mazzo di carte da pescare).",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Documento Rubato": {
+        "nome": "Documento Rubato",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore Avversario",
+        "durata": "Istantanea",
+        "timing": "In Risposta",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Documento Rubato",
+                "tipo_effetto": "Carte",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE IMMEDIATAMENTE DOPO CHE UNA CARTA SPECIALE È STATA GIOCATA DA UN AVVERSARIO. Una volta utilizzata elimina questa carta dal gioco. Il tuo avversario non può utilizzare questa carta ma Tu sei libero di utilizzarla come credi. Deve comunque essere una carta che puoi utilizzare e la devi giocare immediatamente.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IMMEDIATAMENTE DOPO CHE UNA CARTA SPECIALE È STATA GIOCATA DA UN AVVERSARIO. Una volta utilizzata elimina questa carta dal gioco. Il tuo avversario non può utilizzare questa carta ma Tu sei libero di utilizzarla come credi. Deve comunque essere una carta che puoi utilizzare e la devi giocare immediatamente.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Yahoo!": {
+        "nome": "Yahoo!",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Yahoo!",
+                "tipo_effetto": "Modificatore",
+                "valore": 2,
+                "statistica_target": "punti_promozione",
+                "descrizione_effetto": "ASSEGNABILE A QUALSIASI DOOMTROOPER O ERETICO. Ogni volta che questo guerriero uccide un avversario guadagna 2 punti extra. Tutte le modifiche relative al conteggio dei punti guadagnati devono essere applicate PRIMA di aggiungere questi punti extra.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ASSEGNABILE A QUALSIASI DOOMTROOPER O ERETICO. Ogni volta che questo guerriero uccide un avversario guadagna 2 punti extra. Tutte le modifiche relative al conteggio dei punti guadagnati devono essere applicate PRIMA di aggiungere questi punti extra.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": ["Solo Doomtrooper o Eretici"],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Giorno Di Lutto": {
+        "nome": "Giorno Di Lutto",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Tutti i Guerrieri",
+        "durata": "Fino Prossimo Turno",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Giorno Di Lutto",
+                "tipo_effetto": "Modificatore",
+                "valore": -5,
+                "statistica_target": "combattimento e sparare",
+                "descrizione_effetto": "GIOCABILE IN OGNI MOMENTO. Una volta utilizzata, elimina questa carta dal gioco. Tutti i guerrieri con icona di Legame Bauhaus subiscono un -5 in C, S e A fino all'inizio del tuo prossimo Turno.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO. Una volta utilizzata, elimina questa carta dal gioco. Tutti i guerrieri con icona di Legame Bauhaus subiscono un -5 in C, S e A fino all'inizio del tuo prossimo Turno.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Qualita Superiore": {
+        "nome": "Qualita Superiore",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Equipaggiamento",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Qualita Superiore",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "ASSOCIABILE A UNA CARTA EQUIPAGGIAMENTO AL COSTO DI UN'AZIONE. La carta Equipaggiamento non può venire scartata se prima non viene scartata questa carta.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ASSOCIABILE A UNA CARTA EQUIPAGGIAMENTO AL COSTO DI UN'AZIONE. La carta Equipaggiamento non può venire scartata se prima non viene scartata questa carta.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Corto Circuito": {
+        "nome": "Corto Circuito",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Tutti i Guerrieri",
+        "durata": "Istantanea",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Corto Circuito",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE AL COSTO DI TRE AZIONI E SPENDENDO 10D. Tutti i guerrieri Cybertronic in gioco si ritirano nei rispettivi mazzi di carte Scartate. Non guadagnate alcun Punto.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE AL COSTO DI TRE AZIONI E SPENDENDO 10D. Tutti i guerrieri Cybertronic in gioco si ritirano nei rispettivi mazzi di carte Scartate. Non guadagnate alcun Punto.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Tecnologia Scadente": {
+        "nome": "Tecnologia Scadente",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Avversario",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Tecnologia Scadente",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "ASSOCIABILE A UN GUERRIERO CYBERTRONIC AL COSTO DI UN'AZIONE. Il guerriero non può compiere nessun'Azione di Attacco finché questa carta non viene rimossa. Se viene Attaccato, può rispondere normalmente.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ASSOCIABILE A UN GUERRIERO CYBERTRONIC AL COSTO DI UN'AZIONE. Il guerriero non può compiere nessun'Azione di Attacco finché questa carta non viene rimossa. Se viene Attaccato, può rispondere normalmente.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Fede Vacillante": {
+        "nome": "Fede Vacillante",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero della Fratellanza",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Fede Vacillante",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "ASSEGNABILE A UN GUERRIERO DELLA FRATELLANZA AL COSTO DI DUE AZIONI. Mentre questa carta è in gioco, ogni volta che il guerriero lancia un incantesimo dell'Arte, deve pagare il doppio dei Punti D che occorrono per lanciarlo.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ASSEGNABILE A UN GUERRIERO DELLA FRATELLANZA AL COSTO DI DUE AZIONI. Mentre questa carta è in gioco, ogni volta che il guerriero lancia un incantesimo dell'Arte, deve pagare il doppio dei Punti D che occorrono per lanciarlo.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [
+            "Solo Fratellanza"
+        ],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Indizi": {
+        "nome": "Indizi",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero dell'Oscura Simmetria",
+        "durata": "Istantanea",
+        "timing": "In Combattimento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Indizi",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE SU UN GUERRIERO DELL'OSCURA SIMMETRIA AL COSTO DI DUE AZIONI. Tutti i tuoi MORTIFICATOR possono subito Attaccare una volta questo guerriero. Esegui ogni Attacco separatamente, nell'ordine che preferisci. Elimina questa carta dal gioco dopo averla usata.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE SU UN GUERRIERO DELL'OSCURA SIMMETRIA AL COSTO DI DUE AZIONI. Tutti i tuoi MORTIFICATOR possono subito Attaccare una volta questo guerriero. Esegui ogni Attacco separatamente, nell'ordine che preferisci. Elimina questa carta dal gioco dopo averla usata.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [
+            "Solo Oscura Legione"
+        ],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Nascosto": {
+        "nome": "Nascosto",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Nascosto",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "ASSOCIABILE A UN MORTIFICATOR AL COSTO DI UN'AZIONE. Mentre questa carta è in gioco, il guerriero non può Attaccare né venire Attaccato. Il giocatore interessato può rimuovere questa carta dal gioco in qualsiasi momento (eccetto durante un combattimento) per permettere al suo guerriero di compiere subito un Attacco gratis.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ASSOCIABILE A UN MORTIFICATOR AL COSTO DI UN'AZIONE. Mentre questa carta è in gioco, il guerriero non può Attaccare né venire Attaccato. Il giocatore interessato può rimuovere questa carta dal gioco in qualsiasi momento (eccetto durante un combattimento) per permettere al suo guerriero di compiere subito un Attacco gratis.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Riflessione": {
+        "nome": "Riflessione",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Fino Fine Combattimento",
+        "timing": "In Risposta",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Riflessione",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE SUBITO DOPO IL LANCIO DI UN INCANTESIMO DELL'ARTE. L'effetto dell'incantesimo viene riflesso contro chi lo ha lanciato, che viene colpito dall'incantesimo come se fosse il vero bersaglio. Oppure gli effetti dell'incantesimo possono venire negati, invece che riflessi (come con la carta INTERFERENZA).",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE SUBITO DOPO IL LANCIO DI UN INCANTESIMO DELL'ARTE. L'effetto dell'incantesimo viene riflesso contro chi lo ha lanciato, che viene colpito dall'incantesimo come se fosse il vero bersaglio. Oppure gli effetti dell'incantesimo possono venire negati, invece che riflessi (come con la carta INTERFERENZA).",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Santo Protettore": {
+        "nome": "Santo Protettore",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Durante questo Combattimento",
+        "timing": "In Combattimento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Santo Protettore",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE SU UN TUO MORTIFICATOR DURANTE UN COMBATTIMENTO NEL QUALE SIA COINVOLTO UN TUO DOOMTROOPER. Il Mortificator Attacca l'avversario del Doomtrooper prima che il tuo Doomtrooper sia Attaccato. L'avversario non può rispondere a questo Attacco.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE SU UN TUO MORTIFICATOR DURANTE UN COMBATTIMENTO NEL QUALE SIA COINVOLTO UN TUO DOOMTROOPER. Il Mortificator Attacca l'avversario del Doomtrooper prima che il tuo Doomtrooper sia Attaccato. L'avversario non può rispondere a questo Attacco.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Sara Fatto, Eccellenza": {
+        "nome": "Sara Fatto, Eccellenza",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero della Fratellanza",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Sara Fatto, Eccellenza",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "ASSEGNABILE A UN GUERRIERO DELLA FRATELLANZA IN OGNI MOMENTO. Scegli uno dei cinque Apostoli. Mentre questa carta è in gioco, ogni D speso per lanciare incantesimi dell'Arte contro i Seguaci di quell'Apostolo vale 2D.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ASSEGNABILE A UN GUERRIERO DELLA FRATELLANZA IN OGNI MOMENTO. Scegli uno dei cinque Apostoli. Mentre questa carta è in gioco, ogni D speso per lanciare incantesimi dell'Arte contro i Seguaci di quell'Apostolo vale 2D.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [
+            "Solo Fratellanza"
+        ],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Senza Tregua": {
+        "nome": "Senza Tregua",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Avversario",
+        "durata": "Durante questo Combattimento",
+        "timing": "In Combattimento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Senza Tregua",
+                "tipo_effetto": "Modificatore",
+                "valore": 0,
+                "statistica_target": "combattimento",
+                "descrizione_effetto": "GIOCABILE DURANTE IL COMBATTIMENTO SU UN QUALSIASI MORTIFICATOR CHE STIA COMBATTENDO. La caratteristica C non modificata del Mortificator è triplicata fino alla fine del combattimento.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE DURANTE IL COMBATTIMENTO SU UN QUALSIASI MORTIFICATOR CHE STIA COMBATTENDO. La caratteristica C non modificata del Mortificator è triplicata fino alla fine del combattimento.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Amnesia": {
+        "nome": "Amnesia",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Amnesia",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "ASSEGNABILE A UN GUERRIERO IN OGNI MOMENTO. Mentre questa carta è in gioco, il guerriero perde tutte le abilità speciali (ma non le restrizioni) scritte sulla sua carta. I suoi valori C, S, A e V non vengono modificati.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ASSEGNABILE A UN GUERRIERO IN OGNI MOMENTO. Mentre questa carta è in gioco, il guerriero perde tutte le abilità speciali (ma non le restrizioni) scritte sulla sua carta. I suoi valori C, S, A e V non vengono modificati.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Addestramento": {
+        "nome": "Addestramento",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Tutti i Guerrieri",
+        "durata": "Fino Prossimo Turno",
+        "timing": "Turno Proprio",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Addestramento",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE SU UNA SQUADRA O SCHIERAMENTO AL COSTO DI UN'AZIONE. Scarta questa carta all'inizio del tuo prossimo Turno. Mentre questa carta è in gioco, i guerrieri nella Squadra o Schieramento scelta sono in Addestramento e non possono né Attaccare né venire Attaccati.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE SU UNA SQUADRA O SCHIERAMENTO AL COSTO DI UN'AZIONE. Scarta questa carta all'inizio del tuo prossimo Turno. Mentre questa carta è in gioco, i guerrieri nella Squadra o Schieramento scelta sono in Addestramento e non possono né Attaccare né venire Attaccati.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Ambasciata": {
+        "nome": "Ambasciata",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Fortificazione",
+        "durata": "Continua",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Ambasciata",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE IN OGNI MOMENTO. Questa carta rimane in gioco. Scegli una qualsiasi carta FORTIFICAZIONE in gioco. Mentre l'Ambasciata è in gioco, anche tu e/o le tue forze guadagnate gli effetti della Fortificazione, come se fosse vostra. Se la Fortificazione viene scartata, viene scartata anche l'Ambasciata.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO. Questa carta rimane in gioco. Scegli una qualsiasi carta FORTIFICAZIONE in gioco. Mentre l'Ambasciata è in gioco, anche tu e/o le tue forze guadagnate gli effetti della Fortificazione, come se fosse vostra. Se la Fortificazione viene scartata, viene scartata anche l'Ambasciata.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Antidoto": {
+        "nome": "Antidoto",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Istantanea",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Antidoto",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE IN OGNI MOMENTO SU UN GUERRIERO AVVELENATO. Gli effetti del VELENO vengono annullati.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO SU UN GUERRIERO AVVELENATO. Gli effetti del VELENO vengono annullati.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Arma Celata": {
+        "nome": "Arma Celata",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Durante questo Combattimento",
+        "timing": "In Combattimento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Arma Celata",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE DURANTE UN COMBATTIMENTO SU UN GUERRIERO CHE STA COMBATTENDO. Puoi subito equipaggiare il guerriero con un'ARMA che hai in mano. Puoi anche prendere l'Arma dal tuo mazzo di carte Scartate, pagando 8D.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE DURANTE UN COMBATTIMENTO SU UN GUERRIERO CHE STA COMBATTENDO. Puoi subito equipaggiare il guerriero con un'ARMA che hai in mano. Puoi anche prendere l'Arma dal tuo mazzo di carte Scartate, pagando 8D.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Artefatto Maledetto": {
+        "nome": "Artefatto Maledetto",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Reliquia",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Artefatto Maledetto",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "ASSOCIABILE A UNA RELIQUIA AL COSTO DI TRE AZIONI. Chi controlla la Reliquia deve spendere 2 Punti Promozione per usarne i poteri.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ASSOCIABILE A UNA RELIQUIA AL COSTO DI TRE AZIONI. Chi controlla la Reliquia deve spendere 2 Punti Promozione per usarne i poteri.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Assicurazione Sulla Vita": {
+        "nome": "Assicurazione Sulla Vita",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore",
+        "durata": "Istantanea",
+        "timing": "Quando Ucciso",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Assicurazione Sulla Vita",
+                "tipo_effetto": "Modificatore",
+                "valore": 0,
+                "statistica_target": "punti_destino",
+                "descrizione_effetto": "GIOCABILE SUBITO DOPO CHE UN TUO DOOMTROOPER VIENE UCCISO. Guadagni i Punti V modificati del guerriero (al momento della morte) in Punti Destino.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE SUBITO DOPO CHE UN TUO DOOMTROOPER VIENE UCCISO. Guadagni i Punti V modificati del guerriero (al momento della morte) in Punti Destino.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Barcollare": {
+        "nome": "Barcollare",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Permanente",
+        "timing": "Quando Ferito",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Barcollare",
+                "tipo_effetto": "Modificatore",
+                "valore": -4,
+                "statistica_target": "combattimento e sparare",
+                "descrizione_effetto": "ASSEGNABILE A UN GUERRIERO SUBITO DOPO CHE E' STATO COLPITO, ANCHE SE LA FERITA LO UCCIDE. Il guerriero non viene ferito. Rimettilo nelle condizioni che precedevano il combattimento. Subisce invece un -4 in C, S e A finché questa carta è in gioco.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ASSEGNABILE A UN GUERRIERO SUBITO DOPO CHE E' STATO COLPITO, ANCHE SE LA FERITA LO UCCIDE. Il guerriero non viene ferito. Rimettilo nelle condizioni che precedevano il combattimento. Subisce invece un -4 in C, S e A finché questa carta è in gioco.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Barriera Difensiva": {
+        "nome": "Barriera Difensiva",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Fortificazione",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Barriera Difensiva",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "PUOI ASSOCIARE QUESTA CARTA A UNA CARTA FORTIFICAZIONE AL COSTO DI UN'AZIONE. La Fortificazione non può venire scartata o distrutta se prima non viene scartata o distrutta la Barriera Difensiva. Una Fortificazione può avere una sola Barriera Difensiva per volta.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "PUOI ASSOCIARE QUESTA CARTA A UNA CARTA FORTIFICAZIONE AL COSTO DI UN'AZIONE. La Fortificazione non può venire scartata o distrutta se prima non viene scartata o distrutta la Barriera Difensiva. Una Fortificazione può avere una sola Barriera Difensiva per volta.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Bluff": {
+        "nome": "Bluff",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore",
+        "durata": "Istantanea",
+        "timing": "In Risposta",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Bluff",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE SUBITO DOPO CHE UN SEGRETO E' STATO RIVELATO. Le carte Speciali tenute segrete non hanno effetto sul gioco e vengono scartate insieme alla carta SEGRETO.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE SUBITO DOPO CHE UN SEGRETO E' STATO RIVELATO. Le carte Speciali tenute segrete non hanno effetto sul gioco e vengono scartate insieme alla carta SEGRETO.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Colpo Grosso": {
+        "nome": "Colpo Grosso",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore Avversario",
+        "durata": "Istantanea",
+        "timing": "Turno Proprio",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Colpo Grosso",
+                "tipo_effetto": "Modificatore",
+                "valore": 0,
+                "statistica_target": "punti_destino",
+                "descrizione_effetto": "GIOCABILE AL COSTO DI DUE AZIONI, SU UN GIOCATORE CHE HA IN GIOCO LA BANCA DEL CARDINALE. Una volta giocata, rimuovi la carta dal gioco. Le tue spie riescono a rubare tutti i Punti D del giocatore scelto e li danno a te.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE AL COSTO DI DUE AZIONI, SU UN GIOCATORE CHE HA IN GIOCO LA BANCA DEL CARDINALE. Una volta giocata, rimuovi la carta dal gioco. Le tue spie riescono a rubare tutti i Punti D del giocatore scelto e li danno a te.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Corruzione": {
+        "nome": "Corruzione",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Avversario",
+        "durata": "Durante questo Combattimento",
+        "timing": "In Combattimento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Corruzione",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE DURANTE IL COMBATTIMENTO SU UN GUERRIERO IN COMBATTIMENTO. Paga due volte il valore V del guerriero in Punti V. Da questo momento il guerriero lavora per te. Controlli il guerriero fino alla fine del combattimento. Se il guerriero guadagna dei Punti durante questo combattimento, sono tuoi.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE DURANTE IL COMBATTIMENTO SU UN GUERRIERO IN COMBATTIMENTO. Paga due volte il valore V del guerriero in Punti V. Da questo momento il guerriero lavora per te. Controlli il guerriero fino alla fine del combattimento. Se il guerriero guadagna dei Punti durante questo combattimento, sono tuoi.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Cosa Abbiamo Qui?": {
+        "nome": "Cosa Abbiamo Qui?",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Istantanea",
+        "timing": "Dopo Uccisione",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Cosa Abbiamo Qui?",
+                "tipo_effetto": "Carte",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE SUBITO DOPO UN COMBATTIMENTO NEL QUALE IL TUO GUERRIERO NE UCCIDE UN ALTRO. Puoi prendere una carta Reliquia dal guerriero ucciso e assegnarla subito a un guerriero che faccia legalmente parte della tua Squadra o Schieramento (anche se il tuo guerriero ha un'icona di Legame opposta).",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE SUBITO DOPO UN COMBATTIMENTO NEL QUALE IL TUO GUERRIERO NE UCCIDE UN ALTRO. Puoi prendere una carta Reliquia dal guerriero ucciso e assegnarla subito a un guerriero che faccia legalmente parte della tua Squadra o Schieramento (anche se il tuo guerriero ha un'icona di Legame opposta).",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Deja Vu": {
+        "nome": "Deja Vu",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore",
+        "durata": "Istantanea",
+        "timing": "Turno Proprio",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Deja Vu",
+                "tipo_effetto": "Carte",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE AL COSTO DI TRE AZIONI. Una volta utilizzata elimina questa carta dal gioco. Puoi scambiare il tuo mazzo di carte da Pescare con quello delle carte Scartate. In questo momento gli altri giocatori possono pagare 25D per scambiare anch'essi i loro mazzi. Ciascun mazzo scambiato deve essere mescolato.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE AL COSTO DI TRE AZIONI. Una volta utilizzata elimina questa carta dal gioco. Puoi scambiare il tuo mazzo di carte da Pescare con quello delle carte Scartate. In questo momento gli altri giocatori possono pagare 25D per scambiare anch'essi i loro mazzi. Ciascun mazzo scambiato deve essere mescolato.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Eliminato!": {
+        "nome": "Eliminato!",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore Avversario",
+        "durata": "Istantanea",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Eliminato!",
+                "tipo_effetto": "Carte",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE IN OGNI MOMENTO, POI ELIMINA LA CARTA DAL GIOCO. Puoi guardare nel mazzo di carte Scartate di un avversario e rimuovere due carte dal gioco.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO, POI ELIMINA LA CARTA DAL GIOCO. Puoi guardare nel mazzo di carte Scartate di un avversario e rimuovere due carte dal gioco.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Essere O Non Essere": {
+        "nome": "Essere O Non Essere",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Durante questo Combattimento",
+        "timing": "In Combattimento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Essere O Non Essere",
+                "tipo_effetto": "Modificatore",
+                "valore": 0,
+                "statistica_target": "combattimento e sparare",
+                "descrizione_effetto": "GIOCABILE DURANTE UN COMBATTIMENTO SU UN GUERRIERO IN COMBATTIMENTO. Il guerriero guadagna un +4 in C e S, oppure perde un -4 in C e S, a tua scelta. Rimuovi questa carta dal gioco dopo averla usata.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE DURANTE UN COMBATTIMENTO SU UN GUERRIERO IN COMBATTIMENTO. Il guerriero guadagna un +4 in C e S, oppure perde un -4 in C e S, a tua scelta. Rimuovi questa carta dal gioco dopo averla usata.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Etichette Scambiate": {
+        "nome": "Etichette Scambiate",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Istantanea",
+        "timing": "In Risposta",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Etichette Scambiate",
+                "tipo_effetto": "Modificatore",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE SUBITO DOPO CHE UN GUERRIERO FERITO E' STATO CURATO. Il guerriero viene ucciso invece che curato. Guadagni metà dei Punti arrotondati per difetto.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE SUBITO DOPO CHE UN GUERRIERO FERITO E' STATO CURATO. Il guerriero viene ucciso invece che curato. Guadagni metà dei Punti arrotondati per difetto.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Fuga Precipitosa": {
+        "nome": "Fuga Precipitosa",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Istantanea",
+        "timing": "In Combattimento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Fuga Precipitosa",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE DURANTE IL COMBATTIMENTO SU UN GUERRIERO CHE STA COMBATTENDO. Il guerriero ritorna in mano al suo possessore, insieme con tutto l'Equipaggiamento e le carte Speciali assegnategli. Le carte degli altri giocatori che erano state giocate sul guerriero vengono scartate. Elimina questa carta dal gioco.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE DURANTE IL COMBATTIMENTO SU UN GUERRIERO CHE STA COMBATTENDO. Il guerriero ritorna in mano al suo possessore, insieme con tutto l'Equipaggiamento e le carte Speciali assegnategli. Le carte degli altri giocatori che erano state giocate sul guerriero vengono scartate. Elimina questa carta dal gioco.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Fuoco!": {
+        "nome": "Fuoco!",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Durante questo Combattimento",
+        "timing": "In Combattimento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Fuoco!",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "ASSEGNABILE A UN GUERRIERO AL COSTO DI DUE AZIONI. Il guerriero può Attaccare anche se è in Copertura, ma solo Sparando.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ASSEGNABILE A UN GUERRIERO AL COSTO DI DUE AZIONI. Il guerriero può Attaccare anche se è in Copertura, ma solo Sparando.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Fuoco Di Sbarramento": {
+        "nome": "Fuoco Di Sbarramento",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Tutti i Guerrieri",
+        "durata": "Fino Fine Turno",
+        "timing": "Turno Proprio",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Fuoco Di Sbarramento",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE SU UNA SQUADRA O SCHIERAMENTO IN OGNI MOMENTO AL COSTO DI UN'AZIONE. Tutti i guerrieri della Squadra o Schieramento che non sono al Coperto, devono subito andare al Coperto o vengono feriti (anche se il guerriero può solo venire \"automaticamente ucciso\"). I guerrieri che non possono mai andare al Coperto non subiscono gli effetti di questa carta.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE SU UNA SQUADRA O SCHIERAMENTO IN OGNI MOMENTO AL COSTO DI UN'AZIONE. Tutti i guerrieri della Squadra o Schieramento che non sono al Coperto, devono subito andare al Coperto o vengono feriti (anche se il guerriero può solo venire \"automaticamente ucciso\"). I guerrieri che non possono mai andare al Coperto non subiscono gli effetti di questa carta.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Furto": {
+        "nome": "Furto",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Reliquia",
+        "durata": "Istantanea",
+        "timing": "Turno Proprio",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Furto",
+                "tipo_effetto": "Carte",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE AL COSTO DI TRE AZIONI SU UN QUALSIASI GIOCATORE. Tutte le Reliquie del giocatore vengono scartate.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE AL COSTO DI TRE AZIONI SU UN QUALSIASI GIOCATORE. Tutte le Reliquie del giocatore vengono scartate.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Giochiamo?": {
+        "nome": "Giochiamo?",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore",
+        "durata": "Istantanea",
+        "timing": "Turno Proprio",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Giochiamo?",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "ASSEGNABILE A UN GIOCATORE AL COSTO DI UN'AZIONE. Il giocatore deve pagare 1D per ogni carta che pesca dal suo mazzo di carte da Pescare. Scartate questa carta se il giocatore ha 0D all'inizio del suo Turno. Questa carta fa scartare le carte MERCATO IN RIBASSO.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ASSEGNABILE A UN GIOCATORE AL COSTO DI UN'AZIONE. Il giocatore deve pagare 1D per ogni carta che pesca dal suo mazzo di carte da Pescare. Scartate questa carta se il giocatore ha 0D all'inizio del suo Turno. Questa carta fa scartare le carte MERCATO IN RIBASSO.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Grido Di Battaglia": {
+        "nome": "Grido Di Battaglia",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Tutti i Guerrieri Propri",
+        "durata": "Istantanea",
+        "timing": "Turno Proprio",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Grido Di Battaglia",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "PUOI GIOCARE QUESTA CARTA DURANTE IL TUO TURNO AL COSTO DI TRE AZIONI. Ogni guerriero nella tua Squadra deve Attaccare (se può) un diverso guerriero dell'Oscura Simmetria in gioco. Scegli Attaccanti e Difensori (solo un Attaccante per un Difensore). I membri della tua Squadra in eccedenza non fanno nulla. Effettua ogni combattimento separatamente, nell'ordine che preferisci.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "PUOI GIOCARE QUESTA CARTA DURANTE IL TUO TURNO AL COSTO DI TRE AZIONI. Ogni guerriero nella tua Squadra deve Attaccare (se può) un diverso guerriero dell'Oscura Simmetria in gioco. Scegli Attaccanti e Difensori (solo un Attaccante per un Difensore). I membri della tua Squadra in eccedenza non fanno nulla. Effettua ogni combattimento separatamente, nell'ordine che preferisci.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Il Labirinto Della Morte": {
+        "nome": "Il Labirinto Della Morte",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Istantanea",
+        "timing": "Dopo Uccisione",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Il Labirinto Della Morte",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "VELENO. ASSEGNABILE A UN MORTIFICATOR. Se il Mortificator sopravvive a un combattimento Corpo a Corpo, subito dopo il combattimento puoi rimuovere questa carta dal gioco per uccidere automaticamente il suo avversario (anche se non era ferito). Guadagni i Punti normalmente.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "VELENO. ASSEGNABILE A UN MORTIFICATOR. Se il Mortificator sopravvive a un combattimento Corpo a Corpo, subito dopo il combattimento puoi rimuovere questa carta dal gioco per uccidere automaticamente il suo avversario (anche se non era ferito). Guadagni i Punti normalmente.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Informatori": {
+        "nome": "Informatori",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore",
+        "durata": "Continua",
+        "timing": "Turno Proprio",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Informatori",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE DURANTE IL TUO TURNO. Tu puoi guardare segretamente le carte nascoste sotto tutte le carte SEGRETO in gioco.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE DURANTE IL TUO TURNO. Tu puoi guardare segretamente le carte nascoste sotto tutte le carte SEGRETO in gioco.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Inseguimento": {
+        "nome": "Inseguimento",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Avversario",
+        "durata": "Istantanea",
+        "timing": "Dopo il Combattimento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Inseguimento",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE SUBITO DOPO UN COMBATTIMENTO. L'Attaccante del precedente combattimento deve subito Attaccare di nuovo lo stesso Difensore. Questo non costa Azioni né Punti.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE SUBITO DOPO UN COMBATTIMENTO. L'Attaccante del precedente combattimento deve subito Attaccare di nuovo lo stesso Difensore. Questo non costa Azioni né Punti.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Intralcio": {
+        "nome": "Intralcio",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Intralcio",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "ASSEGNABILE A UN GIOCATORE IN OGNI MOMENTO. Mentre questa carta è in gioco, il giocatore non può assegnare carte Equipaggiamento Generiche a una Squadra o Schieramento (quelle che non vengono assegnate direttamente ai guerrieri). Scarta l'Equipaggiamento di questo genere nella Squadra o Schieramento del giocatore.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ASSEGNABILE A UN GIOCATORE IN OGNI MOMENTO. Mentre questa carta è in gioco, il giocatore non può assegnare carte Equipaggiamento Generiche a una Squadra o Schieramento (quelle che non vengono assegnate direttamente ai guerrieri). Scarta l'Equipaggiamento di questo genere nella Squadra o Schieramento del giocatore.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Ira": {
+        "nome": "Ira",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Istantanea",
+        "timing": "Turno Proprio",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Ira",
+                "tipo_effetto": "Modificatore",
+                "valore": 8,
+                "statistica_target": "combattimento e sparare",
+                "descrizione_effetto": "ASSEGNABILE A UN TUO GUERRIERO AL COSTO DI UN'AZIONE. Scegli un altro guerriero in gioco. Il tuo guerriero guadagna un +8 in C e S quando si scontra con il guerriero da te scelto. Scarta questa carta se il guerriero che avevi scelto viene scartato.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ASSEGNABILE A UN TUO GUERRIERO AL COSTO DI UN'AZIONE. Scegli un altro guerriero in gioco. Il tuo guerriero guadagna un +8 in C e S quando si scontra con il guerriero da te scelto. Scarta questa carta se il guerriero che avevi scelto viene scartato.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Joker!": {
+        "nome": "Joker!",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Carta in gioco",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Joker!",
+                "tipo_effetto": "Carte",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "Questa carta è la copia esatta di una carta attualmente in gioco. Non può rappresentare una Personalità né una Reliquia. Quando giochi questa carta, segui tutte le regole dell'originale.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "Questa carta è la copia esatta di una carta attualmente in gioco. Non può rappresentare una Personalità né una Reliquia. Quando giochi questa carta, segui tutte le regole dell'originale.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "La Regola Del Quattro": {
+        "nome": "La Regola Del Quattro",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "La Regola Del Quattro",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "ASSEGNABILE A UN GIOCATORE AL COSTO DI TRE AZIONI. Mentre questa carta è in gioco, il giocatore non può mai avere più di quattro carte in mano (deve scartare quelle in eccesso). Ogni volta che gioca una carta ne pesca subito un'altra. Il giocatore non può mai scartare una carta durante la fase Scartare.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ASSEGNABILE A UN GIOCATORE AL COSTO DI TRE AZIONI. Mentre questa carta è in gioco, il giocatore non può mai avere più di quattro carte in mano (deve scartare quelle in eccesso). Ogni volta che gioca una carta ne pesca subito un'altra. Il giocatore non può mai scartare una carta durante la fase Scartare.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "La Zona Morta": {
+        "nome": "La Zona Morta",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Warzone",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "La Zona Morta",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "ASSOCIABILE A UNA WARZONE AL COSTO DI DUE AZIONI. Mentre questa carta è in gioco, i guerrieri non possono lanciare incantesimi dell'Arte né usare abilità dell'Oscura Simmetria se combattono in questa Warzone.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ASSOCIABILE A UNA WARZONE AL COSTO DI DUE AZIONI. Mentre questa carta è in gioco, i guerrieri non possono lanciare incantesimi dell'Arte né usare abilità dell'Oscura Simmetria se combattono in questa Warzone.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Licenza Premio": {
+        "nome": "Licenza Premio",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Licenza Premio",
+                "tipo_effetto": "Modificatore",
+                "valore": 0,
+                "statistica_target": "combattimento e sparare",
+                "descrizione_effetto": "GIOCABILE SU UN TUO DOOMTROOPER IN OGNI MOMENTO. Metti da parte questo guerriero; non può fare niente né venire Attaccato. Per ogni Turno intero che rimane in Licenza, guadagna permanentemente un +1 in C, S e A. Puoi rimetterlo in gioco in ogni momento. Se il guerriero era ferito, è guarito.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE SU UN TUO DOOMTROOPER IN OGNI MOMENTO. Metti da parte questo guerriero; non può fare niente né venire Attaccato. Per ogni Turno intero che rimane in Licenza, guadagna permanentemente un +1 in C, S e A. Puoi rimetterlo in gioco in ogni momento. Se il guerriero era ferito, è guarito.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": ["Solo Doomtrooper"],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Mercato In Rialzo": {
+        "nome": "Mercato In Rialzo",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore",
+        "durata": "Continua",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Mercato In Rialzo",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE IN OGNI MOMENTO. Questa carta rimane in gioco. Mentre questa carta è in gioco, tutte le Azioni Meditare fruttano 2D. Ci può essere un solo MERCATO IN RIALZO in gioco. Questa carta fa scartare le carte MERCATO IN RIBASSO.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO. Questa carta rimane in gioco. Mentre questa carta è in gioco, tutte le Azioni Meditare fruttano 2D. Ci può essere un solo MERCATO IN RIALZO in gioco. Questa carta fa scartare le carte MERCATO IN RIBASSO.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Mercato In Ribasso": {
+        "nome": "Mercato In Ribasso",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore",
+        "durata": "Continua",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Mercato In Ribasso",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE IN OGNI MOMENTO. Questa carta rimane in gioco. Mentre questa carta è in gioco, le Azioni Meditare di tutti i giocatori non producono alcun D. Questa carta fa scartare le carte MERCATO IN RIALZO.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO. Questa carta rimane in gioco. Mentre questa carta è in gioco, le Azioni Meditare di tutti i giocatori non producono alcun D. Questa carta fa scartare le carte MERCATO IN RIALZO.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Missile Anticarro": {
+        "nome": "Missile Anticarro",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Veicolo",
+        "durata": "Istantanea",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Missile Anticarro",
+                "tipo_effetto": "Scarto_Carte",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE IN OGNI MOMENTO. Un CARRO ARMATO in gioco viene scartato. Non guadagni Punti se il CARRO ARMATO è anche un guerriero.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO. Un CARRO ARMATO in gioco viene scartato. Non guadagni Punti se il CARRO ARMATO è anche un guerriero.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Mordi La Polvere": {
+        "nome": "Mordi La Polvere",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Avversario",
+        "durata": "Istantanea",
+        "timing": "Dopo il Combattimento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Mordi La Polvere",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE SUBITO DOPO UN COMBATTIMENTO NEL QUALE UN TUO GUERRIERO HA FERITO UN AVVERSARIO. Il tuo guerriero può subito Attaccare il guerriero ferito. Questo non ti costa nessun'Azione.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE SUBITO DOPO UN COMBATTIMENTO NEL QUALE UN TUO GUERRIERO HA FERITO UN AVVERSARIO. Il tuo guerriero può subito Attaccare il guerriero ferito. Questo non ti costa nessun'Azione.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Non Chiamatemi!": {
+        "nome": "Non Chiamatemi!",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Non Chiamatemi!",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "ASSEGNABILE A UN GIOCATORE IN OGNI MOMENTO. Mentre questa carta è in gioco, il guerriero non può compiere Azioni. Chi controlla il guerriero può scartare questa carta spendendo QUATTRO Azioni (le carte che danno \"Azioni di Attacco\" possono essere usate per arrivare a quattro).",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ASSEGNABILE A UN GIOCATORE IN OGNI MOMENTO. Mentre questa carta è in gioco, il guerriero non può compiere Azioni. Chi controlla il guerriero può scartare questa carta spendendo QUATTRO Azioni (le carte che danno \"Azioni di Attacco\" possono essere usate per arrivare a quattro).",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Occasioni Perdute": {
+        "nome": "Occasioni Perdute",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore",
+        "durata": "Continua",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Occasioni Perdute",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE AL COSTO DI UN'AZIONE. Questa carta rimane in gioco. Mentre questa carta è in gioco, nessun giocatore può pescare più di una carta durante la sua fase Pescare.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE AL COSTO DI UN'AZIONE. Questa carta rimane in gioco. Mentre questa carta è in gioco, nessun giocatore può pescare più di una carta durante la sua fase Pescare.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Occhio Vigile": {
+        "nome": "Occhio Vigile",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Occhio Vigile",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "ASSEGNABILE A UN GIOCATORE AL COSTO DI TRE AZIONI. Mentre questa carta è in gioco, il giocatore deve pagare 1D ogni volta che vuole giocare una carta Speciale. Puoi cumulare gli effetti di più Occhi Vigili.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ASSEGNABILE A UN GIOCATORE AL COSTO DI TRE AZIONI. Mentre questa carta è in gioco, il giocatore deve pagare 1D ogni volta che vuole giocare una carta Speciale. Puoi cumulare gli effetti di più Occhi Vigili.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Operatore Qualificato": {
+        "nome": "Operatore Qualificato",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Operatore Qualificato",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "ASSOCIABILE A UN DOOMTROOPER AL COSTO DI DUE AZIONI. Il Doomtrooper può essere equipaggiato con un VEICOLO qualsiasi, eccetto quelli dell'Oscura Simmetria.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ASSOCIABILE A UN DOOMTROOPER AL COSTO DI DUE AZIONI. Il Doomtrooper può essere equipaggiato con un VEICOLO qualsiasi, eccetto quelli dell'Oscura Simmetria.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": ["Solo Doomtrooper"],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Pensaci Bene": {
+        "nome": "Pensaci Bene",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Avversario",
+        "durata": "Durante questo Combattimento",
+        "timing": "In Combattimento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Pensaci Bene",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE DURANTE UN COMBATTIMENTO SUBITO DOPO CHE SONO STATI ANNUNCIATI L'ATTACCANTE E IL DIFENSORE. Nessun giocatore ECCETTO TE può giocare carte Speciali durante questo combattimento.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE DURANTE UN COMBATTIMENTO SUBITO DOPO CHE SONO STATI ANNUNCIATI L'ATTACCANTE E IL DIFENSORE. Nessun giocatore ECCETTO TE può giocare carte Speciali durante questo combattimento.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Prendi Questo!": {
+        "nome": "Prendi Questo!",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Tutti i Guerrieri",
+        "durata": "Istantanea",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Prendi Questo!",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE IN OGNI MOMENTO. Tutti i guerrieri in gioco vengono immediatamente feriti, anche quelli che possono solo venire \"automaticamente uccisi\" o che vengono \"uccisi se vengono feriti\". I guerrieri già feriti non subiscono gli effetti di questa carta.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO. Tutti i guerrieri in gioco vengono immediatamente feriti, anche quelli che possono solo venire \"automaticamente uccisi\" o che vengono \"uccisi se vengono feriti\". I guerrieri già feriti non subiscono gli effetti di questa carta.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Provate A Fermarmi!": {
+        "nome": "Provate A Fermarmi!",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Provate A Fermarmi!",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "ASSEGNABILE A UN GUERRIERO AL COSTO DI UN'AZIONE. Il guerriero non può venire \"automaticamente ucciso\". Se il guerriero subisce una ferita che \"uccide automaticamente\", viene solamente ferito. Questa carta non impedisce che il guerriero sia ucciso, se viene ferito successivamente.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ASSEGNABILE A UN GUERRIERO AL COSTO DI UN'AZIONE. Il guerriero non può venire \"automaticamente ucciso\". Se il guerriero subisce una ferita che \"uccide automaticamente\", viene solamente ferito. Questa carta non impedisce che il guerriero sia ucciso, se viene ferito successivamente.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Riprovaci": {
+        "nome": "Riprovaci",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore",
+        "durata": "Istantanea",
+        "timing": "Turno Proprio",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Riprovaci",
+                "tipo_effetto": "Carte",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE AL COSTO DI UN'AZIONE SPENDENDO 10D, POI ELIMINA LA CARTA DAL GIOCO. Puoi subito mescolare il tuo mazzo di carte Scartate con il tuo mazzo di carte da Pescare, per formare un nuovo mazzo di carte da Pescare.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE AL COSTO DI UN'AZIONE SPENDENDO 10D, POI ELIMINA LA CARTA DAL GIOCO. Puoi subito mescolare il tuo mazzo di carte Scartate con il tuo mazzo di carte da Pescare, per formare un nuovo mazzo di carte da Pescare.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Roulette Russa": {
+        "nome": "Roulette Russa",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Istantanea",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Roulette Russa",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE IN OGNI MOMENTO. Scegli due guerrieri in gioco con lo stesso valore V non modificato. Assegna loro testa e croce e lancia una moneta. Il guerriero che perde (il suo lato della moneta è a faccia in giù) viene scartato con Tutti gli oggetti in suo possesso. Non guadagni Punti.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO. Scegli due guerrieri in gioco con lo stesso valore V non modificato. Assegna loro testa e croce e lancia una moneta. Il guerriero che perde (il suo lato della moneta è a faccia in giù) viene scartato con Tutti gli oggetti in suo possesso. Non guadagni Punti.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Sangue Benedetto": {
+        "nome": "Sangue Benedetto",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Sangue Benedetto",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "ASSEGNABILE A UN GUERRIERO AL COSTO DI UN'AZIONE. Il guerriero è immune al VELENO. Non si possono giocare carte VELENO contro il guerriero, ma lui può usare i suoi Veleni (se gli è permesso).",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ASSEGNABILE A UN GUERRIERO AL COSTO DI UN'AZIONE. Il guerriero è immune al VELENO. Non si possono giocare carte VELENO contro il guerriero, ma lui può usare i suoi Veleni (se gli è permesso).",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Segreto": {
+        "nome": "Segreto",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Segreto",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE AL COSTO DI UN'AZIONE. Questa carta non può mai venire scartata. Puoi giocare carte Speciali e nasconderle sotto questa carta al costo di un'Azione per ogni carta. Rimuovi questa carta dal gioco in ogni momento per giocare TUTTE le carte che nascondeva. Devi cercare di utilizzare tutte le carte. Se non ci riesci, le carte non giocate vengono eliminate dal gioco.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE AL COSTO DI UN'AZIONE. Questa carta non può mai venire scartata. Puoi giocare carte Speciali e nasconderle sotto questa carta al costo di un'Azione per ogni carta. Rimuovi questa carta dal gioco in ogni momento per giocare TUTTE le carte che nascondeva. Devi cercare di utilizzare tutte le carte. Se non ci riesci, le carte non giocate vengono eliminate dal gioco.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Signore Dei Travestimenti": {
+        "nome": "Signore Dei Travestimenti",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Istantanea",
+        "timing": "Turno Proprio",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Signore Dei Travestimenti",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE SU UN GUERRIERO NELLA TUA SQUADRA AL COSTO DI DUE AZIONI. Puoi sostituire il guerriero con un qualsiasi Doomtrooper non-Personalità che hai in mano. Tutte le carte aggregate al guerriero originale restano al nuovo guerriero (se gli sono concesse). Scarta il guerriero originale.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE SU UN GUERRIERO NELLA TUA SQUADRA AL COSTO DI DUE AZIONI. Puoi sostituire il guerriero con un qualsiasi Doomtrooper non-Personalità che hai in mano. Tutte le carte aggregate al guerriero originale restano al nuovo guerriero (se gli sono concesse). Scarta il guerriero originale.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Singolar Tenzone": {
+        "nome": "Singolar Tenzone",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Entrambi i Combattenti",
+        "durata": "Durante questo Combattimento",
+        "timing": "In Combattimento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Singolar Tenzone",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE DURANTE UN COMBATTIMENTO SUBITO DOPO CHE SIANO STATI DICHIARATI L'ATTACCANTE E IL DIFENSORE. Nessun altro giocatore eccetto i due coinvolti in questo combattimento può influenzarlo.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE DURANTE UN COMBATTIMENTO SUBITO DOPO CHE SIANO STATI DICHIARATI L'ATTACCANTE E IL DIFENSORE. Nessun altro giocatore eccetto i due coinvolti in questo combattimento può influenzarlo.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Sorpresa...": {
+        "nome": "Sorpresa...",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore",
+        "durata": "Istantanea",
+        "timing": "In Risposta",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Sorpresa...",
+                "tipo_effetto": "Carte",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE SUBITO DOPO CHE UN GIOCATORE HA CERCATO UNA CARTA SPECIALE NEL SUO MAZZO DI CARTE SCARTATE O DA PESCARE. Sostituisci la carta pescata con una carta presa a caso dallo stesso mazzo. Metti la carta che era stata scelta in fondo al mazzo.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE SUBITO DOPO CHE UN GIOCATORE HA CERCATO UNA CARTA SPECIALE NEL SUO MAZZO DI CARTE SCARTATE O DA PESCARE. Sostituisci la carta pescata con una carta presa a caso dallo stesso mazzo. Metti la carta che era stata scelta in fondo al mazzo.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Spalle Al Muro": {
+        "nome": "Spalle Al Muro",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Entrambi i Combattenti",
+        "durata": "Durante questo Combattimento",
+        "timing": "In Combattimento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Spalle Al Muro",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE DURANTE UN COMBATTIMENTO. Nessun giocatore può giocare carte Speciali per modificare questo combattimento (neppure tu), eccetto quelle che influenzano questa carta.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE DURANTE UN COMBATTIMENTO. Nessun giocatore può giocare carte Speciali per modificare questo combattimento (neppure tu), eccetto quelle che influenzano questa carta.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Sul Filo Del Rasoio": {
+        "nome": "Sul Filo Del Rasoio",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore",
+        "durata": "Istantanea",
+        "timing": "Turno Proprio",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Sul Filo Del Rasoio",
+                "tipo_effetto": "Scarto_Carte",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE AL COSTO DI TRE AZIONI. Tutti i giocatori devono eliminare dal gioco i loro mazzi di carte Scartate, o pagare 20D.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE AL COSTO DI TRE AZIONI. Tutti i giocatori devono eliminare dal gioco i loro mazzi di carte Scartate, o pagare 20D.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Trappola Esplosiva": {
+        "nome": "Trappola Esplosiva",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Avversario",
+        "durata": "Istantanea",
+        "timing": "In Risposta",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Trappola Esplosiva",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE SUBITO DOPO CHE UN GUERRIERO E' STATO AGGIUNTO IN GIOCO. Il guerriero fa scattare una trappola e viene subito ferito, anche se potrebbe solo essere \"automaticamente ucciso\".",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE SUBITO DOPO CHE UN GUERRIERO E' STATO AGGIUNTO IN GIOCO. Il guerriero fa scattare una trappola e viene subito ferito, anche se potrebbe solo essere \"automaticamente ucciso\".",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Trasmissione Disturbata": {
+        "nome": "Trasmissione Disturbata",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Continua",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Trasmissione Disturbata",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "AL COSTO DI DUE AZIONI, ASSEGNA QUESTA CARTA A UN GUERRIERO CHE FORNISCE MODIFICHE ALLE CARATTERISTICHE O ABILITÀ SPECIALI DI ALTRI GUERRIERI. Questa carta rimane in gioco. Mentre questa carta è in gioco, il guerriero non può più fornire le modifiche o le abilità.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "AL COSTO DI DUE AZIONI, ASSEGNA QUESTA CARTA A UN GUERRIERO CHE FORNISCE MODIFICHE ALLE CARATTERISTICHE O ABILITÀ SPECIALI DI ALTRI GUERRIERI. Questa carta rimane in gioco. Mentre questa carta è in gioco, il guerriero non può più fornire le modifiche o le abilità.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Uscita Secondaria": {
+        "nome": "Uscita Secondaria",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Attaccante",
+        "durata": "Durante questo Combattimento",
+        "timing": "In Combattimento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Uscita Secondaria",
+                "tipo_effetto": "Modificatore",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE DURANTE UN COMBATTIMENTO NEL QUALE UN CONTENDENTE SI STIA DIFENDENDO IN UNA WARZONE. L'Attaccante guadagna le modifiche (positive e negative) C, S, A e V che la Warzone offre.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE DURANTE UN COMBATTIMENTO NEL QUALE UN CONTENDENTE SI STIA DIFENDENDO IN UNA WARZONE. L'Attaccante guadagna le modifiche (positive e negative) C, S, A e V che la Warzone offre.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Verso L'Ignoto": {
+        "nome": "Verso L'Ignoto",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Difensore",
+        "durata": "Durante questo Combattimento",
+        "timing": "In Combattimento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Verso L'Ignoto",
+                "tipo_effetto": "Modificatore",
+                "valore": -5,
+                "statistica_target": "combattimento e sparare",
+                "descrizione_effetto": "GIOCABILE DURANTE UN COMBATTIMENTO DURANTE IL QUALE UN GUERRIERO SI DIFENDE IN UNA WARZONE. Il Difensore è messo in difficoltà dal terreno sconosciuto e subisce un ulteriore -5 in C, S e A.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE DURANTE UN COMBATTIMENTO DURANTE IL QUALE UN GUERRIERO SI DIFENDE IN UNA WARZONE. Il Difensore è messo in difficoltà dal terreno sconosciuto e subisce un ulteriore -5 in C, S e A.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Gung Ho": {
+        "nome": "Gung Ho",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Mishima"
+        ],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Durante questo Combattimento",
+        "timing": "In Combattimento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Gung Ho",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE AL COSTO DI UN'AZIONE. Mentre questa carta è in gioco, tutti i tuoi guerrieri Mishima colpiscono per primi in ogni combattimento. Se l'avversario sopravvive, può rispondere.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE AL COSTO DI UN'AZIONE. Mentre questa carta è in gioco, tutti i tuoi guerrieri Mishima colpiscono per primi in ogni combattimento. Se l'avversario sopravvive, può rispondere.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Attacco Terroristico": {
+        "nome": "Attacco Terroristico",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Fortificazione",
+        "durata": "Istantanea",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Attacco Terroristico",
+                "tipo_effetto": "Scarto_Carte",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE IN OGNI MOMENTO. Puoi subito rimuovere dal gioco una qualsiasi Fortificazione che abbia l'icona di Legame della FRATELLANZA.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO. Puoi subito rimuovere dal gioco una qualsiasi Fortificazione che abbia l'icona di Legame della FRATELLANZA.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Benedetto Dall'Apostolo": {
+        "nome": "Benedetto Dall'Apostolo",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero dell'Oscura Simmetria",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Benedetto Dall'Apostolo",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "ASSEGNABILE A UN GUERRIERO DELL'OSCURA SIMMETRIA AL COSTO DI UN'AZIONE. Il guerriero viene da ora considerato un SEGUACE di un Apostolo (scegli tu quale) oltre al suo Legame normale. Può ricevere i DONI di quell'Apostolo, ammesso che gli sia concesso usare le carte dell'Oscura simmetria.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ASSEGNABILE A UN GUERRIERO DELL'OSCURA SIMMETRIA AL COSTO DI UN'AZIONE. Il guerriero viene da ora considerato un SEGUACE di un Apostolo (scegli tu quale) oltre al suo Legame normale. Può ricevere i DONI di quell'Apostolo, ammesso che gli sia concesso usare le carte dell'Oscura simmetria.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [
+            "Solo Oscura Legione"
+        ],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Comando Imperioso": {
+        "nome": "Comando Imperioso",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Tutti i Guerrieri Avversari",
+        "durata": "Istantanea",
+        "timing": "Turno Proprio",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Comando Imperioso",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "PUOI GIOCARE QUESTA CARTA DURANTE IL TUO TURNO AL COSTO DI TRE AZIONI. Ogni guerriero nel tuo Schieramento deve Attaccare un guerriero Doomtrooper diverso in gioco (se può). Scegli Attaccanti e Difensori (un solo attaccante per un Difensore). I tuoi guerrieri dello Schieramento in eccedenza non fanno nulla. Effettua ogni combattimento separatamente, nell'ordine che preferisci.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "PUOI GIOCARE QUESTA CARTA DURANTE IL TUO TURNO AL COSTO DI TRE AZIONI. Ogni guerriero nel tuo Schieramento deve Attaccare un guerriero Doomtrooper diverso in gioco (se può). Scegli Attaccanti e Difensori (un solo attaccante per un Difensore). I tuoi guerrieri dello Schieramento in eccedenza non fanno nulla. Effettua ogni combattimento separatamente, nell'ordine che preferisci.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Fiducia Nelle Armi": {
+        "nome": "Fiducia Nelle Armi",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Tutti i Guerrieri",
+        "durata": "Fino Prossimo Turno",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Fiducia Nelle Armi",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE AL COSTO DI UN'AZIONE. Tutti i guerrieri in gioco perdono l'abilità di lanciare incantesimi dell'Arte fino alla fine del tuo prossimo Turno. Questo vale anche per i guerrieri aggiunti dopo che la carta è stata giocata.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE AL COSTO DI UN'AZIONE. Tutti i guerrieri in gioco perdono l'abilità di lanciare incantesimi dell'Arte fino alla fine del tuo prossimo Turno. Questo vale anche per i guerrieri aggiunti dopo che la carta è stata giocata.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Il Dono Del Curatore": {
+        "nome": "Il Dono Del Curatore",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero dell'Oscura Legione",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Il Dono Del Curatore",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "ASSEGNABILE A UN SEGUACE DI DEMNOGONIS AL COSTO DI UN'AZIONE. Il guerriero può usare i VELENI come se fosse un MORTIFICATOR.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ASSEGNABILE A UN SEGUACE DI DEMNOGONIS AL COSTO DI UN'AZIONE. Il guerriero può usare i VELENI come se fosse un MORTIFICATOR.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [
+            "Solo Seguaci di Demnogonis"
+        ],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Illuminazione": {
+        "nome": "Illuminazione",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Illuminazione",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "ASSEGNABILE A UN GUERRIERO IMMUNE ALL'OSCURA SIMMETRIA, AL COSTO DI UN'AZIONE. Il guerriero non è più immune alle carte dell'Oscura Simmetria.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ASSEGNABILE A UN GUERRIERO IMMUNE ALL'OSCURA SIMMETRIA, AL COSTO DI UN'AZIONE. Il guerriero non è più immune alle carte dell'Oscura Simmetria.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Libero Scambio": {
+        "nome": "Libero Scambio",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Tutti i Giocatori",
+        "durata": "Istantanea",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Libero Scambio",
+                "tipo_effetto": "Modificatore",
+                "valore": 0,
+                "statistica_target": "punti_destino",
+                "descrizione_effetto": "GIOCABILE IN OGNI MOMENTO DURANTE UNA PARTITA A SQUADRE. Una volta giocata questa carta tu e i tuoi compagni potete scambiarvi liberamente i Punti D.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO DURANTE UNA PARTITA A SQUADRE. Una volta giocata questa carta tu e i tuoi compagni potete scambiarvi liberamente i Punti D.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Ordine Di Resistere": {
+        "nome": "Ordine Di Resistere",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero dell'Oscura Simmetria",
+        "durata": "Continua",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Ordine Di Resistere",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE AL COSTO DI TRE AZIONI. Questa carta rimane in gioco. Mentre questa carta è in gioco, tutti i guerrieri dell'Oscura Simmetria possono Attaccare solo guerrieri della Fratellanza, se ce ne sono, in gioco. Un giocatore non è costretto ad Attaccare i suoi stessi guerrieri.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE AL COSTO DI TRE AZIONI. Questa carta rimane in gioco. Mentre questa carta è in gioco, tutti i guerrieri dell'Oscura Simmetria possono Attaccare solo guerrieri della Fratellanza, se ce ne sono, in gioco. Un giocatore non è costretto ad Attaccare i suoi stessi guerrieri.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [
+            "Solo Oscura Legione"
+        ],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Pazzia Temporanea": {
+        "nome": "Pazzia Temporanea",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero dell'Oscura Legione",
+        "durata": "Istantanea",
+        "timing": "In Risposta",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Pazzia Temporanea",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE, SPENDENDO 10D, QUANDO IL TUO GUERRIERO DELL'OSCURA LEGIONE VIENE ATTACCATO DA UN DOOMTROOPER. Il Doomtrooper diventa pazzo! Scegli un altro guerriero in gioco, il Doomtrooper Attacca questo guerriero. Se uno dei due rimane ucciso, tu guadagni i Punti.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE, SPENDENDO 10D, QUANDO IL TUO GUERRIERO DELL'OSCURA LEGIONE VIENE ATTACCATO DA UN DOOMTROOPER. Il Doomtrooper diventa pazzo! Scegli un altro guerriero in gioco, il Doomtrooper Attacca questo guerriero. Se uno dei due rimane ucciso, tu guadagni i Punti.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [
+            "Solo Oscura Legione"
+        ],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "A Piene Mani!": {
+        "nome": "A Piene Mani!",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Tutti i Giocatori",
+        "durata": "Istantanea",
+        "timing": "Turno Avversario",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "A Piene Mani!",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE IN OGNI MOMENTO ECCETTO CHE DURANTE IL TUO TURNO. Tutti i giocatori possono subito pescare fino ad avere sette carte in mano.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO ECCETTO CHE DURANTE IL TUO TURNO. Tutti i giocatori possono subito pescare fino ad avere sette carte in mano.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Carneficina": {
+        "nome": "Carneficina",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Tutti i Giocatori",
+        "durata": "Istantanea",
+        "timing": "Turno Proprio",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Carneficina",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "GIOCABILE AL COSTO DI TRE AZIONI. DEVI AVERE ALMENO UN GUERRIERO IN GIOCO. Tutti i giocatori devono scartare i loro guerrieri in gioco fino ad avere tutti lo stesso numero di guerrieri che ha chi ne ha di meno. Ogni giocatore sceglie quali guerrieri scartare.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE AL COSTO DI TRE AZIONI. DEVI AVERE ALMENO UN GUERRIERO IN GIOCO. Tutti i giocatori devono scartare i loro guerrieri in gioco fino ad avere tutti lo stesso numero di guerrieri che ha chi ne ha di meno. Ogni giocatore sceglie quali guerrieri scartare.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Intoccabile": {
+        "nome": "Intoccabile",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Intoccabile",
+                "tipo_effetto": "Immunita",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "ASSOCIABILE A UN GIOCATORE IN OGNI MOMENTO. Mentre questa carta è in gioco, il GIOCATORE è immune agli effetti dell'Arte e dell'Oscura Simmetria. Le truppe del giocatore non subiscono gli effetti di questa carta.",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ASSOCIABILE A UN GIOCATORE IN OGNI MOMENTO. Mentre questa carta è in gioco, il GIOCATORE è immune agli effetti dell'Arte e dell'Oscura Simmetria. Le truppe del giocatore non subiscono gli effetti di questa carta.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Tracollo Economico": {
+        "nome": "Tracollo Economico",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Tutti i Giocatori",
+        "durata": "Continua",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Tracollo Economico",
+                "tipo_effetto": "Modificatore",
+                "valore": 0,
+                "statistica_target": "punti_destino",
+                "descrizione_effetto": "Nessun giocatore può avere più di 15D; tutti i giocatori devono rimuovere i Punti D in eccesso",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO. Questa carta rimane in gioco. Mentre questa carta è in gioco, nessun giocatore può avere più di 15D. Tutti i giocatori devono rimuovere i Punti in eccesso. Le carte che impediscono la manipolazione dei Punti D (per esempio la BANCA DEL CARDINALE) non hanno alcun effetto sul Tracollo Economico.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
 }
 
 

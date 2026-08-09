@@ -5173,6 +5173,953 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
     },
 
 
+    "Chris Jackson": {
+        "nome": "Chris Jackson",
+        "fazione": "Capitol",
+        "tipo": "Personalita",
+        "rarity": "Common",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 4,
+            "sparare": 8,
+            "armatura": 8,
+            "valore": 7
+        },
+        "abilita": [],
+        "testo_carta": "PERSONALITÀ. CONSIDERATO UN SEA LION. Mentre è in gioco tutti i tuoi SEA LIONS (ad eccezione dello stesso Jackson) guadagnano un +3 a C, S e A e possono utilizzare qualunque Equipaggiamento, ad eccezione di quelli specifici per l'Oscura Legione.",
+        "flavour_text": "",
+        "keywords": [
+            "Sea Lion"
+        ],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Scorpioni Del Deserto": {
+        "nome": "Scorpioni Del Deserto",
+        "fazione": "Capitol",
+        "tipo": "Normale",
+        "rarity": "Common",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 3,
+            "sparare": 6,
+            "armatura": 4,
+            "valore": 5
+        },
+        "abilita": [],
+        "testo_carta": "Gli Scorpioni del Deserto possono sparare mentre si trovano in copertura. Possono andare in copertura senza costo per l'azione.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Sergente Carter": {
+        "nome": "Sergente Carter",
+        "fazione": "Capitol",
+        "tipo": "Personalita",
+        "rarity": "Common",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 2,
+            "sparare": 6,
+            "armatura": 8,
+            "valore": 7
+        },
+        "abilita": [],
+        "testo_carta": "PERSONALITÀ. CONSIDERATO FANTERIA. COMANDANTE (SERGENTE). Mentre è in gioco tutti i tuoi guerrieri di fanteria, ad eccezione delle Personalità, guadagnano un +4 a C, S e A. Altri SERGENTI non hanno effetto su queste carte.",
+        "flavour_text": "",
+        "keywords": [
+            "Fanteria",
+            "Comandante"
+        ],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Tiratore Scelto": {
+        "nome": "Tiratore Scelto",
+        "fazione": "Capitol",
+        "tipo": "Normale",
+        "rarity": "Common",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 3,
+            "sparare": 9,
+            "armatura": 5,
+            "valore": 9
+        },
+        "abilita": [],
+        "testo_carta": "Può sparare contro ogni guerriero che sta attaccando un altro guerriero Capitol in gioco. Questo attacco viene risolto prima che venga annunciata la tattica di combattimento. Se il Tiratore Scelto sopravvive al combattimento può continuare. Se più di un Tiratore Scelto spara allo stesso bersaglio, il Difensore può scegliere l'ordine di attacco.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Atilla III": {
+        "nome": "Atilla III",
+        "fazione": "Cybertronic",
+        "tipo": "Personalita",
+        "rarity": "Common",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 8,
+            "sparare": 7,
+            "armatura": 8,
+            "valore": 9
+        },
+        "abilita": [],
+        "testo_carta": "PERSONALITÀ. CONSIDERATO UN CORAZZIERE. Immune agli effetti delle carte dell'Oscura Simmetria. Non può lanciare Incantesimi dell'Arte. Mentre è in gioco tutti i tuoi CORAZZIERI uccidono automaticamente chiunque riescono a ferire.",
+        "flavour_text": "",
+        "keywords": [
+            "Corazziere",
+            "Immune all'Oscura Simmetria"
+        ],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Coral Beach": {
+        "nome": "Coral Beach",
+        "fazione": "Cybertronic",
+        "tipo": "Personalita",
+        "rarity": "Common",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 7,
+            "sparare": 8,
+            "armatura": 7,
+            "valore": 8
+        },
+        "abilita": [],
+        "testo_carta": "PERSONALITÀ. CONSIDERATO UN CACCIATORE. Immune agli effetti dei Doni dell'Oscura Simmetria, ma non ai Doni degli Apostoli. Non può mai lanciare incantesimi dell'Arte. Mentre è in gioco tutti i tuoi CACCIATORI (ad eccezione dello stesso Beach) guadagnano un +2 a C, S e A.",
+        "flavour_text": "",
+        "keywords": [
+            "Cacciatore",
+            "Immune ai Doni dell'Oscura Simmetria"
+        ],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Furia-Guardia Di Elite": {
+        "nome": "Furia-Guardia Di Elite",
+        "fazione": "Fratellanza",
+        "tipo": "Normale",
+        "rarity": "Common",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 5,
+            "sparare": 6,
+            "armatura": 7,
+            "valore": 7
+        },
+        "abilita": [
+            {
+                "nome": "Lancia Arte e/o Incantesimo dell'Arte specifica",
+                "descrizione": "Lancia incantesimi della Premonizione e dell'Esorcismo",
+                "tipo": "Arte",
+                "costo_destino": 0,
+                "target": "Premonizione ed Esorcismo",
+                "timing": "Turno"
+            }
+        ],
+        "testo_carta": "Può utilizzare l'Arte della Premonizione e l'Esorcismo. Una volta in gioco, puoi assegnare in ogni momento la FURIA a qualsiasi Personalità della Fratellanza. Combatterà al suo posto se lo desideri. Puoi riassegnare in ogni momento la FURIA a un altro guerriero della Fratellanza al costo di 5D.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Simon L'Inquisitore": {
+        "nome": "Simon L'Inquisitore",
+        "fazione": "Fratellanza",
+        "tipo": "Personalita",
+        "rarity": "Common",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 5,
+            "sparare": 10,
+            "armatura": 8,
+            "valore": 9
+        },
+        "abilita": [
+            {
+                "nome": "Lancia Arte e/o Incantesimo dell'Arte",
+                "descrizione": "Lancia tutte le ARTI",
+                "tipo": "Arte",
+                "costo_destino": 0,
+                "target": "Tutte le Discipline",
+                "timing": "Ogni Momento"
+            }
+        ],
+        "testo_carta": "PERSONALITÀ. CONSIDERATO UN INQUISITORE. Può utilizzare tutti gli Incantesimi dell'Arte. Non può mai essere convertito in un Eretico. I guerrieri dell'Oscura Legione feriti da Simon sono automaticamente uccisi.",
+        "flavour_text": "",
+        "keywords": [
+            "Inquisitore"
+        ],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Timothy Macguire": {
+        "nome": "Timothy Macguire",
+        "fazione": "Imperiale",
+        "tipo": "Personalita",
+        "rarity": "Common",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 4,
+            "sparare": 10,
+            "armatura": 7,
+            "valore": 7
+        },
+        "abilita": [],
+        "testo_carta": "PERSONALITÀ. GOLDEN LION. Mentre Timothy Macguire è in gioco tutti i tuoi Golden Lions, ad eccezione delle Personalità, guadagnano un +4 su C, S e A, e uccidono automaticamente qualunque guerriero dell'Oscura Legione che riescono a ferire.",
+        "flavour_text": "",
+        "keywords": [
+            "Golden Lion"
+        ],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Shinobi": {
+        "nome": "Shinobi",
+        "fazione": "Mishima",
+        "tipo": "Personalita",
+        "rarity": "Common",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 5,
+            "sparare": 9,
+            "armatura": 8,
+            "valore": 8
+        },
+        "abilita": [],
+        "testo_carta": "PERSONALITÀ. CONSIDERATO UN HATAMOTO. COMANDANTE (CAPITANO). Mentre è in gioco tutti i guerrieri Hatamoto, ad eccezione delle Personalità, guadagnano un +5 a C, S e A.",
+        "flavour_text": "",
+        "keywords": [
+            "Hatamoto",
+            "Comandante"
+        ],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Toshiro": {
+        "nome": "Toshiro",
+        "fazione": "Mishima",
+        "tipo": "Personalita",
+        "rarity": "Common",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 10,
+            "sparare": 2,
+            "armatura": 7,
+            "valore": 7
+        },
+        "abilita": [],
+        "testo_carta": "PERSONALITÀ. CONSIDERATO UNO SHADOW WALKER. Non può mai andare in copertura. Durante il combattimento Toshiro colpisce sempre per primo. Mentre è in gioco tutti i tuoi SHADOW WALKERS uccidono automaticamente qualsiasi guerriero che riescono a ferire.",
+        "flavour_text": "",
+        "keywords": [
+            "Shadow Walker"
+        ],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Yuichiro": {
+        "nome": "Yuichiro",
+        "fazione": "Mishima",
+        "tipo": "Personalita",
+        "rarity": "Common",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 7,
+            "sparare": 7,
+            "armatura": 9,
+            "valore": 9
+        },
+        "abilita": [],
+        "testo_carta": "PERSONALITÀ. CONSIDERATO UN SAMURAI. Immune agli effetti degli incantesimi dell'Oscura Simmetria. Mentre è in gioco i tuoi Samurai raddoppiano gli effetti delle ARMI DA CORPO A CORPO.",
+        "flavour_text": "",
+        "keywords": [
+            "Samurai",
+            "Immune all'Oscura Simmetria"
+        ],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Golgotha-Signora Della Simmetria": {
+        "nome": "Golgotha-Signora Della Simmetria",
+        "fazione": "Oscura Legione",
+        "tipo": "Personalita",
+        "rarity": "Common",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 12
+        },
+        "abilita": [
+            {
+                "nome": "Lancia Arte e/o Incantesimo dell'Arte",
+                "descrizione": "Lancia qualsiasi incantesimo dell'Arte su qualsiasi guerriero",
+                "tipo": "Arte",
+                "costo_destino": 0,
+                "target": "Tutte le Discipline",
+                "timing": "Ogni Momento"
+            }
+        ],
+        "testo_carta": "SEGUACE E NEFARITA DI ALGEROTH. PERSONALITÀ. Non partecipa ai combattimenti e non può mai andare in copertura. Può assegnare qualsiasi carta dell'Oscura Simmetria ai tuoi guerrieri dell'Oscura Legione, in qualunque momento e senza nessun costo sia in D che in azioni. Può utilizzare ogni incantesimo dell'Arte su qualsiasi guerriero.",
+        "flavour_text": "",
+        "keywords": [
+            "Seguace di Algeroth",
+            "Nefarita"
+        ],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "L'Ultimo Sacerdote": {
+        "nome": "L'Ultimo Sacerdote",
+        "fazione": "Oscura Legione",
+        "tipo": "Seguace",
+        "rarity": "Common",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 3,
+            "sparare": 7,
+            "armatura": 8,
+            "valore": 7
+        },
+        "abilita": [],
+        "testo_carta": "SEGUACE DI DEMNOGONIS. Al costo di tre azioni il Sacerdote può convertire i Doomtrooper in gioco (ad eccezione delle Personalità) in SEGUACI DI DEMNOGONIS. Il guerriero perde tutti gli altri legami e le eventuali carte specifiche dei legami persi.",
+        "flavour_text": "",
+        "keywords": [
+            "Seguace di Demnogonis"
+        ],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Predicatore Del Giorno Del Giudizio": {
+        "nome": "Predicatore Del Giorno Del Giudizio",
+        "fazione": "Oscura Legione",
+        "tipo": "Seguace",
+        "rarity": "Common",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 3,
+            "sparare": 7,
+            "armatura": 7,
+            "valore": 5
+        },
+        "abilita": [],
+        "testo_carta": "SEGUACE DI MUAWIJHE. Mentre è in gioco, tu e tutti i tuoi SEGUACI DI MUAWIJHE siete immuni agli effetti degli Incantesimi dell'Arte.",
+        "flavour_text": "",
+        "keywords": [
+            "Seguace di Muawijhe",
+            "Immune all'Arte"
+        ],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Pretorian Di Behemoth": {
+        "nome": "Pretorian Di Behemoth",
+        "fazione": "Oscura Legione",
+        "tipo": "Seguace",
+        "rarity": "Common",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 13,
+            "sparare": 7,
+            "armatura": 9,
+            "valore": 10
+        },
+        "abilita": [],
+        "testo_carta": "SEGUACE DI ALGEROTH. CONSIDERATO UN PRETORIAN STALKER. Immune agli effetti degli Incantesimi dell'Arte. Non può utilizzare Incantesimi dell'Oscura Simmetria. Il Pretorian di Behemoth guadagna un +2 a C se nello stesso Schieramento è presente un altro PRETORIAN STALKER.",
+        "flavour_text": "",
+        "keywords": [
+            "Seguace di Algeroth",
+            "Pretorian Stalker",
+            "Immune all'Arte"
+        ],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Saladino": {
+        "nome": "Saladino",
+        "fazione": "Oscura Legione",
+        "tipo": "Personalita",
+        "rarity": "Common",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 12,
+            "sparare": 8,
+            "armatura": 10,
+            "valore": 11
+        },
+        "abilita": [],
+        "testo_carta": "SEGUACE E NEFARITA DI ALGEROTH. PERSONALITÀ. Immune agli effetti degli Incantesimi dell'Arte. Il Saladino non può trovarsi nello stesso Schieramento in cui si trova ALAKHAI IL FURBO e, se Alakhai si trova in gioco, deve attaccarlo.",
+        "flavour_text": "",
+        "keywords": [
+            "Seguace di Algeroth",
+            "Nefarita",
+            "Immune all'Arte"
+        ],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Sundancer Callistoniano": {
+        "nome": "Sundancer Callistoniano",
+        "fazione": "Oscura Legione",
+        "tipo": "Seguace",
+        "rarity": "Common",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 12,
+            "sparare": 4,
+            "armatura": 7,
+            "valore": 9
+        },
+        "abilita": [],
+        "testo_carta": "SEGUACE DI SEMAI. Il Sundancer uccide automaticamente ogni guerriero dell'Oscura Legione che riesce a ferire.",
+        "flavour_text": "",
+        "keywords": [
+            "Seguace di Semai"
+        ],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Guardia Di Sicurezza Bauhaus": {
+        "nome": "Guardia Di Sicurezza Bauhaus",
+        "fazione": "Bauhaus",
+        "tipo": "Normale",
+        "rarity": "Common",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 3,
+            "sparare": 5,
+            "armatura": 7,
+            "valore": 6
+        },
+        "abilita": [],
+        "testo_carta": "Finché questa carta è nella tua Squadra, solo tu puoi manipolare i tuoi Punti Destino e Promozione ed essi non vengono influenzati dagli effetti delle altre carte, a meno che tu non decida altrimenti.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Wolfe": {
+        "nome": "Wolfe",
+        "fazione": "Bauhaus",
+        "tipo": "Personalita",
+        "rarity": "Common",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 3,
+            "sparare": 9,
+            "armatura": 9,
+            "valore": 8
+        },
+        "abilita": [],
+        "testo_carta": "PERSONALITÀ. Considerato un RANGER VENUSIANO. Se WOLFE usa un DEATHLOCKDRUM in combattimento, guadagna un ulteriore +5 in S.",
+        "flavour_text": "",
+        "keywords": [
+            "Ranger Venusiano"
+        ],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Jake Kramer": {
+        "nome": "Jake Kramer",
+        "fazione": "Capitol",
+        "tipo": "Personalita",
+        "rarity": "Common",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 5,
+            "sparare": 6,
+            "armatura": 5,
+            "valore": 6
+        },
+        "abilita": [],
+        "testo_carta": "PERSONALITÀ. Jake può avere qualsiasi Equipaggiamento che non appartenga all'Oscura Simmetria. Può spendere due Azioni per Attaccare e guadagnare un +5 in C, S e A.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Crenshaw Il Redentore": {
+        "nome": "Crenshaw Il Redentore",
+        "fazione": "Fratellanza",
+        "tipo": "Mortificator",
+        "rarity": "Common",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 7,
+            "sparare": 4,
+            "armatura": 6,
+            "valore": 7
+        },
+        "abilita": [
+            {
+                "nome": "Lancia Arte e/o Incantesimo dell'Arte",
+                "descrizione": "Lancia tutti gli aspetti dell'Arte",
+                "tipo": "Arte",
+                "costo_destino": 0,
+                "target": "Tutte le Discipline",
+                "timing": "Ogni Momento"
+            }
+        ],
+        "testo_carta": "PERSONALITÀ. MORTIFICATOR. Il Redentore può lanciare tutti gli aspetti dell'Arte. I guerrieri feriti dal Redentore sono automaticamente uccisi e vengono rimossi dal gioco. Il Redentore non Attaccherà mai un guerriero della Fratellanza.",
+        "flavour_text": "",
+        "keywords": [
+            "Mortificator"
+        ],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Spirito Di Nathaniel": {
+        "nome": "Spirito Di Nathaniel",
+        "fazione": "Fratellanza",
+        "tipo": "Personalita",
+        "rarity": "Common",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 30
+        },
+        "abilita": [
+            {
+                "nome": "Lancia Arte e/o Incantesimo dell'Arte",
+                "descrizione": "Tutti i guerrieri della Fratellanza possono lanciare incantesimi dell'Arte mentre è in gioco",
+                "tipo": "Arte",
+                "costo_destino": 0,
+                "target": "Tutte le Discipline",
+                "timing": "Ogni Momento"
+            }
+        ],
+        "testo_carta": "PERSONALITÀ. Non può mai prendere parte a un combattimento né andare al Coperto. Mentre lo Spirito di Nathaniel è in gioco, tutti i guerrieri della Fratellanza possono lanciare incantesimi dell'Arte e uccidere automaticamente qualsiasi guerriero dell'Oscura Simmetria ferito in combattimento. Spendendo QUATTRO Azioni, lo Spirito può scartare un APOSTOLO.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Mercenario": {
+        "nome": "Mercenario",
+        "fazione": "Mercenario",
+        "tipo": "Personalita",
+        "rarity": "Common",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 15,
+            "sparare": 15,
+            "armatura": 15,
+            "valore": 0
+        },
+        "abilita": [],
+        "testo_carta": "AGGIUNGILO ALLA TUA SQUADRA. VIENE CONSIDERATO UNA PERSONALITÀ. Paga quanti D vuoi quando aggiungi il Mercenario. Questa è l'offerta di partenza. Poi raccogli le offerte degli altri giocatori. Chi fa l'offerta più alta tiene il Mercenario. Il suo valore V di base è pari al suo prezzo finale.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Thug": {
+        "nome": "Thug",
+        "fazione": "Generica",
+        "tipo": "Normale",
+        "rarity": "Common",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 15,
+            "sparare": 5,
+            "armatura": 13,
+            "valore": 5
+        },
+        "abilita": [],
+        "testo_carta": "Il Thug non viene considerato un Doomtrooper né un guerriero dell'Oscura Simmetria, né un Mercenario. Sistemalo separato dalla tua Squadra o Schieramento. Tutti i Punti che il Thug guadagna devono essere trasformati in Punti Destino. Se viene ferito, muore.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Erwin Stahler": {
+        "nome": "Erwin Stahler",
+        "fazione": "Oscura Legione",
+        "tipo": "Personalita",
+        "rarity": "Common",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 6,
+            "sparare": 6,
+            "armatura": 7,
+            "valore": 7
+        },
+        "abilita": [],
+        "testo_carta": "PERSONALITÀ. Puoi aggiungere Stahler alla Tua Squadra o al Tuo Schieramento. E' considerato sia un Doomtrooper che un Eretico dell'Oscura Legione. Può ricevere i DONI DELL'OSCURA SIMMETRIA e i DONI DI ALGEROTH. Spendendo un'Azione puoi farlo entrare o uscire dalla Tua Squadra o Schieramento.",
+        "flavour_text": "",
+        "keywords": [
+            "Eretico",
+            "Doomtrooper senza legame"
+        ],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Golgotha Scatenato": {
+        "nome": "Golgotha Scatenato",
+        "fazione": "Oscura Legione",
+        "tipo": "Personalita",
+        "rarity": "Common",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 8,
+            "sparare": 0,
+            "armatura": 8,
+            "valore": 12
+        },
+        "abilita": [
+            {
+                "nome": "Lancia Arte e/o Incantesimo dell'Arte",
+                "descrizione": "Lancia qualsiasi incantesimo dell'Arte su qualsiasi guerriero",
+                "tipo": "Arte",
+                "costo_destino": 0,
+                "target": "Tutte le Discipline",
+                "timing": "Ogni Momento"
+            }
+        ],
+        "testo_carta": "SEGUACE E NEFARITA DI ALGEROTH. PERSONALITÀ. Non può mai prendere parte a un combattimento a Fuoco, né andare in Copertura. Può essere ferito solamente da un Doomtrooper equipaggiato con una Reliquia. Può lanciare qualsiasi incantesimo dell'Arte su qualsiasi guerriero.",
+        "flavour_text": "",
+        "keywords": [
+            "Seguace di Algeroth",
+            "Nefarita"
+        ],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Orrore Vesticolare": {
+        "nome": "Orrore Vesticolare",
+        "fazione": "Oscura Legione",
+        "tipo": "Seguace",
+        "rarity": "Common",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 4,
+            "sparare": 5,
+            "armatura": 5,
+            "valore": 7
+        },
+        "abilita": [],
+        "testo_carta": "CONSIDERATO UN SEGUACE DI TUTTI E CINQUE GLI APOSTOLI. L'Orrore Vesticolare può ricevere Doni da tutti gli Apostoli. Attacca sempre per primo nel combattimento. Se l'avversario sopravvive, può rispondere.",
+        "flavour_text": "",
+        "keywords": [
+            "Seguace di tutti gli Apostoli"
+        ],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
 }
 
 

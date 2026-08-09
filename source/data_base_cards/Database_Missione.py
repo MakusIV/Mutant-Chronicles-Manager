@@ -280,6 +280,120 @@ DATABASE_MISSIONI = {
         "fondamentale": False # utilizzata per la creazione del mazzo: indica se la carta è importante per la preparazione del mazzo (es. personaggi unici, carte speciali fondamentali)        ,        
     },
 
+    "Onora L'Imperatore": {
+        "nome": "Onora L'Imperatore",
+        "costo_azione": 1,
+        "tipo": "Giocatore",
+        "difficolta": "Normale",
+        "rarity": "Common",
+        "bersaglio": "Giocatore Stesso",
+        "fazioni_permesse": [],
+        "corporazioni_specifiche": [],
+        "restrizioni_guerriero": [],
+        "obiettivo": {
+            "descrizione": "Guadagna 1 Punto Promozione per ogni guerriero Mishima messo in gioco da qualsiasi giocatore, finché la missione resta attiva",
+            "tipo_obiettivo": "Accumulo",
+            "valore_richiesto": 1,
+            "condizioni_speciali": []
+        },
+        "ricompensa": {
+            "punti_promozione": 0,
+            "punti_destino": 0,
+            "carte_extra": 0,
+            "effetti_speciali": [],
+            "descrizione": "1 Punto Promozione per ogni guerriero Mishima messo in gioco da qualsiasi giocatore"
+        },
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "testo_carta": "ASSEGNABILE A QUALSIASI GIOCATORE. Mentre questa Missione è attiva il giocatore assegnato guadagna 1 Punto Promozione per ogni guerriero Mishima messo in gioco da qualsiasi giocatore. Questa Missione rimane sempre attiva. Solo scartandola ha termine.",
+        "flavour_text": "",
+        "keywords": [
+            "Missione"
+        ],
+        "restrizioni": [],
+        "condizioni_speciali": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Missione Speciale": {
+        "nome": "Missione Speciale",
+        "costo_azione": 1,
+        "tipo": "Guerriero",
+        "difficolta": "Normale",
+        "rarity": "Common",
+        "bersaglio": "Proprio Guerriero",
+        "fazioni_permesse": [],
+        "corporazioni_specifiche": [],
+        "restrizioni_guerriero": ["Solo Personalita"],
+        "obiettivo": {
+            "descrizione": "Uccidi una Personalità con il guerriero assegnato",
+            "tipo_obiettivo": "Uccidere",
+            "valore_richiesto": 1,
+            "condizioni_speciali": []
+        },
+        "ricompensa": {
+            "punti_promozione": 0,
+            "punti_destino": 20,
+            "carte_extra": 0,
+            "effetti_speciali": [],
+            "descrizione": "20D oltre ai Punti V del guerriero personalità ucciso"
+        },
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "testo_carta": "ASSEGNABILE A UNA PERSONALITÀ. Il guerriero può Attaccare solo Personalità fino al completamento di questa missione. Se il guerriero uccide una Personalità, la missione è completata e chi controlla il guerriero guadagna 20D oltre ai Punti V.",
+        "flavour_text": "",
+        "keywords": [
+            "Missione"
+        ],
+        "restrizioni": [],
+        "condizioni_speciali": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Solidarieta": {
+        "nome": "Solidarieta",
+        "costo_azione": 1,
+        "tipo": "Giocatore",
+        "difficolta": "Normale",
+        "rarity": "Common",
+        "bersaglio": "Giocatore Stesso",
+        "fazioni_permesse": [],
+        "corporazioni_specifiche": [],
+        "restrizioni_guerriero": [],
+        "obiettivo": {
+            "descrizione": "Guadagna un Punto Promozione o due Punti Destino per ogni guerriero della Corporazione scelta aggiunto alla Squadra",
+            "tipo_obiettivo": "Accumulo",
+            "valore_richiesto": 1,
+            "condizioni_speciali": []
+        },
+        "ricompensa": {
+            "punti_promozione": 1,
+            "punti_destino": 2,
+            "carte_extra": 0,
+            "effetti_speciali": [],
+            "descrizione": "1 Punto Promozione o 2 Punti Destino per ogni guerriero della Corporazione scelta aggiunto alla Squadra"
+        },
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "testo_carta": "ASSEGNABILE A UN GIOCATORE. Scegli un'icona di Legame Corporativa (non la FRATELLANZA). Ogni volta che il giocatore aggiunge alla sua Squadra un guerriero della Corporazione scelta, guadagna un Punto Promozione o due Punti Destino. Scarta questa missione quando nella Squadra non ci sono più guerrieri della Corporazione scelta.",
+        "flavour_text": "",
+        "keywords": [
+            "Missione"
+        ],
+        "restrizioni": [],
+        "condizioni_speciali": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
 }
 
 

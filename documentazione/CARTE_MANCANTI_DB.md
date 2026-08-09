@@ -1,0 +1,259 @@
+# Carte mancanti dal database
+
+Elenco di riscontro tra le immagini estratte in `documentazione/Immagini set/*/estratte/` e i
+dizionari presenti in `source/data_base_cards/Database_*.py`. Una carta è "mancante" se non
+esiste un dizionario il cui campo `nome` coincide col nome del file immagine (spazi ↔ underscore).
+
+Per ogni carta creata: `quantita=0`, `rarity="Common"`, `set_espansione=<espansione>`,
+`valore_strategico=1`, `quantita_minima_consigliata=1`, `fondamentale=False`. Copiare l'immagine
+in `image/<sottocartella>/` (per i Guerrieri la sottocartella è la fazione).
+
+Stato al 2026-08-08. Metodo di verifica gap: `documentazione/Immagini set/*/estratte/*.jpg` vs
+chiavi top-level di tutti i `Database_*.py` (script one-off, non salvato nel repo).
+
+**Golgotha e Mortificator: 201/201 carte completate e verificate** (0 immagini ancora prive di
+corrispondenza nel DB, verificato con ricalcolo completo del gap + istanziazione di ogni singola
+carta nuova via `crea_*_da_database`/`crea_guerriero_da_nome` + `pytest test/` verde). Restano
+da fare Set Base (90), Inquisition (30), Warzone (25) — 145 carte, mai categorizzate né lette in
+questa sessione, vedi sezione dedicata sotto.
+
+## Legenda stato
+- `[ ]` da fare
+- `[x]` dizionario creato + immagine copiata
+
+## Golgotha (79 carte) — COMPLETATO
+
+Nota: "Bandito" e "Potere Del Cambiamento" (elencate sotto in Database_Speciale.py) sono in
+realtà finite in Database_Arte.py (Arte della Manipolazione) e Database_Oscura_Simmetria.py
+(Dono di Ilian) — il testo lo dichiarava esplicitamente, l'icona da sola aveva tratto in
+inganno la categorizzazione iniziale. "Tregua" NON è stata ricreata: esisteva già nel DB
+(quantita 4, set_espansione "Golgotha") ma con un testo_carta diverso da quanto letto sulla
+scansione — probabile discrepanza pre-esistente, non ancora verificata, lasciata per una
+sessione futura.
+
+### Database_Guerriero.py (18)
+- [x] Chris Jackson (Capitol)
+- [x] Scorpioni Del Deserto (Capitol)
+- [x] Sergente Carter (Capitol)
+- [x] Tiratore Scelto (Capitol)
+- [x] Atilla III (Cybertronic)
+- [x] Coral Beach (Cybertronic)
+- [x] Furia-Guardia Di Elite (Fratellanza)
+- [x] Simon L'Inquisitore (Fratellanza)
+- [x] Timothy Macguire (Imperiale)
+- [x] Shinobi (Mishima)
+- [x] Toshiro (Mishima)
+- [x] Yuichiro (Mishima)
+- [x] Golgotha-Signora Della Simmetria (Oscura Legione, Nefarita di Algeroth)
+- [x] L'Ultimo Sacerdote (Oscura Legione, Seguace di Demnogonis)
+- [x] Predicatore Del Giorno Del Giudizio (Oscura Legione, Seguace di Muawijhe)
+- [x] Pretorian Di Behemoth (Oscura Legione, Seguace di Algeroth)
+- [x] Saladino (Oscura Legione, Seguace/Nefarita di Algeroth)
+- [x] Sundancer Callistoniano (Oscura Legione, Seguace di Semai)
+
+### Database_Fortificazione.py (3)
+- [x] Banca Bauhaus
+- [x] Armeria
+- [x] Caserma
+
+### Database_Equipaggiamento.py (5)
+- [x] Dispositivo Di Disturbo
+- [x] Occhiali All'Infra-Rosso
+- [x] Armatura Biologica
+- [x] Armatura Di Behemoth
+- [x] Specchio Di Golgotha
+
+### Database_Missione.py (1)
+- [x] Onora L'Imperatore
+
+### Database_Speciale.py (50 — incluse 7 carte Alleanza; Bandito e Potere Del Cambiamento spostate altrove, Tregua già esistente)
+- [x] Bauhaus (Alleanza)
+- [x] Capitol (Alleanza)
+- [x] Cybertronic (Alleanza)
+- [x] La Fratellanza (Alleanza)
+- [x] Imperiali (Alleanza)
+- [x] Mishima (Alleanza)
+- [x] L'Oscura Legione (Alleanza)
+- [x] Illuminato
+- [x] Inquisizione
+- [x] Insuccesso Della Simmetria
+- [x] Affaticato Dal Combattimento
+- [x] Collasso Economico
+- [x] Convoglio
+- [x] Disperso In Azione
+- [x] Eclissi Totale
+- [x] Eguaglianza Di Diritti
+- [x] Estorsione
+- [x] Ferite Infette
+- [x] Forzatura
+- [x] Inversione Del Momentum
+- [x] L'Oro Degli Sciocchi
+- [x] Lealta
+- [x] Logorio
+- [x] Mancanza Di Fede
+- [x] Martire
+- [x] Missione Di Salvataggio (nome duplicato sullo stesso foglio, 1 sola voce)
+- [x] Niente E' Sacro
+- [x] Primo Emendamento
+- [x] Raddoppio
+- [x] Recupero Crediti
+- [x] Retribuzione
+- [x] Richiamo
+- [x] Ripensamento
+- [x] Risorse Limitate
+- [x] Ritorsione
+- [x] Scambi
+- [x] Senza Carburante
+- [x] Soccorso Estremo
+- [x] Surplus
+- [x] Sviluppi Ostili
+- [x] Tabula Rasa
+- [x] Tenuto Al Guinzaglio
+- [x] Vantaggio Strategico
+- [x] Vicino Ma Non Troppo
+- [x] Warzone Fortificata
+- [x] Ammutinamento
+- [x] Impalato
+- [x] Gettale Via!
+- [x] Documento Rubato
+- [x] Yahoo!
+
+### Database_Arte.py (1)
+- [x] Bandito (Arte della Manipolazione)
+
+### Database_Oscura_Simmetria.py (1)
+- [x] Potere Del Cambiamento (Dono di Ilian)
+
+## Mortificator (122 carte) — COMPLETATO
+
+### Database_Guerriero.py (10)
+- [x] Guardia Di Sicurezza Bauhaus (Bauhaus)
+- [x] Wolfe (Bauhaus)
+- [x] Jake Kramer (Capitol)
+- [x] Crenshaw Il Redentore (Fratellanza, tipo Mortificator)
+- [x] Spirito Di Nathaniel (Fratellanza)
+- [x] Mercenario (Mercenario)
+- [x] Thug (fazione "Generica" — caso senza precedente nel DB, verificare se emergono problemi)
+- [x] Erwin Stahler (fazione "Oscura Legione", keyword "Doomtrooper senza legame"+"Eretico")
+- [x] Golgotha Scatenato (Oscura Legione, Nefarita di Algeroth)
+- [x] Orrore Vesticolare (Oscura Legione, Seguace di tutti gli Apostoli)
+
+### Database_Fortificazione.py (8)
+- [x] Il Vaso Di Pandora
+- [x] Luna Memorial Hospital
+- [x] Club Arkadin
+- [x] Piastre Reattive
+- [x] Torre Di Guardia
+- [x] Laboratorio Per La Replicazione
+- [x] La Cittadella Del Golgotha
+- [x] Palazzo Stahler
+
+### Database_Equipaggiamento.py (17)
+- [x] Autogyro
+- [x] Sachs 9000GL
+- [x] Nave Scout
+- [x] Fiore Di Loto (veleno)
+- [x] Gocce Di Incenso (veleno)
+- [x] Il Sangue Del Cardinale (veleno)
+- [x] Mindslayer (veleno)
+- [x] Sogno Di Platino (veleno)
+- [x] Spirale Di Morte (veleno)
+- [x] Talismano Della Preveggenza (veleno)
+- [x] Veleno Nero (veleno)
+- [x] Cortina Fumogena
+- [x] Emergenza
+- [x] Giubbotto Antiproiettile
+- [x] Granata Paralizzante
+- [x] Missile Terra-Aria
+- [x] Proiettili Perforanti
+
+### Database_Missione.py (2)
+- [x] Missione Speciale
+- [x] Solidarieta (nome senza accento: combacia col file immagine)
+
+### Database_Oscura_Simmetria.py (3)
+- [x] Decadenza Morale (Dono di Demnogonis)
+- [x] Flusso Della Simmetria (Dono dell'Oscura Simmetria)
+- [x] Metti Giu (Dono dell'Oscura Simmetria; nome senza accento: combacia col file immagine)
+
+### Database_Speciale.py (81 — inclusa "Tracollo Economico" dimenticata nel primo giro)
+- [x] Tutte le 81 carte (81 nomi unici, 82 copie fisiche: "Amnesia" compare due volte con
+  testo identico su fogli diversi). Fatto il 2026-08-08.
+
+### Database_Arte.py (1)
+- [x] Ripudio — mal classificata inizialmente come Fortificazione per via dell'icona
+  (foglio 04, stessa griglia di Il Vaso Di Pandora/Palazzo Stahler): il testo dichiara invece
+  "QUESTO INCANTESIMO PUÒ ESSERE LANCIATO DA UN QUALSIASI GUERRIERO IN GRADO DI LANCIARE
+  INCANTESIMI DELL'ARTE" — scoperta solo dal controllo incrociato finale immagini/DB, non
+  dalla lettura iniziale dei fogli. Lezione: non fidarsi solo dell'icona, controllare sempre
+  l'apertura in maiuscolo del testo_carta per "ARTE DELLA X" / "DONO DI X" / "DONO DELL'X"
+  prima di assegnare il file di destinazione.
+
+## Set Base (90), Inquisition (30), Warzone (25) — DA FARE
+
+Non ancora iniziato: richiede di riaprire ogni immagine (a differenza di Golgotha/Mortificator
+il cui testo è già stato letto durante la sessione di estrazione). Elenco nomi ricavabile
+ricalcolando il confronto immagini vs DB (vedi metodo sopra).
+
+## Note tecniche per chi riprende il lavoro
+
+- **Script di generazione**: `strumenti/creazione_carte/gen_cards.py`, funzione
+  `insert_entries(db_key, [(nome, campi_dict), ...])` che serializza ogni dict Python in blocco
+  letterale (via `json.dumps` + sostituzione `null/true/false` → `None/True/False`) e lo inserisce
+  prima della graffa di chiusura del dizionario top-level indicato in `INSERT_LINE` (da
+  aggiornare ad ogni uso, vedi punto sotto). **Corregge da solo la virgola finale mancante** se
+  l'ultima voce del file originale non ce l'aveva (era legale essendo l'ultima) — controllare
+  comunque con `ast.parse()` dopo ogni inserimento, non fidarsi. I file `batch*.py` con i dati
+  delle singole infornate (Guerrieri, Fortificazioni, ecc.) sono rimasti solo nello scratchpad di
+  sessione, non nel repo — utili come riferimento di stile ma non riutilizzabili direttamente.
+- Riga di inserimento (prima della graffa di chiusura del dizionario top-level) — cambia ad ogni
+  inserimento, ricalcolare sempre con: ultima riga `}` da sola prima del primo `def`/`if
+  __name__` (`awk '/^def |^if __name__/{print NR; exit}' file.py` poi cercare l'ultima `^}$`
+  prima di quella riga). Non fidarsi di un valore fissato in questa nota, cambia ogni volta che
+  si inserisce.
+- **Il nome della carta (chiave del dict + campo "nome") deve combaciare ESATTAMENTE col nome del
+  file immagine** (spazi↔underscore, stesso trattamento degli accenti). Le immagini estratte
+  hanno già gli accenti rimossi per convenzione (`Solidarieta.jpg`, non `Solidarietà.jpg`): usare
+  la stessa forma senza accento anche nel campo "nome", altrimenti il gioco non trova l'immagine
+  a runtime pur avendo la carta nel DB. Verificare con
+  `os.path.exists(f"image/<cartella>/{nome.replace(' ','_')}.jpg")` prima di considerare una
+  carta completata.
+- Vocabolario controllato per `effetti[].tipo_effetto` / `statistica_target` / `bersaglio` /
+  `durata` / `timing` (e campi analoghi delle altre classi): NON inventare valori. Verificare la
+  distribuzione reale con:
+  `grep -ohP '"campo":\s*"\K[^"]*' source/data_base_cards/Database_X.py | sort | uniq -c | sort -rn`
+  prima di scrivere. Vedi [[feedback-normalized-fields-cards-db]].
+- `durata`/`timing`/`tipo` sono veri `Enum` Python (validati da `from_dict` con `Enum(valore)`):
+  un valore fuori enumerazione rompe il caricamento. `bersaglio` in `Speciale` invece NON è
+  convertito in enum da `from_dict` (resta stringa libera) — verificato leggendo
+  `source/cards/Speciale.py`.
+- **`restrizioni`/`restrizioni_guerriero` sono vocabolario controllato** da
+  `source/cards/regole_associazione.py::valuta_restrizioni()` (Speciale, Equipaggiamento,
+  Fortificazione, Missione, Reliquia, Warzone) — frasi esatte tipo `"Solo Doomtrooper"`, `"Solo
+  Doomtrooper o Eretici"`, `"Solo Oscura Legione"`, `"Solo Seguaci di <Apostolo>"`, `"Solo
+  Eretici"`, `"Solo Mercenari"`, `"Solo Comandanti"`, `"Solo Nefarita"`, `"Solo Personalita"`
+  (quest'ultima aggiunta il 2026-08-08 in `Missione.puo_essere_associata_a`, non esisteva prima).
+  Una frase fuori da questo elenco è silenziosamente inerte — se una carta dichiara nel testo un
+  vincolo non coperto, o si estende `regole_associazione.py`/il metodo di classe pertinente (come
+  fatto per "Solo Personalita"), o si lascia `restrizioni`/`restrizioni_guerriero` vuoto e ci si
+  affida solo al testo_carta (scelta più sicura quando il vincolo non è centrale).
+- `modificatori_speciali[].guerrieri_avvantaggiati` (Equipaggiamento) richiede che
+  `condizione` inizi con `"Uso ristretto: "`, altrimenti `test_selezione.py` segnala doppio
+  conteggio del bonus.
+- `test_testo_contro_vincoli.py` confronta euristicamente il testo con i vincoli reali: se una
+  carta dichiara "X O Y" come alternativa (es. "QUALSIASI DOOMTROOPER O ERETICO") e il vincolo è
+  correttamente implementato come OR, il confronto lo segnala comunque come falso scostamento —
+  va aggiunto a `FALSI_SCOSTAMENTI` con la motivazione, non è un difetto.
+- `ESPANSIONI_NOTE` in `test_testo_contro_vincoli.py` elenca le espansioni "riconosciute": conteneva
+  Base/Inquisition/Warzone/Golgotha ma non Mortificator — aggiunta il 2026-08-08.
+- Dopo ogni carta aggiunta va rigenerato il riferimento di
+  `test/test_potenza_carte.py` (`python3 test/test_potenza_carte.py`, non rediregere lo stdout)
+  altrimenti quel test fallisce per ogni nome nuovo.
+- Mappatura tipo carta → sottocartella immagine (`source/logic/Creatore_Mazzo.py`,
+  `ottieni_percorso_cartella_immagini_sorgente`): Guerriero → `image/<Fazione>/` (creata anche
+  `image/Generica/` per guerrieri senza fazione, es. "Thug" — nessun precedente nel DB per
+  fazione "Generica" su un guerriero, tenere d'occhio); altri tipi →
+  `image/Equipaggiamento`, `image/Arte`, `image/Fortificazioni`, `image/Missioni`,
+  `image/Speciali`, `image/Oscura Simmetria`, `image/Reliquie`, `image/Warzone`.
+
+Vedi [[project-estrazione-immagini-rarity]], [[project-lavoro-da-fare]].

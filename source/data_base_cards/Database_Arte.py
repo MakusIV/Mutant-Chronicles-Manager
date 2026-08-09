@@ -2820,6 +2820,99 @@ CARTE_ARTE_DATABASE = {
 
   
     # Warzone non presenti
+    "Bandito": {
+        "nome": "Bandito",
+        "valore": 5,
+        "tipo": "Normale",
+        "disciplina": "Manipolazione",
+        "rarity": "Common",
+        "fazione_richiesta": "Fratellanza",
+        "fazioni_permesse": [
+            "Fratellanza"
+        ],
+        "bersaglio": "Tutti i Guerrieri Avversari",
+        "durata": "Istantanea",
+        "timing": "Turno Proprio",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Bandito",
+                "tipo_effetto": "Controllo",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "Ogni guerriero dell'Oscura Legione in gioco torna in mano al giocatore che lo ha introdotto. Tutte le carte assegnate vengono scartate",
+                "condizioni": [
+                    "Costo di due Azioni e 5D"
+                ],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ARTE DELLA MANIPOLAZIONE. GIOCABILE AL COSTO DI DUE AZIONI E DI 5D. Colui che lancia l'incantesimo obbliga ogni guerriero dell'Oscura Legione in gioco a tornare in mano al giocatore che lo ha introdotto. Tutte le carte assegnate vengono scartate.",
+        "flavour_text": "",
+        "keywords": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "utilizzata": False,
+            "bersagli_attuali": []
+        },
+        "restrizioni": [],
+        "contatori_speciali": {},
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Ripudio": {
+        "nome": "Ripudio",
+        "valore": 0,
+        "tipo": "Normale",
+        "disciplina": "Tutte le Discipline",
+        "rarity": "Common",
+        "fazione_richiesta": "Fratellanza",
+        "fazioni_permesse": [
+            "Fratellanza"
+        ],
+        "bersaglio": "Senza Bersaglio",
+        "durata": "Istantanea",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Ripudio",
+                "tipo_effetto": "Carte",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "Annulla l'effetto di una carta Speciale appena giocata da un avversario, che viene scartata; Punti o Azioni spesi per giocarla sono perduti",
+                "condizioni": [
+                    "Lanciato subito dopo che un avversario ha giocato una carta Speciale"
+                ]
+            }
+        ],
+        "testo_carta": "QUESTO INCANTESIMO PUÒ ESSERE LANCIATO DA UN QUALSIASI GUERRIERO IN GRADO DI LANCIARE INCANTESIMI DELL'ARTE. Lancia quest'incantesimo subito dopo che un giocatore ha giocato una carta Speciale. Questa carta non ha alcun effetto sul gioco e viene scartata. I Punti o le Azioni spesi per giocarla sono perduti. Elimina il Ripudio dal gioco dopo averlo lanciato.",
+        "flavour_text": "",
+        "keywords": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "utilizzata": False,
+            "bersagli_attuali": []
+        },
+        "restrizioni": [],
+        "contatori_speciali": {},
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
 }
 
 

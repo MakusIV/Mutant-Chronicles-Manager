@@ -123,12 +123,14 @@ def test_fuori_dalla_fratellanza_si_lancia_con_l_abilita(fazione):
 # Chi lancia l'Arte pur non essendo della Fratellanza
 # --------------------------------------------------------------------------
 
-# I tre guerrieri che dichiarano un'abilità di tipo «Arte» pur non essendo della
+# I guerrieri che dichiarano un'abilità di tipo «Arte» pur non essendo della
 # Fratellanza, con la frase del testo che glielo riconosce.
 LANCIATORI_ESTERNI = [
     ("Apostata", "può lanciare tutti gli incantesimi dell'Arte"),
     ("Apostata Rinnegato", "Può usare tutti i tipi di Arte"),
     ("Valpurgius", "Può manipolare l'Arte"),
+    ("Golgotha-Signora Della Simmetria", "Può utilizzare ogni incantesimo dell'Arte su qualsiasi guerriero"),
+    ("Golgotha Scatenato", "Può lanciare qualsiasi incantesimo dell'Arte su qualsiasi guerriero"),
 ]
 
 
@@ -155,7 +157,7 @@ def test_i_lanciatori_esterni_possono_lanciare(nome_guerriero, frase):
     )
 
 
-def test_i_lanciatori_esterni_sono_soltanto_tre():
+def test_i_lanciatori_esterni_sono_solo_quelli_elencati():
     """
     Il criterio è più permissivo di quello che sostituisce — chiunque dichiari
     un'abilità di tipo Arte lancia anche fuori fazione — quindi va tenuto d'occhio: dare

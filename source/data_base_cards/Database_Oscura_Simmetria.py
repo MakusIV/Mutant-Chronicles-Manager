@@ -1570,6 +1570,210 @@ DATABASE_OSCURA_SIMMETRIA = {
         "fondamentale": True       
     },
 
+    "Decadenza Morale": {
+        "nome": "Decadenza Morale",
+        "costo_destino": "3 Azioni",
+        "tipo": "Dono degli Apostoli",
+        "apostolo_padre": "Demnogonis",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Oscura Legione"
+        ],
+        "bersaglio": "Guerriero Avversario",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "effetti": [
+            {
+                "nome_effetto": "Conversione",
+                "tipo_effetto": "Controllo",
+                "valore": "1",
+                "statistica_target": "azioni",
+                "descrizione_effetto": "Converte un Doomtrooper non-Personalità in un Seguace di Demnogonis, sotto il controllo di chi gioca la carta",
+                "condizioni": [
+                    "Spendere tre Azioni",
+                    "Bersaglio non-Personalità"
+                ],
+                "limitazioni": [
+                    "Il guerriero convertito perde ogni Legame, carta assegnata e abilità"
+                ],
+                "effetti_collaterali": []
+            }
+        ],
+        "testo_carta": "DONO DI DEMNOGONIS. Spendendo tre Azioni, questo guerriero può eliminare questa carta dal gioco e convertire un qualsiasi Doomtrooper non-Personalità in un SEGUACE DI DEMNOGONIS. Il guerriero convertito perde ogni Legame, ogni carta assegnatagli e ogni abilità (ma non le restrizioni). Mettilo nel tuo Schieramento, sei tu a controllarlo ora.",
+        "flavour_text": "",
+        "keywords": [
+            "Seguace di Demnogonis"
+        ],
+        "stato_gioco": {
+            "in_gioco": False,
+            "utilizzata": False,
+            "bersagli_attuali": []
+        },
+        "restrizioni": [
+            "Solo Seguaci di Demnogonis"
+        ],
+        "corruzione_applicata": {},
+        "mutazioni_applicate": {},
+        "penalita_giocatore": {},
+        "contatori_oscura": {},
+        "livello_corruzione": 0,
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Flusso Della Simmetria": {
+        "nome": "Flusso Della Simmetria",
+        "costo_destino": "",
+        "tipo": "Dono dell'Oscura Simmetria",
+        "apostolo_padre": None,
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Oscura Legione"
+        ],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "effetti": [
+            {
+                "nome_effetto": "Cumulo Doni",
+                "tipo_effetto": "Controllo",
+                "valore": "0",
+                "statistica_target": "tutte",
+                "descrizione_effetto": "Permette di ricevere più copie di Doni dell'Oscura Simmetria (non Doni degli Apostoli) che diano bonus a C, S, A e/o V",
+                "condizioni": [],
+                "limitazioni": [
+                    "Non concedibile a un Eretico"
+                ],
+                "effetti_collaterali": []
+            }
+        ],
+        "testo_carta": "DONO DELL'OSCURA SIMMETRIA. Non può venire concesso a un Eretico. Questo guerriero può ricevere più copie di un qualsiasi DONO DELL'OSCURA SIMMETRIA (ma non DONI DELL'APOSTOLO) che diano dei bonus a C, S, A e / o V.",
+        "flavour_text": "",
+        "keywords": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "utilizzata": False,
+            "bersagli_attuali": []
+        },
+        "restrizioni": [],
+        "corruzione_applicata": {},
+        "mutazioni_applicate": {},
+        "penalita_giocatore": {},
+        "contatori_oscura": {},
+        "livello_corruzione": 0,
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Metti Giu": {
+        "nome": "Metti Giu",
+        "costo_destino": "",
+        "tipo": "Dono dell'Oscura Simmetria",
+        "apostolo_padre": None,
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Oscura Legione"
+        ],
+        "bersaglio": "Giocatore Avversario",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "effetti": [
+            {
+                "nome_effetto": "Costrizione",
+                "tipo_effetto": "Controllo",
+                "valore": "20",
+                "statistica_target": "punti_destino",
+                "descrizione_effetto": "Il giocatore avversario deve, a scelta di chi controlla il Dono: scartare tutta la mano, scartare uno specifico Doomtrooper in gioco, oppure perdere 20D",
+                "condizioni": [],
+                "limitazioni": [
+                    "Non concedibile a un Eretico"
+                ],
+                "effetti_collaterali": []
+            }
+        ],
+        "testo_carta": "DONO DELL'OSCURA SIMMETRIA. Non può essere concesso a un Eretico. Il guerriero può eliminare questa carta dal gioco per costringere un giocatore a scartare tutte le carte che ha in mano, o a scartare uno specifico Doomtrooper in gioco, o perdere 20D (a tua scelta).",
+        "flavour_text": "",
+        "keywords": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "utilizzata": False,
+            "bersagli_attuali": []
+        },
+        "restrizioni": [],
+        "corruzione_applicata": {},
+        "mutazioni_applicate": {},
+        "penalita_giocatore": {},
+        "contatori_oscura": {},
+        "livello_corruzione": 0,
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Potere Del Cambiamento": {
+        "nome": "Potere Del Cambiamento",
+        "costo_destino": "",
+        "tipo": "Dono degli Apostoli",
+        "apostolo_padre": "Ilian",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Oscura Legione"
+        ],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "effetti": [
+            {
+                "nome_effetto": "Potere Del Cambiamento",
+                "tipo_effetto": "Modificatore",
+                "valore": 0,
+                "statistica_target": "combattimento, sparare e armatura",
+                "descrizione_effetto": "Puoi modificare il valore delle caratteristiche di base C, S e A a tuo piacimento a patto che la somma dei tre numeri modificati sia uguale alla somma dei valori originali. Nessun valore può essere negativo",
+                "condizioni": [],
+                "limitazioni": [
+                    "Nessun valore può essere negativo",
+                    "La somma totale non cambia"
+                ],
+                "effetti_collaterali": []
+            }
+        ],
+        "testo_carta": "DONO DI ILIAN. Puoi modificare il valore delle caratteristiche di base C, S e A a tuo piacimento a patto che la somma dei tre numeri modificati sia uguale alla somma dei valori originali. Nessun valore può essere negativo.",
+        "flavour_text": "",
+        "keywords": [
+            "Seguace di Ilian"
+        ],
+        "stato_gioco": {
+            "in_gioco": False,
+            "utilizzata": False,
+            "bersagli_attuali": []
+        },
+        "restrizioni": [
+            "Solo Seguaci di Ilian"
+        ],
+        "corruzione_applicata": {},
+        "mutazioni_applicate": {},
+        "penalita_giocatore": {},
+        "contatori_oscura": {},
+        "livello_corruzione": 0,
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
 }
 
 

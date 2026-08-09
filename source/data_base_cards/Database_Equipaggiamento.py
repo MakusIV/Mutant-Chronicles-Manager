@@ -4215,7 +4215,1074 @@ DATABASE_EQUIPAGGIAMENTO = {
         "quantita": 6,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
-    }
+    },
+    "Dispositivo Di Disturbo": {
+        "nome": "Dispositivo Di Disturbo",
+        "valore": 0,
+        "tipo": "Equipaggiamento",
+        "categoria_arma": "Accessorio",
+        "tipo_armatura": None,
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [],
+        "requisiti": [],
+        "fazioni_permesse": [],
+        "restrizioni_guerriero": [
+            "Solo Doomtrooper o Eretici"
+        ],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "ASSEGNABILE A QUALSIASI DOOMTROOPER O ERETICO. Eliminalo dalla partita in qualunque momento per scartare una Carta Speciale attualmente in gioco.",
+        "flavour_text": "",
+        "keywords": [],
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Occhiali All'Infra-Rosso": {
+        "nome": "Occhiali All'Infra-Rosso",
+        "valore": 0,
+        "tipo": "Equipaggiamento",
+        "categoria_arma": "Accessorio",
+        "tipo_armatura": None,
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 2,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [],
+        "requisiti": [],
+        "fazioni_permesse": [],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "Chi li indossa guadagna +2 in S e annulla gli effetti della carta NEBBIA FITTA. Il suo avversario non può più NASCONDERSI NELL'OMBRA.",
+        "flavour_text": "",
+        "keywords": [],
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Armatura Biologica": {
+        "nome": "Armatura Biologica",
+        "valore": 0,
+        "tipo": "Armatura",
+        "categoria_arma": "Armatura",
+        "tipo_armatura": "Speciale",
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 5,
+            "valore": 0
+        },
+        "modificatori_speciali": [
+            {
+                "statistica": "combattimento",
+                "valore": "raddoppiato",
+                "condizione": "Sempre, mentre indossata",
+                "descrizione": "Il valore base C del guerriero viene raddoppiato"
+            },
+            {
+                "statistica": "sparare",
+                "valore": "0",
+                "condizione": "Sempre, mentre indossata",
+                "descrizione": "Il valore S del guerriero diventa 0"
+            }
+        ],
+        "abilita_speciali": [],
+        "requisiti": [],
+        "fazioni_permesse": [
+            "Oscura Legione"
+        ],
+        "restrizioni_guerriero": [
+            "Solo Oscura Legione"
+        ],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "ARMATURA. PUÒ ESSERE ASSEGNATA SOLO A UN GUERRIERO DELL'OSCURA LEGIONE. Il valore base C del guerriero viene raddoppiato, il suo valore S diventa 0 e guadagna +5 in A. Il guerriero che indossa l'ARMATURA non può utilizzare altre carte Equipaggiamento.",
+        "flavour_text": "",
+        "keywords": [],
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Armatura Di Behemoth": {
+        "nome": "Armatura Di Behemoth",
+        "valore": 0,
+        "tipo": "Armatura",
+        "categoria_arma": "Armatura",
+        "tipo_armatura": "Leggera",
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 2,
+            "valore": 0
+        },
+        "modificatori_speciali": [
+            {
+                "statistica": "armatura",
+                "valore": "6",
+                "condizione": "Uso ristretto: Se assegnata a un Pretorian Di Behemoth",
+                "descrizione": "Il bonus in A diventa +6 e il guerriero può ricevere i Doni di Algeroth",
+                "guerrieri_avvantaggiati": [
+                    "Pretorian Di Behemoth"
+                ]
+            }
+        ],
+        "abilita_speciali": [],
+        "requisiti": [],
+        "fazioni_permesse": [
+            "Oscura Legione"
+        ],
+        "restrizioni_guerriero": [
+            "Solo Seguaci di Algeroth"
+        ],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "ARMATURA. PUÒ ESSERE ASSEGNATA SOLO AD UN SEGUACE DI ALGEROTH. Se viene assegnata a un PRETORIAN DI BEHEMOTH il bonus in A diventa di +6 e il guerriero può ricevere i DONI DI ALGEROTH.",
+        "flavour_text": "",
+        "keywords": [],
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Specchio Di Golgotha": {
+        "nome": "Specchio Di Golgotha",
+        "valore": 0,
+        "tipo": "Equipaggiamento",
+        "categoria_arma": "Strumento",
+        "tipo_armatura": None,
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [],
+        "requisiti": [],
+        "fazioni_permesse": [
+            "Oscura Legione"
+        ],
+        "restrizioni_guerriero": [
+            "Solo Oscura Legione"
+        ],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "ASSEGNABILE AL TUO SCHIERAMENTO AL COSTO DI DUE AZIONI. Mentre lo specchio è in gioco puoi pagare solo la metà del costo V (arrotondato per eccesso) per introdurre i guerrieri dell'Oscura Legione, ad esclusione delle Personalità. Puoi avere un solo Specchio di Golgotha nel tuo mazzo.",
+        "flavour_text": "",
+        "keywords": [],
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Autogyro": {
+        "nome": "Autogyro",
+        "valore": 0,
+        "tipo": "Veicolo",
+        "categoria_arma": "Aeronave",
+        "tipo_armatura": None,
+        "tipo_veicolo": "Aeronave",
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 4,
+            "armatura": 4,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [],
+        "requisiti": [],
+        "fazioni_permesse": [],
+        "restrizioni_guerriero": ["Solo Doomtrooper"],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "ASSEGNABILE A UN DOOMTROOPER. AERONAVE E VEICOLO. Un guerriero può avere un solo VEICOLO. Il guerriero guadagna un +4 in S e A e i suoi avversari non possono beneficiare degli effetti delle Fortificazioni, né difendersi nelle Warzone.",
+        "flavour_text": "",
+        "keywords": [],
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Sachs 9000GL": {
+        "nome": "Sachs 9000GL",
+        "valore": 0,
+        "tipo": "Veicolo",
+        "categoria_arma": "Generico",
+        "tipo_armatura": None,
+        "tipo_veicolo": "Generico",
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [],
+        "requisiti": [],
+        "fazioni_permesse": [],
+        "restrizioni_guerriero": [
+            "Solo Comandanti"
+        ],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "ASSOCIABILE A UN QUALSIASI COMANDANTE. Se il Comandante viene ferito o ucciso Sparandogli, puoi scartare questo veicolo antiproiettile per riportare il Comandante nelle condizioni in cui era prima che il combattimento iniziasse.",
+        "flavour_text": "",
+        "keywords": [],
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Nave Scout": {
+        "nome": "Nave Scout",
+        "valore": 0,
+        "tipo": "Veicolo",
+        "categoria_arma": "Aeronave",
+        "tipo_armatura": None,
+        "tipo_veicolo": "Aeronave",
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [],
+        "requisiti": [],
+        "fazioni_permesse": [
+            "Mishima"
+        ],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "ASSOCIABILE A UN GUERRIERO MISHIMA. Al costo di un'Azione questo guerriero ti permette di vedere le prime tre carte di un qualsiasi mazzo di carte da Pescare. Per ogni ulteriore Azione che spendi, puoi scartare una delle carte che hai visto. Rimetti le altre carte nel loro ordine originale.",
+        "flavour_text": "",
+        "keywords": [],
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Fiore Di Loto": {
+        "nome": "Fiore Di Loto",
+        "valore": 0,
+        "tipo": "Arma Speciale",
+        "categoria_arma": "Veleno",
+        "tipo_armatura": None,
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [],
+        "requisiti": [],
+        "fazioni_permesse": [],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "VELENO. ASSEGNABILE A UN MORTIFICATOR. Se il Mortificator sopravvive a un combattimento Corpo a Corpo, può scartare questa carta subito dopo il combattimento per ferire il suo avversario (anche se è già ferito). Se il guerriero viene ucciso guadagni i Punti.",
+        "flavour_text": "",
+        "keywords": [
+            "Veleno"
+        ],
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Gocce Di Incenso": {
+        "nome": "Gocce Di Incenso",
+        "valore": 0,
+        "tipo": "Arma Speciale",
+        "categoria_arma": "Veleno",
+        "tipo_armatura": None,
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [],
+        "requisiti": [],
+        "fazioni_permesse": [],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "VELENO. ASSEGNABILE A UN MORTIFICATOR. Puoi scartare questa carta in ogni momento per impedire a tutti i membri di uno Schieramento di Attaccare fino all'inizio del tuo prossimo Turno. Questa cancella anche qualsiasi combattimento con un membro dello Schieramento.",
+        "flavour_text": "",
+        "keywords": [
+            "Veleno"
+        ],
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Il Sangue Del Cardinale": {
+        "nome": "Il Sangue Del Cardinale",
+        "valore": 0,
+        "tipo": "Arma Speciale",
+        "categoria_arma": "Veleno",
+        "tipo_armatura": None,
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [],
+        "requisiti": [],
+        "fazioni_permesse": [],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "VELENO. ASSOCIABILE ALL'ARMA DI UN MORTIFICATOR. Un guerriero colpito da quest'Arma in un combattimento Corpo a Corpo non viene ferito, ma i suoi valori C, S e A non modificati scendono a 1, permanentemente.",
+        "flavour_text": "",
+        "keywords": [
+            "Veleno"
+        ],
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Mindslayer": {
+        "nome": "Mindslayer",
+        "valore": 0,
+        "tipo": "Arma Speciale",
+        "categoria_arma": "Veleno",
+        "tipo_armatura": None,
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [],
+        "requisiti": [],
+        "fazioni_permesse": [],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "VELENO. ASSOCIABILE ALL'ARMA DI UN MORTIFICATOR. Il guerriero colpito da quest'Arma in un combattimento Corpo a Corpo non viene ferito, ma perde tutte le abilità speciali segnate sulla sua carta (non le restrizioni) e tutte le carte Speciali assegnategli che tu desideri vengano scartate.",
+        "flavour_text": "",
+        "keywords": [
+            "Veleno"
+        ],
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Sogno Di Platino": {
+        "nome": "Sogno Di Platino",
+        "valore": 0,
+        "tipo": "Arma Speciale",
+        "categoria_arma": "Veleno",
+        "tipo_armatura": None,
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [],
+        "requisiti": [],
+        "fazioni_permesse": [],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "VELENO. ASSEGNABILE A UN MORTIFICATOR. Il Mortificator può scartare questa carta in ogni momento per rimuovere permanentemente l'immunità all'Arte di un qualsiasi guerriero.",
+        "flavour_text": "",
+        "keywords": [
+            "Veleno"
+        ],
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Spirale Di Morte": {
+        "nome": "Spirale Di Morte",
+        "valore": 0,
+        "tipo": "Arma Speciale",
+        "categoria_arma": "Veleno",
+        "tipo_armatura": None,
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [],
+        "requisiti": [],
+        "fazioni_permesse": [],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "VELENO. ASSOCIABILE ALL'ARMA DI UN MORTIFICATOR. Il guerriero colpito da quest'Arma in un combattimento Corpo a Corpo non viene ferito, ma se non spende 3D ogni Turno subito dopo la propria fase Pescare, il guerriero viene ucciso (e Tu guadagni i Punti).",
+        "flavour_text": "",
+        "keywords": [
+            "Veleno"
+        ],
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Talismano Della Preveggenza": {
+        "nome": "Talismano Della Preveggenza",
+        "valore": 0,
+        "tipo": "Equipaggiamento",
+        "categoria_arma": "Accessorio",
+        "tipo_armatura": None,
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [],
+        "requisiti": [],
+        "fazioni_permesse": [],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "ASSEGNABILE A UN MORTIFICATOR. Puoi spendere 12D subito dopo che un giocatore ha giocato una carta Speciale. Quella carta non ha effetto e viene scartata. I Punti o le Azioni spesi per giocarla, sono perduti.",
+        "flavour_text": "",
+        "keywords": [],
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Veleno Nero": {
+        "nome": "Veleno Nero",
+        "valore": 0,
+        "tipo": "Arma Speciale",
+        "categoria_arma": "Veleno",
+        "tipo_armatura": None,
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [],
+        "requisiti": [],
+        "fazioni_permesse": [],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "VELENO. ASSOCIABILE ALL'ARMA DI UN MORTIFICATOR. Se l'Arma ferisce un guerriero in un combattimento Corpo a Corpo, scarta questa carta per paralizzare l'avversario ferito. Questo non può agire finché non viene curato e se viene Attaccato non può rispondere.",
+        "flavour_text": "",
+        "keywords": [
+            "Veleno"
+        ],
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Cortina Fumogena": {
+        "nome": "Cortina Fumogena",
+        "valore": 0,
+        "tipo": "Equipaggiamento",
+        "categoria_arma": "Accessorio",
+        "tipo_armatura": None,
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [],
+        "requisiti": [],
+        "fazioni_permesse": [],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "ASSOCIABILE A UN GUERRIERO AL COSTO DI TRE AZIONI. Puoi scartare la Cortina Fumogena subito dopo che il tuo avversario ha giocato una carta Speciale (per riprendere in mano il tuo guerriero e il suo Equipaggiamento) PRIMA che la carta del tuo avversario abbia effetto. Eventuali altre carte associate al guerriero vengono scartate.",
+        "flavour_text": "",
+        "keywords": [],
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Emergenza": {
+        "nome": "Emergenza",
+        "valore": 0,
+        "tipo": "Equipaggiamento",
+        "categoria_arma": "Accessorio",
+        "tipo_armatura": None,
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [],
+        "requisiti": [],
+        "fazioni_permesse": [],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "Quando il guerriero sta combattendo, rimuovi l'Emergenza dal gioco per chiamare dalla sua stessa Squadra o Schieramento un rinforzo che abbia la sua stessa icona di Legame. Il rinforzo aggiunge i suoi valori C, S, A e V e le sue abilità a quelle del guerriero. L'avversario deve Attaccare comunque il guerriero scelto.",
+        "flavour_text": "",
+        "keywords": [],
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Giubbotto Antiproiettile": {
+        "nome": "Giubbotto Antiproiettile",
+        "valore": 0,
+        "tipo": "Armatura",
+        "categoria_arma": "Armatura",
+        "tipo_armatura": "Leggera",
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": -4,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [],
+        "requisiti": [],
+        "fazioni_permesse": [],
+        "restrizioni_guerriero": ["Solo Doomtrooper"],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "ASSOCIABILE A UN DOOMTROOPER. ARMATURA. L'Armatura del guerriero è -4. Se il guerriero viene ferito, ferisci l'Armatura invece; il guerriero non subisce alcun danno. Se viene ferito due volte o \"automaticamente ucciso\", rimuovi l'Armatura dal gioco. Non può mai essere riparata. Un guerriero può essere equipaggiato con una sola Armatura.",
+        "flavour_text": "",
+        "keywords": [],
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Granata Paralizzante": {
+        "nome": "Granata Paralizzante",
+        "valore": 0,
+        "tipo": "Arma Speciale",
+        "categoria_arma": "Granata",
+        "tipo_armatura": None,
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [],
+        "requisiti": [],
+        "fazioni_permesse": [],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "ASSEGNABILE A UN MORTIFICATOR. Il Mortificator può scartare la Granata prima di un combattimento nel quale è coinvolto, per colpire per primo. L'avversario non può rispondere, anche se non viene ferito.",
+        "flavour_text": "",
+        "keywords": [],
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Missile Terra-Aria": {
+        "nome": "Missile Terra-Aria",
+        "valore": 0,
+        "tipo": "Arma Speciale",
+        "categoria_arma": "Lancia Razzi",
+        "tipo_armatura": None,
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [],
+        "requisiti": [],
+        "fazioni_permesse": [],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "PUOI INSERIRLO NELLA TUA SQUADRA AL COSTO DI UN'AZIONE. Se tu o un membro della tua Squadra siete Attaccati con un'AERONAVE, puoi scartare questa carta e ferire l'Attaccante. Se l'Attaccante sopravvive, il combattimento continua. Se invece viene ucciso, guadagni i Punti.",
+        "flavour_text": "",
+        "keywords": [],
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Proiettili Perforanti": {
+        "nome": "Proiettili Perforanti",
+        "valore": 0,
+        "tipo": "Arma Speciale",
+        "categoria_arma": "Munizioni",
+        "tipo_armatura": None,
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [],
+        "requisiti": [],
+        "fazioni_permesse": [],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "ASSOCIABILE A UN'ARMA DA FUOCO NON LANCIAFIAMME. Tutti gli avversari feriti da quest'Arma, perdono tutte le ARMATURE in loro possesso. L'ARMATURA viene rimossa dal guerriero.",
+        "flavour_text": "",
+        "keywords": [],
+        "set_espansione": "Mortificator",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
 }
 
 
