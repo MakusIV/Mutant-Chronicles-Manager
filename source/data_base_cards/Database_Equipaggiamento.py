@@ -5848,6 +5848,409 @@ DATABASE_EQUIPAGGIAMENTO = {
         "fondamentale": False
     },
 
+    "Doomlord Imperiale": {
+        "nome": "Doomlord Imperiale",
+        "valore": 0,
+        "tipo": "Veicolo",
+        "categoria_arma": "Aeronave",
+        "tipo_armatura": None,
+        "tipo_veicolo": "Aeronave",
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [
+            {
+                "statistica": "multiple: S, A, V",
+                "valore": "raddoppiate",
+                "condizione": "Quando il guerriero pilota l'Aeronave",
+                "descrizione": "S, A e V sono raddoppiate quando usa il Doomlord"
+            }
+        ],
+        "abilita_speciali": [
+            {
+                "nome": "Assegna Carte",
+                "descrizione": "Può essere assegnato a ogni Doomtrooper Imperiale",
+                "costo_attivazione": 0,
+                "tipo_attivazione": "Carte",
+                "limitazioni": [
+                    "Solo Doomtrooper Imperiale"
+                ]
+            }
+        ],
+        "requisiti": [
+            "Un guerriero non può essere equipaggiato con più di un'Aeronave",
+            "Quando usi il Doomlord durante il combattimento, nessun'altra Arma può essere utilizzata"
+        ],
+        "fazioni_permesse": [
+            "Imperiale"
+        ],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "AERONAVE. Può essere assegnato a ogni Doomtrooper Imperiale. Un guerriero non può essere equipaggiato con più di un'Aeronave. Quando pilota questa Aeronave, S, A e V vengono raddoppiate. Quando usi il Doomlord durante il combattimento, nessun'altra Arma può essere utilizzata.",
+        "flavour_text": "",
+        "keywords": [],
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Falce Di Semai": {
+        "nome": "Falce Di Semai",
+        "valore": 0,
+        "tipo": "Arma da Fuoco e da Corpo a Corpo",
+        "categoria_arma": "Arma Speciale",
+        "tipo_armatura": None,
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 4,
+            "sparare": 4,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [
+            {
+                "statistica": "sparare",
+                "valore": "+8",
+                "condizione": "Uso ristretto: Se assegnata a un Pretorian Stalker",
+                "descrizione": "Il bonus in S diventa +8 invece di +4",
+                "guerrieri_avvantaggiati": [
+                    "Pretorian Stalker"
+                ]
+            }
+        ],
+        "abilita_speciali": [
+            {
+                "nome": "Uccide Automaticamente",
+                "descrizione": "I guerrieri feriti dalla Falce di Semai sono automaticamente morti",
+                "costo_attivazione": 0,
+                "tipo_attivazione": "Combattimento",
+                "limitazioni": []
+            }
+        ],
+        "requisiti": [],
+        "fazioni_permesse": [
+            "Oscura Legione"
+        ],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "PUÒ SOLO ESSERE ASSEGNATA A UN GUERRIERO DELL'OSCURA LEGIONE. ARMA DA CORPO A CORPO E DA FUOCO. Il guerriero guadagna un +4 in C e S. I guerrieri feriti dalle Falce di Semai sono automaticamente morti. Se assegnata a un Pretorian Stalker, il guerriero guadagna un +8 in S piuttosto che un semplice +4.",
+        "flavour_text": "",
+        "keywords": [],
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Gehenna Puker": {
+        "nome": "Gehenna Puker",
+        "valore": 0,
+        "tipo": "Arma da Fuoco",
+        "categoria_arma": "Lanciafiamme",
+        "tipo_armatura": None,
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 6,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [],
+        "requisiti": [],
+        "fazioni_permesse": [],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "LANCIAFIAMME. ARMA DA FUOCO. Il guerriero guadagna un +6 in S.",
+        "flavour_text": "",
+        "keywords": [],
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "HMG MK.XIXB Charger": {
+        "nome": "HMG MK.XIXB Charger",
+        "valore": 0,
+        "tipo": "Arma da Fuoco",
+        "categoria_arma": "Mitragliatrice Pesante",
+        "tipo_armatura": None,
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 5,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [],
+        "requisiti": [],
+        "fazioni_permesse": [
+            "Imperiale"
+        ],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "MITRAGLIATRICE PESANTE. ARMA DA FUOCO. Il guerriero guadagna un +5 in S.",
+        "flavour_text": "",
+        "keywords": [],
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Il Cannone Automatico Nimrod": {
+        "nome": "Il Cannone Automatico Nimrod",
+        "valore": 0,
+        "tipo": "Arma da Fuoco",
+        "categoria_arma": "Lancia Razzi",
+        "tipo_armatura": None,
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 3,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [
+            {
+                "nome": "Modifica Azione",
+                "descrizione": "Il guerriero può attaccare due avversari in un'azione; il Maestro deve scegliere due bersagli prima che il combattimento inizi, e lo stesso guerriero può essere attaccato due volte. Guadagna un +3 in S per ogni Attacco, trattato individualmente",
+                "costo_attivazione": 0,
+                "tipo_attivazione": "Combattimento",
+                "limitazioni": []
+            }
+        ],
+        "requisiti": [],
+        "fazioni_permesse": [
+            "Capitol"
+        ],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "LANCIA RAZZI. ARMA DA FUOCO. Il guerriero che usa il Cannone Nimrod può attaccare due avversari in un'azione. Il Maestro deve scegliere due bersagli prima che il combattimento inizi. Lo stesso guerriero può essere attaccato due volte. Tratta ogni Attacco individualmente. Guadagni un +3 in S per ogni Attacco.",
+        "flavour_text": "",
+        "keywords": [],
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Kit Di Demolizione": {
+        "nome": "Kit Di Demolizione",
+        "valore": 0,
+        "tipo": "Equipaggiamento",
+        "categoria_arma": "Strumento",
+        "tipo_armatura": None,
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [
+            {
+                "nome": "Scarta Carta",
+                "descrizione": "Durante un combattimento in cui lui o l'avversario sono associati a una Fortificazione, il guerriero pone una carica esplosiva scartando questa carta: anche la Fortificazione viene scartata",
+                "costo_attivazione": 0,
+                "tipo_attivazione": "Carte",
+                "limitazioni": [
+                    "Solo durante un combattimento con una Fortificazione coinvolta"
+                ]
+            }
+        ],
+        "requisiti": [],
+        "fazioni_permesse": [],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "Il guerriero può usare questo pezzo d'equipaggiamento durante un combattimento nel quale lui, o l'avversario, sono associati a una Fortificazione. Il guerriero pone una carica esplosiva scartando questa carta. Anche la Fortificazione allora, sarà scartata.",
+        "flavour_text": "",
+        "keywords": [],
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "La Spada Del Clan": {
+        "nome": "La Spada Del Clan",
+        "valore": 0,
+        "tipo": "Arma da Corpo a Corpo",
+        "categoria_arma": "Spada",
+        "tipo_armatura": None,
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 1,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [
+            {
+                "statistica": "multiple: C, A",
+                "valore": "+1",
+                "condizione": "Se combatti l'Oscura Legione",
+                "descrizione": "Ulteriore +1 in A se il guerriero combatte l'Oscura Legione",
+                "guerrieri_avvantaggiati": []
+            },
+            {
+                "statistica": "multiple: C, A",
+                "valore": "+2",
+                "condizione": "Uso ristretto: Se assegnata a un membro del Clan",
+                "descrizione": "I bonus diventano +2 in C e +2 in A (con le stesse condizioni), invece di +1",
+                "guerrieri_avvantaggiati": []
+            }
+        ],
+        "abilita_speciali": [],
+        "requisiti": [],
+        "fazioni_permesse": [
+            "Imperiale"
+        ],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "PUÒ ESSERE ASSEGNATA SOLO A UN DOOMTROOPER IMPERIALE. ARMA DA CORPO A CORPO. La Spada del Clan conferisce sempre un +1 in C. Se combatti l'Oscura Legione avrai anche un +1 in A. Se assegnata a un membro del Clan, queste modifiche vengono incrementate a un +2 in C e un +2 in A, fermo restando le precedenti condizioni.",
+        "flavour_text": "",
+        "keywords": [],
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
 }
 
 

@@ -11623,6 +11623,294 @@ DATABASE_SPECIALI = {
         "fondamentale": False
     },
 
+    "Efficienza Incredibile": {
+        "nome": "Efficienza Incredibile",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore",
+        "durata": "Istantanea",
+        "timing": "Turno Proprio",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Efficienza Incredibile",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "Puoi immediatamente iniziare un altro Turno",
+                "condizioni": [
+                    "Giocabile alla fine del proprio Turno"
+                ],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE ALLA FINE DEL TUO TURNO. Puoi immediatamente iniziare un altro Turno.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Empatia Elementare": {
+        "nome": "Empatia Elementare",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Fratellanza"
+        ],
+        "bersaglio": "Qualsiasi Doomtrooper",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Empatia Elementare",
+                "tipo_effetto": "Arte",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "Il guerriero potrà, d'ora in poi, lanciare gli Incantesimi dell'Arte Elementare",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE SU OGNI DOOMTROOPER IN OGNI MOMENTO. Il guerriero potrà, d'ora in poi, lanciare gli Incantesimi ARTE ELEMENTARE.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [
+            "Solo Doomtrooper"
+        ],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Essenza Di Purezza": {
+        "nome": "Essenza Di Purezza",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Fratellanza"
+        ],
+        "bersaglio": "Guerriero dell'Oscura Legione",
+        "durata": "Istantanea",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Ferita",
+                "tipo_effetto": "Combattimento",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "Tutti i Seguaci di Ilian in gioco sono feriti",
+                "condizioni": [
+                    "Devi avere un guerriero della Fratellanza nella Tua Squadra"
+                ],
+                "limitazioni": []
+            },
+            {
+                "nome_effetto": "Scarto Doni",
+                "tipo_effetto": "Scarto_Carte",
+                "valore": 0,
+                "statistica_target": "oscura_simmetria",
+                "descrizione_effetto": "I Seguaci di Ilian devono scartare tutte le loro carte dell'Oscura Simmetria",
+                "condizioni": [
+                    "Devi avere un guerriero della Fratellanza nella Tua Squadra"
+                ],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO. DEVI AVERE UN GUERRIERO DELLA FRATELLANZA NELLA TUA SQUADRA. Tutti i Seguaci di Ilian in gioco sono feriti e devono scartare tutte le loro carte dell'Oscura Simmetria.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Essenza Di Virtu": {
+        "nome": "Essenza Di Virtu",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Fratellanza"
+        ],
+        "bersaglio": "Guerriero dell'Oscura Legione",
+        "durata": "Istantanea",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Ferita",
+                "tipo_effetto": "Combattimento",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "Tutti i Seguaci di Algeroth in gioco sono feriti",
+                "condizioni": [
+                    "Devi avere un guerriero della Fratellanza nella Tua Squadra"
+                ],
+                "limitazioni": []
+            },
+            {
+                "nome_effetto": "Scarto Doni",
+                "tipo_effetto": "Scarto_Carte",
+                "valore": 0,
+                "statistica_target": "oscura_simmetria",
+                "descrizione_effetto": "I Seguaci di Algeroth devono scartare tutte le loro carte dell'Oscura Simmetria",
+                "condizioni": [
+                    "Devi avere un guerriero della Fratellanza nella Tua Squadra"
+                ],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO. DEVI AVERE UN GUERRIERO DELLA FRATELLANZA NELLA TUA SQUADRA. Tutti i Seguaci di Algeroth in gioco sono feriti e devono scartare tutte le loro carte dell'Oscura Simmetria.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Impantanato": {
+        "nome": "Impantanato",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore Avversario",
+        "durata": "Istantanea",
+        "timing": "Turno Proprio",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Impantanato",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "Il giocatore avversario perde il Suo prossimo Turno",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE SU UN AVVERSARIO DURANTE UN TUO TURNO. Il giocatore avversario perde il Suo prossimo Turno.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Ingranaggio Nella Ruota": {
+        "nome": "Ingranaggio Nella Ruota",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Bauhaus"
+        ],
+        "bersaglio": "Qualsiasi Doomtrooper",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Ingranaggio Nella Ruota",
+                "tipo_effetto": "Controllo",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "Il guerriero sarà, a partire da questo momento, considerato un membro della Bauhaus, ma rimarrà legato contemporaneamente anche alla Corporazione di partenza",
+                "condizioni": [],
+                "limitazioni": [
+                    "Non applicabile a un Doomtrooper già Bauhaus"
+                ]
+            }
+        ],
+        "testo_carta": "GIOCABILE SU OGNI DOOMTROOPER NON-BAUHAUS IN OGNI MOMENTO. Il guerriero sarà, a partire da questo momento, considerato un membro della Bauhaus, ma rimarrà legato contemporaneamente anche alla Corporazione di partenza.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Ispirazione Divina": {
+        "nome": "Ispirazione Divina",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore",
+        "durata": "Istantanea",
+        "timing": "Turno Proprio",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Ispirazione Divina",
+                "tipo_effetto": "Carte",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "Al costo di tre Azioni, puoi cercare nella Tua Collezione e prendere una carta in mano",
+                "condizioni": [
+                    "Costo di tre Azioni",
+                    "Giocabile durante il proprio Turno"
+                ],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO DURANTE IL TUO TURNO. Al costo di tre Azioni, puoi cercare nella Tua Collezione e prendere una carta in mano.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
 }
 
 

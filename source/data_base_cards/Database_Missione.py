@@ -985,6 +985,139 @@ DATABASE_MISSIONI = {
         "fondamentale": False
     },
 
+    "Infiltrazione": {
+        "nome": "Infiltrazione",
+        "costo_azione": 1,
+        "tipo": "Giocatore",
+        "difficolta": "Normale",
+        "rarity": "Common",
+        "bersaglio": "Giocatore Stesso",
+        "fazioni_permesse": [],
+        "corporazioni_specifiche": [],
+        "restrizioni_guerriero": [],
+        "obiettivo": {
+            "descrizione": "Distruggi una qualsiasi Città in gioco per completare la Missione",
+            "tipo_obiettivo": "Distruggere",
+            "valore_richiesto": 0,
+            "condizioni_speciali": []
+        },
+        "ricompensa": {
+            "punti_promozione": 3,
+            "punti_destino": 0,
+            "carte_extra": 0,
+            "effetti_speciali": [],
+            "descrizione": "3 Punti Promozione"
+        },
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "testo_carta": "ASSEGNABILE A QUALSIASI GIOCATORE. Distruggi una qualsiasi Città in gioco per completare la Missione e ricevere 3 Punti Promozione.",
+        "flavour_text": "",
+        "keywords": [
+            "Missione",
+            "Distruggere"
+        ],
+        "restrizioni": [],
+        "condizioni_speciali": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Ispirare Le Masse": {
+        "nome": "Ispirare Le Masse",
+        "costo_azione": 3,
+        "tipo": "Guerriero",
+        "difficolta": "Difficile",
+        "rarity": "Rare",
+        "bersaglio": "Proprio Guerriero",
+        "fazioni_permesse": [
+            "Fratellanza"
+        ],
+        "corporazioni_specifiche": [],
+        "restrizioni_guerriero": [],
+        "obiettivo": {
+            "descrizione": "Assegnabile al Cardinale Dominic se la Cattedrale è in gioco; Ufficiare Messa costa 2D per ogni Doomtrooper in gioco e tre Azioni per completare la Missione",
+            "tipo_obiettivo": "Accumulo",
+            "valore_richiesto": 1,
+            "condizioni_speciali": [
+                "Assegnabile solo al Cardinale Dominic",
+                "La Cattedrale deve essere in gioco",
+                "Costo di 2D per ogni Doomtrooper in gioco e tre Azioni"
+            ]
+        },
+        "ricompensa": {
+            "punti_promozione": 0,
+            "punti_destino": 0,
+            "carte_extra": 0,
+            "effetti_speciali": [
+                "Tutti i Doomtroopers in gioco sono illesi e diventano immuni agli effetti dell'Oscura Simmetria",
+                "Tutti i membri della Fratellanza in gioco diventano Maestri in tutte le Arti",
+                "I Doomtroopers che entrano in gioco dopo la Messa non ne sono affetti"
+            ],
+            "descrizione": "Tutti i Doomtroopers in gioco sono illesi e immuni agli effetti dell'Oscura Simmetria; tutti i membri della Fratellanza in gioco diventano Maestri in tutte le Arti"
+        },
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "testo_carta": "ASSEGNABILE AL CARDINALE DOMINIC SE LA CATTEDRALE È IN GIOCO. Ufficiare Messa costa 2D per ogni Doomtrooper in gioco e completa la Tua Missione. Ufficiare Messa costa tre Azioni. Tutti i Doomtroopers in gioco sono illesi e diventano immuni agli effetti dell'Oscura Simmetria. In più, tutti i membri della Fratellanza in gioco diventano Maestri in tutte le ARTI. I Doomtroopers che entrano in gioco dopo la Messa non ne sono affetti.",
+        "flavour_text": "",
+        "keywords": [
+            "Missione"
+        ],
+        "restrizioni": [
+            "Solo Fratellanza"
+        ],
+        "condizioni_speciali": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "La Furia Del Clan": {
+        "nome": "La Furia Del Clan",
+        "costo_azione": 1,
+        "tipo": "Guerriero",
+        "difficolta": "Normale",
+        "rarity": "Common",
+        "bersaglio": "Proprio Guerriero",
+        "fazioni_permesse": [
+            "Imperiale"
+        ],
+        "corporazioni_specifiche": [],
+        "restrizioni_guerriero": [],
+        "obiettivo": {
+            "descrizione": "Uccidi un guerriero dell'Oscura Legione in gioco per completare la Missione",
+            "tipo_obiettivo": "Uccidere",
+            "valore_richiesto": 0,
+            "condizioni_speciali": [
+                "Il guerriero ucciso deve essere dell'Oscura Legione",
+                "Assegnabile a ogni membro del Clan"
+            ]
+        },
+        "ricompensa": {
+            "punti_promozione": 0,
+            "punti_destino": 0,
+            "carte_extra": 0,
+            "effetti_speciali": [],
+            "descrizione": "il V del guerriero ucciso moltiplicato per quattro in Punti Destino, oppure per due in Punti Promozione (a scelta)"
+        },
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "testo_carta": "ASSEGNABILE A OGNI MEMBRO DEL CLAN. Devi uccidere un guerriero dell'Oscura Legione in gioco per completare la Missione e ricevere il suo V moltiplicato per quattro in Punti Destino, oppure per due in Punti Promozione.",
+        "flavour_text": "",
+        "keywords": [
+            "Missione",
+            "Uccisione"
+        ],
+        "restrizioni": [],
+        "condizioni_speciali": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
 }
 
 

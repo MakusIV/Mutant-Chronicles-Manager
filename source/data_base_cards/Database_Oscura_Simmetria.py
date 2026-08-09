@@ -2084,6 +2084,207 @@ DATABASE_OSCURA_SIMMETRIA = {
         "fondamentale": False
     },
 
+    "Getto Di Acido": {
+        "nome": "Getto Di Acido",
+        "costo_destino": "",
+        "tipo": "Dono degli Apostoli",
+        "apostolo_padre": "Algeroth",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Oscura Legione"
+        ],
+        "bersaglio": "Tutti i Guerrieri",
+        "durata": "Istantanea",
+        "timing": "In Combattimento",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "effetti": [
+            {
+                "nome_effetto": "Getto Di Acido",
+                "tipo_effetto": "Combattimento",
+                "valore": "1 per 3D",
+                "statistica_target": "armatura",
+                "descrizione_effetto": "Per ogni 3D spesi, 1 Punto Danno viene subito da ogni guerriero in gioco (compreso chi usa questo Dono); se i Punti Danno eguagliano o superano il valore di A, il guerriero è ferito",
+                "condizioni": [
+                    "Costo di tre Azioni",
+                    "Una volta per Turno",
+                    "Considerata un'Azione d'Attacco"
+                ],
+                "limitazioni": [],
+                "effetti_collaterali": []
+            }
+        ],
+        "testo_carta": "DONO DI ALGEROTH. Una volta per Turno, al costo di tre Azioni, un guerriero può invocare un Getto di Acido. È considerata un'Azione d'Attacco. Per ogni 3D, 1 Punto Danno viene subito da ogni guerriero in gioco (compreso chi usa questo Dono). Se il numero di Punti Danno eguaglia o supera il valore di A, il guerriero è ferito.",
+        "flavour_text": "",
+        "keywords": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "utilizzata": False,
+            "bersagli_attuali": []
+        },
+        "restrizioni": [
+            "Solo Seguaci di Algeroth"
+        ],
+        "corruzione_applicata": {},
+        "mutazioni_applicate": {},
+        "penalita_giocatore": {},
+        "contatori_oscura": {},
+        "livello_corruzione": 0,
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Invecchiare": {
+        "nome": "Invecchiare",
+        "costo_destino": "",
+        "tipo": "Dono degli Apostoli",
+        "apostolo_padre": "Demnogonis",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Oscura Legione"
+        ],
+        "bersaglio": "Guerriero Avversario",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "effetti": [
+            {
+                "nome_effetto": "Invecchiare",
+                "tipo_effetto": "Modificatore",
+                "valore": "-1 per 3 Segnapunti",
+                "statistica_target": "tutte",
+                "descrizione_effetto": "Poni un Segnapunti sulla carta del guerriero invecchiato; ogni 3 Segnapunti, le caratteristiche C, S, A, V si abbassano di -1",
+                "condizioni": [
+                    "Costo di un'Azione"
+                ],
+                "limitazioni": [],
+                "effetti_collaterali": []
+            }
+        ],
+        "testo_carta": "DONO DI DEMNOGONIS. Al costo di un'Azione, il guerriero può invecchiare un guerriero avversario. Poni un Segnapunti sulla carta del guerriero invecchiato. Ogni 3 Segnapunti, le caratteristiche C, S, A, V si abbassano di -1.",
+        "flavour_text": "",
+        "keywords": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "utilizzata": False,
+            "bersagli_attuali": []
+        },
+        "restrizioni": [
+            "Solo Seguaci di Demnogonis"
+        ],
+        "corruzione_applicata": {},
+        "mutazioni_applicate": {},
+        "penalita_giocatore": {},
+        "contatori_oscura": {},
+        "livello_corruzione": 0,
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Invocare Dolore": {
+        "nome": "Invocare Dolore",
+        "costo_destino": "",
+        "tipo": "Dono dell'Oscura Simmetria",
+        "apostolo_padre": None,
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Oscura Legione"
+        ],
+        "bersaglio": "Guerriero Avversario",
+        "durata": "Istantanea",
+        "timing": "In Combattimento",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "effetti": [
+            {
+                "nome_effetto": "Invocare Dolore",
+                "tipo_effetto": "Controllo",
+                "valore": "1 per 3D",
+                "statistica_target": "azioni",
+                "descrizione_effetto": "Per ogni 3D spesi, un guerriero nemico non potrà attaccare fino al Tuo prossimo Turno",
+                "condizioni": [
+                    "Giocabile durante un'Azione d'attacco nemica, prima che siano stati selezionati attaccante e difensore"
+                ],
+                "limitazioni": [],
+                "effetti_collaterali": []
+            }
+        ],
+        "testo_carta": "DONO DELL'OSCURA SIMMETRIA. GIOCABILE DURANTE UN'AZIONE D'ATTACCO NEMICO, PRIMA CHE SIANO STATI SELEZIONATI ATTACCANTE E DIFENSORE. Per ogni 3D spesi, un guerriero nemico, non potrà attaccare fino al Tuo prossimo Turno.",
+        "flavour_text": "",
+        "keywords": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "utilizzata": False,
+            "bersagli_attuali": []
+        },
+        "restrizioni": [],
+        "corruzione_applicata": {},
+        "mutazioni_applicate": {},
+        "penalita_giocatore": {},
+        "contatori_oscura": {},
+        "livello_corruzione": 0,
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Invocare Pazzia": {
+        "nome": "Invocare Pazzia",
+        "costo_destino": "",
+        "tipo": "Dono degli Apostoli",
+        "apostolo_padre": "Algeroth",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Oscura Legione"
+        ],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "effetti": [
+            {
+                "nome_effetto": "Invocare Pazzia",
+                "tipo_effetto": "Guarigione",
+                "valore": "-1 per Segnapunti",
+                "statistica_target": "armatura",
+                "descrizione_effetto": "Il guerriero ferito è guarito (illeso); ogni volta che un guerriero è guarito in questo modo, metti sopra la carta un Segnapunti: per ogni Segnapunti presente sul guerriero, il suo A subisce un -1",
+                "condizioni": [
+                    "Costo di un'Azione",
+                    "Il guerriero bersaglio deve essere dell'Oscura Legione e ferito"
+                ],
+                "limitazioni": [],
+                "effetti_collaterali": []
+            }
+        ],
+        "testo_carta": "DONO DI ALGEROTH. Al costo di un'Azione, puoi Invocare la Pazzia su uno dei Tuoi guerrieri dell'Oscura Legione ferito. Il guerriero è guarito (illeso). Ogni volta che un guerriero è guarito in questo modo, metti sopra la carta un Segnapunti. Per ogni Segnapunti presente sul guerriero, il suo A subisce un -1.",
+        "flavour_text": "",
+        "keywords": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "utilizzata": False,
+            "bersagli_attuali": []
+        },
+        "restrizioni": [
+            "Solo Seguaci di Algeroth"
+        ],
+        "corruzione_applicata": {},
+        "mutazioni_applicate": {},
+        "penalita_giocatore": {},
+        "contatori_oscura": {},
+        "livello_corruzione": 0,
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
 }
 
 

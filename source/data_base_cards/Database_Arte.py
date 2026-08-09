@@ -3005,6 +3005,60 @@ CARTE_ARTE_DATABASE = {
         "fondamentale": False
     },
 
+    "Esplosione": {
+        "nome": "Esplosione",
+        "valore": 0,
+        "tipo": "Incantesimo Personale di Combattimento",
+        "disciplina": "Cinetica",
+        "rarity": "Common",
+        "fazione_richiesta": "Fratellanza",
+        "fazioni_permesse": [
+            "Fratellanza"
+        ],
+        "bersaglio": "Maestro",
+        "durata": "Fine Combattimento",
+        "timing": "In Combattimento",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Esplosione",
+                "tipo_effetto": "Modificatore",
+                "valore": "+5 per 3D",
+                "statistica_target": "combattimento",
+                "descrizione_effetto": "Per ogni 3D spesi, le C e S del Maestro guadagnano un +5",
+                "condizioni": [],
+                "limitazioni": []
+            },
+            {
+                "nome_effetto": "Esplosione",
+                "tipo_effetto": "Modificatore",
+                "valore": "+5 per 3D",
+                "statistica_target": "sparare",
+                "descrizione_effetto": "Per ogni 3D spesi, le C e S del Maestro guadagnano un +5",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ARTE DELLA CINETICA. INCANTESIMO PERSONALE DI COMBATTIMENTO. Per ogni 3D spesi, le C e S del Maestro guadagnano un +5.",
+        "flavour_text": "",
+        "keywords": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "utilizzata": False,
+            "bersagli_attuali": []
+        },
+        "restrizioni": [],
+        "contatori_speciali": {},
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
 }
 
 

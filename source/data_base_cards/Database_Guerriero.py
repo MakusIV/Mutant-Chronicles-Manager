@@ -6589,6 +6589,260 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "fondamentale": False
     },
 
+    "Ezoghoul": {
+        "nome": "Ezoghoul",
+        "fazione": "Oscura Legione",
+        "tipo": "Seguace",
+        "rarity": "Common",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 5,
+            "sparare": 8,
+            "armatura": 7,
+            "valore": 8
+        },
+        "abilita": [],
+        "testo_carta": "SEGUACE DI ALGEROTH. Impressionanti guerrieri, temibili sia negli scontri ravvicinati che in quelli a distanza, grazie al loro armamento bio-tecnologico.",
+        "flavour_text": "",
+        "keywords": [
+            "Seguace di Algeroth"
+        ],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Furia Immacolata": {
+        "nome": "Furia Immacolata",
+        "fazione": "Oscura Legione",
+        "tipo": "Seguace",
+        "rarity": "Common",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 5,
+            "sparare": 12,
+            "armatura": 7,
+            "valore": 8
+        },
+        "abilita": [
+            {
+                "nome": "Immune agli effetti dell'Oscura Simmetria",
+                "descrizione": "Le carte dell'Oscura Simmetria non possono essere assegnate alle Furie Immacolate",
+                "tipo": "Immunita",
+                "costo_destino": 0,
+                "target": "Se stesso",
+                "timing": "Sempre"
+            }
+        ],
+        "testo_carta": "SEGUACE DI ALGEROTH. Le carte dell'Oscura Simmetria non possono essere assegnate alle Furie Immacolate.",
+        "flavour_text": "",
+        "keywords": [
+            "Seguace di Algeroth"
+        ],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Il Nefarita Di Algeroth": {
+        "nome": "Il Nefarita Di Algeroth",
+        "fazione": "Oscura Legione",
+        "tipo": "Seguace",
+        "rarity": "Rare",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 11,
+            "sparare": 5,
+            "armatura": 6,
+            "valore": 8
+        },
+        "abilita": [
+            {
+                "nome": "Immune agli effetti dell'Arte",
+                "descrizione": "Immune a tutti gli effetti dell'Arte",
+                "tipo": "Immunita",
+                "costo_destino": 0,
+                "target": "Se stesso",
+                "timing": "Sempre"
+            }
+        ],
+        "testo_carta": "SEGUACE DI ALGEROTH. Immune a tutti gli effetti dell'ARTE. Generali incontrastati delle Armate senza fine del Lord della Guerra, questi guerrieri sono i più temuti avversari di tutto il Sistema Solare.",
+        "flavour_text": "",
+        "keywords": [
+            "Seguace di Algeroth",
+            "Nefarita"
+        ],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Il Nefarita Di Ilian": {
+        "nome": "Il Nefarita Di Ilian",
+        "fazione": "Oscura Legione",
+        "tipo": "Seguace",
+        "rarity": "Rare",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 8,
+            "sparare": 5,
+            "armatura": 4,
+            "valore": 7
+        },
+        "abilita": [
+            {
+                "nome": "Immune agli effetti dell'Arte",
+                "descrizione": "Immune agli effetti dell'Arte",
+                "tipo": "Immunita",
+                "costo_destino": 0,
+                "target": "Se stesso",
+                "timing": "Sempre"
+            },
+            {
+                "nome": "Uccide Automaticamente",
+                "descrizione": "Un guerriero ferito dal Nefarita di Ilian in combattimento Corpo a Corpo è automaticamente morto",
+                "tipo": "Combattimento",
+                "costo_destino": 0,
+                "target": "Se stesso",
+                "timing": "Combattimento"
+            }
+        ],
+        "testo_carta": "SEGUACE DI ILIAN. IMMUNE AGLI EFFETTI DELLE ARTI. Un guerriero ferito dal Nefarita di Ilian in combattimento Corpo a Corpo è automaticamente morto.",
+        "flavour_text": "",
+        "keywords": [
+            "Seguace di Ilian",
+            "Nefarita"
+        ],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Il Nefarita Di Muawijhe": {
+        "nome": "Il Nefarita Di Muawijhe",
+        "fazione": "Oscura Legione",
+        "tipo": "Seguace",
+        "rarity": "Rare",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 6,
+            "sparare": 8,
+            "armatura": 3,
+            "valore": 7
+        },
+        "abilita": [
+            {
+                "nome": "Immune agli effetti dell'Arte",
+                "descrizione": "Immune agli effetti dell'Arte",
+                "tipo": "Immunita",
+                "costo_destino": 0,
+                "target": "Se stesso",
+                "timing": "Sempre"
+            },
+            {
+                "nome": "Trasforma guerrieri uccisi in alleati",
+                "descrizione": "I guerrieri della Fratellanza feriti da lui sono morti e diventano Legionari Urlanti sotto il Tuo controllo: scarta il morto, esamina la Tua Collezione e introduci un Legionario Urlante nel Tuo Schieramento. Se non hai una carta per rappresentarlo, perdi questa possibilità",
+                "tipo": "Modificatore",
+                "costo_destino": 0,
+                "target": "Se stesso",
+                "timing": "Combattimento"
+            }
+        ],
+        "testo_carta": "SEGUACE DI MUAWIJHE. IMMUNE AGLI EFFETTI DELLE ARTI. I guerrieri della Fratellanza feriti da lui sono morti e diventano Legionari Urlanti sotto il Tuo controllo. Scarta il morto, esamina la Tua Collezione e introduci un Legionario Urlante nel Tuo Schieramento. Se non hai una carta per rappresentarlo, perdi questa possibilità.",
+        "flavour_text": "",
+        "keywords": [
+            "Seguace di Muawijhe",
+            "Nefarita"
+        ],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Lane Chung": {
+        "nome": "Lane Chung",
+        "fazione": "Capitol",
+        "tipo": "Personalita",
+        "rarity": "Common",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 3,
+            "sparare": 6,
+            "armatura": 4,
+            "valore": 4
+        },
+        "abilita": [
+            {
+                "nome": "Modifica Azione",
+                "descrizione": "Per utilizzare Lane devi annunciare il suo Attacco con un Turno di anticipo (\"Lane è nervoso e ti attaccherà il prossimo Turno\"); non è necessario indicare il difensore né la Tattica di Combattimento che intenderai usare",
+                "tipo": "Modificatore",
+                "costo_destino": 0,
+                "target": "Se stesso",
+                "timing": "Attacco"
+            }
+        ],
+        "testo_carta": "PERSONALITÁ. Quando Lane è nervoso, carica i suoi nemici sfidandoli. Per utilizzare Lane devi annunciare il suo Attacco con un Turno di anticipo, dicendo \"Lane è nervoso e ti attaccherà il prossimo Turno\". Non è necessario che Tu indichi il difensore e neppure la Tattica di Combattimento che intenderai usare.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
 }
 
 

@@ -1337,6 +1337,48 @@ DATABASE_FORTIFICAZIONI = {
         "fondamentale": False
     },
 
+    "Installazione Militare": {
+        "nome": "Installazione Militare",
+        "costo_destino": 0,
+        "tipo": "Fortificazione Generica",
+        "rarity": "Common",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "area_compatibile": "Squadra o Schieramento",
+        "beneficiario": "Tutti",
+        "corporazione_specifica": None,
+        "apostolo_specifico": None,
+        "unica_per_giocatore": False,
+        "distruttibile": True,
+        "bonus_armatura": 3,
+        "punti_struttura": 0,
+        "resistenza_attacchi": False,
+        "modificatori": [
+            {
+                "statistica": "C",
+                "valore": -3,
+                "condizione": "sempre",
+                "descrizione": "Il guerriero guadagna un +3 in A, e un -3 in C",
+                "permanente": True
+            }
+        ],
+        "abilita_speciali": [],
+        "requisiti": [],
+        "restrizioni": [
+            "Non può cominciare un combattimento Corpo a Corpo"
+        ],
+        "fazioni_permesse": [
+            "Generica"
+        ],
+        "testo_carta": "Assegna questa carta a un guerriero al costo di un'Azione. Il guerriero andrà in copertura in un'installazione militare. Questo guerriero guadagna un +3 in A, e un -3 in C; non può eseguire attacchi Corpo a Corpo (ma potrà difendersi). Questa carta può essere spostata ad un altro guerriero al costo di un'Azione.",
+        "flavour_text": "",
+        "keywords": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
 }
 
 

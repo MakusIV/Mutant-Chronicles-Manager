@@ -189,7 +189,11 @@ sessione futura.
   l'apertura in maiuscolo del testo_carta per "ARTE DELLA X" / "DONO DI X" / "DONO DELL'X"
   prima di assegnare il file di destinazione.
 
-## Set Base (90 rilevate, 89 realmente mancanti) — 60/89 completate
+## Set Base (90 rilevate, 89 realmente mancanti) — 89/89 COMPLETATO
+
+Verificato il 2026-08-10 ricalcolando il gap completo (immagini `estratte/*.jpg` vs chiavi di
+tutti i `Database_*.py`, con conversione spazio↔underscore): 0 carte mancanti, a parte il solito
+falso positivo "AH_UH-19 Mitraglia Guardiano" (mai stato davvero mancante). `pytest test/` verde.
 
 Nota: "AH_UH-19 Mitraglia Guardiano" era stata segnalata come mancante dal metodo di
 confronto automatico ma esisteva già nel DB (l'underscore letterale nel nome traeva in
@@ -274,11 +278,57 @@ Altre note di modellazione di questo lotto:
   di Seguaci (coerente con "Trincea", che usa lo stesso campo per un bonus assegnato a un
   singolo guerriero).
 
-## Set Base — 49 carte ancora da fare, Inquisition (30), Warzone (25) — DA FARE
+### Completate 2026-08-10, terzo lotto (29 carte) — SET BASE COMPLETATO
+Guerriero (6): Ezoghoul, Furia Immacolata, Il Nefarita Di Algeroth, Il Nefarita Di Ilian, Il
+Nefarita Di Muawijhe, Lane Chung.
+Missione (3): Infiltrazione, Ispirare Le Masse, La Furia Del Clan.
+Equipaggiamento (7): Doomlord Imperiale, Falce Di Semai, Gehenna Puker, HMG MK.XIXB Charger,
+Il Cannone Automatico Nimrod, Kit Di Demolizione, La Spada Del Clan.
+Fortificazione (1): Installazione Militare.
+Oscura_Simmetria (4): Getto Di Acido, Invecchiare, Invocare Dolore, Invocare Pazzia.
+Arte (1): Esplosione.
+Speciale (7): Efficienza Incredibile, Empatia Elementare, Essenza Di Purezza, Essenza Di Virtu,
+Impantanato, Ingranaggio Nella Ruota, Ispirazione Divina.
 
-Le 49 carte rimanenti di Set Base sono quelle elencate come "testo non trascritto" in
-`TRASCRIZIONI_CARTE_MANCANTI.md` (richiedono di riaprire l'immagine prima di scrivere il
-dizionario). Inquisition e Warzone: non ancora iniziato, richiede di riaprire ogni immagine.
+Correzioni alla vecchia trascrizione confermate riaprendo le immagini (icona ovale blu
+universale, non Capitol): Gehenna Puker, Impantanato, Infiltrazione, Installazione Militare,
+Ispirazione Divina, Kit Di Demolizione → `fazioni_permesse: []`. "La Furia Del Clan"/"La Spada
+Del Clan" erano segnate "Imperiale" nella vecchia trascrizione ed erano corrette (icona
+roundel Imperiale, non l'aquila Capitol — le due icone si assomigliano a un primo sguardo,
+controllate con più attenzione dopo l'errore del lotto precedente). "HMG MK.XIXB Charger" era
+segnata "generica" ma l'icona è chiaramente il roundel Imperiale pur non essendo nominata nel
+testo: usata l'icona quando il testo tace, come da regola generale.
+
+Altre note di modellazione:
+- **Fortificazione "Installazione Militare"**: stesso schema di "Trincea" (tipo "Fortificazione
+  Generica", bonus in `bonus_armatura` + `modificatori` per il malus in C, `fazioni_permesse:
+  ["Generica"]`). La frase descrittiva "non può iniziare un combattimento Corpo a Corpo" va
+  scritta **esattamente** come già presente in `NOTE_DESCRITTIVE`
+  (`test/test_vocabolario_restrizioni.py`) — "Non può cominciare un combattimento Corpo a
+  Corpo" — non una parafrasi, altrimenti il test la considera una restrizione normativa nuova
+  e non riconosciuta.
+- **Arte, campo `statistica_target` sui Modificatori**: il validatore
+  `Database_Arte.py::valida_database_arte` accetta solo `combattimento`, `sparare`,
+  `armatura`, `valore`, `nessuna`, `tutte` — **non** stringhe combinate come "combattimento e
+  sparare" (valide invece per Speciale, vocabolario diverso). Una carta che dà bonus a più
+  statistiche va modellata con un `effetto` separato per ciascuna statistica (visto su
+  "Esplosione", +5 a C e +5 a S: due voci in `effetti`, non una con statistica combinata).
+- **"Il Nefarita Di Algeroth/Ilian/Muawijhe"**: la vecchia trascrizione li marcava
+  "Personalita", ma il testo_carta non dichiara mai "PERSONALITÀ" (a differenza di es. "Il
+  Nefarita Di Ilian" che dice solo "SEGUACE DI ILIAN") — usato `tipo: "Seguace"` fidandosi del
+  testo, non della vecchia nota (il flavour text di "Il Nefarita Di Algeroth" parla anche al
+  plurale, "questi guerrieri", coerente con un archetipo ripetibile e non un personaggio
+  unico).
+
+**Verificato il 2026-08-10**: ricalcolato il gap completo Set Base (confronto immagini
+`estratte/*.jpg` vs chiavi `Database_*.py`, con conversione spazio↔underscore) — 0 carte
+mancanti a parte il solito falso positivo "AH_UH-19 Mitraglia Guardiano". `pytest test/` verde.
+
+## Inquisition (30), Warzone (25) — DA FARE
+
+Non ancora iniziato, richiede di riaprire ogni immagine. Applicare da subito la lezione sulla
+verifica dell'icona (vedi sopra): non fidarsi di un'etichetta di fazione scritta in una sessione
+precedente senza riaprire l'immagine per confermarla.
 Elenco nomi ricavabile ricalcolando il confronto immagini vs DB (vedi metodo sopra).
 
 ## Note tecniche per chi riprende il lavoro
