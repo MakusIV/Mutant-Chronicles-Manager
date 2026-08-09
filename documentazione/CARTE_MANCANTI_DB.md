@@ -324,12 +324,48 @@ Altre note di modellazione:
 `estratte/*.jpg` vs chiavi `Database_*.py`, con conversione spazio↔underscore) — 0 carte
 mancanti a parte il solito falso positivo "AH_UH-19 Mitraglia Guardiano". `pytest test/` verde.
 
-## Inquisition (30), Warzone (25) — DA FARE
+## Inquisition (11) e Warzone (14) — COMPLETATO il 2026-08-09
 
-Non ancora iniziato, richiede di riaprire ogni immagine. Applicare da subito la lezione sulla
-verifica dell'icona (vedi sopra): non fidarsi di un'etichetta di fazione scritta in una sessione
-precedente senza riaprire l'immagine per confermarla.
-Elenco nomi ricavabile ricalcolando il confronto immagini vs DB (vedi metodo sopra).
+Ricalcolando il gap reale (stesso metodo di Set Base) le stime iniziali di 30+25 erano per
+eccesso: le carte davvero mancanti erano 12 in Inquisition e 16 in Warzone, di cui 3 **falsi
+positivi** (nome del file immagine diverso dal nome già presente nel DB per una variante
+grammaticale, mai una carta mancante davvero):
+- `Muawijhe-Signora_Dei_Sogni.jpg` → già in DB come "Muawijhe-Signore dei Sogni" (Inquisition).
+- `Reaver_Trasporta_Truppe.jpg` → già in DB come "Reaver Trasporto Truppe" (Warzone), immagine
+  già presente in `image/Equipaggiamento/Reaver_Trasporto_Truppe.jpg`.
+- `Technomancer.jpg` → già in DB come "Techno-Mancer" (Warzone), immagine già presente in
+  `image/Oscura Legione/Techno-Mancer.jpg`.
+
+Le restanti 11 (Inquisition) + 14 (Warzone) = 25 carte sono state scritte nel DB, immagini
+copiate, `pytest test/` verde. Icone di tipo carta identificate per confronto pixel diretto con
+carte di riferimento già nel DB (non assunte): chiave dorata = Speciale, aereo/missile = Equipaggiamento,
+calice = Reliquia, pianeta con anello = Missione, colonna = Fortificazione, freccia/cartello
+colorato = Warzone, X incrociata = Guerriero. Lezioni di modellazione emerse in questo lotto:
+- `requisiti_speciali` sulle Reliquie **deve restare sempre vuoto** (`[]`): il campo esiste nel
+  codice (`puo_essere_associata_a_guerriero`) ma non è mai stato popolato di proposito, c'è un
+  test-sentinella dedicato (`test_requisiti_speciali_delle_reliquie_resta_vuoto`) che lo verifica.
+  La condizione "SE SEI UN FAMOSO COLLEZIONISTA" presente nel testo di molte Reliquie non va
+  modellata da nessuna parte (l'errata del regolamento l'ha resa obsoleta).
+- Il campo `"nome"` di `abilita`/`abilita_speciali`/`poteri` è **vocabolario controllato** letto
+  da `source/logic/vocabolario_potenza.py` (confrontato in minuscolo): un nome inventato di
+  proposito (anche descrittivo e corretto) non contribuisce al punteggio e fa fallire
+  `test_vocabolario_abilita.py`. Riusare le frasi già presenti nel vocabolario quando l'effetto
+  corrisponde (es. "Guarisce Guerriero" per una cura, "Aumenta Effetto" per un bonus
+  condizionale, "Lancia Arte" per un incantesimo, "Incrementa Azioni" per azioni estra, "Porta
+  Rinforzi" per un tutor/ricerca in Collezione, "Assegna Carta" per introdurre una carta gratis).
+  Solo se l'effetto è genuinamente un caso a sé (es. un malus per il portatore, o una protezione
+  di un'altra carta) va dichiarato in `ABILITA_SENZA_PUNTEGGIO`/`POTERI_SENZA_PUNTEGGIO` in
+  `test/test_vocabolario_abilita.py`, con la motivazione scritta.
+- `restrizioni_guerriero` su Equipaggiamento non è mai letto da nessun codice di gioco (a
+  differenza di Missione): ogni stringa lì è puramente descrittiva e va o dichiarata in
+  `NOTE_DESCRITTIVE` (`test/test_vocabolario_restrizioni.py`) o riusare una frase da vocabolario
+  controllato già riconosciuta altrove (es. "Solo Comandanti", trovata riguardando "Elmetto
+  Comando" come precedente).
+- **`python3 test/test_potenza_carte.py` scrive il file di riferimento da sé** internamente
+  (`FILE_GOLDEN.write_text(...)`), stampa solo un messaggio di conferma su stdout: **non
+  redirigere mai lo stdout su quel file** (`> potenze_golden.json`) — tronca il file scritto
+  correttamente e lo sovrascrive parzialmente col solo messaggio di conferma, corrompendo il
+  JSON. Lanciare lo script così com'è, senza redirect.
 
 ## Note tecniche per chi riprende il lavoro
 

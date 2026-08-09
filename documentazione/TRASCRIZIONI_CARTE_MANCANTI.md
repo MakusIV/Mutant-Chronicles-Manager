@@ -19,12 +19,15 @@ Imperiale e lo stemma Capitol (aquila) si assomigliano a un primo sguardo: contr
 attenzione. Non riusare mai una categorizzazione di fazione scritta in una sessione precedente
 senza riaprire l'immagine per confermarla.
 
-## Inquisition — 0/30 ancora da aprire
+## Inquisition — COMPLETATO (11/11 reali) il 2026-08-09
 
-Elenco nomi in `documentazione/CARTE_MANCANTI_DB.md`. Nessuna immagine ancora vista in questa
-sessione per questo blocco.
+## Warzone — COMPLETATO (14/14 reali) il 2026-08-09
 
-## Warzone — 0/25 ancora da aprire
+Le stime iniziali di 30 e 25 erano per eccesso; il ricalcolo del gap reale (stesso metodo del
+Set Base) ha trovato rispettivamente 12 e 16 immagini senza corrispondenza nel DB, di cui 3
+falsi positivi (varianti di nome di carte già esistenti: "Muawijhe-Signora" vs "Signore Dei
+Sogni", "Reaver Trasporta" vs "Trasporto Truppe", "Technomancer" vs "Techno-Mancer"). Dettaglio
+completo, incluse le note di modellazione, in `documentazione/CARTE_MANCANTI_DB.md`.
 
-Elenco nomi in `documentazione/CARTE_MANCANTI_DB.md`. Nessuna immagine ancora vista in questa
-sessione per questo blocco.
+Con questo lotto **tutte e 5 le espansioni sono complete**: 0 carte mancanti reali in Set Base,
+Golgotha, Mortificator, Inquisition, Warzone.

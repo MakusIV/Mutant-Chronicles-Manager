@@ -55,6 +55,25 @@ ABILITA_SENZA_PUNTEGGIO: dict[str, str] = {
         "Portatile Potenziato); il bonus di potenza è già catturato dal campo "
         "statistiche.armatura, la riclassificazione non ha un impatto autonomo sul punteggio."
     ),
+    "fortificazioni raddoppiate contro il bully": (
+        "Bauhaus Bully (Inquisition): penalizza il portatore stesso (raddoppia il bonus "
+        "fortificazione goduto dall'avversario che si difende da lui), non è un vantaggio "
+        "da premiare nel punteggio."
+    ),
+    "protegge la reliquia": (
+        "Reliquiario (Inquisition): protegge un'altra carta (la Reliquia associata) dallo "
+        "scarto/distruzione; non esiste un bucket 'protezione' per l'Equipaggiamento "
+        "(quello di Reliquia/Fortificazione copre 'protezione punti', non questo caso)."
+    ),
+    "bombardare": (
+        "Great Grey (Warzone): attacco a distanza condizionale (forza in copertura, o "
+        "uccide se il bersaglio era già in copertura); non corrisponde a 'uccide "
+        "automaticamente' perché l'uccisione non è incondizionata."
+    ),
+    "attacca due avversari": (
+        "Rattlesnake (Warzone): permette un secondo combattimento nella stessa Azione "
+        "d'Attacco; nessun bucket esistente copre un raddoppio del numero di combattimenti."
+    ),
 }
 
 

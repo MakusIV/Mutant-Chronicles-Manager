@@ -884,7 +884,143 @@ DATABASE_RELIQUIE = {
         "quantita": 2,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
-    }
+    },
+
+    "Il Falcone Dei Pellegrini": {
+        "nome": "Il Falcone Dei Pellegrini",
+        "valore": 0,
+        "tipo": "",
+        "rarity": "Common",
+        "restrizioni": {
+            "fazioni_permesse": [
+                "Fratellanza"
+            ],
+            "corporazioni_specifiche": [],
+            "tipi_guerriero": [],
+            "keywords_richieste": [],
+            "livello_minimo": 0
+        },
+        "modificatori": [],
+        "poteri": [
+            {
+                "nome": "Lancia Arte",
+                "descrizione": "Il Falcone può conservare un incantesimo dell'Arte. Metti un qualsiasi incantesimo a faccia in giù sotto il Falcone. Il guerriero non ha bisogno di essere un Maestro in quell'Arte. Egli potrà lanciare l'incantesimo in ogni momento. L'incantesimo rimane con il Falcone dopo essere stato lanciato. Potrà essere lanciato nuovamente, ma una sola volta tra una Fase Pescare e l'altra",
+                "tipo_potere": "Carte",
+                "costo_attivazione": 0,
+                "tipo_attivazione": "Automatico",
+                "limitazioni": [
+                    "Una sola volta tra una Fase Pescare e l'altra"
+                ],
+                "una_volta_per_turno": True
+            }
+        ],
+        "set_espansione": "Inquisition",
+        "numero_carta": "",
+        "testo_carta": "PUOI ASSEGNARLO A UN GUERRIERO DELLA FRATELLANZA, SE SEI UN FAMOSO COLLEZIONISTA. Il Falcone può conservare un incantesimo dell'Arte. Metti un qualsiasi incantesimo a faccia in giù sotto il Falcone. Il guerriero non ha bisogno di essere un Maestro in quell'Arte. Egli potrà lanciare l'incantesimo in ogni momento. L'incantesimo rimane con il Falcone dopo essere stato lanciato. Potrà essere lanciato nuovamente, ma una sola volta tra una Fase Pescare e l'altra.",
+        "flavour_text": "",
+        "keywords": [],
+        "origine_storica": "",
+        "requisiti_speciali": [],
+        "immunita": [],
+        "vulnerabilita": [],
+        "incompatibile_con": [],
+        "potenzia": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Meccanismo Temporale": {
+        "nome": "Meccanismo Temporale",
+        "valore": 0,
+        "tipo": "",
+        "rarity": "Common",
+        "restrizioni": {
+            "fazioni_permesse": [
+                "Bauhaus"
+            ],
+            "corporazioni_specifiche": [],
+            "tipi_guerriero": [],
+            "keywords_richieste": [],
+            "livello_minimo": 0
+        },
+        "modificatori": [],
+        "poteri": [
+            {
+                "nome": "Incrementa Azioni",
+                "descrizione": "Mentre è in gioco, puoi eseguire quattro Azioni ogni Turno ed eseguirne un'altra (ma solo una) se spendi 5D. Puoi comunque eseguire una sola Azione di Attacco e deve essere compiuta per ultima",
+                "tipo_potere": "Azioni",
+                "costo_attivazione": 0,
+                "tipo_attivazione": "Automatico",
+                "limitazioni": [
+                    "Una sola Azione di Attacco, da compiere per ultima"
+                ],
+                "una_volta_per_turno": False
+            }
+        ],
+        "set_espansione": "Inquisition",
+        "numero_carta": "",
+        "testo_carta": "ASSEGNABILE A QUALSIASI GUERRIERO BAUHAUS, SE SEI UN FAMOSO COLLEZIONISTA. Mentre è in gioco, puoi eseguire quattro Azioni ogni Turno ed eseguirne un'altra (ma solo una) se spendi 5D. Puoi comunque eseguire una sola Azione di Attacco e deve essere compiuta per ultima.",
+        "flavour_text": "",
+        "keywords": [],
+        "origine_storica": "",
+        "requisiti_speciali": [],
+        "immunita": [],
+        "vulnerabilita": [],
+        "incompatibile_con": [],
+        "potenzia": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Necromac-China": {
+        "nome": "Necromac-China",
+        "valore": 0,
+        "tipo": "",
+        "rarity": "Common",
+        "restrizioni": {
+            "fazioni_permesse": [
+                "Oscura Legione"
+            ],
+            "corporazioni_specifiche": [],
+            "tipi_guerriero": [],
+            "keywords_richieste": [],
+            "livello_minimo": 0
+        },
+        "modificatori": [],
+        "poteri": [
+            {
+                "nome": "Porta Rinforzi",
+                "descrizione": "Ogni volta che uccidi un Doomtrooper, PUOI cercare un guerriero dell'Oscura Legione non-Personalità nella Tua Collezione, il cui V non sia più alto di quello del guerriero ucciso, e metterlo nel Tuo Schieramento. Se fai questo, non guadagni punti per l'uccisione",
+                "tipo_potere": "Carte",
+                "costo_attivazione": 0,
+                "tipo_attivazione": "Innescato",
+                "limitazioni": [
+                    "Solo guerrieri non-Personalità",
+                    "Rinuncia ai punti per l'uccisione se usato"
+                ],
+                "una_volta_per_turno": False
+            }
+        ],
+        "set_espansione": "Inquisition",
+        "numero_carta": "",
+        "testo_carta": "PUOI ASSOCIARLA A UNA CITTADELLA NEL TUO SCHIERAMENTO, SE SEI UN FAMOSO COLLEZIONISTA. Ogni volta che uccidi un Doomtrooper, PUOI cercare un guerriero dell'Oscura Legione non-Personalità nella Tua Collezione, il cui V non sia più alto di quello del guerriero ucciso, e metterlo nel Tuo Schieramento. Se fai questo, non guadagni punti per l'uccisione.",
+        "flavour_text": "",
+        "keywords": [],
+        "origine_storica": "",
+        "requisiti_speciali": [],
+        "immunita": [],
+        "vulnerabilita": [],
+        "incompatibile_con": [],
+        "potenzia": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
 
 }
 

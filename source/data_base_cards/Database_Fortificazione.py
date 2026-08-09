@@ -1379,6 +1379,55 @@ DATABASE_FORTIFICAZIONI = {
         "fondamentale": False
     },
 
+    "Palloni Di Sbarramento": {
+        "nome": "Palloni Di Sbarramento",
+        "costo_destino": 0,
+        "tipo": "Fortificazione Generica",
+        "rarity": "Common",
+        "set_espansione": "Warzone",
+        "numero_carta": "",
+        "area_compatibile": "Squadra",
+        "beneficiario": "Tutti",
+        "corporazione_specifica": None,
+        "apostolo_specifico": None,
+        "unica_per_giocatore": False,
+        "distruttibile": True,
+        "bonus_armatura": 0,
+        "punti_struttura": 0,
+        "resistenza_attacchi": False,
+        "modificatori": [],
+        "abilita_speciali": [
+            {
+                "nome": "Difende Da Aeronavi",
+                "descrizione": "Considerato un Campo Minato. Se il tuo Doomtrooper è un difensore contro un avversario che utilizza un'aeronave, puoi attivare i Palloni di Sbarramento rimuovendo questa carta dal gioco completamente. L'attaccante è automaticamente ferito, l'Aeronave è scartata e il combattimento ha termine. Se l'attaccante viene ucciso da questa ferita i punti sono guadagnati normalmente",
+                "tipo_abilita": "Combattimento",
+                "costo_attivazione": None,
+                "condizioni_attivazione": [
+                    "Solo in difesa contro un attaccante che utilizza un'aeronave"
+                ],
+                "effetti_speciali": [
+                    "Rimuove la carta dal gioco per ferire automaticamente l'attaccante e scartarne l'Aeronave"
+                ]
+            }
+        ],
+        "requisiti": [],
+        "restrizioni": [
+            "Solo in difesa contro un attaccante che utilizza un'aeronave"
+        ],
+        "fazioni_permesse": [
+            "Generica"
+        ],
+        "testo_carta": "ASSOCIABILI ALLA TUA SQUADRA AL COSTO DI UN'AZIONE. CONSIDERATO UN CAMPO MINATO. Se il tuo Doomtrooper è un difensore contro un avversario che utilizza un'aeronave, tu puoi attivare i Palloni di Sbarramento rimuovendo questa carta dal gioco completamente. L'attaccante è automaticamente ferito, l'Aeronave è scartata e il combattimento ha termine. Se l'attaccante viene ucciso da questa ferita i punti sono guadagnati normalmente.",
+        "flavour_text": "",
+        "keywords": [
+            "Campo Minato"
+        ],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
 }
 
 

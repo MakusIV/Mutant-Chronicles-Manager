@@ -11911,6 +11911,369 @@ DATABASE_SPECIALI = {
         "fondamentale": False
     },
 
+    "Agente Sovversivo": {
+        "nome": "Agente Sovversivo",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Bauhaus",
+            "Mishima",
+            "Cybertronic",
+            "Imperiale",
+            "Capitol",
+            "Mercenario",
+            "Fratellanza"
+        ],
+        "bersaglio": "Qualsiasi Doomtrooper",
+        "durata": "Permanente",
+        "timing": "Turno Proprio",
+        "set_espansione": "Inquisition",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Estende Attacco",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "Il Doomtrooper, d'ora in poi può Attaccare qualsiasi guerriero in gioco. Quando viene Attaccato, si applicano le normali restrizioni derivanti dall'icona di legame",
+                "condizioni": [
+                    "Giocabile su un Doomtrooper al costo di un'Azione, resta in gioco"
+                ],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE SU UN DOOMTROOPER, AL COSTO DI UN'AZIONE. QUESTA CARTA RIMANE IN GIOCO. Il Doomtrooper, d'ora in poi può Attaccare qualsiasi guerriero in gioco. Quando viene Attaccato, si applicano le normali restrizioni derivanti dall'ICONA DI LEGAME.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [
+            "Rimane in gioco dopo essere stata giocata"
+        ],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Riassegnato": {
+        "nome": "Riassegnato",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Qualsiasi Guerriero",
+        "durata": "Istantanea",
+        "timing": "Turno Proprio",
+        "set_espansione": "Inquisition",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Rimescola Guerriero",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "Il guerriero scelto e il suo equipaggiamento vengono nuovamente mescolati nel mazzo di carte da Pescare del loro possessore. Le carte Speciali del guerriero sono scartate. Il possessore del guerriero riceve nuovamente i Punti V del guerriero spesi in D. Questo non viene considerato un Attacco e non si guadagnano Punti",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE AL COSTO DI UN'AZIONE. Scegli un guerriero in gioco. Quel guerriero e il suo equipaggiamento vengono nuovamente mescolati nel mazzo di carte da Pescare del loro possessore. Le carte Speciali del guerriero sono scartate. Il possessore del guerriero riceve nuovamente i Punti V del guerriero spesi in D. Questo non viene considerato un Attacco e non si guadagnano Punti.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Affare Urgente": {
+        "nome": "Affare Urgente",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Tutti i Giocatori",
+        "durata": "Permanente",
+        "timing": "Turno Proprio",
+        "set_espansione": "Warzone",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Forza La Copertura",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "Durante la fase pescare di ogni giocatore, i suoi guerrieri con un V pari a 7 o maggiore dovranno andare in copertura, salvo che la carta specifichi che non è possibile andare in copertura",
+                "condizioni": [
+                    "Giocabile immediatamente prima della propria Fase Scartare, resta in gioco"
+                ],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IMMEDIATAMENTE PRIMA DELLA TUA FASE SCARTARE. QUESTA CARTA RIMANE IN GIOCO. Durante la fase pescare di ogni giocatore, i suoi guerrieri con un V pari a 7 o maggiore dovranno andare in copertura salvo che la carta specifichi che non è possibile andare in copertura.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [
+            "Rimane in gioco dopo essere stata giocata"
+        ],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Amnistia": {
+        "nome": "Amnistia",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Tutti i Guerrieri",
+        "durata": "Istantanea",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Warzone",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Rilascia Prigionieri",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "Tutti i guerrieri Imprigionati vengono immediatamente rilasciati tornando in mano al legittimo proprietario con ogni carta ancora in loro possesso",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO. Tutti i guerrieri Imprigionati vengono immediatamente rilasciati tornando in mano al legittimo proprietario con ogni carta ancora in loro possesso.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Avamposto Di Marte Turf": {
+        "nome": "Avamposto Di Marte Turf",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Capitol"
+        ],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Permanente",
+        "timing": "Turno Proprio",
+        "set_espansione": "Warzone",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Ignora Modifiche Negative",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "Guerrieri Capitol che si difendono nell'Avamposto di Marte ignorano le modifiche negative legate all'utilizzo dei WARZONE di Marte. Ogni guerriero ferito da un guerriero Capitol in difesa nell'Avamposto di Marte è automaticamente ucciso",
+                "condizioni": [
+                    "Giocabile in ogni momento su WARZONE di Marte, resta in gioco"
+                ],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO SU WARZONE di MARTE. QUESTA CARTA RIMANE IN GIOCO. Guerrieri Capitol che si difendono in questo Avamposto ignorano le modifiche negative legate all'utilizzo dei WARZONE di Marte. Ogni guerriero ferito da un guerriero Capitol in difesa nell'Avamposto di Marte è automaticamente ucciso.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [
+            "Rimane in gioco dopo essere stata giocata"
+        ],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Avamposto Di Venere Turf": {
+        "nome": "Avamposto Di Venere Turf",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Bauhaus"
+        ],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Permanente",
+        "timing": "Turno Proprio",
+        "set_espansione": "Warzone",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Ignora Modifiche Negative",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "Guerrieri Bauhaus che si difendono in questo Avamposto ignorano tutte le modifiche negative. Ogni guerriero ferito da un guerriero Bauhaus in difesa in questa Warzone è automaticamente ucciso",
+                "condizioni": [
+                    "Giocabile in ogni momento su una WARZONE: Venere, resta in gioco"
+                ],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO SU UNA WARZONE: VENERE. QUESTA CARTA RIMANE IN GIOCO. Guerrieri Bauhaus che si difendono in questo Avamposto ignorano tutte le modifiche negative. Ogni guerriero ferito da un guerriero Bauhaus in difesa in questa Warzone è automaticamente ucciso.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [
+            "Rimane in gioco dopo essere stata giocata"
+        ],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Avamposto Stellare Turf": {
+        "nome": "Avamposto Stellare Turf",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Imperiale"
+        ],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Permanente",
+        "timing": "Turno Proprio",
+        "set_espansione": "Warzone",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Ignora Modifiche Negative",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "Guerrieri Imperiali che si difendono in questo Avamposto ignorano tutte le modifiche negative. Ogni guerriero ferito da un guerriero Imperiale in difesa nella Fascia di Asteroidi è automaticamente ucciso",
+                "condizioni": [
+                    "Giocabile in ogni momento su una WARZONE: Fascia di Asteroidi, resta in gioco"
+                ],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO SU UNA WARZONE: FASCIA DI ASTEROIDI. QUESTA CARTA RIMANE IN GIOCO. Guerrieri Imperiali che si difendono in questo Avamposto ignorano tutte le modifiche negative. Ogni guerriero ferito da un guerriero Imperiale in difesa nella Fascia di Asteroidi è automaticamente ucciso.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [
+            "Rimane in gioco dopo essere stata giocata"
+        ],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Esecuzione Sommaria": {
+        "nome": "Esecuzione Sommaria",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Istantanea",
+        "timing": "Turno Proprio",
+        "set_espansione": "Warzone",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Scarta Guerriero Imprigionato",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "Puoi scartare il guerriero Imprigionato pagando il suo valore V in D. Guerrieri scartati in questo modo non fanno guadagnare punti",
+                "condizioni": [
+                    "Giocabile al costo di un'Azione su un guerriero Imprigionato"
+                ],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE AL COSTO DI UNA AZIONE SU UN GUERRIERO INPRIGIONATO. Puoi scartare questo guerriero pagando il suo valore V in D. Guerrieri scartati in questo modo non fanno guadagnare punti.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Reclutato": {
+        "nome": "Reclutato",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Bauhaus",
+            "Mishima",
+            "Imperiale",
+            "Capitol",
+            "Mercenario",
+            "Fratellanza",
+            "Oscura Legione"
+        ],
+        "bersaglio": "Qualsiasi Guerriero",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Warzone",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Cambia Fazione",
+                "tipo_effetto": "Speciale",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "Paga il valore V del guerriero in punti D quando introduci in gioco questa carta. Il guerriero diventa membro della Fratellanza e perde ogni legame precedente. Il guerriero può lanciare ogni incantesimo dell'Arte pur mantenendo tutte le sue abilità specifiche",
+                "condizioni": [
+                    "Giocabile in ogni momento su un qualsiasi guerriero non Cybertronic, al costo di un'Azione"
+                ],
+                "limitazioni": [
+                    "Non giocabile su guerrieri Cybertronic"
+                ]
+            }
+        ],
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO SU UN QUALSIASI GUERRIERO NON CYBERTRONIC AL COSTO DI UN'AZIONE. Paga il valore V del guerriero in punti D quando introduci in gioco questa carta. Il guerriero diventa membro della Fratellanza e perde ogni legame precedente. Il guerriero può lanciare ogni incantesimo dell'Arte pur mantenendo tutte le sue abilità specifiche.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
 }
 
 

@@ -6251,6 +6251,364 @@ DATABASE_EQUIPAGGIAMENTO = {
         "fondamentale": False
     },
 
+    "Pistola Coaugulante": {
+        "nome": "Pistola Coaugulante",
+        "valore": 0,
+        "tipo": "Arma Speciale",
+        "categoria_arma": "Pistola",
+        "tipo_armatura": None,
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [
+            {
+                "nome": "Guarisce Guerriero",
+                "descrizione": "Metti tre Segnalini sulla Pistola quando la giochi. Può curare un qualsiasi altro guerriero al costo di un'Azione. Togli un Segnalino per ogni guarigione. Scarta la carta quando non ha più Segnalini. I Doomtrooper non possono curare guerrieri dell'Oscura Legione e viceversa.",
+                "costo_attivazione": 0,
+                "tipo_attivazione": "Azione",
+                "limitazioni": ["I Doomtrooper non possono curare guerrieri dell'Oscura Legione e viceversa"]
+            }
+        ],
+        "requisiti": [],
+        "fazioni_permesse": [],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "ASSEGNABILE A QUALSIASI GUERRIERO. Metti tre Segnalini sulla Pistola quando la giochi. Può curare un qualsiasi altro guerriero al costo di un'Azione. Togli un Segnalino per ogni guarigione. Scarta la carta quando non ha più Segnalini. I Doomtrooper non possono curare guerrieri dell'Oscura Legione e viceversa.",
+        "flavour_text": "",
+        "keywords": [
+            "Cura",
+            "Segnalini"
+        ],
+        "set_espansione": "Inquisition",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Bauhaus Bully": {
+        "nome": "Bauhaus Bully",
+        "valore": 0,
+        "tipo": "Veicolo",
+        "categoria_arma": None,
+        "tipo_armatura": None,
+        "tipo_veicolo": "Carro Armato",
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 8,
+            "sparare": 8,
+            "armatura": 8,
+            "valore": 8
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [
+            {
+                "nome": "Fortificazioni Raddoppiate Contro Il Bully",
+                "descrizione": "Gli avversari guadagnano il doppio del bonus per le Fortificazioni, quando sono Attaccati dal Bully",
+                "costo_attivazione": 0,
+                "tipo_attivazione": "Automatica",
+                "limitazioni": []
+            }
+        ],
+        "requisiti": [],
+        "fazioni_permesse": [
+            "Imperiale"
+        ],
+        "restrizioni_guerriero": [
+            "Non può usare altro equipaggiamento",
+            "Non può godere degli effetti delle Fortificazioni"
+        ],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "ASSEGNABILE A QUALSIASI GUERRIERO IMPERIALE. CARRO ARMATO E VEICOLO. Un guerriero può avere un solo VEICOLO. Il guerriero guadagna un +8 in C, S, A e V, ma non può usare altro equipaggiamento, né godere degli effetti delle Fortificazioni. Gli avversari guadagnano il doppio del bonus per le Fortificazioni, quando sono Attaccati dal Bully.",
+        "flavour_text": "",
+        "keywords": [
+            "Veicolo",
+            "Carro Armato"
+        ],
+        "set_espansione": "Inquisition",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "SR MX XII Assailant": {
+        "nome": "SR MX XII Assailant",
+        "valore": 0,
+        "tipo": "Arma da Fuoco",
+        "categoria_arma": "Fucile di Precisione",
+        "tipo_armatura": None,
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 4,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [
+            {
+                "nome": "Aumenta Effetto",
+                "descrizione": "Se il guerriero spende un'Azione per prendere la mira immediatamente prima dell'Azione di Attacco, guadagna un ulteriore +4 in S per quel combattimento",
+                "costo_attivazione": 0,
+                "tipo_attivazione": "Azione",
+                "limitazioni": ["Deve prendere la mira immediatamente prima dell'Azione di Attacco"]
+            }
+        ],
+        "requisiti": [],
+        "fazioni_permesse": [
+            "Imperiale"
+        ],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "ASSEGNABILE A QUALSIASI GUERRIERO IMPERIALE. ARMA DA FUOCO. FUCILE DI PRECISIONE. Il guerriero guadagna un +4 in S. Se spende un'Azione per prendere la mira, guadagna un ulteriore +4 in S per quel combattimento. Deve prendere la mira immediatamente prima dell'Azione di Attacco.",
+        "flavour_text": "",
+        "keywords": [],
+        "set_espansione": "Inquisition",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Reliquiario": {
+        "nome": "Reliquiario",
+        "valore": 0,
+        "tipo": "Equipaggiamento",
+        "categoria_arma": None,
+        "tipo_armatura": None,
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [
+            {
+                "nome": "Protegge la Reliquia",
+                "descrizione": "La Reliquia associata non potrà mai essere scartata o distrutta. Se il guerriero in possesso della Reliquia viene ucciso o scartato, rimetti la Reliquia nel mazzo di carte da Pescare del suo possessore e scarta questa carta.",
+                "costo_attivazione": 0,
+                "tipo_attivazione": "Automatica",
+                "limitazioni": []
+            }
+        ],
+        "requisiti": [
+            "Associabile solo a una Reliquia già in gioco"
+        ],
+        "fazioni_permesse": [],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "ASSOCIABILE A UNA QUALSIASI RELIQUIA. La Reliquia in questione non potrà mai essere scartata o distrutta. Se il guerriero in possesso della Reliquia viene ucciso o scartato, rimetti la Reliquia nel mazzo di carte da Pescare del suo possessore e scarta questa carta.",
+        "flavour_text": "",
+        "keywords": [
+            "Associato a Reliquia"
+        ],
+        "set_espansione": "Inquisition",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Great Grey": {
+        "nome": "Great Grey",
+        "valore": 0,
+        "tipo": "Veicolo",
+        "categoria_arma": None,
+        "tipo_armatura": None,
+        "tipo_veicolo": "Aeronave",
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [
+            {
+                "nome": "Bombardare",
+                "descrizione": "Al costo di due Azioni il guerriero può BOMBARDARE qualsiasi guerriero in gioco. La vittima andrà in copertura (se non è scritto altrimenti sulla sua carta). Se il guerriero Bombardato era già in copertura muore e i punti vengono normalmente guadagnati. Questa è considerata un'Azione d'Attacco",
+                "costo_attivazione": 2,
+                "tipo_attivazione": "Azione",
+                "limitazioni": [
+                    "Considerata un'Azione d'Attacco"
+                ]
+            }
+        ],
+        "requisiti": [],
+        "fazioni_permesse": [],
+        "restrizioni_guerriero": [
+            "Solo Comandanti",
+            "Non può usare altro equipaggiamento"
+        ],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "ASSEGNABILE AD OGNI COMANDANTE. AERONAVE E VEICOLO. Un guerriero può avere assegnato solo un veicolo. Il guerriero non può usare altre carte equipaggiamento mentre utilizza il Great Grey. Al costo di due Azioni il guerriero può BOMBARDARE qualsiasi guerriero in gioco. La vittima andrà in copertura (se non è scritto altrimenti sulla sua carta). Se il guerriero Bombardato era già in copertura muore e i punti vengono normalmente guadagnati. Questa è considerata un'Azione d'Attacco.",
+        "flavour_text": "",
+        "keywords": [
+            "Veicolo",
+            "Aeronave"
+        ],
+        "set_espansione": "Warzone",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Rattlesnake": {
+        "nome": "Rattlesnake",
+        "valore": 0,
+        "tipo": "Veicolo",
+        "categoria_arma": None,
+        "tipo_armatura": None,
+        "tipo_veicolo": "Veicolo",
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 5,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [
+            {
+                "nome": "Attacca Due Avversari",
+                "descrizione": "Il guerriero può attaccare due avversari al costo di un'azione d'Attacco. Scegli i due avversari prima di cominciare il combattimento. È consentito attaccare due volte lo stesso guerriero. Conduci i due combattimenti in modo separato",
+                "costo_attivazione": 0,
+                "tipo_attivazione": "Azione",
+                "limitazioni": [
+                    "Un'unica Azione d'Attacco per entrambi i combattimenti",
+                    "I due combattimenti si conducono separatamente"
+                ]
+            }
+        ],
+        "requisiti": [],
+        "fazioni_permesse": [
+            "Capitol"
+        ],
+        "restrizioni_guerriero": [
+            "Non può usare altro equipaggiamento"
+        ],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "ASSEGNABILE AD OGNI GUERRIERO CAPITOL. VEICOLO. Un guerriero può avere assegnato solo un VEICOLO. Il guerriero non può usare altre carte equipaggiamento mentre utilizza il Rattlesnake ma guadagna un +5 in S. Il guerriero può attaccare due avversari al costo di un'azione d'Attacco. Scegli i due avversari prima di cominciare il combattimento. È consentito attaccare due volte lo stesso guerriero. Conduci i due combattimenti in modo separato.",
+        "flavour_text": "",
+        "keywords": [
+            "Veicolo"
+        ],
+        "set_espansione": "Warzone",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
 }
 
 

@@ -6798,8 +6798,8 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             "ferito": False,
             "pronto": True
         },
-        "valore_strategico": 1,
-        "quantita": 0,
+        "valore_strategico": 7,
+        "quantita": 2,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
     },
@@ -6831,6 +6831,183 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "flavour_text": "",
         "keywords": [],
         "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "L'Innominabile": {
+        "nome": "L'Innominabile",
+        "fazione": "Oscura Legione",
+        "tipo": "Personalita",
+        "rarity": "Common",
+        "set_espansione": "Inquisition",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 25
+        },
+        "abilita": [
+            {
+                "nome": "Uccisione Automatica dei Feriti",
+                "descrizione": "Mentre è in gioco, qualsiasi Doomtrooper ferito da un guerriero dell'Oscura Legione viene automaticamente ucciso",
+                "tipo": "Combattimento",
+                "costo_destino": 0,
+                "target": "Tutti i Guerrieri",
+                "timing": "Turno"
+            }
+        ],
+        "testo_carta": "PERSONALITA. La Grande Oscurità; Signore di tutti gli Apostoli. Non può mai prendere parte a un combattimento o andare in Copertura. Mentre è in gioco, qualsiasi Doomtrooper ferito da un guerriero dell'Oscura Legione viene automaticamente ucciso.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [
+            "Non può prendere parte al combattimento",
+            "Non può andare in copertura"
+        ],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 10,
+        "quantita": 1,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Carro Armato Grizzly": {
+        "nome": "Carro Armato Grizzly",
+        "fazione": "Bauhaus",
+        "tipo": "Normale",
+        "rarity": "Common",
+        "set_espansione": "Inquisition",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 8,
+            "sparare": 14,
+            "armatura": 16,
+            "valore": 20
+        },
+        "abilita": [
+            {
+                "nome": "Immunità Oscura Simmetria",
+                "descrizione": "Immune a tutte le carte dell'Oscura Simmetria",
+                "tipo": "Immunita",
+                "costo_destino": 0,
+                "target": "Se Stesso",
+                "timing": "Continuo"
+            }
+        ],
+        "testo_carta": "DEVI AVERE ALMENO DUE DRAGONI NELLA TUA SQUADRA, PER POTER AGGIUNGERE UN GRIZZLY. Considerato un Veicolo e un Carro Armato. Immune a tutte le carte dell'Oscura Simmetria. Aggiungilo al costo di un'Azione e scarta i due DRAGONI. Non devi pagare i 20D. Non può usare Equipaggiamenti.",
+        "flavour_text": "",
+        "keywords": [
+            "Veicolo",
+            "Carro Armato"
+        ],
+        "restrizioni": [
+            "Richiede almeno due copie di \"Dragone\" nella Squadra per essere aggiunto (scartate all'aggiunta)",
+            "Non può usare Equipaggiamenti"
+        ],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 8,
+        "quantita": 3,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Charles W. Colding": {
+        "nome": "Charles W. Colding",
+        "fazione": "Capitol",
+        "tipo": "Personalita",
+        "rarity": "Common",
+        "set_espansione": "Warzone",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 20
+        },
+        "abilita": [
+            {
+                "nome": "Converte azioni in azioni di attacco",
+                "descrizione": "Mentre il Presidente Colding è in gioco tu puoi convertire ogni numero di Azioni non di attacco in Azioni d'attacco, ma queste devono essere compiute da guerrieri Capitol",
+                "tipo": "Modificatore",
+                "costo_destino": 0,
+                "target": "Guerriero",
+                "timing": "Sempre"
+            }
+        ],
+        "testo_carta": "PERSONALITÁ. LEADER CORPORATIVO. Non può mai prendere parte al combattimento né andare in copertura. Mentre il Presidente Colding è in gioco tu puoi convertire ogni numero di Azioni non di attacco in Azioni d'attacco, ma queste devono essere compiute da guerrieri Capitol.",
+        "flavour_text": "",
+        "keywords": [
+            "Leader Corporativo",
+            "Personalita"
+        ],
+        "restrizioni": [
+            "Non può prendere parte al combattimento",
+            "Non può andare in copertura"
+        ],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Generale Costance Romanov": {
+        "nome": "Generale Costance Romanov",
+        "fazione": "Bauhaus",
+        "tipo": "Personalita",
+        "rarity": "Common",
+        "set_espansione": "Warzone",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 20
+        },
+        "abilita": [
+            {
+                "nome": "Converte azioni in azioni di attacco",
+                "descrizione": "Mentre il Generale è in gioco tu puoi convertire ogni numero di Azioni non di attacco in Azioni d'attacco, ma queste devono essere compiute da guerrieri Bauhaus",
+                "tipo": "Modificatore",
+                "costo_destino": 0,
+                "target": "Guerriero",
+                "timing": "Sempre"
+            }
+        ],
+        "testo_carta": "PERSONALITÁ. LEADER CORPORATIVO. Non può mai prendere parte al combattimento né andare in copertura. Mentre il Generale è in gioco tu puoi convertire ogni numero di Azioni non di attacco in Azioni d'attacco, ma queste devono essere compiute da guerrieri Bauhaus.",
+        "flavour_text": "",
+        "keywords": [
+            "Leader Corporativo",
+            "Personalita"
+        ],
+        "restrizioni": [
+            "Non può prendere parte al combattimento",
+            "Non può andare in copertura"
+        ],
         "equipaggiamento": [],
         "stato_gioco": {
             "in_gioco": False,

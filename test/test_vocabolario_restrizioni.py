@@ -83,6 +83,11 @@ NOTE_DESCRITTIVE = {
     "Solo con mitragliatrici",
     "Deve rispettare l'ICONA del destinatario",
     "Massimo una Corvè per volta in gioco",
+    "Rimane in gioco dopo essere stata giocata",
+    # Equipaggiamento — effetti sul portatore, non letti da `restrizioni_guerriero`
+    # per questa classe (il campo è consumato solo da Missione, vedi Missione.py)
+    "Non può usare altro equipaggiamento",
+    "Non può godere degli effetti delle Fortificazioni",
     # Condizioni sullo schieramento, non sul destinatario della carta
     "Devi avere un guerriero della Fratellanza nella tua squadra",
     "Richiede Seguace di Algeroth nello schieramento",
@@ -98,6 +103,7 @@ NOTE_DESCRITTIVE = {
     "Potrai spostare la barriera su un altro guerriero al costo di un'Azione",
     "I prigionieri non possono attaccare o essere attaccati",
     "Quando lo imprigioni tutte le carte assegnate o associate al guerriero vengono scartate",
+    "Solo in difesa contro un attaccante che utilizza un'aeronave",
     # Warzone — vincolano le carte giocabili nell'area, non il guerriero che la occupa
     "VEICOLI non utilizzabili",
     "Armi da FUOCO non utilizzabili",

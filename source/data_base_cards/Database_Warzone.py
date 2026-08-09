@@ -678,7 +678,142 @@ DATABASE_WARZONE = {
         "quantita": 4,
         "quantita_minima_consigliata": 2,
         "fondamentale": False
-    }
+    },
+
+    "Arcipelago Graveton": {
+        "nome": "Arcipelago Graveton",
+        "costo_azione": 0,
+        "tipo": "",
+        "terreno": "",
+        "rarity": "Common",
+        "set_espansione": "Warzone",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": -1,
+            "sparare": 4,
+            "armatura": 0,
+            "valore": 1
+        },
+        "modificatori_difensore": [
+            {
+                "statistica": "C",
+                "valore": 4,
+                "descrizione": "I Sea Lion che si difendono in questa WARZONE guadagnano un +4 in C, S e A",
+                "difensore": [
+                    "Sea Lion"
+                ]
+            },
+            {
+                "statistica": "S",
+                "valore": 4,
+                "descrizione": "I Sea Lion che si difendono in questa WARZONE guadagnano un +4 in C, S e A",
+                "difensore": [
+                    "Sea Lion"
+                ]
+            },
+            {
+                "statistica": "A",
+                "valore": 4,
+                "descrizione": "I Sea Lion che si difendono in questa WARZONE guadagnano un +4 in C, S e A",
+                "difensore": [
+                    "Sea Lion"
+                ]
+            }
+        ],
+        "effetti_combattimento": [],
+        "testo_carta": "WARZONE: VENERE. ASSEGNABILE ALLA TUA SQUADRA O AL TUO SCHIERAMENTO SE SEI UN GRANDE STRATEGA. I SEA LION che si difendono in questa WARZONE guadagnano un +4 in C, S e A.",
+        "flavour_text": "",
+        "keywords": [
+            "Sea Lion"
+        ],
+        "restrizioni": {
+            "richiede_grande_stratega": True,
+            "aree_utilizzabili": [
+                "Squadra",
+                "Schieramento"
+            ],
+            "fazioni_permesse": [],
+            "solo_una_per_area": True,
+            "limiti_utilizzo": []
+        },
+        "valore_strategico": 1,
+        "frequenza_utilizzo": "",
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Linea Difensiva Mccraig": {
+        "nome": "Linea Difensiva Mccraig",
+        "costo_azione": 0,
+        "tipo": "",
+        "terreno": "",
+        "rarity": "Common",
+        "set_espansione": "Warzone",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": -1,
+            "sparare": 3,
+            "armatura": 2,
+            "valore": 2
+        },
+        "modificatori_difensore": [
+            {
+                "statistica": "C",
+                "valore": 2,
+                "descrizione": "Guerrieri Capitol che si difendono in questa WARZONE guadagnano un ulteriore +2 in C, S e A",
+                "difensore": [
+                    "Guerrieri Capitol"
+                ]
+            },
+            {
+                "statistica": "S",
+                "valore": 2,
+                "descrizione": "Guerrieri Capitol che si difendono in questa WARZONE guadagnano un ulteriore +2 in C, S e A",
+                "difensore": [
+                    "Guerrieri Capitol"
+                ]
+            },
+            {
+                "statistica": "A",
+                "valore": 2,
+                "descrizione": "Guerrieri Capitol che si difendono in questa WARZONE guadagnano un ulteriore +2 in C, S e A",
+                "difensore": [
+                    "Guerrieri Capitol"
+                ]
+            }
+        ],
+        "effetti_combattimento": [
+            {
+                "nome": "Assegna Carta",
+                "descrizione": "Quando hai questa carta in gioco, puoi introdurre gli ESPERTI DI TRINCEE nella tua Squadra senza spendere Azioni o punti D",
+                "target": "Giocatore",
+                "tipo_effetto": "Carte"
+            }
+        ],
+        "testo_carta": "WARZONE: MARTE. ASSEGNABILE ALLA TUA SQUADRA SE SEI UN GRANDE STRATEGA. Guerrieri CAPITOL che si difendono in questa WARZONE guadagnano un ulteriore +2 in C, S e A. Quando hai questa carta in gioco, puoi introdurre gli ESPERTI DI TRINCEE nella tua Squadra senza spendere Azioni o punti D.",
+        "flavour_text": "",
+        "keywords": [
+            "Guerrieri Capitol",
+            "Esperti Di Trincee"
+        ],
+        "restrizioni": {
+            "richiede_grande_stratega": True,
+            "aree_utilizzabili": [
+                "Squadra"
+            ],
+            "fazioni_permesse": [
+                "Capitol"
+            ],
+            "solo_una_per_area": True,
+            "limiti_utilizzo": []
+        },
+        "valore_strategico": 1,
+        "frequenza_utilizzo": "",
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
 
 }
 
