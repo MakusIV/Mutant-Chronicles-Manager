@@ -11109,9 +11109,7 @@ DATABASE_SPECIALI = {
         "valore": None,
         "tipo": "Speciale",
         "rarity": "Common",
-        "fazioni_permesse": [
-            "Capitol"
-        ],
+        "fazioni_permesse": [],
         "bersaglio": "Giocatore",
         "durata": "Permanente",
         "timing": "In Ogni Momento",
@@ -11148,9 +11146,7 @@ DATABASE_SPECIALI = {
         "valore": None,
         "tipo": "Speciale",
         "rarity": "Common",
-        "fazioni_permesse": [
-            "Oscura Legione"
-        ],
+        "fazioni_permesse": [],
         "bersaglio": "Eretico",
         "durata": "Istantanea",
         "timing": "In Ogni Momento",
@@ -11185,9 +11181,7 @@ DATABASE_SPECIALI = {
         "valore": None,
         "tipo": "Speciale",
         "rarity": "Common",
-        "fazioni_permesse": [
-            "Capitol"
-        ],
+        "fazioni_permesse": [],
         "bersaglio": "Giocatore",
         "durata": "Istantanea",
         "timing": "Dopo il Combattimento",
@@ -11263,9 +11257,7 @@ DATABASE_SPECIALI = {
         "valore": None,
         "tipo": "Speciale",
         "rarity": "Common",
-        "fazioni_permesse": [
-            "Capitol"
-        ],
+        "fazioni_permesse": [],
         "bersaglio": "Veicolo",
         "durata": "Istantanea",
         "timing": "In Ogni Momento",
@@ -11300,9 +11292,7 @@ DATABASE_SPECIALI = {
         "valore": None,
         "tipo": "Speciale",
         "rarity": "Common",
-        "fazioni_permesse": [
-            "Capitol"
-        ],
+        "fazioni_permesse": [],
         "bersaglio": "Guerriero Proprio",
         "durata": "Permanente",
         "timing": "In Ogni Momento",
@@ -11397,6 +11387,233 @@ DATABASE_SPECIALI = {
             }
         ],
         "testo_carta": "GIOCABILE IN OGNI MOMENTO. Tutte le Cittadelle e le Città sono scartate.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Carma Negativo": {
+        "nome": "Carma Negativo",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore",
+        "durata": "Istantanea",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Carma Negativo",
+                "tipo_effetto": "Modificatore",
+                "valore": "0",
+                "statistica_target": "punti_destino",
+                "descrizione_effetto": "I Punti Destino del giocatore sono tutti persi",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE SU OGNI GIOCATORE IN OGNI MOMENTO. I Punti Destino del giocatore sono tutti persi.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Cavalierato": {
+        "nome": "Cavalierato",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Imperiale"
+        ],
+        "bersaglio": "Qualsiasi Doomtrooper",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Cavalierato",
+                "tipo_effetto": "Controllo",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "Il guerriero sarà, d'ora in poi, considerato un membro della Corporazione Imperiale, ma rimarrà contemporaneamente legato anche alla Corporazione di partenza",
+                "condizioni": [],
+                "limitazioni": [
+                    "Non applicabile a un Doomtrooper già Imperiale"
+                ]
+            }
+        ],
+        "testo_carta": "GIOCABILE SU OGNI DOOMTROOPER NON IMPERIALE IN OGNI MOMENTO. Il guerriero sarà, d'ora in poi, considerato un membro della Corporazione Imperiale, ma rimarrà contemporaneamente legato anche alla Corporazione di partenza.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Corporativo Shenigans": {
+        "nome": "Corporativo Shenigans",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Tutti i Giocatori",
+        "durata": "Istantanea",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Perdita Punti Promozione",
+                "tipo_effetto": "Modificatore",
+                "valore": "meta",
+                "statistica_target": "punti_promozione",
+                "descrizione_effetto": "Tutti i giocatori perdono metà dei loro Punti Promozione (arrotondare per difetto)",
+                "condizioni": [],
+                "limitazioni": []
+            },
+            {
+                "nome_effetto": "Perdita Punti Destino",
+                "tipo_effetto": "Modificatore",
+                "valore": "0",
+                "statistica_target": "punti_destino",
+                "descrizione_effetto": "Tutti i giocatori perdono tutti i loro Punti Destino",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO. Tutti i giocatori perdono metà dei loro Punti Promozione (arrotondare per difetto) e tutti i loro Punti Destino.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Corrotto Dal Male": {
+        "nome": "Corrotto Dal Male",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Oscura Legione"
+        ],
+        "bersaglio": "Qualsiasi Doomtrooper",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Corrotto Dal Male",
+                "tipo_effetto": "Controllo",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "Il guerriero mantiene i precedenti legami ma è anche considerato un Eretico: può ricevere tutte le carte relative agli Eretici, compresi i Doni dell'Oscura Simmetria",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE SU OGNI DOOMTROOPER IN OGNI MOMENTO. Il guerriero mantiene i precedenti legami ma, d'ora in poi, sarà anche considerato un Eretico. Potrà quindi ricevere tutte le carte relative agli Eretici compresi i DONI DELL'OSCURA SIMMETRIA.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": ["Solo Doomtrooper"],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Decisione Disperata": {
+        "nome": "Decisione Disperata",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Carta in gioco",
+        "durata": "Istantanea",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Decisione Disperata",
+                "tipo_effetto": "Scarto_Carte",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "Tutte le Missioni in gioco sono scartate",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO. Tutte le Missioni in gioco sono scartate.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Dono Del Destino": {
+        "nome": "Dono Del Destino",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Giocatore",
+        "durata": "Istantanea",
+        "timing": "Turno Proprio",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Dono Del Destino",
+                "tipo_effetto": "Carte",
+                "valore": "8D",
+                "statistica_target": "",
+                "descrizione_effetto": "Puoi riprendere in mano una carta dal Tuo mazzo di carte scartate; spendendo 8D potrai ripetere questa operazione più volte",
+                "condizioni": [
+                    "Giocabile durante il proprio Turno"
+                ],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO, DURANTE IL TUO TURNO. Puoi riprendere in mano una carta dal Tuo mazzo di carte scartate. Spendendo 8D potrai ripetere questa operazione più volte.",
         "flavour_text": "",
         "keywords": [],
         "restrizioni": [],

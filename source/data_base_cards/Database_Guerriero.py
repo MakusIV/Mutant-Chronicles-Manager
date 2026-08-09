@@ -6347,6 +6347,248 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "fondamentale": False
     },
 
+    "Alakhai Il Furbo": {
+        "nome": "Alakhai Il Furbo",
+        "fazione": "Oscura Legione",
+        "tipo": "Personalita",
+        "rarity": "Rare",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 9,
+            "sparare": 9,
+            "armatura": 12,
+            "valore": 12
+        },
+        "abilita": [
+            {
+                "nome": "Immune agli effetti dell'Arte",
+                "descrizione": "Immune agli effetti dell'Arte",
+                "tipo": "Immunita",
+                "costo_destino": 0,
+                "target": "Se stesso",
+                "timing": "Sempre"
+            },
+            {
+                "nome": "Assegna Carte",
+                "descrizione": "Gli possono essere assegnati i Doni dell'Oscura Simmetria di ogni Apostolo e i Doni di Algeroth; questi ultimi senza spendere Azioni",
+                "tipo": "Carte",
+                "costo_destino": 0,
+                "target": "Se stesso",
+                "timing": "Ogni Momento"
+            },
+            {
+                "nome": "Aumenta effetto",
+                "descrizione": "Quando le carte dell'Oscura Simmetria sono assegnate ad Alakhai, ogni punto D speso per ottenere certi effetti vale come 2D",
+                "tipo": "Modificatore",
+                "costo_destino": 0,
+                "target": "Se stesso",
+                "timing": "Sempre"
+            }
+        ],
+        "testo_carta": "PERSONALITÁ. CONSIDERATO UN NEFARITA E SEGUACE DI ALGEROTH. Immune agli effetti dell'ARTE. Gli possono essere assegnati i Doni dell'Oscura Simmetria di ogni Apostolo e i Doni di Algeroth, questi ultimi senza spendere Azioni. Quando le carte dell'Oscura Simmetria sono assegnate ad Alakhai, ogni punto D speso per ottenere certi effetti, vale come 2D.",
+        "flavour_text": "",
+        "keywords": [
+            "Seguace di Algeroth",
+            "Nefarita"
+        ],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Big Bob Watts": {
+        "nome": "Big Bob Watts",
+        "fazione": "Capitol",
+        "tipo": "Personalita",
+        "rarity": "Common",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 5,
+            "sparare": 8,
+            "armatura": 7,
+            "valore": 7
+        },
+        "abilita": [
+            {
+                "nome": "Immune agli effetti dell'Oscura Simmetria",
+                "descrizione": "Quando Big Bob è in gioco, tutti i Tuoi Free Marines sono immuni agli effetti delle carte dell'Oscura Simmetria",
+                "tipo": "Immunita",
+                "costo_destino": 0,
+                "target": "Free Marine",
+                "timing": "Sempre"
+            }
+        ],
+        "testo_carta": "PERSONALITÁ. CONSIDERATO UN FREE MARINE. Quando Big Bob è in gioco, tutti i Tuoi Free Marines sono immuni agli effetti delle carte dell'Oscura Simmetria.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Cairath": {
+        "nome": "Cairath",
+        "fazione": "Oscura Legione",
+        "tipo": "Seguace",
+        "rarity": "Common",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 8,
+            "sparare": 2,
+            "armatura": 6,
+            "valore": 6
+        },
+        "abilita": [
+            {
+                "nome": "Uccide Automaticamente",
+                "descrizione": "Ogni guerriero ferito da Cairath è automaticamente morto e viene tolto dal gioco, non solo scartato",
+                "tipo": "Combattimento",
+                "costo_destino": 0,
+                "target": "Se stesso",
+                "timing": "Combattimento"
+            },
+            {
+                "nome": "Immune agli effetti dell'Oscura Simmetria",
+                "descrizione": "Le carte dell'Oscura Simmetria non possono essere assegnate a Cairath",
+                "tipo": "Immunita",
+                "costo_destino": 0,
+                "target": "Se stesso",
+                "timing": "Sempre"
+            }
+        ],
+        "testo_carta": "SEGUACE DI DEMNOGONIS. Ogni guerriero ferito da Cairath è automaticamente morto e viene tolto dal gioco, non solo scartato. Le carte dell'Oscura Simmetria non possono essere assegnate a Cairaths.",
+        "flavour_text": "",
+        "keywords": [
+            "Seguace di Demnogonis"
+        ],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Cardinale Dominic": {
+        "nome": "Cardinale Dominic",
+        "fazione": "Fratellanza",
+        "tipo": "Personalita",
+        "rarity": "Rare",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 10,
+            "sparare": 7,
+            "armatura": 10,
+            "valore": 10
+        },
+        "abilita": [
+            {
+                "nome": "Modifica Azione",
+                "descrizione": "Se il Cardinale attacca, deve sempre scegliere come avversario il guerriero dell'Oscura Legione in gioco con il Valore maggiore",
+                "tipo": "Modificatore",
+                "costo_destino": 0,
+                "target": "Se stesso",
+                "timing": "Attacco"
+            },
+            {
+                "nome": "Immune agli effetti dell'Oscura Simmetria",
+                "descrizione": "Mentre il Cardinale è in gioco, tutti i membri della Fratellanza sono immuni alle carte dell'Oscura Simmetria",
+                "tipo": "Immunita",
+                "costo_destino": 0,
+                "target": "Fratellanza",
+                "timing": "Sempre"
+            },
+            {
+                "nome": "Uccide Automaticamente",
+                "descrizione": "Tutti i guerrieri feriti dal Cardinale sono automaticamente morti; gli Eretici non possono attaccarlo",
+                "tipo": "Combattimento",
+                "costo_destino": 0,
+                "target": "Se stesso",
+                "timing": "Combattimento"
+            }
+        ],
+        "testo_carta": "PERSONALITÀ. Se il Cardinale attacca, deve sempre scegliere come avversario, il guerriero dell'Oscura Legione in gioco con il Valore maggiore. Mentre è in gioco, tutti i membri della Fratellanza sono immuni alle carte dell'Oscura Simmetria. Gli Eretici non possono attaccare il Cardinale, e tutti i guerrieri feriti da lui sono automaticamente morti.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Crenshaw Il Mortificator": {
+        "nome": "Crenshaw Il Mortificator",
+        "fazione": "Fratellanza",
+        "tipo": "Mortificator",
+        "rarity": "Common",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 3,
+            "sparare": 7,
+            "armatura": 8,
+            "valore": 7
+        },
+        "abilita": [
+            {
+                "nome": "Lancia Arte e/o Incantesimo dell'Arte Specifica",
+                "descrizione": "Crenshaw può utilizzare le Arti Elementari e quelle Cinetiche",
+                "tipo": "Arte",
+                "costo_destino": 0,
+                "target": "Elementi, Cinetica",
+                "timing": "Ogni Momento"
+            }
+        ],
+        "testo_carta": "PERSONALITÁ. CONSIDERATO UN MORTIFICATOR. Crenshaw può utilizzare le ARTI ELEMENTARI e quelle CINETICHE. Crenshaw è un Assassino Professionista. Può attaccare ogni guerriero in gioco. Quando Crenshaw è in gioco, tutti i guerrieri feriti dai Mortificator sono automaticamente morti.",
+        "flavour_text": "",
+        "keywords": [
+            "Mortificator"
+        ],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
 }
 
 

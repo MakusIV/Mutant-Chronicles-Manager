@@ -189,7 +189,7 @@ sessione futura.
   l'apertura in maiuscolo del testo_carta per "ARTE DELLA X" / "DONO DI X" / "DONO DELL'X"
   prima di assegnare il file di destinazione.
 
-## Set Base (90 rilevate, 89 realmente mancanti) — 40/89 completate
+## Set Base (90 rilevate, 89 realmente mancanti) — 60/89 completate
 
 Nota: "AH_UH-19 Mitraglia Guardiano" era stata segnalata come mancante dal metodo di
 confronto automatico ma esisteva già nel DB (l'underscore letterale nel nome traeva in
@@ -227,6 +227,52 @@ Note di modellazione emerse in questo lotto:
   "immune alle ferite durante il combattimento"); "considerato una fortificazione" dichiarata
   in `ABILITA_SENZA_PUNTEGGIO` (test/test_vocabolario_abilita.py) perché riclassifica il tipo
   di carta senza un impatto di potenza proprio (il bonus è già nel campo statistiche).
+
+### Completate 2026-08-10, secondo lotto (20 carte)
+Guerriero (5): Alakhai Il Furbo, Big Bob Watts, Cairath, Cardinale Dominic, Crenshaw Il
+Mortificator.
+Missione (4): Assassinio, Caccia Al Nefarita, Distruggi Una Squadra, Distruggi Uno
+Schieramento.
+Equipaggiamento (3): Bauhaus Great Infurior, CAP 7000P, Death-Lockdrum.
+Fortificazione (2): Cittadella Di Demnogonis, Cittadella Di Ilian.
+Speciale (6): Carma Negativo, Cavalierato, Corporativo Shenigans, Corrotto Dal Male,
+Decisione Disperata, Dono Del Destino.
+
+**Correzione retroattiva al primo lotto** — riaprendo le immagini di questo secondo lotto è
+emerso che un'icona ovale blu con fulmine e nastro (vista su Terremoto, Armeria, Agente
+Infiltrato) è un simbolo **universale** ("nessuna fazione"), non un'icona di Corporazione. 5
+carte del primo lotto erano state etichettate con una fazione dalla vecchia trascrizione
+(scritta in una sessione precedente, mai riverificata sull'immagine da chi ha scritto i
+dizionari) senza avere in realtà quell'icona sulla carta:
+- Maledetto, Presagi Di Vittoria, Raffica Di Vento, Reputazione: `fazioni_permesse` da
+  `["Capitol"]` a `[]` (icona universale, confermato riaprendo le 4 immagini).
+- Pentimento: da `["Oscura Legione"]` a `[]` (testo non nomina nessuna fazione: "GIOCABILE IN
+  OGNI MOMENTO. Tutti gli Eretici in gioco sono scartati.").
+- Scudo Portatile Potenziato (Equipaggiamento): `fazioni_permesse` da una lista con le 7
+  fazioni Doomtrooper (restrizione introdotta per errore, il testo non ne impone nessuna) a
+  `[]`.
+- Raccomandazione (Capitol) e Scudo Corruttore (Oscura Legione) restano invariate: verificate,
+  la prima ha davvero l'icona/stemma Capitol (aquila e stelle), la seconda ha testo esplicito
+  ("GIOCABILE SU UN GUERRIERO DELL'OSCURA LEGIONE").
+Lezione: per Speciale/Equipaggiamento **non fidarsi di una categorizzazione di fazione scritta
+in una sessione precedente senza riaprire l'immagine** — stessa cautela già nota per icona vs
+testo su una singola carta, estesa qui al riuso di note scritte da un'altra sessione. Vedi
+l'avviso analogo in `TRASCRIZIONI_CARTE_MANCANTI.md` per le carte ancora da fare.
+
+Altre note di modellazione di questo lotto:
+- **"Corrotto Dal Male"**: il testo dichiara "GIOCABILE SU OGNI DOOMTROOPER" — serve una
+  `restrizioni: ["Solo Doomtrooper"]` reale (non decorativa, questa frase è nel vocabolario
+  riconosciuto di `regole_associazione.py`) altrimenti `test_testo_contro_vincoli.py` segnala lo
+  scostamento fra testo e vincolo imposto.
+- **Vocabolario abilità Equipaggiamento**: il nome riconosciuto per lo scarto di una carta è
+  al singolare, `"scarta carta"`, non `"scarta carte"` — un'abilità chiamata al plurale non
+  viene riconosciuta dal punteggio (visto su "Bauhaus Great Infurior").
+- **Cittadella Di Demnogonis/Ilian** (Fortificazione, tipo "Cittadella Apostolo"): stesso
+  schema di "La Cittadella Del Golgotha" (Mortificator) — `beneficiario: "Corporazione
+  Specifica"`, `corporazione_specifica`/`apostolo_specifico` valorizzati, bonus fisso in
+  `bonus_armatura` invece che in `modificatori` quando il bonus si applica a un intero gruppo
+  di Seguaci (coerente con "Trincea", che usa lo stesso campo per un bonus assegnato a un
+  singolo guerriero).
 
 ## Set Base — 49 carte ancora da fare, Inquisition (30), Warzone (25) — DA FARE
 

@@ -3,11 +3,11 @@ import json, re, os
 ROOT = "/home/marco/Sviluppo/Mutant-Chronicles-Manager"
 
 INSERT_LINE = {
-    "Guerriero": ("source/data_base_cards/Database_Guerriero.py", 6123),
-    "Equipaggiamento": ("source/data_base_cards/Database_Equipaggiamento.py", 5286),
-    "Speciale": ("source/data_base_cards/Database_Speciale.py", 11069),
-    "Fortificazione": ("source/data_base_cards/Database_Fortificazione.py", 930),
-    "Missione": ("source/data_base_cards/Database_Missione.py", 397),
+    "Guerriero": ("source/data_base_cards/Database_Guerriero.py", 6350),
+    "Equipaggiamento": ("source/data_base_cards/Database_Equipaggiamento.py", 5662),
+    "Speciale": ("source/data_base_cards/Database_Speciale.py", 11399),
+    "Fortificazione": ("source/data_base_cards/Database_Fortificazione.py", 1272),
+    "Missione": ("source/data_base_cards/Database_Missione.py", 820),
     "Oscura_Simmetria": ("source/data_base_cards/Database_Oscura_Simmetria.py", 1777),
     "Warzone": ("source/data_base_cards/Database_Warzone.py", 683),
     "Reliquia": ("source/data_base_cards/Database_Reliquia.py", 889),

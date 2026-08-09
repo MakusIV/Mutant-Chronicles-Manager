@@ -817,6 +817,174 @@ DATABASE_MISSIONI = {
         "fondamentale": False
     },
 
+    "Assassinio": {
+        "nome": "Assassinio",
+        "costo_azione": 1,
+        "tipo": "Guerriero",
+        "difficolta": "Normale",
+        "rarity": "Common",
+        "bersaglio": "Proprio Guerriero",
+        "fazioni_permesse": [],
+        "corporazioni_specifiche": [],
+        "restrizioni_guerriero": [],
+        "obiettivo": {
+            "descrizione": "Il guerriero deve scegliere un guerriero illeso e ucciderlo per completare la Missione",
+            "tipo_obiettivo": "Uccidere",
+            "valore_richiesto": 0,
+            "condizioni_speciali": [
+                "Il guerriero bersaglio deve essere illeso"
+            ]
+        },
+        "ricompensa": {
+            "punti_promozione": 0,
+            "punti_destino": 0,
+            "carte_extra": 0,
+            "effetti_speciali": [],
+            "descrizione": "un numero di punti pari a due volte il Valore del guerriero assassinato"
+        },
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "testo_carta": "ASSEGNABILE A QUALSIASI GUERRIERO. Questo guerriero deve scegliere un guerriero illeso e ucciderlo per portare a termine la Missione e per guadagnare un numero di punti, pari a due volte il Valore del guerriero assassinato.",
+        "flavour_text": "",
+        "keywords": [
+            "Missione",
+            "Uccisione"
+        ],
+        "restrizioni": [],
+        "condizioni_speciali": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Caccia Al Nefarita": {
+        "nome": "Caccia Al Nefarita",
+        "costo_azione": 1,
+        "tipo": "Guerriero",
+        "difficolta": "Normale",
+        "rarity": "Common",
+        "bersaglio": "Proprio Guerriero",
+        "fazioni_permesse": [],
+        "corporazioni_specifiche": [
+            "Doomtrooper"
+        ],
+        "restrizioni_guerriero": [],
+        "obiettivo": {
+            "descrizione": "Il guerriero deve uccidere un Nefarita per completare la Missione",
+            "tipo_obiettivo": "Uccidere",
+            "valore_richiesto": 0,
+            "condizioni_speciali": [
+                "Il guerriero ucciso deve avere la keyword Nefarita"
+            ]
+        },
+        "ricompensa": {
+            "punti_promozione": 5,
+            "punti_destino": 0,
+            "carte_extra": 0,
+            "effetti_speciali": [],
+            "descrizione": "5 Punti Promozione aggiuntivi"
+        },
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "testo_carta": "ASSEGNABILE A OGNI DOOMTROOPER. Uccidi un Nefarita per completare la Missione e guadagnare 5 Punti aggiuntivi.",
+        "flavour_text": "",
+        "keywords": [
+            "Missione",
+            "Uccisione"
+        ],
+        "restrizioni": [],
+        "condizioni_speciali": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Distruggi Una Squadra": {
+        "nome": "Distruggi Una Squadra",
+        "costo_azione": 1,
+        "tipo": "Giocatore",
+        "difficolta": "Normale",
+        "rarity": "Common",
+        "bersaglio": "Giocatore Stesso",
+        "fazioni_permesse": [],
+        "corporazioni_specifiche": [],
+        "restrizioni_guerriero": [],
+        "obiettivo": {
+            "descrizione": "Uno dei Tuoi guerrieri dell'Oscura Legione deve uccidere l'ultimo membro di una Squadra avversaria",
+            "tipo_obiettivo": "Uccidere",
+            "valore_richiesto": 0,
+            "condizioni_speciali": [
+                "Il guerriero che uccide deve essere dell'Oscura Legione",
+                "Membri supplementari della Squadra possono entrare in gioco dopo"
+            ]
+        },
+        "ricompensa": {
+            "punti_promozione": 5,
+            "punti_destino": 0,
+            "carte_extra": 0,
+            "effetti_speciali": [],
+            "descrizione": "5 Punti Promozione"
+        },
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "testo_carta": "ASSEGNABILE A QUALSIASI GIOCATORE. Uno dei Tuoi guerrieri dell'Oscura Legione deve uccidere l'ultimo membro di una Squadra per completare la Missione e guadagnare 5 Punti Promozione. Membri supplementari della Squadra possono entrare nel gioco dopo.",
+        "flavour_text": "",
+        "keywords": [
+            "Missione",
+            "Uccisione"
+        ],
+        "restrizioni": [],
+        "condizioni_speciali": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Distruggi Uno Schieramento": {
+        "nome": "Distruggi Uno Schieramento",
+        "costo_azione": 1,
+        "tipo": "Giocatore",
+        "difficolta": "Normale",
+        "rarity": "Common",
+        "bersaglio": "Giocatore Stesso",
+        "fazioni_permesse": [],
+        "corporazioni_specifiche": [],
+        "restrizioni_guerriero": [],
+        "obiettivo": {
+            "descrizione": "Uno dei Tuoi Doomtroopers deve uccidere l'ultimo membro di uno Schieramento avversario",
+            "tipo_obiettivo": "Uccidere",
+            "valore_richiesto": 0,
+            "condizioni_speciali": [
+                "Il guerriero che uccide deve essere un Doomtrooper",
+                "Membri supplementari dello Schieramento possono entrare in gioco dopo"
+            ]
+        },
+        "ricompensa": {
+            "punti_promozione": 5,
+            "punti_destino": 0,
+            "carte_extra": 0,
+            "effetti_speciali": [],
+            "descrizione": "5 Punti Promozione"
+        },
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "testo_carta": "ASSEGNABILE A QUALSIASI GIOCATORE. Uno dei Tuoi Doomtroopers deve uccidere l'ultimo membro di uno Schieramento per completare la Missione e guadagnare 5 Punti Promozione. Membri supplementari dello Schieramento possono entrare nel gioco dopo.",
+        "flavour_text": "",
+        "keywords": [
+            "Missione",
+            "Uccisione"
+        ],
+        "restrizioni": [],
+        "condizioni_speciali": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
 }
 
 

@@ -1269,6 +1269,74 @@ DATABASE_FORTIFICAZIONI = {
         "fondamentale": False
     },
 
+    "Cittadella Di Demnogonis": {
+        "nome": "Cittadella Di Demnogonis",
+        "costo_destino": 0,
+        "tipo": "Cittadella Apostolo",
+        "rarity": "Common",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "area_compatibile": "Schieramento",
+        "beneficiario": "Corporazione Specifica",
+        "corporazione_specifica": "Seguaci di Demnogonis",
+        "apostolo_specifico": "Demnogonis",
+        "unica_per_giocatore": True,
+        "distruttibile": True,
+        "bonus_armatura": 2,
+        "punti_struttura": 0,
+        "resistenza_attacchi": False,
+        "modificatori": [],
+        "abilita_speciali": [],
+        "requisiti": [],
+        "restrizioni": [
+            "Solo Seguaci di Demnogonis"
+        ],
+        "fazioni_permesse": [
+            "Oscura Legione"
+        ],
+        "testo_carta": "QUESTA CARTA PUÒ ESSERE ASSEGNATA A UNA TUA SQUADRA AL COSTO DI UN'AZIONE. Tutti i Seguaci di Demnogonis nel Tuo Schieramento guadagnano un +2 in A mentre la CITTADELLA DI DEMNOGONIS è in gioco.",
+        "flavour_text": "",
+        "keywords": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Cittadella Di Ilian": {
+        "nome": "Cittadella Di Ilian",
+        "costo_destino": 0,
+        "tipo": "Cittadella Apostolo",
+        "rarity": "Common",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "area_compatibile": "Schieramento",
+        "beneficiario": "Corporazione Specifica",
+        "corporazione_specifica": "Seguaci di Ilian",
+        "apostolo_specifico": "Ilian",
+        "unica_per_giocatore": True,
+        "distruttibile": True,
+        "bonus_armatura": 2,
+        "punti_struttura": 0,
+        "resistenza_attacchi": False,
+        "modificatori": [],
+        "abilita_speciali": [],
+        "requisiti": [],
+        "restrizioni": [
+            "Solo Seguaci di Ilian"
+        ],
+        "fazioni_permesse": [
+            "Oscura Legione"
+        ],
+        "testo_carta": "QUESTA CARTA PUÒ ESSERE ASSEGNATA A UNA TUA SQUADRA AL COSTO DI UN'AZIONE. Tutti i Seguaci di Ilian nel Tuo Schieramento guadagnano un +2 in A mentre la CITTADELLA DI ILIAN è in gioco.",
+        "flavour_text": "",
+        "keywords": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
 }
 
 

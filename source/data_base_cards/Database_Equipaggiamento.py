@@ -5420,15 +5420,7 @@ DATABASE_EQUIPAGGIAMENTO = {
             }
         ],
         "requisiti": [],
-        "fazioni_permesse": [
-            "Bauhaus",
-            "Mishima",
-            "Cybertronic",
-            "Imperiale",
-            "Capitol",
-            "Mercenario",
-            "Fratellanza"
-        ],
+        "fazioni_permesse": [],
         "restrizioni_guerriero": [],
         "valore_minimo_richiesto": 0,
         "valore_minimo_richiesto_sparare": 0,
@@ -5651,6 +5643,195 @@ DATABASE_EQUIPAGGIAMENTO = {
             "utilizzato_questo_turno": False
         },
         "testo_carta": "PUÒ ESSERE ASSEGNATO A OGNI DOOMTROOPER BAUHAUS. Carro Armato. Un guerriero non può essere equipaggiato con più di un Carro Armato. I valori C, S, A sono raddoppiati. Non può essere assegnata nessun'altra Arma.",
+        "flavour_text": "",
+        "keywords": [],
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Bauhaus Great Infurior": {
+        "nome": "Bauhaus Great Infurior",
+        "valore": 0,
+        "tipo": "Veicolo",
+        "categoria_arma": "Artiglieria",
+        "tipo_armatura": None,
+        "tipo_veicolo": "Artiglieria",
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [
+            {
+                "nome": "Assegna Carte",
+                "descrizione": "Puoi mettere l'Infurior nella Tua Squadra al costo di un'Azione",
+                "costo_attivazione": 0,
+                "tipo_attivazione": "Carte",
+                "limitazioni": [
+                    "Devi spendere 15 Punti Destino per introdurre l'Infurior in gioco"
+                ]
+            },
+            {
+                "nome": "Scarta Carta",
+                "descrizione": "In ogni Turno puoi, al costo di tre Azioni, scartare una Fortificazione in gioco",
+                "costo_attivazione": 0,
+                "tipo_attivazione": "Carte",
+                "limitazioni": [
+                    "Costo di tre Azioni",
+                    "Una volta per Turno"
+                ]
+            }
+        ],
+        "requisiti": [],
+        "fazioni_permesse": [
+            "Bauhaus"
+        ],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "Puoi mettere l'Infurior nella Tua Squadra al costo di un'Azione. Artiglieria. Devi spendere 15 Punti Destino per introdurre l'Infurior in gioco. In ogni Turno puoi, al costo di tre Azioni, scartare una Fortificazione in gioco.",
+        "flavour_text": "",
+        "keywords": [],
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "CAP 7000P": {
+        "nome": "CAP 7000P",
+        "valore": 0,
+        "tipo": "Veicolo",
+        "categoria_arma": "Aeronave",
+        "tipo_armatura": None,
+        "tipo_veicolo": "Aeronave",
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [
+            {
+                "statistica": "multiple: S, A, V",
+                "valore": "raddoppiate",
+                "condizione": "Quando il guerriero pilota l'Aeronave",
+                "descrizione": "S, A e V sono raddoppiate quando usa il CAP 7000P"
+            }
+        ],
+        "abilita_speciali": [
+            {
+                "nome": "Assegna Carte",
+                "descrizione": "Può essere assegnata a ogni Doomtrooper Cybertronic",
+                "costo_attivazione": 0,
+                "tipo_attivazione": "Carte",
+                "limitazioni": [
+                    "Solo Doomtrooper Cybertronic"
+                ]
+            }
+        ],
+        "requisiti": [
+            "Un guerriero non può essere equipaggiato da più di un'Aeronave",
+            "Quando usi il CAP 7000P, nessun'altra Arma può essere usata"
+        ],
+        "fazioni_permesse": [
+            "Cybertronic"
+        ],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "AERONAVE. Può essere assegnata a ogni Doomtrooper Cybertronic. Un guerriero non può essere equipaggiato con più di un'Aeronave. Quando pilota l'Aeronave, S, A e V sono raddoppiate. Nessun'altra Arma può essere utilizzata quando viene usato il CAP 7000P.",
+        "flavour_text": "",
+        "keywords": [],
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Death-Lockdrum": {
+        "nome": "Death-Lockdrum",
+        "valore": 0,
+        "tipo": "Arma da Fuoco",
+        "categoria_arma": "Mitragliatrice Pesante",
+        "tipo_armatura": None,
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 3,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [
+            {
+                "statistica": "sparare dell'avversario",
+                "valore": "-2",
+                "condizione": "Avversario del guerriero equipaggiato",
+                "descrizione": "L'avversario riceve un -2 in S"
+            }
+        ],
+        "abilita_speciali": [],
+        "requisiti": [],
+        "fazioni_permesse": [],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "MITRAGLIATRICE PESANTE. ARMA DA FUOCO. Il guerriero guadagna un +3 in S, mentre l'avversario riceve un -2 in S.",
         "flavour_text": "",
         "keywords": [],
         "set_espansione": "Base",
