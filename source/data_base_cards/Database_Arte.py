@@ -2913,6 +2913,98 @@ CARTE_ARTE_DATABASE = {
         "fondamentale": False
     },
 
+    "Suggestione": {
+        "nome": "Suggestione",
+        "valore": 0,
+        "tipo": "Normale",
+        "disciplina": "Manipolazione",
+        "rarity": "Common",
+        "fazione_richiesta": "Fratellanza",
+        "fazioni_permesse": [
+            "Fratellanza"
+        ],
+        "bersaglio": "Guerriero Avversario",
+        "durata": "Istantanea",
+        "timing": "Prima del Combattimento",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Suggestione",
+                "tipo_effetto": "Modificatore",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "Potrai imporre al Tuo avversario di attaccare con un determinato guerriero, mentre Tu sarai libero di scegliere il difensore",
+                "condizioni": [
+                    "Giocabile durante un'Azione d'attacco nemica, prima che sia annunciato il guerriero attaccante"
+                ],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ARTE DELLA MANIPOLAZIONE. GIOCABILE DURANTE UN'AZIONE D'ATTACCO NEMICO, PRIMA CHE SIA ANNUNCIATO IL GUERRIERO ATTACCANTE. Potrai imporre al Tuo avversario di attaccare con un determinato guerriero, mentre Tu sarai libero di scegliere il difensore.",
+        "flavour_text": "",
+        "keywords": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "utilizzata": False,
+            "bersagli_attuali": []
+        },
+        "restrizioni": [],
+        "contatori_speciali": {},
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Telepatia Maggiore": {
+        "nome": "Telepatia Maggiore",
+        "valore": 0,
+        "tipo": "Incantesimo di Combattimento",
+        "disciplina": "Manipolazione",
+        "rarity": "Common",
+        "fazione_richiesta": "Fratellanza",
+        "fazioni_permesse": [
+            "Fratellanza"
+        ],
+        "bersaglio": "Maestro",
+        "durata": "Istantanea",
+        "timing": "In Combattimento",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Telepatia Maggiore",
+                "tipo_effetto": "Controllo",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "Il Maestro può cambiare l'attaccante e il difensore con qualsiasi altro guerriero in gioco, anche se il nuovo attaccante normalmente non potrebbe attaccare il nuovo difensore. Il Maestro può anche decidere la Tattica di Combattimento",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ARTE DELLA MANIPOLAZIONE. INCANTESIMO DI COMBATTIMENTO. Il Maestro può cambiare l'attaccante e il difensore con qualsiasi altro guerriero in gioco, anche se il nuovo attaccante normalmente non potrebbe attaccare il nuovo difensore. Il Maestro può anche decidere la Tattica di Combattimento.",
+        "flavour_text": "",
+        "keywords": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "utilizzata": False,
+            "bersagli_attuali": []
+        },
+        "restrizioni": [],
+        "contatori_speciali": {},
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
 }
 
 

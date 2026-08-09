@@ -11066,6 +11066,346 @@ DATABASE_SPECIALI = {
         "fondamentale": False
     },
 
+    "Agente Infiltrato": {
+        "nome": "Agente Infiltrato",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Carta in gioco",
+        "durata": "Istantanea",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Agente Infiltrato",
+                "tipo_effetto": "Scarto_Carte",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "Per ogni 3D spesi scarta una Missione in gioco",
+                "condizioni": [
+                    "Costo di un'Azione",
+                    "3D per ogni Missione scartata"
+                ],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE AL COSTO DI UN'AZIONE. Per ogni 3D spesi scarta una Missione in gioco.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Maledetto": {
+        "nome": "Maledetto",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Capitol"
+        ],
+        "bersaglio": "Giocatore",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Maledetto",
+                "tipo_effetto": "Modificatore",
+                "valore": "-3",
+                "statistica_target": "punti_destino",
+                "descrizione_effetto": "Il giocatore perde 3D all'inizio della sua Fase Pescare ogni Turno",
+                "condizioni": [],
+                "limitazioni": [
+                    "Se il giocatore rimane con 0D all'inizio della Fase Pescare, questa carta è scartata"
+                ]
+            }
+        ],
+        "testo_carta": "GIOCABILE SU OGNI GIOCATORE IN OGNI MOMENTO. Il giocatore perde 3D all'inizio della sua Fase \"PESCARE\" ogni Turno. Se il giocatore rimane con 0D all'inizio della sua Fase \"PESCARE\", questa carta è scartata.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Pentimento": {
+        "nome": "Pentimento",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Oscura Legione"
+        ],
+        "bersaglio": "Eretico",
+        "durata": "Istantanea",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Pentimento",
+                "tipo_effetto": "Scarto_Carte",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "Tutti gli Eretici in gioco sono scartati",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO. Tutti gli Eretici in gioco sono scartati.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Presagi Di Vittoria": {
+        "nome": "Presagi Di Vittoria",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Capitol"
+        ],
+        "bersaglio": "Giocatore",
+        "durata": "Istantanea",
+        "timing": "Dopo il Combattimento",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Presagi Di Vittoria",
+                "tipo_effetto": "Modificatore",
+                "valore": "+2",
+                "statistica_target": "punti_destino",
+                "descrizione_effetto": "Per ogni Punto Promozione appena guadagnato, poni 2D nella Pila Destino",
+                "condizioni": [
+                    "Giocabile immediatamente dopo che un Tuo guerriero ha guadagnato Punti Promozione"
+                ],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IMMEDIATAMENTE DOPO CHE UNO DEI TUOI GUERRIERI HA GUADAGNATO PUNTI PROMOZIONE. L'azione del Tuo guerriero vittorioso ispira il Tuo esercito. Per ogni Punto Promozione appena guadagnato, poni 2D nella Pila Destino.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Raccomandazione": {
+        "nome": "Raccomandazione",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Capitol"
+        ],
+        "bersaglio": "Qualsiasi Doomtrooper",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Raccomandazione",
+                "tipo_effetto": "Controllo",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "Il guerriero sarà, da adesso in poi, considerato come un membro della Corporazione Capitol, ma rimarrà legato contemporaneamente anche alla Corporazione di partenza",
+                "condizioni": [],
+                "limitazioni": [
+                    "Non applicabile a un Doomtrooper già Capitol"
+                ]
+            }
+        ],
+        "testo_carta": "GIOCABILE SU OGNI DOOMTROOPER, NON CAPITOL, IN OGNI MOMENTO. Il guerriero sarà, da adesso in poi, considerato come un membro della Corporazione Capitol, ma rimarrà legato contemporaneamente anche alla Corporazione di partenza.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Raffica Di Vento": {
+        "nome": "Raffica Di Vento",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Capitol"
+        ],
+        "bersaglio": "Veicolo",
+        "durata": "Istantanea",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Raffica Di Vento",
+                "tipo_effetto": "Scarto_Carte",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "Tutte le Aeronavi in gioco sono scartate",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO. Tutte le Aeronavi in gioco sono scartate.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Reputazione": {
+        "nome": "Reputazione",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Capitol"
+        ],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": True,
+        "effetti": [
+            {
+                "nome_effetto": "Reputazione",
+                "tipo_effetto": "Modificatore",
+                "valore": "+3",
+                "statistica_target": "valore",
+                "descrizione_effetto": "Il guerriero guadagna un +3 in V; questa carta rimane con il guerriero",
+                "condizioni": [
+                    "Costo di tre Azioni"
+                ],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "ASSEGNABILE A QUALSIASI GUERRIERO AL COSTO DI TRE AZIONI. Il guerriero guadagna un +3 in V. Questa carta rimane con il guerriero.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Scudo Corruttore": {
+        "nome": "Scudo Corruttore",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Oscura Legione"
+        ],
+        "bersaglio": "Guerriero dell'Oscura Legione",
+        "durata": "Permanente",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Immune all'Arte",
+                "tipo_effetto": "Immunita",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "Il guerriero sarà immune agli effetti dell'Arte; questa carta rimane con il guerriero",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE SU UN GUERRIERO DELL'OSCURA LEGIONE IN OGNI MOMENTO. Il guerriero sarà immune agli effetti dell'Arte. Questa carta rimane con il guerriero.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Terremoto": {
+        "nome": "Terremoto",
+        "valore": None,
+        "tipo": "Speciale",
+        "rarity": "Common",
+        "fazioni_permesse": [],
+        "bersaglio": "Fortificazione",
+        "durata": "Istantanea",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "max_copie_per_combattimento": 1,
+        "max_copie_per_turno": 1,
+        "richiede_azione": False,
+        "effetti": [
+            {
+                "nome_effetto": "Terremoto",
+                "tipo_effetto": "Scarto_Carte",
+                "valore": 0,
+                "statistica_target": "",
+                "descrizione_effetto": "Tutte le Cittadelle e le Città sono scartate",
+                "condizioni": [],
+                "limitazioni": []
+            }
+        ],
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO. Tutte le Cittadelle e le Città sono scartate.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
 }
 
 

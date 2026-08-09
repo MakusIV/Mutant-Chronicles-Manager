@@ -5283,6 +5283,390 @@ DATABASE_EQUIPAGGIAMENTO = {
         "fondamentale": False
     },
 
+    "Armatura Benedetta": {
+        "nome": "Armatura Benedetta",
+        "valore": 0,
+        "tipo": "Armatura",
+        "categoria_arma": "Armatura",
+        "tipo_armatura": "Speciale",
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [
+            {
+                "nome": "Immune agli effetti dell'Oscura Simmetria",
+                "descrizione": "Il guerriero diventa immune agli effetti delle carte dell'Oscura Simmetria",
+                "costo_attivazione": 0,
+                "tipo_attivazione": "Immunita",
+                "limitazioni": []
+            }
+        ],
+        "requisiti": [],
+        "fazioni_permesse": [
+            "Fratellanza"
+        ],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "GIOCABILE SOLO SU UN DOOMTROOPER. Il guerriero diventa immune agli effetti delle carte dell'Oscura Simmetria.",
+        "flavour_text": "",
+        "keywords": [],
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Retine Cibernetiche": {
+        "nome": "Retine Cibernetiche",
+        "valore": 0,
+        "tipo": "Equipaggiamento",
+        "categoria_arma": "Accessorio",
+        "tipo_armatura": None,
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 3,
+            "sparare": 3,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [
+            {
+                "nome": "Immune alla cecità",
+                "descrizione": "Il guerriero diventa immune alle carte che causano cecità",
+                "costo_attivazione": 0,
+                "tipo_attivazione": "Immunita",
+                "limitazioni": []
+            }
+        ],
+        "requisiti": [],
+        "fazioni_permesse": [
+            "Capitol"
+        ],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "Le caratteristiche C e S del guerriero guadagnano un +3 e il guerriero diventa immune alle carte che causano cecità.",
+        "flavour_text": "",
+        "keywords": [],
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Scudo Portatile Potenziato": {
+        "nome": "Scudo Portatile Potenziato",
+        "valore": 0,
+        "tipo": "Equipaggiamento",
+        "categoria_arma": "Generico",
+        "tipo_armatura": None,
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 6,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [
+            {
+                "nome": "Considerato una Fortificazione",
+                "descrizione": "L'oggetto è considerato una Fortificazione ai fini del gioco",
+                "costo_attivazione": 0,
+                "tipo_attivazione": "Carte",
+                "limitazioni": []
+            }
+        ],
+        "requisiti": [],
+        "fazioni_permesse": [
+            "Bauhaus",
+            "Mishima",
+            "Cybertronic",
+            "Imperiale",
+            "Capitol",
+            "Mercenario",
+            "Fratellanza"
+        ],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "CONSIDERATO UNA FORTIFICAZIONE. Il guerriero guadagna un +6 in A.",
+        "flavour_text": "",
+        "keywords": [],
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Southpaw Imperiale": {
+        "nome": "Southpaw Imperiale",
+        "valore": 0,
+        "tipo": "Arma da Fuoco",
+        "categoria_arma": "Artiglieria",
+        "tipo_armatura": None,
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 4,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [
+            {
+                "statistica": "sparare",
+                "valore": "+2",
+                "condizione": "Uso ristretto: Se l'avversario è un'Aeronave o è associato con un'Aeronave",
+                "descrizione": "Ulteriore +2 in S se l'avversario è un'Aeronave o è associato con un'Aeronave",
+                "guerrieri_avvantaggiati": []
+            }
+        ],
+        "abilita_speciali": [],
+        "requisiti": [],
+        "fazioni_permesse": [
+            "Imperiale"
+        ],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "ARTIGLIERIA. ARMA DA FUOCO. Il guerriero guadagna un +4 in S. Se l'avversario è un'Aeronave, o è associato con un'Aeronave, questo guerriero guadagna un ulteriore +2 in S.",
+        "flavour_text": "",
+        "keywords": [],
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Spada Dell'Onore Capitol": {
+        "nome": "Spada Dell'Onore Capitol",
+        "valore": 0,
+        "tipo": "Arma da Corpo a Corpo",
+        "categoria_arma": "Spada",
+        "tipo_armatura": None,
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 1,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [],
+        "requisiti": [],
+        "fazioni_permesse": [
+            "Capitol"
+        ],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "PUÒ ESSERE ASSEGNATA SOLO A UN DOOMTROOPER CAPITOL. ARMA DA CORPO A CORPO. Il guerriero guadagna un +1 in C.",
+        "flavour_text": "",
+        "keywords": [],
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Spada Violator": {
+        "nome": "Spada Violator",
+        "valore": 0,
+        "tipo": "Arma da Corpo a Corpo",
+        "categoria_arma": "Spada",
+        "tipo_armatura": None,
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 2,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [],
+        "abilita_speciali": [],
+        "requisiti": [],
+        "fazioni_permesse": [
+            "Imperiale"
+        ],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "PUÒ SOLO ESSERE ASSEGNATA A UN DOOMTROOPER IMPERIALE. ARMA DA CORPO A CORPO. Il guerriero guadagna un +2 in C.",
+        "flavour_text": "",
+        "keywords": [],
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "T-32 Wolfclaw": {
+        "nome": "T-32 Wolfclaw",
+        "valore": 0,
+        "tipo": "Veicolo",
+        "categoria_arma": "Carro Armato",
+        "tipo_armatura": None,
+        "tipo_veicolo": "Carro Armato",
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [
+            {
+                "statistica": "multiple: C, S, A",
+                "valore": "raddoppiate",
+                "condizione": "Quando il guerriero usa il Carro Armato",
+                "descrizione": "I valori C, S e A del guerriero sono raddoppiati"
+            }
+        ],
+        "abilita_speciali": [],
+        "requisiti": [
+            "Un guerriero non può essere equipaggiato con più di un Carro Armato",
+            "Non può essere assegnata nessun'altra Arma mentre in uso"
+        ],
+        "fazioni_permesse": [
+            "Bauhaus"
+        ],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "stato": {
+            "stato_operativo": "Funzionante",
+            "assegnato_a": None,
+            "in_gioco": False,
+            "utilizzato_questo_turno": False
+        },
+        "testo_carta": "PUÒ ESSERE ASSEGNATO A OGNI DOOMTROOPER BAUHAUS. Carro Armato. Un guerriero non può essere equipaggiato con più di un Carro Armato. I valori C, S, A sono raddoppiati. Non può essere assegnata nessun'altra Arma.",
+        "flavour_text": "",
+        "keywords": [],
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "costo_produzione": 0,
+        "compatibilita": {
+            "compatibile_con": [],
+            "upgrade_disponibili": [],
+            "equipaggiamenti_richiesti": []
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
 }
 
 

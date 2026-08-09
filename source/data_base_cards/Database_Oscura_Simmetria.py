@@ -1774,6 +1774,316 @@ DATABASE_OSCURA_SIMMETRIA = {
         "fondamentale": False
     },
 
+    "Morti Animati": {
+        "nome": "Morti Animati",
+        "costo_destino": "",
+        "tipo": "Dono degli Apostoli",
+        "apostolo_padre": "Demnogonis",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Oscura Legione"
+        ],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Permanente",
+        "timing": "Turno Proprio",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "effetti": [
+            {
+                "nome_effetto": "Animazione",
+                "tipo_effetto": "Controllo",
+                "valore": "1",
+                "statistica_target": "",
+                "descrizione_effetto": "Togli un guerriero dal mazzo degli scarti e mettilo nel Tuo Schieramento come schiavo Non Morto",
+                "condizioni": [
+                    "Costo di tre Azioni",
+                    "Una volta per Turno"
+                ],
+                "limitazioni": [
+                    "I Valori di combattimento del Non Morto sono ridotti a metà (arrotondare per eccesso)",
+                    "Se ucciso nuovamente viene tolto dal gioco",
+                    "Le carte dell'Oscura Simmetria non possono essere assegnate a un guerriero Non Morto"
+                ],
+                "effetti_collaterali": []
+            }
+        ],
+        "testo_carta": "DONO DI DEMNOGONIS. Una volta per Turno, al costo di tre Azioni, è possibile animare un compagno morto. Togli un guerriero dal mazzo di carte scartate e mettilo nel Tuo Schieramento; ora è considerato uno schiavo Non Morto. I suoi Valori di combattimento sono ridotti a metà (arrotondare per eccesso). Se viene ucciso nuovamente, verrà tolto dal gioco. Le carte dell'Oscura Simmetria non possono essere assegnate a un guerriero Non Morto.",
+        "flavour_text": "",
+        "keywords": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "utilizzata": False,
+            "bersagli_attuali": []
+        },
+        "restrizioni": [
+            "Solo Seguaci di Demnogonis"
+        ],
+        "corruzione_applicata": {},
+        "mutazioni_applicate": {},
+        "penalita_giocatore": {},
+        "contatori_oscura": {},
+        "livello_corruzione": 0,
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Portale Dei Non Morti": {
+        "nome": "Portale Dei Non Morti",
+        "costo_destino": "",
+        "tipo": "Dono degli Apostoli",
+        "apostolo_padre": "Algeroth",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Oscura Legione"
+        ],
+        "bersaglio": "Combattimento Corrente",
+        "durata": "Permanente",
+        "timing": "In Combattimento",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "effetti": [
+            {
+                "nome_effetto": "Legionario Non Morto",
+                "tipo_effetto": "Controllo",
+                "valore": "1",
+                "statistica_target": "",
+                "descrizione_effetto": "I Doomtrooper uccisi dal Nefarita diventano Legionari Non Morti sotto il controllo del giocatore: scarta il guerriero ucciso, esamina la Tua Collezione e metti un Legionario Non Morto direttamente nel Tuo Schieramento",
+                "condizioni": [
+                    "Il guerriero ucciso deve essere un Doomtrooper"
+                ],
+                "limitazioni": [
+                    "Se non hai nessuna carta per rappresentare il Legionario Non Morto perdi questa possibilità"
+                ],
+                "effetti_collaterali": []
+            }
+        ],
+        "testo_carta": "DONO DI ALGEROTH. Può solo essere assegnato a un Nefarita di Algeroth. I Doomtroopers uccisi dal Nefarita diventano Legionari Non Morti sotto il Tuo controllo. Scarta il guerriero, esamina la Tua Collezione e metti un Legionario Non Morto direttamente nel Tuo Schieramento. Se non hai nessuna carta per rappresentarlo perdi questa possibilità.",
+        "flavour_text": "",
+        "keywords": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "utilizzata": False,
+            "bersagli_attuali": []
+        },
+        "restrizioni": [
+            "Solo Nefarita",
+            "Solo Seguaci di Algeroth"
+        ],
+        "corruzione_applicata": {},
+        "mutazioni_applicate": {},
+        "penalita_giocatore": {},
+        "contatori_oscura": {},
+        "livello_corruzione": 0,
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Portale Della Verita": {
+        "nome": "Portale Della Verita",
+        "costo_destino": "",
+        "tipo": "Dono degli Apostoli",
+        "apostolo_padre": "Ilian",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Oscura Legione"
+        ],
+        "bersaglio": "Combattimento Corrente",
+        "durata": "Istantanea",
+        "timing": "In Combattimento",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "effetti": [
+            {
+                "nome_effetto": "Richiamo Di Rinforzi",
+                "tipo_effetto": "Combattimento",
+                "valore": "10D",
+                "statistica_target": "combattimento e sparare",
+                "descrizione_effetto": "Per ogni 10D spesi, questo guerriero può chiedere rinforzi al Tuo Schieramento: somma le caratteristiche dei Tuoi guerrieri per questo combattimento",
+                "condizioni": [
+                    "Costo di 10D per ogni rinforzo richiesto"
+                ],
+                "limitazioni": [
+                    "Il Tuo avversario può comunque scegliere quale guerriero attaccare"
+                ],
+                "effetti_collaterali": []
+            }
+        ],
+        "testo_carta": "DONO DI ILIAN. Per ogni 10D spesi, questo guerriero può chiedere rinforzi al Tuo Schieramento. Somma le caratteristiche dei Tuoi guerrieri per questo combattimento. Il Tuo avversario può scegliere comunque quale guerriero attaccare.",
+        "flavour_text": "",
+        "keywords": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "utilizzata": False,
+            "bersagli_attuali": []
+        },
+        "restrizioni": [
+            "Solo Seguaci di Ilian"
+        ],
+        "corruzione_applicata": {},
+        "mutazioni_applicate": {},
+        "penalita_giocatore": {},
+        "contatori_oscura": {},
+        "livello_corruzione": 0,
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Possesso": {
+        "nome": "Possesso",
+        "costo_destino": "",
+        "tipo": "Dono degli Apostoli",
+        "apostolo_padre": "Semai",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Oscura Legione"
+        ],
+        "bersaglio": "Guerriero Avversario",
+        "durata": "Permanente",
+        "timing": "In Combattimento",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "effetti": [
+            {
+                "nome_effetto": "Conversione",
+                "tipo_effetto": "Controllo",
+                "valore": "1",
+                "statistica_target": "",
+                "descrizione_effetto": "I Doomtrooper uccisi da questo guerriero diventano Eretici dell'Oscura Legione: il guerriero è mosso nello Schieramento di chi possiede questo Dono e le carte dell'Oscura Legione possono essere giocate su di lui",
+                "condizioni": [
+                    "Il guerriero deve essere ucciso da questo guerriero"
+                ],
+                "limitazioni": [
+                    "Da quel momento non è più un Doomtrooper"
+                ],
+                "effetti_collaterali": []
+            }
+        ],
+        "testo_carta": "DONO DI SEMAI. I Doomtroopers uccisi da questo guerriero non sono veramente morti. Diventano, invece Eretici dell'Oscura Legione. Da adesso in poi non è più un Doomtrooper. Il guerriero è mosso nel Suo Schieramento. Le carte dell'Oscura Legione possono essere giocate sul nuovo Eretico.",
+        "flavour_text": "",
+        "keywords": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "utilizzata": False,
+            "bersagli_attuali": []
+        },
+        "restrizioni": [
+            "Solo Seguaci di Semai"
+        ],
+        "corruzione_applicata": {},
+        "mutazioni_applicate": {},
+        "penalita_giocatore": {},
+        "contatori_oscura": {},
+        "livello_corruzione": 0,
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Shroud": {
+        "nome": "Shroud",
+        "costo_destino": "",
+        "tipo": "Dono degli Apostoli",
+        "apostolo_padre": "Semai",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Oscura Legione"
+        ],
+        "bersaglio": "Tutti i Guerrieri",
+        "durata": "Fino Fine Turno",
+        "timing": "In Ogni Momento",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "effetti": [
+            {
+                "nome_effetto": "Nebbia Fitta",
+                "tipo_effetto": "Controllo",
+                "valore": "0",
+                "statistica_target": "combattimento",
+                "descrizione_effetto": "Nessun combattimento può avere luogo fino all'inizio del prossimo Turno",
+                "condizioni": [
+                    "Costo di un'Azione"
+                ],
+                "limitazioni": [],
+                "effetti_collaterali": []
+            }
+        ],
+        "testo_carta": "DONO DI SEMAI. Al costo di un'Azione, questo guerriero può evocare una Nebbia Fitta sul campo di battaglia. Nessun combattimento può avere luogo fino all'inizio del prossimo Turno.",
+        "flavour_text": "",
+        "keywords": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "utilizzata": False,
+            "bersagli_attuali": []
+        },
+        "restrizioni": [
+            "Solo Seguaci di Semai"
+        ],
+        "corruzione_applicata": {},
+        "mutazioni_applicate": {},
+        "penalita_giocatore": {},
+        "contatori_oscura": {},
+        "livello_corruzione": 0,
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Tempo Morto": {
+        "nome": "Tempo Morto",
+        "costo_destino": "",
+        "tipo": "Dono degli Apostoli",
+        "apostolo_padre": "Ilian",
+        "rarity": "Common",
+        "fazioni_permesse": [
+            "Oscura Legione"
+        ],
+        "bersaglio": "Guerriero Proprio",
+        "durata": "Permanente",
+        "timing": "In Combattimento",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "effetti": [
+            {
+                "nome_effetto": "Iniziativa Assoluta",
+                "tipo_effetto": "Combattimento",
+                "valore": "0",
+                "statistica_target": "combattimento",
+                "descrizione_effetto": "Questo guerriero ha sempre l'iniziativa nei combattimenti: risolvi per primo il Tuo combattimento, applicando prima ogni modifica. Se ferisci l'avversario, il combattimento ha termine; altrimenti risolvi anche il combattimento del Tuo avversario",
+                "condizioni": [],
+                "limitazioni": [],
+                "effetti_collaterali": []
+            }
+        ],
+        "testo_carta": "DONI DI ILIAN. Questo guerriero ha sempre l'iniziativa nei combattimenti. Risolvi per primo il Tuo combattimento. Se ferisci l'avversario, il combattimento ha termine. Altrimenti risolvi anche il combattimento del Tuo avversario. In entrambi i casi, applica prima ogni modifica.",
+        "flavour_text": "",
+        "keywords": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "utilizzata": False,
+            "bersagli_attuali": []
+        },
+        "restrizioni": [
+            "Solo Seguaci di Ilian"
+        ],
+        "corruzione_applicata": {},
+        "mutazioni_applicate": {},
+        "penalita_giocatore": {},
+        "contatori_oscura": {},
+        "livello_corruzione": 0,
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
 }
 
 

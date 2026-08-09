@@ -394,6 +394,429 @@ DATABASE_MISSIONI = {
         "fondamentale": False
     },
 
+    "Traditore Scoperto": {
+        "nome": "Traditore Scoperto",
+        "costo_azione": 1,
+        "tipo": "Guerriero",
+        "difficolta": "Normale",
+        "rarity": "Common",
+        "bersaglio": "Proprio Guerriero",
+        "fazioni_permesse": [
+            "Bauhaus"
+        ],
+        "corporazioni_specifiche": [],
+        "restrizioni_guerriero": [],
+        "obiettivo": {
+            "descrizione": "Il guerriero deve uccidere un Doomtrooper Bauhaus per completare la Missione",
+            "tipo_obiettivo": "Uccidere",
+            "valore_richiesto": 0,
+            "condizioni_speciali": [
+                "Doomtrooper Bauhaus",
+                "Non è ammesso attaccare guerrieri identici"
+            ]
+        },
+        "ricompensa": {
+            "punti_promozione": 0,
+            "punti_destino": 0,
+            "carte_extra": 0,
+            "effetti_speciali": [],
+            "descrizione": "il doppio del Valore V del guerriero ucciso"
+        },
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "testo_carta": "ASSEGNABILE A OGNI DOOMTROOPER BAUHAUS. Questo guerriero deve uccidere un Doomtrooper Bauhaus per completare la Missione e guadagnare un numero di Punti pari al doppio di V del guerriero ucciso. Non è ammesso attaccare guerrieri identici.",
+        "flavour_text": "",
+        "keywords": [
+            "Missione",
+            "Uccisione"
+        ],
+        "restrizioni": [],
+        "condizioni_speciali": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Richiamato": {
+        "nome": "Richiamato",
+        "costo_azione": 1,
+        "tipo": "Guerriero",
+        "difficolta": "Normale",
+        "rarity": "Common",
+        "bersaglio": "Proprio Guerriero",
+        "fazioni_permesse": [
+            "Cybertronic"
+        ],
+        "corporazioni_specifiche": [],
+        "restrizioni_guerriero": [],
+        "obiettivo": {
+            "descrizione": "Il guerriero deve uccidere un Doomtrooper Cybertronic per completare la Missione",
+            "tipo_obiettivo": "Uccidere",
+            "valore_richiesto": 0,
+            "condizioni_speciali": [
+                "Doomtrooper Cybertronic",
+                "Non è ammesso attaccare un guerriero identico"
+            ]
+        },
+        "ricompensa": {
+            "punti_promozione": 0,
+            "punti_destino": 0,
+            "carte_extra": 0,
+            "effetti_speciali": [],
+            "descrizione": "il doppio del Valore V del guerriero ucciso"
+        },
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "testo_carta": "ASSEGNABILE A OGNI DOOMTROOPER CYBERTRONIC. Questo guerriero deve uccidere un Doomtrooper Cybertronic per completare la Missione e guadagnare un numero di Punti eguali al doppio del valore V del guerriero ucciso. Non è ammesso attaccare un guerriero identico.",
+        "flavour_text": "",
+        "keywords": [
+            "Missione",
+            "Uccisione"
+        ],
+        "restrizioni": [],
+        "condizioni_speciali": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Ronin Rinnegato": {
+        "nome": "Ronin Rinnegato",
+        "costo_azione": 1,
+        "tipo": "Guerriero",
+        "difficolta": "Normale",
+        "rarity": "Common",
+        "bersaglio": "Proprio Guerriero",
+        "fazioni_permesse": [
+            "Mishima"
+        ],
+        "corporazioni_specifiche": [],
+        "restrizioni_guerriero": [],
+        "obiettivo": {
+            "descrizione": "Il guerriero deve uccidere un Mishima Doomtrooper per completare la Missione",
+            "tipo_obiettivo": "Uccidere",
+            "valore_richiesto": 0,
+            "condizioni_speciali": [
+                "Mishima Doomtrooper",
+                "Non si possono attaccare guerrieri identici"
+            ]
+        },
+        "ricompensa": {
+            "punti_promozione": 0,
+            "punti_destino": 0,
+            "carte_extra": 0,
+            "effetti_speciali": [],
+            "descrizione": "il doppio del Valore V del guerriero ucciso"
+        },
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "testo_carta": "ASSEGNABILE A OGNI MISHIMA DOOMTROOPER. Questo guerriero deve uccidere un Mishima Doomtrooper per completare la Missione e guadagnare un numero di Punti uguali al doppio di V del guerriero ucciso. Non si possono attaccare guerrieri identici per completare la Missione.",
+        "flavour_text": "",
+        "keywords": [
+            "Missione",
+            "Uccisione"
+        ],
+        "restrizioni": [],
+        "condizioni_speciali": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Scandalo Negli Affari Interni": {
+        "nome": "Scandalo Negli Affari Interni",
+        "costo_azione": 1,
+        "tipo": "Guerriero",
+        "difficolta": "Normale",
+        "rarity": "Common",
+        "bersaglio": "Proprio Guerriero",
+        "fazioni_permesse": [
+            "Capitol"
+        ],
+        "corporazioni_specifiche": [],
+        "restrizioni_guerriero": [],
+        "obiettivo": {
+            "descrizione": "Il guerriero deve uccidere un guerriero Capitol Doomtrooper per completare la Missione",
+            "tipo_obiettivo": "Uccidere",
+            "valore_richiesto": 0,
+            "condizioni_speciali": [
+                "Capitol Doomtrooper",
+                "Non è consentito attaccare un guerriero identico"
+            ]
+        },
+        "ricompensa": {
+            "punti_promozione": 0,
+            "punti_destino": 0,
+            "carte_extra": 0,
+            "effetti_speciali": [],
+            "descrizione": "il doppio del Valore V del guerriero ucciso"
+        },
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "testo_carta": "ASSEGNABILE A QUALSIASI CAPITOL DOOMTROOPER. Questo guerriero deve uccidere un guerriero Capitol Doomtrooper per completare la Missione e guadagnare un numero di Punti pari al doppio di V del guerriero ucciso. Non è consentito attaccare un guerriero identico.",
+        "flavour_text": "",
+        "keywords": [
+            "Missione",
+            "Uccisione"
+        ],
+        "restrizioni": [],
+        "condizioni_speciali": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Sussurri Di Eresia": {
+        "nome": "Sussurri Di Eresia",
+        "costo_azione": 1,
+        "tipo": "Guerriero",
+        "difficolta": "Normale",
+        "rarity": "Common",
+        "bersaglio": "Proprio Guerriero",
+        "fazioni_permesse": [
+            "Fratellanza"
+        ],
+        "corporazioni_specifiche": [],
+        "restrizioni_guerriero": [],
+        "obiettivo": {
+            "descrizione": "Il guerriero deve uccidere un membro della Fratellanza per completare la Missione",
+            "tipo_obiettivo": "Uccidere",
+            "valore_richiesto": 0,
+            "condizioni_speciali": [
+                "Membro della Fratellanza",
+                "Non è possibile attaccare un guerriero identico"
+            ]
+        },
+        "ricompensa": {
+            "punti_promozione": 0,
+            "punti_destino": 0,
+            "carte_extra": 0,
+            "effetti_speciali": [],
+            "descrizione": "il doppio del Valore V del guerriero ucciso"
+        },
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "testo_carta": "ASSEGNABILE A OGNI MEMBRO DELLA FRATELLANZA. Questo guerriero deve uccidere un membro della Fratellanza per completare la Missione e guadagnare il doppio dei Punti V del guerriero ucciso. Non è possibile attaccare un guerriero identico.",
+        "flavour_text": "",
+        "keywords": [
+            "Missione",
+            "Uccisione"
+        ],
+        "restrizioni": [
+            "Solo Fratellanza"
+        ],
+        "condizioni_speciali": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Missione Suicida": {
+        "nome": "Missione Suicida",
+        "costo_azione": 1,
+        "tipo": "Guerriero",
+        "difficolta": "Normale",
+        "rarity": "Common",
+        "bersaglio": "Proprio Guerriero",
+        "fazioni_permesse": [],
+        "corporazioni_specifiche": [],
+        "restrizioni_guerriero": [],
+        "obiettivo": {
+            "descrizione": "Il guerriero deve essere ucciso per completare la Missione",
+            "tipo_obiettivo": "Uccisione",
+            "valore_richiesto": 0,
+            "condizioni_speciali": []
+        },
+        "ricompensa": {
+            "punti_promozione": 0,
+            "punti_destino": 0,
+            "carte_extra": 0,
+            "effetti_speciali": [],
+            "descrizione": "un numero di Punti Promozione pari a V; 3 Punti ulteriori se, nello scontro finale, il guerriero uccide il suo avversario"
+        },
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "testo_carta": "ASSEGNABILE A OGNI GUERRIERO. Se questo guerriero è ucciso, la sua Missione è completata. Il possessore di questo guerriero guadagna un numero di Punti Promozione pari a V. Se, nello scontro finale uccide il suo avversario, guadagna 3 ulteriori Punti.",
+        "flavour_text": "",
+        "keywords": [
+            "Missione",
+            "Uccisione"
+        ],
+        "restrizioni": [],
+        "condizioni_speciali": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Smascherare Il Codardo": {
+        "nome": "Smascherare Il Codardo",
+        "costo_azione": 1,
+        "tipo": "Guerriero",
+        "difficolta": "Normale",
+        "rarity": "Common",
+        "bersaglio": "Proprio Guerriero",
+        "fazioni_permesse": [],
+        "corporazioni_specifiche": [],
+        "restrizioni_guerriero": [],
+        "obiettivo": {
+            "descrizione": "È necessario uccidere un guerriero in copertura per completare la Missione",
+            "tipo_obiettivo": "Uccidere",
+            "valore_richiesto": 0,
+            "condizioni_speciali": [
+                "Il guerriero ucciso deve essere in copertura"
+            ]
+        },
+        "ricompensa": {
+            "punti_promozione": 0,
+            "punti_destino": 0,
+            "carte_extra": 0,
+            "effetti_speciali": [],
+            "descrizione": "un numero di Punti eguale al doppio del Valore del guerriero ucciso"
+        },
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "testo_carta": "ASSEGNABILE A QUALSIASI GUERRIERO. È necessario uccidere un guerriero in copertura per completare la Missione e guadagnare un numero di Punti eguali al doppio del Valore del guerriero ucciso.",
+        "flavour_text": "",
+        "keywords": [
+            "Missione",
+            "Uccisione"
+        ],
+        "restrizioni": [],
+        "condizioni_speciali": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Schieramento Oscuro": {
+        "nome": "Schieramento Oscuro",
+        "costo_azione": 1,
+        "tipo": "Giocatore",
+        "difficolta": "Normale",
+        "rarity": "Common",
+        "bersaglio": "Giocatore Stesso",
+        "fazioni_permesse": [],
+        "corporazioni_specifiche": [],
+        "restrizioni_guerriero": [],
+        "obiettivo": {
+            "descrizione": "Avere almeno un Seguace dei cinque Apostoli Oscuri nel proprio Schieramento per un Turno intero",
+            "tipo_obiettivo": "Accumulo",
+            "valore_richiesto": 1,
+            "condizioni_speciali": [
+                "Almeno un Seguace di uno dei cinque Apostoli Oscuri nello Schieramento per un Turno intero"
+            ]
+        },
+        "ricompensa": {
+            "punti_promozione": 5,
+            "punti_destino": 0,
+            "carte_extra": 0,
+            "effetti_speciali": [],
+            "descrizione": "5 Punti Promozione"
+        },
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "testo_carta": "ASSEGNABILE A QUALSIASI GIOCATORE. Per completare la Missione e guadagnare 5 Punti Promozione, dovrai avere almeno un Seguace dei cinque Apostoli Oscuri nel Tuo Schieramento, per un Tuo Turno intero.",
+        "flavour_text": "",
+        "keywords": [
+            "Missione"
+        ],
+        "restrizioni": [],
+        "condizioni_speciali": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Squadra Ben Addestrata": {
+        "nome": "Squadra Ben Addestrata",
+        "costo_azione": 1,
+        "tipo": "Giocatore",
+        "difficolta": "Normale",
+        "rarity": "Common",
+        "bersaglio": "Giocatore Stesso",
+        "fazioni_permesse": [],
+        "corporazioni_specifiche": [],
+        "restrizioni_guerriero": [],
+        "obiettivo": {
+            "descrizione": "Possedere, per un Turno intero, un guerriero di ciascuna Corporazione e uno della Fratellanza",
+            "tipo_obiettivo": "Accumulo",
+            "valore_richiesto": 1,
+            "condizioni_speciali": [
+                "Un guerriero di ciascuna Corporazione e uno della Fratellanza, per un Turno intero"
+            ]
+        },
+        "ricompensa": {
+            "punti_promozione": 5,
+            "punti_destino": 0,
+            "carte_extra": 0,
+            "effetti_speciali": [],
+            "descrizione": "5 Punti Promozione"
+        },
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "testo_carta": "ASSEGNABILE A OGNI GIOCATORE. Se possiedi, per un Turno intero, un guerriero di ciascuna Corporazione e uno della Fratellanza, completi la Missione e guadagni 5 Punti Promozione.",
+        "flavour_text": "",
+        "keywords": [
+            "Missione"
+        ],
+        "restrizioni": [],
+        "condizioni_speciali": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Stabilire Un Perimetro Difensivo": {
+        "nome": "Stabilire Un Perimetro Difensivo",
+        "costo_azione": 1,
+        "tipo": "Giocatore",
+        "difficolta": "Normale",
+        "rarity": "Common",
+        "bersaglio": "Giocatore Stesso",
+        "fazioni_permesse": [],
+        "corporazioni_specifiche": [],
+        "restrizioni_guerriero": [],
+        "obiettivo": {
+            "descrizione": "Guadagna un Punto Promozione per ogni carta Fortificazione introdotta in gioco",
+            "tipo_obiettivo": "Accumulo",
+            "valore_richiesto": 1,
+            "condizioni_speciali": [
+                "Missione mai completata definitivamente",
+                "Non è ammesso guadagnare Punti introducendo la stessa Fortificazione più volte"
+            ]
+        },
+        "ricompensa": {
+            "punti_promozione": 1,
+            "punti_destino": 0,
+            "carte_extra": 0,
+            "effetti_speciali": [],
+            "descrizione": "1 Punto Promozione per ogni nuova Fortificazione introdotta in gioco"
+        },
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "testo_carta": "ASSEGNABILE A QUALSIASI GIOCATORE. Per ogni carta Fortificazione che introduci in gioco, guadagni un Punto Promozione. Questa Missione non è mai completata, ma non è ammesso guadagnare Punti Promozione introducendo la stessa Fortificazione più volte.",
+        "flavour_text": "",
+        "keywords": [
+            "Missione"
+        ],
+        "restrizioni": [],
+        "condizioni_speciali": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
 }
 
 

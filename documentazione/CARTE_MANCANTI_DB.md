@@ -189,11 +189,51 @@ sessione futura.
   l'apertura in maiuscolo del testo_carta per "ARTE DELLA X" / "DONO DI X" / "DONO DELL'X"
   prima di assegnare il file di destinazione.
 
-## Set Base (90), Inquisition (30), Warzone (25) — DA FARE
+## Set Base (90 rilevate, 89 realmente mancanti) — 40/89 completate
 
-Non ancora iniziato: richiede di riaprire ogni immagine (a differenza di Golgotha/Mortificator
-il cui testo è già stato letto durante la sessione di estrazione). Elenco nomi ricavabile
-ricalcolando il confronto immagini vs DB (vedi metodo sopra).
+Nota: "AH_UH-19 Mitraglia Guardiano" era stata segnalata come mancante dal metodo di
+confronto automatico ma esisteva già nel DB (l'underscore letterale nel nome traeva in
+inganno l'euristica spazio↔underscore) — non è mai stata ricreata, giustamente.
+
+### Completate 2026-08-09/10 (40 carte)
+Arte (2): Suggestione, Telepatia Maggiore.
+Oscura_Simmetria (6): Morti Animati, Portale Dei Non Morti, Portale Della Verita, Possesso,
+Shroud, Tempo Morto.
+Guerriero (6): Max Steiner, Murdoch, Pam Afton, Razide, Valerie Duval, Yojimbo.
+Missione (10): Traditore Scoperto, Richiamato, Ronin Rinnegato, Scandalo Negli Affari
+Interni, Sussurri Di Eresia, Missione Suicida, Smascherare Il Codardo, Schieramento
+Oscuro, Squadra Ben Addestrata, Stabilire Un Perimetro Difensivo.
+Equipaggiamento (7): Armatura Benedetta, Retine Cibernetiche, Scudo Portatile Potenziato,
+Southpaw Imperiale, Spada Dell'Onore Capitol, Spada Violator, T-32 Wolfclaw.
+Speciale (9): Agente Infiltrato, Maledetto, Pentimento, Presagi Di Vittoria, Raccomandazione,
+Raffica Di Vento, Reputazione, Scudo Corruttore, Terremoto.
+
+Note di modellazione emerse in questo lotto:
+- **"Spada Violator"** ha icona Bauhaus ma il testo dichiara "DOOMTROOPER IMPERIALE" —
+  verificato riaprendo l'immagine, usata la fazione dichiarata dal testo (Imperiale), non
+  quella dell'icona. Stesso errore-tipo già visto su Bandito/Ripudio/Potere Del Cambiamento.
+- **`corporazioni_specifiche` in Missione.py accetta solo pattern `"Doomtrooper"` /
+  `"Seguace di X"` / `"Eretico"` / `"Mercenario"`**: un nome di fazione semplice
+  (`"Bauhaus"`, `"Cybertronic"`, ecc.) è silenziosamente inerte in quel campo — la
+  restrizione di fazione reale va messa solo in `fazioni_permesse` (controllato più avanti
+  nello stesso metodo). Scoperto da `test_vocabolario_restrizioni.py`, non dalla lettura del
+  codice.
+- **`restrizioni` in Missione riconosce solo `"Solo Oscura Legione"` e `"Solo Fratellanza"`**
+  come restrizioni di fazione — non esistono rami per `"Solo Bauhaus"`, `"Solo Capitol"`,
+  `"Solo Cybertronic"`, `"Solo Mishima"` in `regole_associazione.py`: usare `fazioni_permesse`
+  da solo per queste corporazioni, senza aggiungere una `restrizioni` decorativa e inerte.
+- **Abilità nuove non coperte dal vocabolario di punteggio** (`source/logic/vocabolario_potenza.py`):
+  "immune alla cecità" aggiunta come sinonimo di immunità narrow (1.2x, stesso livello di
+  "immune alle ferite durante il combattimento"); "considerato una fortificazione" dichiarata
+  in `ABILITA_SENZA_PUNTEGGIO` (test/test_vocabolario_abilita.py) perché riclassifica il tipo
+  di carta senza un impatto di potenza proprio (il bonus è già nel campo statistiche).
+
+## Set Base — 49 carte ancora da fare, Inquisition (30), Warzone (25) — DA FARE
+
+Le 49 carte rimanenti di Set Base sono quelle elencate come "testo non trascritto" in
+`TRASCRIZIONI_CARTE_MANCANTI.md` (richiedono di riaprire l'immagine prima di scrivere il
+dizionario). Inquisition e Warzone: non ancora iniziato, richiede di riaprire ogni immagine.
+Elenco nomi ricavabile ricalcolando il confronto immagini vs DB (vedi metodo sopra).
 
 ## Note tecniche per chi riprende il lavoro
 

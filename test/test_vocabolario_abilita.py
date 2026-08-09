@@ -49,7 +49,13 @@ def _vocabolario_del_blocco(vocabolario):
 # nulla alla potenza della carta. L'elenco è vuoto — tutte le abilità pesano — e
 # `test_ogni_abilita_speciale_e_classificata` lo tiene tale: un nome nuovo che nessun
 # ramo riconosce fa fallire quel test, e va corretto invece che aggiunto qui.
-ABILITA_SENZA_PUNTEGGIO: dict[str, str] = {}
+ABILITA_SENZA_PUNTEGGIO: dict[str, str] = {
+    "considerato una fortificazione": (
+        "Riclassifica l'oggetto come Fortificazione ai fini del gioco (es. Scudo "
+        "Portatile Potenziato); il bonus di potenza è già catturato dal campo "
+        "statistiche.armatura, la riclassificazione non ha un impatto autonomo sul punteggio."
+    ),
+}
 
 
 def _abilita_nei_dati():

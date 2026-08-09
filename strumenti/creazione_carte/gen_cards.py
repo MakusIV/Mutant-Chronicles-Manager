@@ -3,15 +3,15 @@ import json, re, os
 ROOT = "/home/marco/Sviluppo/Mutant-Chronicles-Manager"
 
 INSERT_LINE = {
-    "Guerriero": ("source/data_base_cards/Database_Guerriero.py", 5176),
-    "Equipaggiamento": ("source/data_base_cards/Database_Equipaggiamento.py", 4219),
-    "Speciale": ("source/data_base_cards/Database_Speciale.py", 6440),
+    "Guerriero": ("source/data_base_cards/Database_Guerriero.py", 6123),
+    "Equipaggiamento": ("source/data_base_cards/Database_Equipaggiamento.py", 5286),
+    "Speciale": ("source/data_base_cards/Database_Speciale.py", 11069),
     "Fortificazione": ("source/data_base_cards/Database_Fortificazione.py", 930),
-    "Missione": ("source/data_base_cards/Database_Missione.py", 283),
-    "Oscura_Simmetria": ("source/data_base_cards/Database_Oscura_Simmetria.py", 1573),
+    "Missione": ("source/data_base_cards/Database_Missione.py", 397),
+    "Oscura_Simmetria": ("source/data_base_cards/Database_Oscura_Simmetria.py", 1777),
     "Warzone": ("source/data_base_cards/Database_Warzone.py", 683),
     "Reliquia": ("source/data_base_cards/Database_Reliquia.py", 889),
-    "Arte": ("source/data_base_cards/Database_Arte.py", 2823),
+    "Arte": ("source/data_base_cards/Database_Arte.py", 2916),
 }
 
 def to_pyliteral(obj):

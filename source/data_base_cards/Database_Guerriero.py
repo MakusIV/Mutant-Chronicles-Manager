@@ -6120,6 +6120,233 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "fondamentale": False
     },
 
+    "Max Steiner": {
+        "nome": "Max Steiner",
+        "fazione": "Bauhaus",
+        "tipo": "Personalita",
+        "rarity": "Rare",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 4,
+            "sparare": 7,
+            "armatura": 9,
+            "valore": 8
+        },
+        "abilita": [
+            {
+                "nome": "Immune agli effetti dell'Oscura Simmetria",
+                "descrizione": "Mentre Steiner è in gioco, tutti i Tuoi Rangers Venusiani sono immuni agli effetti delle carte dell'Oscura Simmetria",
+                "tipo": "Immunita",
+                "costo_destino": 0,
+                "target": "Ranger Venusiano",
+                "timing": "Sempre"
+            }
+        ],
+        "testo_carta": "PERSONALITÀ. CONSIDERATO UN RANGER VENUSIANO. Quando Steiner è in gioco, tutti i Tuoi Rangers Venusiani sono immuni agli effetti delle carte dell'Oscura Simmetria.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Murdoch": {
+        "nome": "Murdoch",
+        "fazione": "Imperiale",
+        "tipo": "Personalita",
+        "rarity": "Rare",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 7,
+            "sparare": 4,
+            "armatura": 7,
+            "valore": 7
+        },
+        "abilita": [
+            {
+                "nome": "Immune agli effetti dell'Oscura Simmetria",
+                "descrizione": "Mentre Murdoch è in gioco, tutti i Tuoi Golden Lions sono immuni agli effetti delle carte dell'Oscura Simmetria",
+                "tipo": "Immunita",
+                "costo_destino": 0,
+                "target": "Golden Lion",
+                "timing": "Sempre"
+            }
+        ],
+        "testo_carta": "PERSONALITÀ. CONSIDERATO UN GOLDEN LION. Quando Murdoch è in gioco, tutti i Tuoi Golden Lions sono immuni agli effetti delle carte dell'Oscura Simmetria.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Pam Afton": {
+        "nome": "Pam Afton",
+        "fazione": "Capitol",
+        "tipo": "Personalita",
+        "rarity": "Common",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 2,
+            "sparare": 5,
+            "armatura": 4,
+            "valore": 4
+        },
+        "abilita": [
+            {
+                "nome": "Sinergia con Lane Chung",
+                "descrizione": "Se hai sia Pam Afton che Lane Chung in gioco, Lane Chung non deve più sfidare i suoi nemici il Turno prima di attaccare",
+                "tipo": "Modificatore",
+                "costo_destino": 0,
+                "target": "Lane Chung",
+                "timing": "Sempre"
+            }
+        ],
+        "testo_carta": "PERSONALITÀ. Pam Afton è la partner di Lane Chung. Se hai sia PAM AFTON che LANE CHUNG in gioco, Lane Chung non deve più sfidare i suoi nemici il Turno prima di attaccare.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Razide": {
+        "nome": "Razide",
+        "fazione": "Oscura Legione",
+        "tipo": "Seguace",
+        "rarity": "Common",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 9,
+            "sparare": 2,
+            "armatura": 7,
+            "valore": 7
+        },
+        "abilita": [],
+        "testo_carta": "SEGUACE DI ALGEROTH. Estremamente potente e imponente, questa montagna di carne e muscoli, fornisce il fuoco di copertura alle truppe di Algeroth.",
+        "flavour_text": "",
+        "keywords": [
+            "Seguace di Algeroth"
+        ],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Valerie Duval": {
+        "nome": "Valerie Duval",
+        "fazione": "Cybertronic",
+        "tipo": "Personalita",
+        "rarity": "Rare",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 8,
+            "sparare": 4,
+            "armatura": 8,
+            "valore": 8
+        },
+        "abilita": [
+            {
+                "nome": "Immune agli effetti dell'Oscura Simmetria",
+                "descrizione": "Mentre Valerie è in gioco, tutti i Tuoi Etoiles Mortant sono immuni agli effetti delle carte dell'Oscura Simmetria",
+                "tipo": "Immunita",
+                "costo_destino": 0,
+                "target": "Etoiles Mortant",
+                "timing": "Sempre"
+            }
+        ],
+        "testo_carta": "PERSONALITÀ. CONSIDERATA UN ETOILES MORTANT. Mentre Valerie è in gioco, tutti i Tuoi Etoiles Mortant sono considerati immuni agli effetti dell'Oscura Simmetria.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Yojimbo": {
+        "nome": "Yojimbo",
+        "fazione": "Mishima",
+        "tipo": "Personalita",
+        "rarity": "Rare",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 7,
+            "sparare": 5,
+            "armatura": 7,
+            "valore": 7
+        },
+        "abilita": [
+            {
+                "nome": "Immune agli effetti dell'Oscura Simmetria",
+                "descrizione": "Mentre Yojimbo è in gioco, tutti i Tuoi Hatamoto sono immuni agli effetti delle carte dell'Oscura Simmetria",
+                "tipo": "Immunita",
+                "costo_destino": 0,
+                "target": "Hatamoto",
+                "timing": "Sempre"
+            }
+        ],
+        "testo_carta": "PERSONALITÀ. CONSIDERATO UN HATAMOTO. Mentre Yojimbo è in gioco, tutti i Tuoi Hatamoto sono immuni agli effetti delle carte dell'Oscura Simmetria.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
 }
 
 

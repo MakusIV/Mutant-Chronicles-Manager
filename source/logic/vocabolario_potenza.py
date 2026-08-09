@@ -91,7 +91,8 @@ VOCABOLARIO_EQUIPAGGIAMENTO: Vocabolario = {
         (("immune agli effetti dell'arte", "immune agli effetti dell'oscura simmetria",
           "annulla immunita dell'oscura simmetria", "immune ai doni degli apostoli"), 1.4, "esatto"),
         (("immune agli effetti della specifica arte", "immune allo specifico equipaggiamento",
-          "immune alla specifica fortificazione", "immune alle ferite durante il combattimento"),
+          "immune alla specifica fortificazione", "immune alle ferite durante il combattimento",
+          "immune alla cecità"),
          1.2, "sottostringa"),
     ],
     "modificatore": [
