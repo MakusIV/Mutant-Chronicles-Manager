@@ -425,7 +425,7 @@ DATABASE_EQUIPAGGIAMENTO = {
             "equipaggiamenti_richiesti": []
         },
         "valore_strategico": 1,
-        "quantita": 4,
+        "quantita": 5,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
     },
@@ -5333,8 +5333,8 @@ DATABASE_EQUIPAGGIAMENTO = {
             "upgrade_disponibili": [],
             "equipaggiamenti_richiesti": []
         },
-        "valore_strategico": 1,
-        "quantita": 0,
+        "valore_strategico": 8,
+        "quantita": 1,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
     },
@@ -5571,7 +5571,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "abilita_speciali": [],
         "requisiti": [],
         "fazioni_permesse": [
-            "Imperiale"
+            "Bauhaus"
         ],
         "restrizioni_guerriero": [],
         "valore_minimo_richiesto": 0,
@@ -5584,7 +5584,7 @@ DATABASE_EQUIPAGGIAMENTO = {
             "in_gioco": False,
             "utilizzato_questo_turno": False
         },
-        "testo_carta": "PUÒ SOLO ESSERE ASSEGNATA A UN DOOMTROOPER IMPERIALE. ARMA DA CORPO A CORPO. Il guerriero guadagna un +2 in C.",
+        "testo_carta": "PUÒ SOLO ESSERE ASSEGNATA A UN DOOMTROOPER BAUHAUS (il testo dice imperiale ma è un errore, vedi faq). ARMA DA CORPO A CORPO. Il guerriero guadagna un +2 in C.",
         "flavour_text": "",
         "keywords": [],
         "set_espansione": "Base",
@@ -5595,8 +5595,8 @@ DATABASE_EQUIPAGGIAMENTO = {
             "upgrade_disponibili": [],
             "equipaggiamenti_richiesti": []
         },
-        "valore_strategico": 1,
-        "quantita": 0,
+        "valore_strategico": 3,
+        "quantita": 4,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
     },
@@ -5794,7 +5794,6 @@ DATABASE_EQUIPAGGIAMENTO = {
         "quantita_minima_consigliata": 1,
         "fondamentale": False
     },
-
     "Death-Lockdrum": {
         "nome": "Death-Lockdrum",
         "valore": 0,
@@ -6126,8 +6125,8 @@ DATABASE_EQUIPAGGIAMENTO = {
             "upgrade_disponibili": [],
             "equipaggiamenti_richiesti": []
         },
-        "valore_strategico": 1,
-        "quantita": 0,
+        "valore_strategico": 5,
+        "quantita": 1,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
     },
@@ -6246,7 +6245,7 @@ DATABASE_EQUIPAGGIAMENTO = {
             "equipaggiamenti_richiesti": []
         },
         "valore_strategico": 1,
-        "quantita": 0,
+        "quantita": 3,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
     },
@@ -6364,8 +6363,8 @@ DATABASE_EQUIPAGGIAMENTO = {
             "upgrade_disponibili": [],
             "equipaggiamenti_richiesti": []
         },
-        "valore_strategico": 1,
-        "quantita": 0,
+        "valore_strategico": 7,
+        "quantita": 3,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
     },
@@ -6420,8 +6419,8 @@ DATABASE_EQUIPAGGIAMENTO = {
             "upgrade_disponibili": [],
             "equipaggiamenti_richiesti": []
         },
-        "valore_strategico": 1,
-        "quantita": 0,
+        "valore_strategico": 10,
+        "quantita": 4,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
     },

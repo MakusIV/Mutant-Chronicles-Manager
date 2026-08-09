@@ -433,7 +433,7 @@ DATABASE_MISSIONI = {
         "restrizioni": [],
         "condizioni_speciali": [],
         "valore_strategico": 1,
-        "quantita": 0,
+        "quantita": 1,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
     },
@@ -1113,7 +1113,7 @@ DATABASE_MISSIONI = {
         "restrizioni": [],
         "condizioni_speciali": [],
         "valore_strategico": 1,
-        "quantita": 0,
+        "quantita": 1,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
     },

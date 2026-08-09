@@ -925,8 +925,8 @@ DATABASE_RELIQUIE = {
         "vulnerabilita": [],
         "incompatibile_con": [],
         "potenzia": [],
-        "valore_strategico": 1,
-        "quantita": 0,
+        "valore_strategico": 2,
+        "quantita": 1,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
     },
@@ -971,56 +971,11 @@ DATABASE_RELIQUIE = {
         "incompatibile_con": [],
         "potenzia": [],
         "valore_strategico": 1,
-        "quantita": 0,
-        "quantita_minima_consigliata": 1,
+        "quantita": 4,
+        "quantita_minima_consigliata": 7,
         "fondamentale": False
     },
 
-    "Necromac-China": {
-        "nome": "Necromac-China",
-        "valore": 0,
-        "tipo": "",
-        "rarity": "Common",
-        "restrizioni": {
-            "fazioni_permesse": [
-                "Oscura Legione"
-            ],
-            "corporazioni_specifiche": [],
-            "tipi_guerriero": [],
-            "keywords_richieste": [],
-            "livello_minimo": 0
-        },
-        "modificatori": [],
-        "poteri": [
-            {
-                "nome": "Porta Rinforzi",
-                "descrizione": "Ogni volta che uccidi un Doomtrooper, PUOI cercare un guerriero dell'Oscura Legione non-Personalità nella Tua Collezione, il cui V non sia più alto di quello del guerriero ucciso, e metterlo nel Tuo Schieramento. Se fai questo, non guadagni punti per l'uccisione",
-                "tipo_potere": "Carte",
-                "costo_attivazione": 0,
-                "tipo_attivazione": "Innescato",
-                "limitazioni": [
-                    "Solo guerrieri non-Personalità",
-                    "Rinuncia ai punti per l'uccisione se usato"
-                ],
-                "una_volta_per_turno": False
-            }
-        ],
-        "set_espansione": "Inquisition",
-        "numero_carta": "",
-        "testo_carta": "PUOI ASSOCIARLA A UNA CITTADELLA NEL TUO SCHIERAMENTO, SE SEI UN FAMOSO COLLEZIONISTA. Ogni volta che uccidi un Doomtrooper, PUOI cercare un guerriero dell'Oscura Legione non-Personalità nella Tua Collezione, il cui V non sia più alto di quello del guerriero ucciso, e metterlo nel Tuo Schieramento. Se fai questo, non guadagni punti per l'uccisione.",
-        "flavour_text": "",
-        "keywords": [],
-        "origine_storica": "",
-        "requisiti_speciali": [],
-        "immunita": [],
-        "vulnerabilita": [],
-        "incompatibile_con": [],
-        "potenzia": [],
-        "valore_strategico": 1,
-        "quantita": 0,
-        "quantita_minima_consigliata": 1,
-        "fondamentale": False
-    },
 
 }
 

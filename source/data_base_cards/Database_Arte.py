@@ -2955,7 +2955,7 @@ CARTE_ARTE_DATABASE = {
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 1,
-        "quantita": 0,
+        "quantita": 1,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
     },

@@ -1876,10 +1876,10 @@ DATABASE_OSCURA_SIMMETRIA = {
         "penalita_giocatore": {},
         "contatori_oscura": {},
         "livello_corruzione": 0,
-        "valore_strategico": 1,
-        "quantita": 0,
+        "valore_strategico": 10,
+        "quantita": 1,
         "quantita_minima_consigliata": 1,
-        "fondamentale": False
+        "fondamentale": True
     },
 
     "Portale Della Verita": {
@@ -2131,7 +2131,7 @@ DATABASE_OSCURA_SIMMETRIA = {
         "contatori_oscura": {},
         "livello_corruzione": 0,
         "valore_strategico": 1,
-        "quantita": 0,
+        "quantita": 1,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
     },
@@ -2229,7 +2229,7 @@ DATABASE_OSCURA_SIMMETRIA = {
         "contatori_oscura": {},
         "livello_corruzione": 0,
         "valore_strategico": 1,
-        "quantita": 0,
+        "quantita": 1,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
     },

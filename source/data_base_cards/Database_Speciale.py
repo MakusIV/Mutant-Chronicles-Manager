@@ -6432,7 +6432,7 @@ DATABASE_SPECIALI = {
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 1,
-        "quantita": 15,
+        "quantita": 21,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
     },
@@ -11099,7 +11099,7 @@ DATABASE_SPECIALI = {
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 1,
-        "quantita": 0,
+        "quantita": 1,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
     },
@@ -11208,7 +11208,7 @@ DATABASE_SPECIALI = {
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 1,
-        "quantita": 0,
+        "quantita": 1,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
     },
@@ -11281,8 +11281,8 @@ DATABASE_SPECIALI = {
         "flavour_text": "",
         "keywords": [],
         "restrizioni": [],
-        "valore_strategico": 1,
-        "quantita": 0,
+        "valore_strategico": 4,
+        "quantita": 1,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
     },
@@ -11355,10 +11355,10 @@ DATABASE_SPECIALI = {
         "flavour_text": "",
         "keywords": [],
         "restrizioni": [],
-        "valore_strategico": 1,
-        "quantita": 0,
+        "valore_strategico": 10,
+        "quantita": 1,
         "quantita_minima_consigliata": 1,
-        "fondamentale": False
+        "fondamentale": True
     },
 
     "Terremoto": {
@@ -11390,8 +11390,8 @@ DATABASE_SPECIALI = {
         "flavour_text": "",
         "keywords": [],
         "restrizioni": [],
-        "valore_strategico": 1,
-        "quantita": 0,
+        "valore_strategico": 9,
+        "quantita": 1,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
     },
@@ -11465,7 +11465,7 @@ DATABASE_SPECIALI = {
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 1,
-        "quantita": 0,
+        "quantita": 2,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
     },
@@ -11617,8 +11617,8 @@ DATABASE_SPECIALI = {
         "flavour_text": "",
         "keywords": [],
         "restrizioni": [],
-        "valore_strategico": 1,
-        "quantita": 0,
+        "valore_strategico": 10,
+        "quantita": 1,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
     },
@@ -11743,8 +11743,8 @@ DATABASE_SPECIALI = {
         "flavour_text": "",
         "keywords": [],
         "restrizioni": [],
-        "valore_strategico": 1,
-        "quantita": 0,
+        "valore_strategico": 7,
+        "quantita": 1,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
     },
@@ -11868,7 +11868,7 @@ DATABASE_SPECIALI = {
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 1,
-        "quantita": 0,
+        "quantita": 2,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
     },
@@ -11987,8 +11987,8 @@ DATABASE_SPECIALI = {
         "flavour_text": "",
         "keywords": [],
         "restrizioni": [],
-        "valore_strategico": 1,
-        "quantita": 0,
+        "valore_strategico": 8,
+        "quantita": 1,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
     },
@@ -12062,7 +12062,7 @@ DATABASE_SPECIALI = {
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 1,
-        "quantita": 0,
+        "quantita": 1,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
     },
@@ -12269,7 +12269,7 @@ DATABASE_SPECIALI = {
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 1,
-        "quantita": 0,
+        "quantita": 1,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
     },

@@ -7014,8 +7014,88 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             "ferito": False,
             "pronto": True
         },
-        "valore_strategico": 1,
-        "quantita": 0,
+        "valore_strategico": 8,
+        "quantita": 2,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Agente Speciale Wolfe": {
+        "nome": "Agente Speciale Wolfe",
+        "fazione": "Bauhaus",
+        "tipo": "Personalita",
+        "rarity": "Rare",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 9,
+            "sparare": 3,
+            "armatura": 9,
+            "valore": 8
+        },
+        "abilita": [
+            {
+                "nome": "Immune agli effetti dell'Oscura Simmetria",
+                "descrizione": "Immune agli effetti delle carte dell'Oscura Simmetria, compresi i Doni degli Apostoli",
+                "tipo": "Immunita",
+                "costo_destino": 0,
+                "target": "Guerriero",
+                "timing": "Sempre"
+            },
+            {
+                "nome": "Guarisce se stesso",
+                "descrizione": "Se ferito, torna immediatamente sano a meno che la ferita non lo uccida sul colpo, nel qual caso muore normalmente",
+                "tipo": "Guarigione",
+                "costo_destino": 0,
+                "target": "Guerriero",
+                "timing": "Sempre"
+            }
+        ],
+        "testo_carta": "PERSONALITÀ. Immune a tutti i Doni dell'Oscura Simmetria, compresi i Doni degli Apostoli. Non può mai diventare un Eretico. Se Wolfe viene ferito, torna immediatamente sano a meno che la ferita non lo uccida sul colpo, nel qual caso Wolfe muore normalmente.",
+        "flavour_text": "",
+        "keywords": [],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 8,
+        "quantita": 2,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
+    "Golgotha": {
+        "nome": "Golgotha",
+        "fazione": "Oscura Legione",
+        "tipo": "Personalita",
+        "rarity": "Rare",
+        "set_espansione": "Base",
+        "numero_carta": "",
+        "stats": {
+            "combattimento": 14,
+            "sparare": 0,
+            "armatura": 6,
+            "valore": 12
+        },
+        "abilita": [],
+        "testo_carta": "SEGUACE E NEFARITA DI ALGEROTH. PERSONALITÀ. Non può mai partecipare ad un combattimento a fuoco (S) o andare in copertura. Può solo essere ferita da una Reliquia.",
+        "flavour_text": "",
+        "keywords": [
+            "Seguace di Algeroth",
+            "Nefarita"
+        ],
+        "restrizioni": [],
+        "equipaggiamento": [],
+        "stato_gioco": {
+            "in_gioco": False,
+            "ferito": False,
+            "pronto": True
+        },
+        "valore_strategico": 10,
+        "quantita": 1,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
     },

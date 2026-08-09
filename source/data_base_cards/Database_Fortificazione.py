@@ -1297,10 +1297,10 @@ DATABASE_FORTIFICAZIONI = {
         "testo_carta": "QUESTA CARTA PUÒ ESSERE ASSEGNATA A UNA TUA SQUADRA AL COSTO DI UN'AZIONE. Tutti i Seguaci di Demnogonis nel Tuo Schieramento guadagnano un +2 in A mentre la CITTADELLA DI DEMNOGONIS è in gioco.",
         "flavour_text": "",
         "keywords": [],
-        "valore_strategico": 1,
-        "quantita": 0,
+        "valore_strategico": 10,
+        "quantita": 1,
         "quantita_minima_consigliata": 1,
-        "fondamentale": False
+        "fondamentale": True
     },
 
     "Cittadella Di Ilian": {
@@ -1374,7 +1374,7 @@ DATABASE_FORTIFICAZIONI = {
         "flavour_text": "",
         "keywords": [],
         "valore_strategico": 1,
-        "quantita": 0,
+        "quantita": 1,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
     },
@@ -1423,7 +1423,7 @@ DATABASE_FORTIFICAZIONI = {
             "Campo Minato"
         ],
         "valore_strategico": 1,
-        "quantita": 0,
+        "quantita": 1,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
     },
