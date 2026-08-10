@@ -574,7 +574,7 @@ class Speciale:
         speciale.durata = DurataSpeciale(data["durata"])
         speciale.timing = TimingSpeciale(data["timing"])
         speciale.set_espansione = data["set_espansione"]
-        speciale.numero_carta = data["numero_carta"]
+        speciale.numero_carta = data.get("numero_carta", "")
         speciale.max_copie_per_combattimento = data.get("max_copie_per_combattimento", 1)
         speciale.max_copie_per_turno = data.get("max_copie_per_turno", 1)
         speciale.richiede_azione = data.get("richiede_azione", False)
@@ -592,7 +592,7 @@ class Speciale:
             speciale.effetti.append(effetto)
         
         speciale.testo_carta = data["testo_carta"]
-        speciale.flavour_text = data["flavour_text"]
+        speciale.flavour_text = data.get("flavour_text", "")
         speciale.keywords = data["keywords"]
         speciale.restrizioni = data["restrizioni"]
         speciale.valore_strategico = data["valore_strategico"]

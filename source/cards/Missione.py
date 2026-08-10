@@ -479,7 +479,7 @@ class Missione:
         missione.ricompensa = RicompensaMissione(
             ric_data["punti_promozione"],
             ric_data["punti_destino"],
-            ric_data["carte_extra"],
+            ric_data.get("carte_extra", 0),
             ric_data["effetti_speciali"],
             ric_data["descrizione"]
         )

@@ -512,8 +512,8 @@ class Warzone:
         warzone = cls(nome = data["nome"], costo_azione = data["costo_azione"])
         
         # Attributi base
-        warzone.tipo = TipoWarzone(data["tipo"])
-        warzone.terreno = TerrenoWarzone(data["terreno"])
+        warzone.tipo = TipoWarzone(data.get("tipo", ""))
+        warzone.terreno = TerrenoWarzone(data.get("terreno", ""))
         warzone.rarity = Rarity(data["rarity"])
         
         warzone.stats = data["stats"]

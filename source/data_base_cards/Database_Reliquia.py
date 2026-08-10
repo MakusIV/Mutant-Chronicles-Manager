@@ -19,7 +19,6 @@ DATABASE_RELIQUIE = {
     "Dai-Sho Degli Antichi Imperatori": {
         "nome": "Dai-Sho Degli Antichi Imperatori",
         "valore": 0,
-        "tipo": "",
         "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": ["Mishima"],
@@ -49,16 +48,8 @@ DATABASE_RELIQUIE = {
             }
         ],
         "set_espansione": "Inquisition",
-        "numero_carta": "",
         "testo_carta": "ASSEGNABILE A QUALSIASI GUERRIERO MISHIMA, SE SEI UN FAMOSO COLLEZIONISTA. ARMA DA CORPO A CORPO. Il guerriero guadagna un +6 in C. Mentre questa carta è in gioco, tutti i Tuoi guerrieri Mishima possono uscire dalla Copertura e Attaccare in un'Azione sola.",
-        "flavour_text": "",
         "keywords": [],
-        "origine_storica": "",
-        "requisiti_speciali": [],
-        "immunita": [],
-        "vulnerabilita": [],
-        "incompatibile_con": [],
-        "potenzia": [],
         "valore_strategico": 10,
         "quantita": 5,
         "quantita_minima_consigliata": 1,
@@ -68,7 +59,6 @@ DATABASE_RELIQUIE = {
     "Pugnale Sacrificale": {
         "nome": "Pugnale Sacrificale",
         "valore": 0,
-        "tipo": "",
         "rarity": "Common",
         "restrizioni": {
             "fazioni_permesse": ["Oscura Legione"],
@@ -90,16 +80,8 @@ DATABASE_RELIQUIE = {
             }
         ],
         "set_espansione": "Inquisition",
-        "numero_carta": "",
         "testo_carta": "ASSEGNABILE AD UN GUERRIERO DELL'OSCURA LEGIONE SE SEI UN FAMOSO COLLEZIONISTA. Mentre in gioco tu puoi annullare l'effetto di un incantesimo dell'Arte appena lanciato (o scartare un incantesimo dell'Arte in gioco) scartando un tuo guerriero della Fratellanza.",
-        "flavour_text": "",
         "keywords": [],
-        "origine_storica": "",
-        "requisiti_speciali": [],
-        "immunita": [],
-        "vulnerabilita": [],
-        "incompatibile_con": [],
-        "potenzia": [],
         "valore_strategico": 1,
         "quantita": 2,
         "quantita_minima_consigliata": 1,
@@ -109,7 +91,6 @@ DATABASE_RELIQUIE = {
     "Codice Di Percezione Occulta": {
         "nome": "Codice Di Percezione Occulta",
         "valore": 0,
-        "tipo": "",
         "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": ["Fratellanza"],
@@ -131,16 +112,8 @@ DATABASE_RELIQUIE = {
             }
         ],
         "set_espansione": "Inquisition",
-        "numero_carta": "",
         "testo_carta": "ASSEGNABILE A QUALSIASI GUERRIERO DELLA FRATELLANZA, SE SEI UN FAMOSO COLLEZIONISTA. Mentre il Codice è in gioco, tutti i Tuoi guerrieri della Fratellanza possono lanciare tutti gli incantesimi dell'Arte e possono considerare tutti gli INCANTESIMI PERSONALI DI COMBATTIMENTO come INCANTESIMI DI COMBATTIMENTO.",
-        "flavour_text": "",
         "keywords": [],
-        "origine_storica": "",
-        "requisiti_speciali": [],
-        "immunita": [],
-        "vulnerabilita": [],
-        "incompatibile_con": [],
-        "potenzia": [],
         "valore_strategico": 10,
         "quantita": 5,
         "quantita_minima_consigliata": 1,
@@ -150,7 +123,6 @@ DATABASE_RELIQUIE = {
     "Armatura Del Vero Assassino": {
         "nome": "Armatura Del Vero Assassino",
         "valore": 0,
-        "tipo": "",
         "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": DOOMTROOPER,
@@ -180,16 +152,8 @@ DATABASE_RELIQUIE = {
             }
         ],
         "set_espansione": "Inquisition",
-        "numero_carta": "",
         "testo_carta": "ASSEGNABILE A OGNI DOOMTROOPER, SE SEI UN FAMOSO COLLEZIONISTA. ARMATURA. +4 in A. D'ora in poi il guerriero è considerato un MORTIFICATORE. Può Attaccare qualsiasi guerriero in gioco e uccide automaticamente i guerrieri che ferisce. Il guerriero mantiene l'ICONA DI LEGAME, e quando viene Attaccato si applicano le normali restrizioni. Il guerriero Attacca per primo. Se l'avversario sopravvive, può rispondere all'Attacco. Un guerriero può avere una sola ARMATURA.",
-        "flavour_text": "",
         "keywords": [],
-        "origine_storica": "",
-        "requisiti_speciali": [],
-        "immunita": [],
-        "vulnerabilita": [],
-        "incompatibile_con": [],
-        "potenzia": [],
         "valore_strategico": 10,
         "quantita": 5,
         "quantita_minima_consigliata": 3,
@@ -199,7 +163,6 @@ DATABASE_RELIQUIE = {
     "Guanto Dell'Esorcista": {
         "nome": "Guanto Dell'Esorcista",
         "valore": 0,
-        "tipo": "",
         "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": [],
@@ -250,16 +213,8 @@ DATABASE_RELIQUIE = {
             }
         ],
         "set_espansione": "Inquisition",
-        "numero_carta": "",
         "testo_carta": "ASSEGNABILE A QUALSIASI GUERRIERO, SE SEI UN FAMOSO COLLEZIONISTA. Il guerriero può lanciare tutti gli incantesimi dell'Arte dell'Esorcismo. Ogni 1D speso per gli incantesimi di Esorcismo vale 2D. Il guerriero guadagna un +5 in C e S, quando combatte gli Eretici, e un +3 in C e S, quando combatte guerrieri dell'Oscura Legione.",
-        "flavour_text": "",
         "keywords": ["Abilita l'Arte"],
-        "origine_storica": "",
-        "requisiti_speciali": [],
-        "immunita": [],
-        "vulnerabilita": [],
-        "incompatibile_con": [],
-        "potenzia": [],
         'valore_strategico': 10,
         "quantita": 3,
         "quantita_minima_consigliata": 2,
@@ -269,7 +224,6 @@ DATABASE_RELIQUIE = {
     "Il Portale Nero": {
         "nome": "Il Portale Nero",
         "valore": "5D",
-        "tipo": "",
         "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": ["Oscura Legione"],
@@ -291,16 +245,8 @@ DATABASE_RELIQUIE = {
             }
         ],
         "set_espansione": "Inquisition",
-        "numero_carta": "",
         "testo_carta": "PUOI ASSEGNARLO A UN GUERRIERO DELL'OSCURA LEGIONE, SE SEI UN FAMOSO COLLEZIONISTA. Ogni 5D spesi, questo guerriero può portare in combattimento un altro dei Tuoi guerrieri dell'Oscura Legione come rinforzo. Il gruppo somma i valori C e S per il combattimento. L'avversario può scegliere quale guerriero combattere.",
-        "flavour_text": "",
         "keywords": [],
-        "origine_storica": "",
-        "requisiti_speciali": [],
-        "immunita": [],
-        "vulnerabilita": [],
-        "incompatibile_con": [],
-        "potenzia": [],
         "valore_strategico": 8,
         "quantita": 2,
         "quantita_minima_consigliata": 1,
@@ -310,7 +256,6 @@ DATABASE_RELIQUIE = {
     "Shillelagh": {
         "nome": "Shillelagh",
         "valore": 0,
-        "tipo": "",
         "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": [],
@@ -340,16 +285,8 @@ DATABASE_RELIQUIE = {
             }
         ],
         "set_espansione": "Inquisition",
-        "numero_carta": "",
         "testo_carta": "ASSEGNABILE A UN QUALSIASI GUERRIERO, SE SEI UN FAMOSO COLLEZIONISTA. ARMA DA CORPO A CORPO. Il guerriero guadagna un +4 in C e può far scartare un qualsiasi guerriero non Imperiale non Personalità al costo di tre Azioni e 5D. Non guadagni Punti e questo non viene considerato un Attacco.",
-        "flavour_text": "",
         "keywords": [],
-        "origine_storica": "",
-        "requisiti_speciali": [],
-        "immunita": [],
-        "vulnerabilita": [],
-        "incompatibile_con": [],
-        "potenzia": [],
         "valore_strategico": 4,
         "quantita": 6,
         "quantita_minima_consigliata": 1,
@@ -359,7 +296,6 @@ DATABASE_RELIQUIE = {
     "Frammento Del Vero Chip": {
         "nome": "Frammento Del Vero Chip",
         "valore": 0,
-        "tipo": "",
         "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": ["Cybertronic"],
@@ -400,16 +336,8 @@ DATABASE_RELIQUIE = {
         ],
         "poteri": [],
         "set_espansione": "Inquisition",
-        "numero_carta": "",
         "testo_carta": "PUOI ASSEGNARLO A QUALSIASI GUERRIERO CYBERTRONIC, SE SEI UN FAMOSO COLLEZIONISTA. Le caratteristiche C, S, A e V del guerriero diventano uguali alla più elevata caratteristica delle quattro.",
-        "flavour_text": "",
         "keywords": [],
-        "origine_storica": "",
-        "requisiti_speciali": [],
-        "immunita": [],
-        "vulnerabilita": [],
-        "incompatibile_con": [],
-        "potenzia": [],
         "valore_strategico": 10,
         "quantita": 2,
         "quantita_minima_consigliata": 2,
@@ -419,7 +347,6 @@ DATABASE_RELIQUIE = {
     "Arsenale Infame": {
         "nome": "Arsenale Infame",
         "valore": 0,
-        "tipo": "",
         "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": ["Oscura Legione"],
@@ -441,16 +368,8 @@ DATABASE_RELIQUIE = {
             }
         ],
         "set_espansione": "Inquisition",
-        "numero_carta": "",
         "testo_carta": "ASSEGNABILE A QUALSIASI GUERRIERO DELL'OSCURA LEGIONE, SE SEI UN FAMOSO COLLEZIONISTA. Mentre è in gioco, le carte Equipaggiamento giocate sui guerrieri dell'Oscura Legione che vengono uccisi, non sono scartate. Puoi invece mescolarle nel Tuo mazzo di carte da Pescare. Se questo guerriero viene ucciso, il suo equipaggiamento è scartato insieme a questa carta.",
-        "flavour_text": "",
         "keywords": [],
-        "origine_storica": "",
-        "requisiti_speciali": [],
-        "immunita": [],
-        "vulnerabilita": [],
-        "incompatibile_con": [],
-        "potenzia": [],
         "valore_strategico": 10,
         "quantita": 1,
         "quantita_minima_consigliata": 1,
@@ -460,7 +379,6 @@ DATABASE_RELIQUIE = {
     "Teschio Di Krynston": {
         "nome": "Teschio Di Krynston",
         "valore": 0,
-        "tipo": "",
         "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": ["Oscura Legione"],
@@ -480,16 +398,8 @@ DATABASE_RELIQUIE = {
         ],
         "poteri": [],
         "set_espansione": "Inquisition",
-        "numero_carta": "",
         "testo_carta": "PUOI ASSEGNARLO A QUALSIASI GUERRIERO DELL'OSCURA LEGIONE, SE SEI UN FAMOSO COLLEZIONISTA. Mentre in gioco, i Tuoi guerrieri dell'Oscura Legione che uccidono Seguaci di Apostoli diversi guadagnano 4 punti in più.",
-        "flavour_text": "",
         "keywords": [],
-        "origine_storica": "",
-        "requisiti_speciali": [],
-        "immunita": [],
-        "vulnerabilita": [],
-        "incompatibile_con": [],
-        "potenzia": [],
         "valore_strategico": 8,
         "quantita": 5,
         "quantita_minima_consigliata": 3,
@@ -499,7 +409,6 @@ DATABASE_RELIQUIE = {
     "Globo Dei Servi Minori": {
         "nome": "Globo Dei Servi Minori",
         "valore": 0,
-        "tipo": "",
         "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": ["Oscura Legione"],
@@ -540,16 +449,8 @@ DATABASE_RELIQUIE = {
         ],
         "poteri": [],
         "set_espansione": "Inquisition",
-        "numero_carta": "",
         "testo_carta": "ASSEGNABILE A UN GUERRIERO DELL'OSCURA LEGIONE, SE SEI UN FAMOSO COLLEZIONISTA. Mentre è in gioco, tutti i Tuoi LEGIONARI NON MORTI, URLANTI, BENEDETTI, DI SEMAI e i Tuoi FIGLI DI ILIAN triplicano i loro valori normali C, S, A e V. Quando li introduci in gioco, paga solo il V normale.",
-        "flavour_text": "",
         "keywords": [],
-        "origine_storica": "",
-        "requisiti_speciali": [],
-        "immunita": [],
-        "vulnerabilita": [],
-        "incompatibile_con": [],
-        "potenzia": [],
         "valore_strategico": 8,
         "quantita": 5,
         "quantita_minima_consigliata": 1,
@@ -559,7 +460,6 @@ DATABASE_RELIQUIE = {
     "Maschera Delle Vestali": {
         "nome": "Maschera Delle Vestali",
         "valore": 0,
-        "tipo": "",
         "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": ["Fratellanza"],
@@ -581,16 +481,8 @@ DATABASE_RELIQUIE = {
             }
         ],
         "set_espansione": "Inquisition",
-        "numero_carta": "",
         "testo_carta": "PUOI ASSEGNARLA A QUALSIASI GUERRIERO DELLA FRATELLANZA, SE SEI UN FAMOSO COLLEZIONISTA. Ogni volta che il possessore di questo guerriero introduce in gioco una carta, può subito pescarne dal mazzo un'altra per rimpiazzarla. Le carte scartate non vengono rimpiazzate in questo modo.",
-        "flavour_text": "",
         "keywords": [],
-        "origine_storica": "",
-        "requisiti_speciali": [],
-        "immunita": [],
-        "vulnerabilita": [],
-        "incompatibile_con": [],
-        "potenzia": [],
         "valore_strategico": 2,
         "quantita": 3,
         "quantita_minima_consigliata": 1,
@@ -600,7 +492,6 @@ DATABASE_RELIQUIE = {
     "Portatore Di Luce": {
         "nome": "Portatore Di Luce",
         "valore": 0,
-        "tipo": "",
         "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": ["Fratellanza"],
@@ -646,16 +537,8 @@ DATABASE_RELIQUIE = {
             }
         ],
         "set_espansione": "Inquisition",
-        "numero_carta": "",
         "testo_carta": "ASSEGNABILE A UN GUERRIERO DELLA FRATELLANZA, SE SEI UN FAMOSO COLLEZIONISTA. ARMA DA CORPO A CORPO. Il guerriero guadagna un +7 in C e un +3 in A. I guerrieri dell'Oscura Legione feriti dal Portatore di Luce sono automaticamente uccisi. Se assegnata a un CARDINALE, i Tuoi guerrieri della Fratellanza considerano tutti gli INCANTESIMI PERSONALI DI COMBATTIMENTO come INCANTESIMI DI COMBATTIMENTO.",
-        "flavour_text": "",
         "keywords": [],
-        "origine_storica": "",
-        "requisiti_speciali": [],
-        "immunita": [],
-        "vulnerabilita": [],
-        "incompatibile_con": [],
-        "potenzia": [],
         "valore_strategico": 10,
         "quantita": 2,
         "quantita_minima_consigliata": 1,
@@ -665,7 +548,6 @@ DATABASE_RELIQUIE = {
     "Missione Modificata": {
         "nome": "Missione Modificata",
         "valore": 0,
-        "tipo": "",
         "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": ["Capitol"],
@@ -687,16 +569,8 @@ DATABASE_RELIQUIE = {
             }
         ],
         "set_espansione": "Inquisition",
-        "numero_carta": "",
         "testo_carta": "ASSEGNABILE A QUALSIASI GUERRIERO CAPITOL, SE SEI UN FAMOSO COLLEZIONISTA. Mentre questa carta è in gioco, durante il Tuo Turno puoi trasformare fino a tre Azioni in Azioni di Attacco. Solo i guerrieri Capitol possono compiere Azioni di Attacco extra. Tutte le Azioni trasformate si aggiungono alla Tua Azione di Attacco normale.",
-        "flavour_text": "",
         "keywords": [],
-        "origine_storica": "",
-        "requisiti_speciali": [],
-        "immunita": [],
-        "vulnerabilita": [],
-        "incompatibile_con": [],
-        "potenzia": [],
         "valore_strategico": 10,
         "quantita": 1,
         "quantita_minima_consigliata": 1,
@@ -706,7 +580,6 @@ DATABASE_RELIQUIE = {
     "Armatura Di Empieta": {
         "nome": "Armatura Di Empieta",
         "valore": 0,
-        "tipo": "",
         "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": ["Oscura Legione"],
@@ -745,16 +618,8 @@ DATABASE_RELIQUIE = {
             }
         ],
         "set_espansione": "Inquisition",
-        "numero_carta": "",
         "testo_carta": "ASSEGNABILE A QUALSIASI GUERRIERO DELL'OSCURA LEGIONE, SE SEI UN FAMOSO COLLEZIONISTA. ARMATURA. +4 in A. Chi la utilizza è immune a tutti gli effetti dell'Arte e può ricevere tutti i Doni degli Apostoli. Un guerriero può essere equipaggiato con una sola ARMATURA.",
-        "flavour_text": "",
         "keywords": [],
-        "origine_storica": "",
-        "requisiti_speciali": [],
-        "immunita": [],
-        "vulnerabilita": [],
-        "incompatibile_con": [],
-        "potenzia": [],
         "valore_strategico": 10,
         "quantita": 5,
         "quantita_minima_consigliata": 2,
@@ -764,7 +629,6 @@ DATABASE_RELIQUIE = {
     "Pergamena D'Invocazione Sacrilega": {
         "nome": "Pergamena D'Invocazione Sacrilega",
         "valore": 0,
-        "tipo": "",
         "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": ["Oscura Legione"],
@@ -787,16 +651,8 @@ DATABASE_RELIQUIE = {
             }
         ],
         "set_espansione": "Inquisition",
-        "numero_carta": "",
         "testo_carta": "ASSEGNABILE A QUALSIASI GUERRIERO DELL'OSCURA LEGIONE, SE SEI UN FAMOSO COLLEZIONISTA. Al costo di tre Azioni, eliminando questa carta puoi evocare un Apostolo dalla tua Collezione. L'Apostolo è subito inserito gratis nel Tuo Schieramento",
-        "flavour_text": "",
         "keywords": [],
-        "origine_storica": "",
-        "requisiti_speciali": [],
-        "immunita": [],
-        "vulnerabilita": [],
-        "incompatibile_con": [],
-        "potenzia": [],
         "valore_strategico": 10,
         "quantita": 3,
         "quantita_minima_consigliata": 1,
@@ -807,7 +663,6 @@ DATABASE_RELIQUIE = {
     "Liber Ereticus": {
         "nome": "Liber Ereticus",
         "valore": 0,
-        "tipo": "",
         "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": ["Fratellanza"],
@@ -829,16 +684,8 @@ DATABASE_RELIQUIE = {
             }
         ],
         "set_espansione": "Inquisition",
-        "numero_carta": "",
         "testo_carta": "ASSEGNABILE A QUALSIASI GUERRIERO DELLA FRATELLANZA DI VALORE 6 O MAGGIORE, SE SEI UN FAMOSO COLLEZIONISTA. Quando la carta è in gioco, tutti gli Eretici vengono scartati. Mentre è in gioco, non si possono introdurre Eretici, e i guerrieri convertiti Eretici, sono scartati senza guadagnare alcun punto.",
-        "flavour_text": "",
         "keywords": ["Eretico"],
-        "origine_storica": "",
-        "requisiti_speciali": [],
-        "immunita": [],
-        "vulnerabilita": [],
-        "incompatibile_con": [],
-        "potenzia": [],
         "valore_strategico": 2,
         "quantita": 4,
         "quantita_minima_consigliata": 1,
@@ -848,7 +695,6 @@ DATABASE_RELIQUIE = {
     "Necromacchina": {
         "nome": "Necromacchina",
         "valore": 0,
-        "tipo": "",
         "rarity": "Common",
         "restrizioni": {
             "fazioni_permesse": ["Oscura Legione"],
@@ -870,16 +716,8 @@ DATABASE_RELIQUIE = {
             }
         ],
         "set_espansione": "Inquisition",
-        "numero_carta": "",
         "testo_carta": "PUOI ASSOCIARLA A UNA CITTADELLA NEL TUO SCHIERAMENTO, SE SEI UN FAMOSO COLLEZIONISTA. Ogni volta che uccidi un Doomtrooper, PUOI cercare un guerriero dell'Oscura Legione non-Personalità nella Tua Collezione, il cui V non sia più alto di quello del guerriero ucciso, e metterlo nel Tuo Schieramento. Se fai questo, non guadagni punti per l'uccisione.",
-        "flavour_text": "",
         "keywords": [],
-        "origine_storica": "",
-        "requisiti_speciali": [],
-        "immunita": [],
-        "vulnerabilita": [],
-        "incompatibile_con": [],
-        "potenzia": [],
         "valore_strategico": 1,
         "quantita": 2,
         "quantita_minima_consigliata": 1,
@@ -889,7 +727,6 @@ DATABASE_RELIQUIE = {
     "Il Falcone Dei Pellegrini": {
         "nome": "Il Falcone Dei Pellegrini",
         "valore": 0,
-        "tipo": "",
         "rarity": "Common",
         "restrizioni": {
             "fazioni_permesse": [
@@ -915,16 +752,8 @@ DATABASE_RELIQUIE = {
             }
         ],
         "set_espansione": "Inquisition",
-        "numero_carta": "",
         "testo_carta": "PUOI ASSEGNARLO A UN GUERRIERO DELLA FRATELLANZA, SE SEI UN FAMOSO COLLEZIONISTA. Il Falcone può conservare un incantesimo dell'Arte. Metti un qualsiasi incantesimo a faccia in giù sotto il Falcone. Il guerriero non ha bisogno di essere un Maestro in quell'Arte. Egli potrà lanciare l'incantesimo in ogni momento. L'incantesimo rimane con il Falcone dopo essere stato lanciato. Potrà essere lanciato nuovamente, ma una sola volta tra una Fase Pescare e l'altra.",
-        "flavour_text": "",
         "keywords": [],
-        "origine_storica": "",
-        "requisiti_speciali": [],
-        "immunita": [],
-        "vulnerabilita": [],
-        "incompatibile_con": [],
-        "potenzia": [],
         "valore_strategico": 2,
         "quantita": 1,
         "quantita_minima_consigliata": 1,
@@ -934,7 +763,6 @@ DATABASE_RELIQUIE = {
     "Meccanismo Temporale": {
         "nome": "Meccanismo Temporale",
         "valore": 0,
-        "tipo": "",
         "rarity": "Common",
         "restrizioni": {
             "fazioni_permesse": [
@@ -960,16 +788,8 @@ DATABASE_RELIQUIE = {
             }
         ],
         "set_espansione": "Inquisition",
-        "numero_carta": "",
         "testo_carta": "ASSEGNABILE A QUALSIASI GUERRIERO BAUHAUS, SE SEI UN FAMOSO COLLEZIONISTA. Mentre è in gioco, puoi eseguire quattro Azioni ogni Turno ed eseguirne un'altra (ma solo una) se spendi 5D. Puoi comunque eseguire una sola Azione di Attacco e deve essere compiuta per ultima.",
-        "flavour_text": "",
         "keywords": [],
-        "origine_storica": "",
-        "requisiti_speciali": [],
-        "immunita": [],
-        "vulnerabilita": [],
-        "incompatibile_con": [],
-        "potenzia": [],
         "valore_strategico": 1,
         "quantita": 4,
         "quantita_minima_consigliata": 7,
@@ -1037,7 +857,7 @@ def get_reliquie_per_tipo(tipo_reliquia: str) -> Dict[str, Dict[str, Any]]:
     reliquie_tipo = {}
     
     for nome_reliquia, dati_reliquia in DATABASE_RELIQUIE.items():
-        if dati_reliquia["tipo"] == tipo_reliquia:
+        if dati_reliquia.get("tipo", "") == tipo_reliquia:
             reliquie_tipo[nome_reliquia] = dati_reliquia
     
     return reliquie_tipo
@@ -1200,7 +1020,7 @@ def get_statistiche_database() -> Dict[str, Any]:
     
     for dati in DATABASE_RELIQUIE.values():
         # Tipo reliquia
-        tipo = dati["tipo"]
+        tipo = dati.get("tipo", "")
         tipi[tipo] = tipi.get(tipo, 0) + 1
         
         # Rarità
@@ -1347,7 +1167,7 @@ def cerca_reliquie_avanzata(filtri: Dict[str, Any]) -> Dict[str, Dict[str, Any]]
         
         # Filtro per tipo
         if "tipo" in filtri:
-            if dati_reliquia["tipo"] != filtri["tipo"]:
+            if dati_reliquia.get("tipo", "") != filtri["tipo"]:
                 include = False
         
         # Filtro per keyword

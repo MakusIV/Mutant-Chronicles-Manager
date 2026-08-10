@@ -550,7 +550,7 @@ class Reliquia:
         """Crea una Reliquia da un dizionario"""
         reliquia = cls(data["nome"], data["valore"])
         
-        reliquia.tipo = TipoReliquia(data["tipo"])
+        reliquia.tipo = TipoReliquia(data.get("tipo", ""))
         reliquia.rarity = Rarity(data["rarity"])
         
         # Ricostruisce restrizioni
@@ -599,17 +599,17 @@ class Reliquia:
             reliquia.poteri.append(potere)
         
         reliquia.set_espansione = Set_Espansione(data["set_espansione"])
-        reliquia.numero_carta = data["numero_carta"]
+        reliquia.numero_carta = data.get("numero_carta", "")
         reliquia.testo_carta = data["testo_carta"]
-        reliquia.flavour_text = data["flavour_text"]
+        reliquia.flavour_text = data.get("flavour_text", "")
         reliquia.keywords = data["keywords"]
-        reliquia.origine_storica = data["origine_storica"]
-        reliquia.requisiti_speciali = data["requisiti_speciali"]
-        reliquia.immunita = data["immunita"]
-        reliquia.vulnerabilita = data["vulnerabilita"]
+        reliquia.origine_storica = data.get("origine_storica", "")
+        reliquia.requisiti_speciali = data.get("requisiti_speciali", [])
+        reliquia.immunita = data.get("immunita", [])
+        reliquia.vulnerabilita = data.get("vulnerabilita", [])
 
-        reliquia.incompatibile_con = data["incompatibile_con"]
-        reliquia.potenzia = data["potenzia"]
+        reliquia.incompatibile_con = data.get("incompatibile_con", [])
+        reliquia.potenzia = data.get("potenzia", [])
 
         reliquia.valore_strategico = data["valore_strategico"]
         reliquia.quantita = data.get("quantita")

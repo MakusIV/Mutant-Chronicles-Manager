@@ -564,9 +564,9 @@ class Arte:
             arte.icona_gestione = TipoIcona(data["icona_gestione"])
         
         arte.set_espansione = data["set_espansione"]
-        arte.numero_carta = data["numero_carta"]
+        arte.numero_carta = data.get("numero_carta", "")
         arte.testo_carta = data["testo_carta"]
-        arte.flavour_text = data["flavour_text"]
+        arte.flavour_text = data.get("flavour_text", "")
         arte.keywords = data["keywords"]
         arte.restrizioni = data["restrizioni"]
         arte.valore_strategico = data["valore_strategico"]
@@ -580,10 +580,10 @@ class Arte:
         arte.contatori_speciali = data["contatori_speciali"]
         
         # Ripristina stato di gioco
-        stato = data["stato_gioco"]
-        arte.in_gioco = stato["in_gioco"]
-        arte.utilizzata = stato["utilizzata"]
-        arte.bersagli_attuali = stato["bersagli_attuali"]
+        stato = data.get("stato_gioco", {})
+        arte.in_gioco = stato.get("in_gioco", False)
+        arte.utilizzata = stato.get("utilizzata", False)
+        arte.bersagli_attuali = stato.get("bersagli_attuali", [])
         
         # Gestione punti destino spesi (nuovo campo)
         if "punti_destino_spesi" in stato:

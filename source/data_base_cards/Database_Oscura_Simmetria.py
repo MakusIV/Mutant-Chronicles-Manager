@@ -27,7 +27,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Permanente",
         "timing": "In Ogni Momento",
         "set_espansione": "Base",
-        "numero_carta": "",       
         "effetti": [
             {
                 "nome_effetto": "Addormentare Guerriero",
@@ -41,19 +40,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],	 
         "testo_carta": "DONO DI MUAWIJHE. Al costo di un'Azione questo guerriero può addormentare un guerriero avversario. Il guerriero addormentato non potrà attaccare o essere attaccato.",
-        "flavour_text": "",
         "keywords": ["Seguace di Muawijhe"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": ["Solo Seguaci di Muawijhe"],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 1,
         "quantita": 2,
         "quantita_minima_consigliata": 1,
@@ -71,7 +63,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Permanente",
         "timing": "In Ogni Momento",
         "set_espansione": "Base",
-        "numero_carta": "",       
         "effetti": [
             {
                 "nome_effetto": "Penalità Caratteristiche",
@@ -85,19 +76,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],	 
         "testo_carta": "DONO DELL'OSCURA LEGIONE. Gli avversari del guerriero soffrono un -2 di penalità sulle loro caratteristiche C e S.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 8,
         "quantita": 8,
         "quantita_minima_consigliata": 3,
@@ -115,7 +99,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Permanente",
         "timing": "In Ogni Momento",
         "set_espansione": "Base",
-        "numero_carta": "",       
         "effetti": [
             {
                 "nome_effetto": "Paralizzare per Terrore",
@@ -129,19 +112,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],	 
         "testo_carta": "DONO DELL'OSCURA SIMMETRIA. Gli avversari di questo guerriero sono paralizzati dal Terrore e subiscono un -1 in A.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 4,
         "quantita": 8,
         "quantita_minima_consigliata": 1,
@@ -159,7 +135,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Permanente",
         "timing": "In Ogni Momento",
         "set_espansione": "Base",
-        "numero_carta": "",       
         "effetti": [
             {
                 "nome_effetto": "Uccide Automaticamente",
@@ -173,19 +148,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],	 
         "testo_carta": "DONO DI ILIAN. I guerrieri feriti dal possessore di questo Dono sono automaticamente uccisi.",
-        "flavour_text": "",
         "keywords": ["Seguace di Ilian"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": ["Solo Seguaci di Ilian"],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 10,
         "quantita": 3,
         "quantita_minima_consigliata": 2,
@@ -203,7 +171,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Permanente",
         "timing": "In Ogni Momento",
         "set_espansione": "Base",
-        "numero_carta": "",       
         "effetti": [
             {
                 "nome_effetto": "Crea Magico Fuoco Oscuro",
@@ -217,19 +184,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],	 
         "testo_carta": "DONO DELL'OSCURA SIMMETRIA. Nelle mani del guerriero si crea un Magico Fuoco Oscuro che gli conferisce un +1 in C.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 4,
         "quantita": 6,
         "quantita_minima_consigliata": 1,
@@ -247,7 +207,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Permanente",
         "timing": "In Ogni Momento",
         "set_espansione": "Base",
-        "numero_carta": "",       
         "effetti": [
             {
                 "nome_effetto": "Immune agli effetti dell'Oscura Simmetria",
@@ -261,19 +220,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],	 
         "testo_carta": "DONO DI ILIAN. Il guerriero in possesso di questo Dono sarà immune agli effetti dell'Oscura Simmetria e alle Magiche Arti.",
-        "flavour_text": "",
         "keywords": ["Seguace di Ilian"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": ["Solo Seguaci di Ilian"],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 1,
         "quantita": 2,
         "quantita_minima_consigliata": 1,
@@ -291,7 +243,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Permanente",
         "timing": "In Ogni Momento",
         "set_espansione": "Base",
-        "numero_carta": "",       
         "effetti": [
             {
                 "nome_effetto": "Bonus Caratteristiche",
@@ -305,19 +256,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],	 
         "testo_carta": "DONO DI SEMAI. Il guerriero guadagna un +2 in C e S.",
-        "flavour_text": "",
         "keywords": ["Seguace di Semai"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": ["Solo Seguaci di Semai"],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 8,
         "quantita": 3,
         "quantita_minima_consigliata": 2,
@@ -335,7 +279,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Istantanea",
         "timing": "In Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",       
         "effetti": [
             {
                 "nome_effetto": "Cancella Combattimento",
@@ -349,19 +292,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],	 
         "testo_carta": "DONO DI SEMAI. Il guerriero può, in ogni momento, cancellare un combattimento nel quale è coinvolto. Tutte le carte giocate dai giocatori durante il combattimento sono scartate. La fase di combattimento è finita, e il guerriero deve immediatamente andare in copertura. Questo gli costerà 3D, ma non richiederà la spesa di alcuna Azione.",
-        "flavour_text": "",
         "keywords": ["Seguace di Semai"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": ["Solo Seguaci di Semai"],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 10,
         "quantita": 3,
         "quantita_minima_consigliata": 2,
@@ -379,7 +315,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Permanente",
         "timing": "In Ogni Momento",
         "set_espansione": "Base",
-        "numero_carta": "",       
         "effetti": [
             {
                 "nome_effetto": "Bonus Azioni",
@@ -393,19 +328,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],	 
         "testo_carta": "DONO DELL'OSCURA SIMMETRIA. Il guerriero guadagna un +1 in A.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 4,
         "quantita": 5,
         "quantita_minima_consigliata": 1,
@@ -423,7 +351,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Fino Fine Turno",
         "timing": "Turno Proprio",
         "set_espansione": "Base",
-        "numero_carta": "",       
         "effetti": [
             {
                 "nome_effetto": "Controlla Guerriero Nemico",
@@ -437,19 +364,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],	 
         "testo_carta": "DONO DI SEMAI. Una volta per Turno, al costo di 3 Azioni, puoi ordinare a un Guerriero nemico di attaccare o di non attaccare durante il Suo Turno. Chiaramente il giocatore avversario sarà libera di agire con gli altri guerrieri in Suo possesso.",
-        "flavour_text": "",
         "keywords": ["Seguace di Semai"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": ["Solo Seguaci di Semai"],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 1,
         "quantita": 1,
         "quantita_minima_consigliata": 1,
@@ -467,7 +387,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Permanente",
         "timing": "In Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",       
         "effetti": [
             {
                 "nome_effetto": "Penalità Azioni",
@@ -481,19 +400,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],	 
         "testo_carta": "DONO DI DEMNOGONIS. Tutti i guerrieri che combattono contro il possessore di questo Dono ricevono una penalità di -2 in A.",
-        "flavour_text": "",
         "keywords": ["Seguace di Demnogonis"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": ["Solo Seguaci di Demnogonis"],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 8,
         "quantita": 2,
         "quantita_minima_consigliata": 2,
@@ -511,7 +423,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Istantanea",
         "timing": "In Ogni Momento",
         "set_espansione": "Base",
-        "numero_carta": "",       
         "effetti": [
             {
                 "nome_effetto": "Invia Sogni Orribili",
@@ -525,19 +436,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],	 
         "testo_carta": "DONO DI MUAWIJHE. Spendendo 5D, in ogni momento, questo guerriero può inviare Sogni Orribili a un guerriero nemico, costringendo ad Andare in Copertura. Gira la carta del guerriero a faccia in giù.",
-        "flavour_text": "",
         "keywords": ["Seguace di Muawijhe"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": ["Solo Seguaci di Muawijhe"],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 2,
         "quantita": 6,
         "quantita_minima_consigliata": 1,
@@ -555,7 +459,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Istantanea",
         "timing": "In Ogni Momento",
         "set_espansione": "Base",
-        "numero_carta": "",       
         "effetti": [
             {
                 "nome_effetto": "Guarisce Nefarita",
@@ -569,13 +472,7 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],	 
         "testo_carta": "DONO DI ALGEROTH. Può solo essere assegnato a un Nefarita di qualsiasi Apostolo. Se il Nefarita è ferito, può guarire al costo di tre Azioni",
-        "flavour_text": "",
         "keywords": ["Nefarita", "Seguace di Algeroth"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         # «DONO DI ALGEROTH. Può solo essere assegnato a un Nefarita di qualsiasi
         # Apostolo»: il dono è di Algeroth, ma il destinatario non deve esserne Seguace.
         # `Solo Seguaci di Algeroth` contraddiceva il testo e restringeva i destinatari;
@@ -586,7 +483,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 4,
         "quantita": 2,
         "quantita_minima_consigliata": 1,
@@ -604,7 +500,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Permanente",
         "timing": "In Ogni Momento",
         "set_espansione": "Base",
-        "numero_carta": "",       
         "effetti": [
             {
                 "nome_effetto": "Penalità Azioni Avversari",
@@ -618,19 +513,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],	 
         "testo_carta": "DONO DI ALGEROTH. Tutti gli avversari di questo guerriero subiscono una penalità un -2 in A.",
-        "flavour_text": "",
         "keywords": ["Seguace di Algeroth"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": ["Solo Seguaci di Algeroth"],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 8,
         "quantita": 8,
         "quantita_minima_consigliata": 3,
@@ -648,7 +536,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Istantanea",
         "timing": "Turno Proprio",
         "set_espansione": "Base",
-        "numero_carta": "",       
         "effetti": [
             {
                 "nome_effetto": "Infligge Danno a Tutti",
@@ -662,19 +549,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],	 
         "testo_carta": "DONO DI MUAWIJHE. Una volta per Turno, al costo di un'Azione, questo guerriero può invocare il VENTO DELLA PAZZIA. Invocare il Vento non viene considerato un'Azione d'Attacco. Per ogni 5D spesi, è inflitto un Punto Danno su ogni guerriero in gioco, incluso l'Evocatore. Se i Punti Danno eguagliano o superano A, allora il guerriero è ferito.",
-        "flavour_text": "",
         "keywords": ["Seguace di Muawijhe"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": ["Solo Seguaci di Muawijhe"],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 6,
         "quantita": 4,
         "quantita_minima_consigliata": 1,
@@ -692,7 +572,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Istantanea",
         "timing": "In Ogni Momento",
         "set_espansione": "Base",
-        "numero_carta": "",       
         "effetti": [
             {
                 "nome_effetto": "Assegna Carte",
@@ -706,19 +585,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],	 
         "testo_carta": "DONO DI ALGEROTH. Spendendo in qualsiasi momento 10D, questo guerriero potrà scegliere un'Arma o una carta di Equipaggiamento in gioco e scartarla.",
-        "flavour_text": "",
         "keywords": ["Seguace di Algeroth"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": ["Solo Seguaci di Algeroth"],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 1,
         "quantita": 2,
         "quantita_minima_consigliata": 1,
@@ -736,7 +608,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Istantanea",
         "timing": "In Ogni Momento",
         "set_espansione": "Base",
-        "numero_carta": "",       
         "effetti": [
             {
                 "nome_effetto": "Assegna Carte",
@@ -750,19 +621,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],	 
         "testo_carta": "DONO DI DEMNOGONIS. Spendendo 10D questo guerriero potrà scegliere un'Arma o una carta Equipaggiamento del nemico e scartarla.",
-        "flavour_text": "",
         "keywords": ["Seguace di Demnogonis"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": ["Solo Seguaci di Demnogonis"],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 1,
         "quantita": 1,
         "quantita_minima_consigliata": 1,
@@ -780,7 +644,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Permanente",
         "timing": "In Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",       
         "effetti": [
             {
                 "nome_effetto": "Uccide Automaticamente",
@@ -794,19 +657,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],	 
         "testo_carta": "DONO DI ALGEROTH. I guerrieri feriti dal possessore di questo Dono sono automaticamente uccisi.",
-        "flavour_text": "",
         "keywords": ["Seguace di Algeroth"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": ["Solo Seguaci di Algeroth"],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 10,
         "quantita": 4,
         "quantita_minima_consigliata": 2,
@@ -824,7 +680,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Permanente",
         "timing": "In Ogni Momento",
         "set_espansione": "Base",
-        "numero_carta": "",       
         "effetti": [
             {
                 "nome_effetto": "Bonus Caratteristiche",
@@ -838,19 +693,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],	 
         "testo_carta": "DONO DI ILIAN. Le C e S del guerriero guadagnano un bonus di un +2.",
-        "flavour_text": "",
         "keywords": ["Seguace di Ilian"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": ["Solo Seguaci di Ilian"],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 1,
         "quantita": 6,
         "quantita_minima_consigliata": 1,
@@ -868,7 +716,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Permanente",
         "timing": "In Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",       
         "effetti": [
             {
                 "nome_effetto": "Uccide Automaticamente",
@@ -882,19 +729,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],	 
         "testo_carta": "DONO DI DEMNOGONIS. Gli avversari feriti da questo guerriero, sono automaticamente morti.",
-        "flavour_text": "",
         "keywords": ["Seguace di Demnogonis"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": ["Solo Seguaci di Demnogonis"],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 10,
         "quantita": 2,
         "quantita_minima_consigliata": 2,
@@ -912,7 +752,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Istantanea",
         "timing": "In Ogni Momento",
         "set_espansione": "Base",
-        "numero_carta": "",       
         "effetti": [
             {
                 "nome_effetto": "Osserva Carte Avversario",
@@ -926,13 +765,7 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],	 
         "testo_carta": "DONO DI ALGEROTH. Può solo essere assegnato a un Nefarita di qualsiasi Apostolo. Al costo di un'Azione, puoi guardare le carte in mano a un altro giocatore.",
-        "flavour_text": "",
         "keywords": ["Nefarita", "Seguace di Algeroth"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         # «DONO DI ALGEROTH. Può solo essere assegnato a un Nefarita di qualsiasi
         # Apostolo»: il dono è di Algeroth, ma il destinatario non deve esserne Seguace.
         # `Solo Seguaci di Algeroth` contraddiceva il testo e restringeva i destinatari;
@@ -943,7 +776,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 6,
         "quantita": 2,
         "quantita_minima_consigliata": 1,
@@ -961,7 +793,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Permanente",
         "timing": "In Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",       
         "effetti": [
             {
                 "nome_effetto": "Modifica Tattica Combattimento",
@@ -975,19 +806,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],	 
         "testo_carta": "DONO DI MUAWIJHE. Questo guerriero può cambiare la Tattica di Combattimento scelta per quel combattimento.",
-        "flavour_text": "",
         "keywords": ["Seguace di Muawijhe"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": ["Solo Seguaci di Muawijhe"],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 10,
         "quantita": 2,
         "quantita_minima_consigliata": 1,
@@ -1005,7 +829,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Permanente",
         "timing": "In Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",       
         "effetti": [
             {
                 "nome_effetto": "Penalità Caratteristiche Avversari",
@@ -1019,19 +842,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],	 
         "testo_carta": "DONO DI MUAWIJHE. Tutti i guerrieri che combattono contro il possessore di questo Dono ricevono una penalità di -2 in C e S.",
-        "flavour_text": "",
         "keywords": ["Seguace di Muawijhe"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": ["Solo Seguaci di Muawijhe"],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 8,
         "quantita": 4,
         "quantita_minima_consigliata": 2,
@@ -1051,7 +867,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Istantanea",
         "timing": "Turno Proprio",
         "set_espansione": "Inquisition",
-        "numero_carta": "",       
         "effetti": [
             {
                 "nome_effetto": "Cerca Carta Equipaggiamento",
@@ -1065,19 +880,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],	 
         "testo_carta": "DONO DI ALGEROTH. Al costo di tre Azioni, questo guerriero può cercare nel tuo mazzo di carte da Pescare una qualsiasi carta Equipaggiamento dell'Oscura Legione ed equipaggiarsi con quella. Scarta questa carta dopo l'uso.",
-        "flavour_text": "",
         "keywords": ["Seguace di Algeroth"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": ["Solo Seguaci di Algeroth"],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 7,
         "quantita": 4,
         "quantita_minima_consigliata": 2,
@@ -1095,7 +903,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Permanente",
         "timing": "In Ogni Momento",
         "set_espansione": "Inquisition",
-        "numero_carta": "",       
         "effetti": [
             {
                 "nome_effetto": "Bonus Caratteristiche",
@@ -1109,19 +916,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],	 
         "testo_carta": "DONO DELL'OSCURA SIMMETRIA. PUÒ SOLO ESSERE ASSEGNATA AGLI ERETICI. L'Eretico guadagna un +2 in C, S, A e V.",
-        "flavour_text": "",
         "keywords": ["Eretico"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": ["Solo Eretici"],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 8,
         "quantita": 5,
         "quantita_minima_consigliata": 2,
@@ -1139,7 +939,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Permanente",
         "timing": "In Ogni Momento",
         "set_espansione": "Inquisition",
-        "numero_carta": "",       
         "effetti": [
             {
                 "nome_effetto": "Bonus Caratteristiche",
@@ -1153,19 +952,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],	 
         "testo_carta": "DONO DELL'OSCURA SIMMETRIA. PUÒ SOLO ESSERE ASSEGNATA AGLI ERETICI. L'Eretico guadagna un +1 in C, S, A e V.",
-        "flavour_text": "",
         "keywords": ["Eretico"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": ["Solo Eretici"],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 4,
         "quantita": 19,
         "quantita_minima_consigliata": 2,
@@ -1183,7 +975,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Permanente",
         "timing": "In Ogni Momento",
         "set_espansione": "Inquisition",
-        "numero_carta": "",       
         "effetti": [
             {
                 "nome_effetto": "Copia Abilità Guerriero",
@@ -1197,19 +988,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],	 
         "testo_carta": "DONO DI ILIAN. Scegli un guerriero non-Personalità in gioco. Il guerriero che riceve questo dono, ha ora tutte le abilità (non C, S, A e V) segnate sulla carta del guerriero scelto, finché questa carta è in gioco. Puoi scegliere il guerriero che desideri copiare solo al momento in cui giochi questa carta e non lo puoi più modificare in seguito.",
-        "flavour_text": "",
         "keywords": ["Seguace di Ilian"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": ["Solo Seguaci di Ilian", "Non può essere usato su Personalita"],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 10,
         "quantita": 4,
         "quantita_minima_consigliata": 1,
@@ -1227,7 +1011,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Istantanea",
         "timing": "In Ogni Momento",
         "set_espansione": "Inquisition",
-        "numero_carta": "",       
         "effetti": [
             {
                 "nome_effetto": "Osserva Carte Avversario",
@@ -1241,19 +1024,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],	 
         "testo_carta": "DONO DI SEMAI. Al costo di due Azioni, questo guerriero Ti permette di vedere le carte in mano ad un Tuo avversario.",
-        "flavour_text": "",
         "keywords": ["Seguace di Semai"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": ["Solo Seguaci di Semai"],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 8,
         "quantita": 9,
         "quantita_minima_consigliata": 1,
@@ -1271,7 +1047,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Permanente",
         "timing": "In Ogni Momento",
         "set_espansione": "Inquisition",
-        "numero_carta": "",       
         "effetti": [
             {
                 "nome_effetto": "Bonus Caratteristiche",
@@ -1285,19 +1060,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],	 
         "testo_carta": "DONO DELL'OSCURA SIMMETRIA. PUÒ SOLO ESSERE ASSEGNATO AGLI ERETICI. L'Eretico guadagna un +4 in C, S, A e V.",
-        "flavour_text": "",
         "keywords": ["Eretico"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": ["Solo Eretici"],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 10,
         "quantita": 2,
         "quantita_minima_consigliata": 1,
@@ -1315,7 +1083,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Permanente",
         "timing": "In Combattimento",
         "set_espansione": "Inquisition",
-        "numero_carta": "",
         "effetti": [
             {
                 "nome_effetto": "Modifica Azione Avversari",
@@ -1329,19 +1096,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],
         "testo_carta": "DONO DELL'OSCURA SIMMETRIA. PUÒ SOLO ESSERE ASSEGNATO AGLI ERETICI. Gli avversari dell'Eretico sono accecati e in combattimento non possono rispondere. L'Eretico colpisce sempre per primo nel combattimento e, dopo che l'Eretico ha attaccato il suo avversario, il combattimento ha termine.",
-        "flavour_text": "",
         "keywords": ["Eretico"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": ["Solo Eretici"],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 2,
         "quantita": 2,
         "quantita_minima_consigliata": 1,
@@ -1359,7 +1119,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Permanente",
         "timing": "In Ogni Momento",
         "set_espansione": "Inquisition",
-        "numero_carta": "",       
         "effetti": [
             {
                 "nome_effetto": "Bonus Caratteristiche",
@@ -1373,19 +1132,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],	 
         "testo_carta": "DONO DELL'OSCURA SIMMETRIA. PUÒ SOLO ESSERE ASSEGNATA AGLI ERETICI. L'Eretico guadagna un +5 in C, S, A e V.",
-        "flavour_text": "",
         "keywords": ["Eretico"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": ["Solo Eretici"],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 10,
         "quantita": 2,
         "quantita_minima_consigliata": 2,
@@ -1403,7 +1155,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Permanente",
         "timing": "In Combattimento",
         "set_espansione": "Inquisition",
-        "numero_carta": "",       
         "effetti": [
             {
                 "nome_effetto": "Modifica Azione Avversari",
@@ -1417,19 +1168,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],	 
         "testo_carta": "DONO DELL'OSCURA SIMMETRIA. PUÒ SOLO ESSERE ASSEGNATO AGLI ERETICI. Gli avversari dell'Eretico sono accecati. Se l'avversario non paga 3D, il combattimento termina dopo l'Attacco dell'Eretico e l'avversario non può contrattaccare. Se li paga il combattimento è normale.",
-        "flavour_text": "",
         "keywords": ["Eretico"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": ["Solo Eretici"],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 4,
         "quantita": 4,
         "quantita_minima_consigliata": 1,
@@ -1447,7 +1191,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Permanente",
         "timing": "In Combattimento",
         "set_espansione": "Inquisition",
-        "numero_carta": "",       
         "effetti": [
             {
                 "nome_effetto": "Applica Segnalini",
@@ -1461,19 +1204,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],	 
         "testo_carta": "DONO DI DEMNOGONIS. Ogni Doomtrooper che combatte questo guerriero è infetto. Metti un Segnalino sul guerriero. I Segnalini danno un -2 in A A partire da questo momento, il giocatore deve mettere un Segnalino su un Doomtrooper non infetto durante ognuna delle sue Fasi Pescare. I Segnalini possono essere rimossi in ogni momento, spendendo 4D per ognuno.",
-        "flavour_text": "",
         "keywords": ["Seguace di Demnogonis"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": ["Solo Seguaci di Demnogonis"],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 2,
         "quantita": 8,
         "quantita_minima_consigliata": 1,
@@ -1491,7 +1227,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Istantanea",
         "timing": "Turno Proprio",
         "set_espansione": "Inquisition",
-        "numero_carta": "",       
         "effetti": [
             {
                 "nome_effetto": "Infligge Segnalini Terrore",
@@ -1505,19 +1240,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],	 
         "testo_carta": "DONO DI MUAWIJHE. Puoi urlare ad ogni numero di guerrieri, al costo complessivo di un'Azione. Metti un Segnalino su ogni guerriero terrorizzato. Ogni Urlo Ti costa 2D. I guerrieri terrorizzati devono spendere 4D per Attaccare. I Segnalini saranno rimossi all'inizio del Tuo prossimo Turno.",
-        "flavour_text": "",
         "keywords": ["Seguace di Muawijhe"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": ["Solo Seguaci di Muawijhe"],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 2,
         "quantita": 11,
         "quantita_minima_consigliata": 1,
@@ -1537,7 +1265,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Permanente",
         "timing": "In Ogni Momento",
         "set_espansione": "Warzone",
-        "numero_carta": "",       
         "effetti": [
             {
                 "nome_effetto": "Assegna Carte",
@@ -1551,19 +1278,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],	 
         "testo_carta": "DONO DI ILIAN. Giocabile in qualsiasi momento mentre il tuo avversario prende una carta dal mazzo, dagli scarti o dalla collezione. Scartando questo dono il tuo avversario è costretto a eliminare la carta dal gioco. Non ti è concesso guardare la carta.",
-        "flavour_text": "",
         "keywords": ["Seguace di Ilian"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": ["Solo Seguaci di Ilian"],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 10,
         "quantita": 2,
         "quantita_minima_consigliata": 1,
@@ -1583,7 +1303,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Permanente",
         "timing": "In Ogni Momento",
         "set_espansione": "Mortificator",
-        "numero_carta": "",
         "effetti": [
             {
                 "nome_effetto": "Conversione",
@@ -1602,15 +1321,9 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],
         "testo_carta": "DONO DI DEMNOGONIS. Spendendo tre Azioni, questo guerriero può eliminare questa carta dal gioco e convertire un qualsiasi Doomtrooper non-Personalità in un SEGUACE DI DEMNOGONIS. Il guerriero convertito perde ogni Legame, ogni carta assegnatagli e ogni abilità (ma non le restrizioni). Mettilo nel tuo Schieramento, sei tu a controllarlo ora.",
-        "flavour_text": "",
         "keywords": [
             "Seguace di Demnogonis"
         ],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [
             "Solo Seguaci di Demnogonis"
         ],
@@ -1618,7 +1331,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 1,
         "quantita": 0,
         "quantita_minima_consigliata": 1,
@@ -1638,7 +1350,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Permanente",
         "timing": "In Ogni Momento",
         "set_espansione": "Mortificator",
-        "numero_carta": "",
         "effetti": [
             {
                 "nome_effetto": "Cumulo Doni",
@@ -1654,19 +1365,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],
         "testo_carta": "DONO DELL'OSCURA SIMMETRIA. Non può venire concesso a un Eretico. Questo guerriero può ricevere più copie di un qualsiasi DONO DELL'OSCURA SIMMETRIA (ma non DONI DELL'APOSTOLO) che diano dei bonus a C, S, A e / o V.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 1,
         "quantita": 0,
         "quantita_minima_consigliata": 1,
@@ -1686,7 +1390,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Permanente",
         "timing": "In Ogni Momento",
         "set_espansione": "Mortificator",
-        "numero_carta": "",
         "effetti": [
             {
                 "nome_effetto": "Costrizione",
@@ -1702,19 +1405,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],
         "testo_carta": "DONO DELL'OSCURA SIMMETRIA. Non può essere concesso a un Eretico. Il guerriero può eliminare questa carta dal gioco per costringere un giocatore a scartare tutte le carte che ha in mano, o a scartare uno specifico Doomtrooper in gioco, o perdere 20D (a tua scelta).",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 1,
         "quantita": 0,
         "quantita_minima_consigliata": 1,
@@ -1734,7 +1430,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Permanente",
         "timing": "In Ogni Momento",
         "set_espansione": "Golgotha",
-        "numero_carta": "",
         "effetti": [
             {
                 "nome_effetto": "Potere Del Cambiamento",
@@ -1751,15 +1446,9 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],
         "testo_carta": "DONO DI ILIAN. Puoi modificare il valore delle caratteristiche di base C, S e A a tuo piacimento a patto che la somma dei tre numeri modificati sia uguale alla somma dei valori originali. Nessun valore può essere negativo.",
-        "flavour_text": "",
         "keywords": [
             "Seguace di Ilian"
         ],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [
             "Solo Seguaci di Ilian"
         ],
@@ -1767,7 +1456,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 1,
         "quantita": 0,
         "quantita_minima_consigliata": 1,
@@ -1787,7 +1475,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Permanente",
         "timing": "Turno Proprio",
         "set_espansione": "Base",
-        "numero_carta": "",
         "effetti": [
             {
                 "nome_effetto": "Animazione",
@@ -1808,13 +1495,7 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],
         "testo_carta": "DONO DI DEMNOGONIS. Una volta per Turno, al costo di tre Azioni, è possibile animare un compagno morto. Togli un guerriero dal mazzo di carte scartate e mettilo nel Tuo Schieramento; ora è considerato uno schiavo Non Morto. I suoi Valori di combattimento sono ridotti a metà (arrotondare per eccesso). Se viene ucciso nuovamente, verrà tolto dal gioco. Le carte dell'Oscura Simmetria non possono essere assegnate a un guerriero Non Morto.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [
             "Solo Seguaci di Demnogonis"
         ],
@@ -1822,7 +1503,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 1,
         "quantita": 0,
         "quantita_minima_consigliata": 1,
@@ -1842,7 +1522,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Permanente",
         "timing": "In Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",
         "effetti": [
             {
                 "nome_effetto": "Legionario Non Morto",
@@ -1860,13 +1539,7 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],
         "testo_carta": "DONO DI ALGEROTH. Può solo essere assegnato a un Nefarita di Algeroth. I Doomtroopers uccisi dal Nefarita diventano Legionari Non Morti sotto il Tuo controllo. Scarta il guerriero, esamina la Tua Collezione e metti un Legionario Non Morto direttamente nel Tuo Schieramento. Se non hai nessuna carta per rappresentarlo perdi questa possibilità.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [
             "Solo Nefarita",
             "Solo Seguaci di Algeroth"
@@ -1875,7 +1548,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 10,
         "quantita": 1,
         "quantita_minima_consigliata": 1,
@@ -1895,7 +1567,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Istantanea",
         "timing": "In Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",
         "effetti": [
             {
                 "nome_effetto": "Richiamo Di Rinforzi",
@@ -1913,13 +1584,7 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],
         "testo_carta": "DONO DI ILIAN. Per ogni 10D spesi, questo guerriero può chiedere rinforzi al Tuo Schieramento. Somma le caratteristiche dei Tuoi guerrieri per questo combattimento. Il Tuo avversario può scegliere comunque quale guerriero attaccare.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [
             "Solo Seguaci di Ilian"
         ],
@@ -1927,7 +1592,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 1,
         "quantita": 0,
         "quantita_minima_consigliata": 1,
@@ -1947,7 +1611,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Permanente",
         "timing": "In Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",
         "effetti": [
             {
                 "nome_effetto": "Conversione",
@@ -1965,13 +1628,7 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],
         "testo_carta": "DONO DI SEMAI. I Doomtroopers uccisi da questo guerriero non sono veramente morti. Diventano, invece Eretici dell'Oscura Legione. Da adesso in poi non è più un Doomtrooper. Il guerriero è mosso nel Suo Schieramento. Le carte dell'Oscura Legione possono essere giocate sul nuovo Eretico.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [
             "Solo Seguaci di Semai"
         ],
@@ -1979,7 +1636,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 1,
         "quantita": 0,
         "quantita_minima_consigliata": 1,
@@ -1999,7 +1655,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Fino Fine Turno",
         "timing": "In Ogni Momento",
         "set_espansione": "Base",
-        "numero_carta": "",
         "effetti": [
             {
                 "nome_effetto": "Nebbia Fitta",
@@ -2015,13 +1670,7 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],
         "testo_carta": "DONO DI SEMAI. Al costo di un'Azione, questo guerriero può evocare una Nebbia Fitta sul campo di battaglia. Nessun combattimento può avere luogo fino all'inizio del prossimo Turno.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [
             "Solo Seguaci di Semai"
         ],
@@ -2029,7 +1678,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 1,
         "quantita": 0,
         "quantita_minima_consigliata": 1,
@@ -2049,7 +1697,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Permanente",
         "timing": "In Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",
         "effetti": [
             {
                 "nome_effetto": "Iniziativa Assoluta",
@@ -2063,13 +1710,7 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],
         "testo_carta": "DONI DI ILIAN. Questo guerriero ha sempre l'iniziativa nei combattimenti. Risolvi per primo il Tuo combattimento. Se ferisci l'avversario, il combattimento ha termine. Altrimenti risolvi anche il combattimento del Tuo avversario. In entrambi i casi, applica prima ogni modifica.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [
             "Solo Seguaci di Ilian"
         ],
@@ -2077,7 +1718,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 1,
         "quantita": 0,
         "quantita_minima_consigliata": 1,
@@ -2097,7 +1737,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Istantanea",
         "timing": "In Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",
         "effetti": [
             {
                 "nome_effetto": "Getto Di Acido",
@@ -2115,13 +1754,7 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],
         "testo_carta": "DONO DI ALGEROTH. Una volta per Turno, al costo di tre Azioni, un guerriero può invocare un Getto di Acido. È considerata un'Azione d'Attacco. Per ogni 3D, 1 Punto Danno viene subito da ogni guerriero in gioco (compreso chi usa questo Dono). Se il numero di Punti Danno eguaglia o supera il valore di A, il guerriero è ferito.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [
             "Solo Seguaci di Algeroth"
         ],
@@ -2129,7 +1762,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 1,
         "quantita": 1,
         "quantita_minima_consigliata": 1,
@@ -2149,7 +1781,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Permanente",
         "timing": "In Ogni Momento",
         "set_espansione": "Base",
-        "numero_carta": "",
         "effetti": [
             {
                 "nome_effetto": "Invecchiare",
@@ -2165,13 +1796,7 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],
         "testo_carta": "DONO DI DEMNOGONIS. Al costo di un'Azione, il guerriero può invecchiare un guerriero avversario. Poni un Segnapunti sulla carta del guerriero invecchiato. Ogni 3 Segnapunti, le caratteristiche C, S, A, V si abbassano di -1.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [
             "Solo Seguaci di Demnogonis"
         ],
@@ -2179,7 +1804,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 1,
         "quantita": 0,
         "quantita_minima_consigliata": 1,
@@ -2199,7 +1823,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Istantanea",
         "timing": "In Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",
         "effetti": [
             {
                 "nome_effetto": "Invocare Dolore",
@@ -2215,19 +1838,12 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],
         "testo_carta": "DONO DELL'OSCURA SIMMETRIA. GIOCABILE DURANTE UN'AZIONE D'ATTACCO NEMICO, PRIMA CHE SIANO STATI SELEZIONATI ATTACCANTE E DIFENSORE. Per ogni 3D spesi, un guerriero nemico, non potrà attaccare fino al Tuo prossimo Turno.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 1,
         "quantita": 1,
         "quantita_minima_consigliata": 1,
@@ -2247,7 +1863,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "durata": "Permanente",
         "timing": "In Ogni Momento",
         "set_espansione": "Base",
-        "numero_carta": "",
         "effetti": [
             {
                 "nome_effetto": "Invocare Pazzia",
@@ -2264,13 +1879,7 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],
         "testo_carta": "DONO DI ALGEROTH. Al costo di un'Azione, puoi Invocare la Pazzia su uno dei Tuoi guerrieri dell'Oscura Legione ferito. Il guerriero è guarito (illeso). Ogni volta che un guerriero è guarito in questo modo, metti sopra la carta un Segnapunti. Per ogni Segnapunti presente sul guerriero, il suo A subisce un -1.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [
             "Solo Seguaci di Algeroth"
         ],
@@ -2278,7 +1887,6 @@ DATABASE_OSCURA_SIMMETRIA = {
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "livello_corruzione": 0,
         "valore_strategico": 1,
         "quantita": 0,
         "quantita_minima_consigliata": 1,

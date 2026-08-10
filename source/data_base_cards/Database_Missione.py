@@ -35,7 +35,6 @@ DATABASE_MISSIONI = {
         "ricompensa": {
             "punti_promozione": 4,
             "punti_destino": 4,
-            "carte_extra": 0,
             "effetti_speciali": [],
             "descrizione": "4 punti in più rispetto al normale V"
         },
@@ -73,7 +72,6 @@ DATABASE_MISSIONI = {
         "ricompensa": {
             "punti_promozione": 2,
             "punti_destino": 2,
-            "carte_extra": 0,
             "effetti_speciali": [],
             "descrizione": "il doppio del valore V del guerriero ucciso"
         },
@@ -114,7 +112,6 @@ DATABASE_MISSIONI = {
         "ricompensa": {
             "punti_promozione": 0,
             "punti_destino": 0,
-            "carte_extra": 0,
             "effetti_speciali": [],
             "descrizione": "Una volta completata la missione, tutti i tuoi guerrieri nella squadra (se la missione era assegnata ad un Doomtrooper) oppure del tuo schieramento (se era assegnata ad un Eretico) saranno immuni a tutti gli effetti delle arti"
         },
@@ -155,7 +152,6 @@ DATABASE_MISSIONI = {
         "ricompensa": {
             "punti_promozione": 0,
             "punti_destino": 0,
-            "carte_extra": 0,
             "effetti_speciali": [],
             "descrizione": "Il tuo guerriero deve uccidere il suo avversario e sopravvivere al combattimento per completare la missione. Se riesce guadagna tre volte la V del guerriero ucciso"
         },
@@ -191,7 +187,6 @@ DATABASE_MISSIONI = {
         "ricompensa": {
             "punti_promozione": 5,
             "punti_destino": 0,
-            "carte_extra": 0,
             "effetti_speciali": [],
             "descrizione": "5 punti promozione"
         },
@@ -227,7 +222,6 @@ DATABASE_MISSIONI = {
         "ricompensa": {
             "punti_promozione": 0,
             "punti_destino": 0,
-            "carte_extra": 0,
             "effetti_speciali": [],
             "descrizione": "Tutti i guerrieri in gioco della Fratellanza perdono la capacità di usare le arti per tutta la partita"
         },
@@ -263,7 +257,6 @@ DATABASE_MISSIONI = {
         "ricompensa": {
             "punti_promozione": 3,
             "punti_destino": 0,
-            "carte_extra": 0,
             "effetti_speciali": [],
             "descrizione": "3 Punti Promozione"
         },
@@ -299,7 +292,6 @@ DATABASE_MISSIONI = {
         "ricompensa": {
             "punti_promozione": 0,
             "punti_destino": 0,
-            "carte_extra": 0,
             "effetti_speciali": [],
             "descrizione": "1 Punto Promozione per ogni guerriero Mishima messo in gioco da qualsiasi giocatore"
         },
@@ -337,7 +329,6 @@ DATABASE_MISSIONI = {
         "ricompensa": {
             "punti_promozione": 0,
             "punti_destino": 20,
-            "carte_extra": 0,
             "effetti_speciali": [],
             "descrizione": "20D oltre ai Punti V del guerriero personalità ucciso"
         },
@@ -375,7 +366,6 @@ DATABASE_MISSIONI = {
         "ricompensa": {
             "punti_promozione": 1,
             "punti_destino": 2,
-            "carte_extra": 0,
             "effetti_speciali": [],
             "descrizione": "1 Punto Promozione o 2 Punti Destino per ogni guerriero della Corporazione scelta aggiunto alla Squadra"
         },
@@ -418,7 +408,6 @@ DATABASE_MISSIONI = {
         "ricompensa": {
             "punti_promozione": 0,
             "punti_destino": 0,
-            "carte_extra": 0,
             "effetti_speciali": [],
             "descrizione": "il doppio del Valore V del guerriero ucciso"
         },
@@ -462,7 +451,6 @@ DATABASE_MISSIONI = {
         "ricompensa": {
             "punti_promozione": 0,
             "punti_destino": 0,
-            "carte_extra": 0,
             "effetti_speciali": [],
             "descrizione": "il doppio del Valore V del guerriero ucciso"
         },
@@ -506,7 +494,6 @@ DATABASE_MISSIONI = {
         "ricompensa": {
             "punti_promozione": 0,
             "punti_destino": 0,
-            "carte_extra": 0,
             "effetti_speciali": [],
             "descrizione": "il doppio del Valore V del guerriero ucciso"
         },
@@ -550,7 +537,6 @@ DATABASE_MISSIONI = {
         "ricompensa": {
             "punti_promozione": 0,
             "punti_destino": 0,
-            "carte_extra": 0,
             "effetti_speciali": [],
             "descrizione": "il doppio del Valore V del guerriero ucciso"
         },
@@ -594,7 +580,6 @@ DATABASE_MISSIONI = {
         "ricompensa": {
             "punti_promozione": 0,
             "punti_destino": 0,
-            "carte_extra": 0,
             "effetti_speciali": [],
             "descrizione": "il doppio del Valore V del guerriero ucciso"
         },
@@ -635,7 +620,6 @@ DATABASE_MISSIONI = {
         "ricompensa": {
             "punti_promozione": 0,
             "punti_destino": 0,
-            "carte_extra": 0,
             "effetti_speciali": [],
             "descrizione": "un numero di Punti Promozione pari a V; 3 Punti ulteriori se, nello scontro finale, il guerriero uccide il suo avversario"
         },
@@ -676,7 +660,6 @@ DATABASE_MISSIONI = {
         "ricompensa": {
             "punti_promozione": 0,
             "punti_destino": 0,
-            "carte_extra": 0,
             "effetti_speciali": [],
             "descrizione": "un numero di Punti eguale al doppio del Valore del guerriero ucciso"
         },
@@ -717,7 +700,6 @@ DATABASE_MISSIONI = {
         "ricompensa": {
             "punti_promozione": 5,
             "punti_destino": 0,
-            "carte_extra": 0,
             "effetti_speciali": [],
             "descrizione": "5 Punti Promozione"
         },
@@ -757,7 +739,6 @@ DATABASE_MISSIONI = {
         "ricompensa": {
             "punti_promozione": 5,
             "punti_destino": 0,
-            "carte_extra": 0,
             "effetti_speciali": [],
             "descrizione": "5 Punti Promozione"
         },
@@ -798,7 +779,6 @@ DATABASE_MISSIONI = {
         "ricompensa": {
             "punti_promozione": 1,
             "punti_destino": 0,
-            "carte_extra": 0,
             "effetti_speciali": [],
             "descrizione": "1 Punto Promozione per ogni nuova Fortificazione introdotta in gioco"
         },
@@ -838,7 +818,6 @@ DATABASE_MISSIONI = {
         "ricompensa": {
             "punti_promozione": 0,
             "punti_destino": 0,
-            "carte_extra": 0,
             "effetti_speciali": [],
             "descrizione": "un numero di punti pari a due volte il Valore del guerriero assassinato"
         },
@@ -881,7 +860,6 @@ DATABASE_MISSIONI = {
         "ricompensa": {
             "punti_promozione": 5,
             "punti_destino": 0,
-            "carte_extra": 0,
             "effetti_speciali": [],
             "descrizione": "5 Punti Promozione aggiuntivi"
         },
@@ -923,7 +901,6 @@ DATABASE_MISSIONI = {
         "ricompensa": {
             "punti_promozione": 5,
             "punti_destino": 0,
-            "carte_extra": 0,
             "effetti_speciali": [],
             "descrizione": "5 Punti Promozione"
         },
@@ -965,7 +942,6 @@ DATABASE_MISSIONI = {
         "ricompensa": {
             "punti_promozione": 5,
             "punti_destino": 0,
-            "carte_extra": 0,
             "effetti_speciali": [],
             "descrizione": "5 Punti Promozione"
         },
@@ -1004,7 +980,6 @@ DATABASE_MISSIONI = {
         "ricompensa": {
             "punti_promozione": 3,
             "punti_destino": 0,
-            "carte_extra": 0,
             "effetti_speciali": [],
             "descrizione": "3 Punti Promozione"
         },
@@ -1049,7 +1024,6 @@ DATABASE_MISSIONI = {
         "ricompensa": {
             "punti_promozione": 0,
             "punti_destino": 0,
-            "carte_extra": 0,
             "effetti_speciali": [
                 "Tutti i Doomtroopers in gioco sono illesi e diventano immuni agli effetti dell'Oscura Simmetria",
                 "Tutti i membri della Fratellanza in gioco diventano Maestri in tutte le Arti",
@@ -1098,7 +1072,6 @@ DATABASE_MISSIONI = {
         "ricompensa": {
             "punti_promozione": 0,
             "punti_destino": 0,
-            "carte_extra": 0,
             "effetti_speciali": [],
             "descrizione": "il V del guerriero ucciso moltiplicato per quattro in Punti Destino, oppure per due in Punti Promozione (a scelta)"
         },

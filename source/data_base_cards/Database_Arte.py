@@ -23,10 +23,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fino Prossimo Turno",
         "timing": "In Ogni Momento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Immune agli effetti dell'Oscura Simmetria",
@@ -39,13 +35,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DEL CAMBIAMENTO. GIOCABILE IN OGNI MOMENTO. PUÒ ESSERE ASSEGNATA A UN GUERRIERO IN COMBATTIMENTO. Per ogni Punto D speso, il guerriero è immune agli effetti di una carta dell'Oscura Simmetria. L'effetto dura fino all'inizio del Tuo prossimo Turno.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 1,
@@ -66,10 +56,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fine Combattimento",
         "timing": "In Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Bonus Armatura",
@@ -82,13 +68,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DEGLI ELEMENTI. INCANTESIMO PERSONALE DI COMBATTIMENTO. Per ogni 2D il Maestro guadagna un +2 in A.",
-        "flavour_text": "",
         "keywords": ["Incantesimo personale di combattimento"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 6,
@@ -109,10 +89,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Istantanea",
         "timing": "Turno Proprio",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": True,
         "effetti": [
             {
                 "nome_effetto": "Modifica Azione",
@@ -125,13 +101,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DEL CAMBIAMENTO. GIOCABILE AL COSTO DI UN'AZIONE. Per ogni 10D spesi, un giocatore deve raccontarti i dettagli del Suo prossimo Attacco: deve dirti se intende attaccare, chi sarà l'attaccante e il difensore, e anche la Tattica del Combattimento. Quando tutto è stato annunciato, il giocatore dovrà condurre nel suo Turno, l'Attacco come programmato, salvo che questa azione diventi proibita.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 1,
@@ -152,10 +122,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fine Combattimento",
         "timing": "In Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Modifica Stato",
@@ -168,13 +134,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DEL CAMBIAMENTO. INCANTESIMO DI COMBATTIMENTO. Puoi cambiare il difensore del combattimento con qualsiasi altro guerriero in gioco, indifferentemente dal fatto di far parte di una Corporazione o dell'Oscura Legione.",
-        "flavour_text": "",
         "keywords": ["Incantesimo di combattimento"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 6,
@@ -195,10 +155,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Istantanea",
         "timing": "In Ogni Momento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Modifica Stato",
@@ -211,13 +167,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DEL CAMBIAMENTO. GIOCABILE IN OGNI MOMENTO. Al costo di 5D, potrai riportare alla normalità un Doomtrooper che era stato convertito in Eretico. Per poter eseguire l'Esorcismo dovrai, prima di tutto, scartare tutte le carte dell'Oscura Simmetria che gli erano state assegnate, al costo di 3D ognuna.",
-        "flavour_text": "",
         "keywords": ["Eretico"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 1,
@@ -238,10 +188,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fino Prossimo Turno",
         "timing": "Prima del Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Modifica Azione",
@@ -254,13 +200,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DEL CAMBIAMENTO. GIOCABILE ALL'INIZIO DELLA TUA AZIONE D'ATTACCO AL COSTO DI 6D. Puoi forzare un guerriero nemico ad attaccare un guerriero a tua scelta. Se l'attaccante è ferito o ucciso, il possessore del guerriero guadagna il doppio di V in Punti Destino. Se il difensore è ferito o ucciso, Tu riceverai un numero di Punti Destino pari al V del guerriero. Il possessore di questo guerriero guadagna tutti i punti promozione.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 1,
@@ -281,10 +221,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Istantanea",
         "timing": "In Ogni Momento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Assegna Carte",
@@ -297,13 +233,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DEL CAMBIAMENTO. GIOCABILE IN OGNI MOMENTO. Per ogni 8D spesi puoi, dopo aver esaminato le carte in mano al Tuo avversario, scartarne una.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 8,
@@ -324,10 +254,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Istantanea",
         "timing": "In Ogni Momento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Cerca Carta nel Mazzo",
@@ -340,13 +266,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DELLA PREMONIZIONE. ASSEGNABILE IN OGNI MOMENTO. Per ogni 10D, puoi esaminare il mazzo di carte dell'avversario che dopo potrà nuovamente mescolare e tagliare il mazzo.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 2,
@@ -367,10 +287,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Istantanea",
         "timing": "In Ogni Momento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Cerca Carta nel Mazzo",
@@ -383,13 +299,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DELLA PREMONIZIONE. Giocabile in ogni momento. Spendendo 4D, potrai guardare le carte in mano al Tuo avversario.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 2,
@@ -410,10 +320,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fine Combattimento",
         "timing": "In Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Bonus Statistiche",
@@ -426,13 +332,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DELLA PREMONIZIONE. INCANTESIMO DI COMBATTIMENTO. PUÒ ESSERE ASSEGNATA A UN GUERRIERO CHE STA COMBATTENDO L'OSCURA LEGIONE. Per ogni Punto D speso, il guerriero guadagna un +1 in A.",
-        "flavour_text": "",
         "keywords": ["Incantesimo di combattimento"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 4,
@@ -453,10 +353,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fine Combattimento",
         "timing": "In Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Bonus Combattimento e Immunità",
@@ -469,13 +365,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DELL'ESORCISMO. INCANTESIMO DI COMBATTIMENTO. Per ogni 2D spesi, il guerriero guadagna un +1 in A o diventa immune agli effetti di un DONO DI DEMNOGONIS.",
-        "flavour_text": "",
         "keywords": ["Incantesimo di combattimento"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 4,
@@ -496,10 +386,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fine Combattimento",
         "timing": "In Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Cambia Tattica",
@@ -512,13 +398,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DELLA PREMONIZIONE. INCANTESIMO DI COMBATTIMENTO. Puoi cambiare il difensore di un combattimento, scegliendo tra i tuoi guerrieri in gioco.",
-        "flavour_text": "",
         "keywords": ["Incantesimo di combattimento"],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 8,
@@ -539,10 +419,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fine Combattimento",
         "timing": "In Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Bonus Combattimento e Immunità",
@@ -555,13 +431,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DELL'ESORCISMO. INCANTESIMO DI COMBATTIMENTO. Per ogni 2D spesi, il guerriero guadagna un +1 in A o diventa immune agli effetti di un DONO DI MUAWIJHE.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 4,
@@ -582,10 +452,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Istantanea",
         "timing": "In Ogni Momento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Assegna Carte",
@@ -598,13 +464,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DELLA MANIPOLAZIONE. GIOCABILE IN OGNI MOMENTO. Per ogni 5D, puoi guardare le carte dell'avversario e scartarne due.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 10,
@@ -625,10 +485,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fine Combattimento",
         "timing": "In Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Immune agli effetti dell'Oscura Simmetria",
@@ -641,13 +497,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DELL'ESORCISMO. INCANTESIMO DI COMBATTIMENTO. Per ogni Punto D speso, il guerriero diventa immune a un DONO DELL'OSCURA SIMMETRIA.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 2,
@@ -668,10 +518,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Istantanea",
         "timing": "Durante Fasi Gioco",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Cerca Carta nel Mazzo",
@@ -684,13 +530,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DELLA PREMONIZIONE. GIOCABILE DURANTE LA FASE \"PESCARE\", PRIMA CHE QUALSIASI CARTA SIA PESCATA. Per ogni 3D spesi, pesca una carta extra. Non pescare finché non avrai lanciato quest'incantesimo e deciso quante carte extra vorrai. Scarta le carte in eccesso scegliendo quelle che vuoi tenere.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 3,
@@ -711,10 +551,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fine Combattimento",
         "timing": "In Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Bonus Combattimento e Immunità",
@@ -727,13 +563,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DELL'ESORCISMO. INCANTESIMO DI COMBATTIMENTO. Per ogni 2D spesi, il guerriero guadagna un +1 in A o diventa immune agli effetti di un DONO DI ILIAN.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 4,
@@ -754,10 +584,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fine Combattimento",
         "timing": "In Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Bonus Combattimento e Immunità",
@@ -770,13 +596,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DELL'ESORCISMO. INCANTESIMO DI COMBATTIMENTO. Per ogni 2D spesi, il guerriero guadagna un +1 in A o diventa immune agli effetti di un DONO DI SEMAI.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 4,
@@ -797,10 +617,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fine Combattimento",
         "timing": "In Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Bonus Combattimento e Immunità",
@@ -813,13 +629,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DELL'ESORCISMO. INCANTESIMO DI COMBATTIMENTO. Per ogni 2D spesi, il guerriero guadagna un +1 in A o diventa immune agli effetti di un DONO DI ALGEROTH.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 4,
@@ -840,10 +650,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fine Combattimento",
         "timing": "In Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Cambia Tattica",
@@ -856,13 +662,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DELLA PREMONIZIONE. INCANTESIMO DI COMBATTIMENTO. Puoi cambiare la Tattica di Combattimento scelta per questo combattimento.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 6,
@@ -883,10 +683,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fine Combattimento",
         "timing": "In Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Bonus Combattimento",
@@ -899,13 +695,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DEGLI ELEMENTI. INCANTESIMO PERSONALE DI COMBATTIMENTO. Per ogni 2D il Maestro guadagna un +2 in C.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 10,
@@ -926,10 +716,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fine Combattimento",
         "timing": "In Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Bonus Attacco",
@@ -942,13 +728,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DEGLI ELEMENTI. INCANTESIMO PERSONALE DI COMBATTIMENTO. Il Maestro guadagnaa automaticamente un +1 in A. Per ogni 2D spesi guadagna un +1 addizionale.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 10,
@@ -969,10 +749,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fine Combattimento",
         "timing": "In Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Bonus Combattimento",
@@ -985,13 +761,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DEGLI ELEMENTI. INCANTESIMO PERSONALE DI COMBATTIMENTO. Per ogni 2D il Maestro guadagna un +2 in C.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 10,
@@ -1012,10 +782,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fine Combattimento",
         "timing": "In Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Bonus Statistiche Multiple",
@@ -1028,13 +794,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DELLA CINETICA. INCANTESIMO PERSONALE DI COMBATTIMENTO. Per ogni punto D speso, le caratteristiche del Maestro C, S, A saranno incrementate di un +1.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 10,
@@ -1055,10 +815,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Istantanea",
         "timing": "In Ogni Momento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Modifica Azione",
@@ -1071,13 +827,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DELLA MANIPOLAZIONE. GIOCABILE IN OGNI MOMENTO. Potrai imporre al Tuo avversario di attaccare uno specifico guerriero nel Suo prossimo Turno. Il Tuo avversario è libero di decidere l'attaccante. Se l'attacco designato, nel Turno dell'avversario, diventa proibito il Tuo avversario potrà fare quello che vuole.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 4,
@@ -1098,10 +848,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Istantanea",
         "timing": "In Ogni Momento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Cerca Carta nel Mazzo",
@@ -1114,13 +860,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DELLA MANIPOLAZIONE. GIOCABILE IN OGNI MOMENTO. Per ogni 3D, potrai fare una domanda riguardo le carte che tiene in mano l'avversario, che Vi dovrà rispondere \"sì\" o \"no\" (la verità). L'avversario potrà rifiutarsi di rispondere spendendo 5D. È possibile ripetere la stessa domanda più volte.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 1,
@@ -1141,10 +881,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Partita",
         "timing": "Turno Proprio",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Crea Copia",
@@ -1157,13 +893,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DELLA CINETICA. INCANTESIMO DI COMBATTIMENTO PERSONALE. GIOCABILE AL COSTO DI 4D. Il Maestro può assumere le sembianze di un membro della Fratellanza già in gioco per il resto della partita. Per 6D quello di un Doomtrooper, per 10D quelle di un membro dell'Oscura Legione. Il Maestro acquisisce C, S, A e V dell'originale.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 10,
@@ -1184,10 +914,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Istantanea",
         "timing": "In Ogni Momento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Assegna Carte",
@@ -1200,13 +926,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DELLA CINETICA. GIOCABILE IN OGNI MOMENTO. Per ogni Punto D speso, un'Arma o una carta Equipaggiamento può essere trasferita da un Tuo Doomtrooper a un altro. È consentito anche riprendere carte Armi o Equipaggiamento in mano.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 8,
@@ -1227,10 +947,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fine Combattimento",
         "timing": "In Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Bonus Sparare",
@@ -1243,13 +959,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DELLA CINETICA. INCANTESIMO PERSONALE DI COMBATTIMENTO. Per ogni D speso, il Maestro guadagna un +1 in S.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 6,
@@ -1270,10 +980,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fino Prossimo Turno",
         "timing": "In Ogni Momento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Modifica Stato",
@@ -1295,13 +1001,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE MENTALE. GIOCABILE IN OGNI MOMENTO. Il Maestro non può essere attaccato fino all'inizio del Tuo prossimo Turno. Se il Maestro attacca, guadagna un +2 in C, S, A e V.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 4,
@@ -1322,10 +1022,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fino Prossimo Turno",
         "timing": "In Ogni Momento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Modifica Stato",
@@ -1338,13 +1034,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE MENTALE. GIOCABILE IN OGNI MOMENTO. Fino all'inizio del tuo prossimo turno, le caratteristiche C, S, A e V del Maestro sono raddoppiate",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 10,
@@ -1365,10 +1055,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fine Combattimento",
         "timing": "In Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Immune agli effetti di ferite",
@@ -1381,13 +1067,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE MENTALE. GIOCABILE DURANTE IL COMBATTIMENTO. Il guerriero non può essere ferito o ucciso durante questo combattimento.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 10,
@@ -1408,10 +1088,6 @@ CARTE_ARTE_DATABASE = {
         "durata":  "Fino Fine Turno",
         "timing": "Turno Proprio",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Modifica Costo Incantesimi",
@@ -1424,13 +1100,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE MENTALE. GIOCABILE ALL'INIZIO DEL TUO TURNO. Per il resto del turno, tutti gli incantesimi lanciati da questo Maestro costeranno 1D meno di quello previsto, tenendo conto che comunque deve essere sempre speso almento un punto D",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 3,
@@ -1451,10 +1121,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Istantanea",
         "timing": "Turno Proprio",
         "set_espansione": "Sconosciuto",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Guarisce Guerriero",
@@ -1467,13 +1133,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE MENTALE. Al costo di 5D, un guerriero ferito guarisce.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 6,
@@ -1494,10 +1154,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fine Combattimento",
         "timing": "In Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Modifica Stato",
@@ -1510,13 +1166,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE MENTALE. GIOCABILE DURANTE IL COMBATTIMENTO. Il Maestro colpisce per primo. Se il Maestro ferisce l'avversario, il combattimento ha termine. Altrimenti, si controlla il risultato anche per l'avversario. Quanto sopra accade solo dopo che entrambi i giocatori hanno giocato tutte le carte di modifica al combattimento.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 2,
@@ -1537,10 +1187,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fine Combattimento",
         "timing": "In Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Modifica Azione",
@@ -1553,13 +1199,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DELLA MANIPOLAZIONE. INCANTESIMO DI COMBATTIMENTO. Puoi cambiare il difensore del combattimento con qualsiasi altro guerriero in gioco. L'attaccante deve però, comunque, poter attaccare il nuovo difensore.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 10,
@@ -1580,10 +1220,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fino Prossimo Turno",
         "timing": "In Ogni Momento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Immune agli effetti dell'Oscura Simmetria",
@@ -1596,13 +1232,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE MENTALE. GIOCABILE IN OGNI MOMENTO. Il Maestro è immune alle carte dell'Oscura Simmetria fino all'inizio del Tuo prossimo Turno.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 10,
@@ -1623,10 +1253,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fine Combattimento",
         "timing": "In Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Bonus Armatura",
@@ -1639,13 +1265,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DELLA CINETICA. INCANTESIMO PERSONALE DI COMBATTIMENTO. Per ogni Punto D speso, il Maestro guadagna un +1 in A.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 6,
@@ -1668,10 +1288,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Istantanea",
         "timing": "In Ogni Momento",
         "set_espansione": "Inquisition",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Cerca Carta nel Mazzo",
@@ -1684,13 +1300,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE D'EVOCAZIONE. GIOCABILE IN OGNI MOMENTO. ELIMINA QUESTA CARTA DAL GIOCO DOPO L'USO. Spendendo 2D, puoi introdurre nella Tua Squadra un Doomtrooper non-Personalità prelevandolo dal Tuo mazzo di carte Scartate. Paghi il suo V in D. Puoi prelevarlo dal Tuo mazzo di carte da Pescare ma pagando il doppio del suo V in D. Devi pagare i punti D o le Azioni necessarie. Puoi evocare un solo guerriero.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 4,
@@ -1711,10 +1321,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Istantanea",
         "timing": "In Ogni Momento",
         "set_espansione": "Inquisition",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Cerca Carta nel Mazzo",
@@ -1727,13 +1333,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE D'EVOCAZIONE. GIOCABILE IN OGNI MOMENTO. ELIMINA QUESTA CARTA DAL GIOCO DOPO L'USO. Spendendo 2D, puoi introdurre nella Tua Squadra un Doomtrooper Personalità prelevandolo dal Tuo mazzo di carte Scartate. Paghi il suo V in D. Puoi prelevarlo dal Tuo mazzo di carte da Pescare ma pagando il doppio del suo V in D. Devi pagare i punti D o le Azioni necessarie. Puoi evocare un solo guerriero.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 4,
@@ -1754,10 +1354,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Istantanea",
         "timing": "In Ogni Momento",
         "set_espansione": "Inquisition",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Cerca Carta nel Mazzo",
@@ -1770,13 +1366,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE D'EVOCAZIONE. GIOCABILE IN OGNI MOMENTO. ELIMINA QUESTA CARTA DAL GIOCO DOPO L'USO. Per 4D, puoi prendere una qualsiasi carta Equipaggiamento dal Tuo mazzo di carte Scartate, oppure, spendendo 7D, prenderla dal Tuo mazzo di carte da Pescare e assegnarla ad un Tuo guerriero. Il guerriero deve poter usare l'Equipaggiamento scelto. Devi pagare qualsiasi D o Azione indicato sulla carta Equipaggiamento.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 4,
@@ -1797,10 +1387,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fine Combattimento",
         "timing": "In Combattimento",
         "set_espansione": "Inquisition",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Bonus Statistiche",
@@ -1813,13 +1399,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DEL CAMBIAMENTO. INCANTESIMO DI COMBATTIMENTO. Ogni 6D spesi, il guerriero guadagna un +2 in C, S, A e V.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 6,
@@ -1840,10 +1420,6 @@ CARTE_ARTE_DATABASE = {
         "durata":  "Fino Fine Turno",
         "timing": "Turno Proprio",
         "set_espansione": "Inquisition",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Scarta Guerriero",
@@ -1856,13 +1432,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DEL CAMBIAMENTO. GIOCABILE AL COSTO DI TRE AZIONI. Spendendo 15D, puoi scartare qualsiasi guerriero in gioco, indipendentemente dall'ICONA DI LEGAME. Non è considerato un Attacco.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 1,
@@ -1883,10 +1453,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Istantanea",
         "timing": "In Ogni Momento",
         "set_espansione": "Inquisition",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Cerca Carta nel Mazzo",
@@ -1899,13 +1465,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE D'EVOCAZIONE. GIOCABILE IN OGNI MOMENTO. ELIMINA QUESTA CARTA DAL GIOCO DOPO L'USO. Al costo di 2D, puoi riprendere una carta Arte dal Tuo mazzo di carte scartate, oppure al costo di 4D, prenderla dal Tuo mazzo di carte da Pescare. Devi subito pagando i Punti D o le Azioni necessarie.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 6,
@@ -1926,10 +1486,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Istantanea",
         "timing": "In Ogni Momento",
         "set_espansione": "Inquisition",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Recupera Fortificazione",
@@ -1942,13 +1498,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE D'EVOCAZIONE. GIOCABILE IN OGNI MOMENTO. ELIMINA QUESTA CARTA DAL GIOCO DOPO L'USO. Puoi riprendere una carta Fortificazione dal Tuo mazzo di carte Scartate e giocarla immediatamente.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 6,
@@ -1969,10 +1519,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fine Combattimento",
         "timing": "In Combattimento",
         "set_espansione": "Inquisition",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Annulla Attacco",
@@ -1985,13 +1531,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DELLA PREMONIZIONE. INCANTESIMO DI COMBATTIMENTO. Spendi 6D per prevedere un Attacco e sfuggirgli prima che abbia inizio. L'Azione di Attacco è subito annullata. Questa carta ha effetto anche quando viene giocata contro un avversario Immune all'Arte.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 6,
@@ -2013,10 +1553,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fine Combattimento",
         "timing": "In Combattimento",
         "set_espansione": "Inquisition",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Bonus Attacco",
@@ -2029,13 +1565,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DEGLI ELEMENTI. INCANTESIMO DI COMBATTIMENTO. Per ogni D speso, il guerriero guadagna un +1 in A.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 6,
@@ -2056,10 +1586,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fine Combattimento",
         "timing": "In Combattimento",
         "set_espansione": "Inquisition",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Bonus Valore",
@@ -2072,13 +1598,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DEGLI ELEMENTI. INCANTESIMO PERSONALE DI COMBATTIMENTO. Per ogni 2D il Maestro guadagna un +2 in V.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 6,
@@ -2099,10 +1619,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fine Combattimento",
         "timing": "In Combattimento",
         "set_espansione": "Inquisition",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Bonus Combattimento",
@@ -2115,13 +1631,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DELLA CINETICA. INCANTESIMO DI COMBATTIMENTO. Per ogni D speso, il guerriero guadagna un +1 in C.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 6,
@@ -2142,10 +1652,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fino Prossimo Turno",
         "timing": "In Ogni Momento",
         "set_espansione": "Inquisition",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Condizioni Meteorologiche",
@@ -2158,13 +1664,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DEGLI ELEMENTI. GIOCABILE IN OGNI MOMENTO. Il Maestro evoca condizioni meteorologiche invernali, causando un -2 in C e S a tutti i guerrieri in gioco, fino all'inizio del Tuo prossimo Turno. Allora potrai decidere se far proseguire l'incantesimo, spendendo 4D, oppure scartarlo. Puoi continuare a mantenere l'incantesimo quanti Turni vuoi.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 3,
@@ -2185,10 +1685,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fine Combattimento",
         "timing": "In Combattimento",
         "set_espansione": "Inquisition",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Bonus Combattimento",
@@ -2201,13 +1697,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE CINETICA. INCANTESIMO DI COMBATTIMENTO PERSONALE. Per ogni 1D speso, il Maestro guadagna un +1 in C, o in S, o in A. Se vengono spesi più punti, i bonus possono essere distribuiti tra le tre caratteristiche, non devono per forza essere assegnati tutti a una sola caratteristica.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 10,
@@ -2228,10 +1718,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Permanente",
         "timing": "In Ogni Momento",
         "set_espansione": "Inquisition",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Assegna Carte",
@@ -2244,13 +1730,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE D'EVOCAZIONE. GIOCABILE IN OGNI MOMENTO. ELIMINA LA CARTA DAL GIOCO DOPO L'USO. Per 7D, puoi cercare nel Tuo mazzo Scartate una qualsiasi Reliquia, oppure, al costo di 10D, puoi prendere la Reliquia dal Tuo mazzo da Pescare. Puoi assegnarla a un Tuo guerriero che può utilizzarla. Devi pagare qualsiasi D o Azione segnata sulla carta.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 2,
@@ -2271,10 +1751,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fine Combattimento",
         "timing": "In Combattimento",
         "set_espansione": "Inquisition",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Modifica Statistica",
@@ -2287,13 +1763,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE MENTALE. INCANTESIMO PERSONALE DI COMBATTIMENTO. Puoi alterare i valori C, S e A del Maestro come vuoi, purché la somma non superi la somma dei valori reali. Nessuna può essere modificata al di sotto dello 0. Al termine del combattimento, il Maestro riceve una ferita, anche se era già stato ferito. Non si guadagnano Punti in questo modo.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 6,
@@ -2314,10 +1784,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fine Combattimento",
         "timing": "In Combattimento",
         "set_espansione": "Inquisition",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Modifica Azione",
@@ -2330,13 +1796,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE CINETICA. INCANTESIMO PERSONALE DI COMBATTIMENTO. Il Maestro costringe il suo avversario a ritirarsi, ponendo subito fine al combattimento e ferendo sia l'avversario che se stesso. I guerrieri uccisi in questo modo non fanno guadagnare Punti.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 6,
@@ -2357,10 +1817,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fino Prossimo Turno",
         "timing": "In Ogni Momento",
         "set_espansione": "Inquisition",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Condizioni Ambientali",
@@ -2373,13 +1829,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DEGLI ELEMENTI. GIOCABILE IN OGNI MOMENTO. Il Maestro crea una pioggia torrenziale, che impedisce la visibilità. Tutti i guerrieri in gioco hanno un +1 in A e un -1 in C e S fino all'inizio del Tuo prossimo Turno.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 2,
@@ -2400,10 +1850,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Istantanea",
         "timing": "In Ogni Momento",
         "set_espansione": "Inquisition",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Assegna Carte",
@@ -2416,13 +1862,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DELLA MANIPOLAZIONE. GIOCABILE IN OGNI MOMENTO. Puoi immediatamente scartare una carta Speciale in gioco. Ogni 3D addizionali, puoi scartare un'altra carta Speciale in gioco.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 10,
@@ -2443,10 +1883,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fine Combattimento",
         "timing": "In Combattimento",
         "set_espansione": "Inquisition",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Scarto Immediato",
@@ -2459,13 +1895,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE MENTALE. INCANTESIMO PERSONALE DI COMBATTIMENTO. Tutti i guerrieri impegnati in questo combattimento sono immediatamente scartati. Non guadagni alcun punto.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 10,
@@ -2486,10 +1916,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Permanente",
         "timing": "Turno Proprio",
         "set_espansione": "Inquisition",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": True,
         "effetti": [
             {
                 "nome_effetto": "Immunità Temporanea",
@@ -2502,13 +1928,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE CINETICA. GIOCABILE AL COSTO DI TRE AZIONI. Ogni singola carta in gioco, inclusi tutti i guerrieri, il Maestro e questa carta, vengono tolti dal gioco e non possono più ritornarvi durante questa partita. Le immunità non proteggono dagli effetti di questa carta. Carte in mano, mazzo da Pescare e carte Scartate non vengono influenzate. Non si guadagnano Punti.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 10,
@@ -2529,10 +1949,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Istantanea",
         "timing": "In Ogni Momento",
         "set_espansione": "Inquisition",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Assegna Carte",
@@ -2544,13 +1960,7 @@ CARTE_ARTE_DATABASE = {
                 "limitazioni": ["Spendendo 6D puoi guardare il mazzo di carte da Pescare di un altro giocatore", "Per ogni 6D addizionali puoi rimuovere dal gioco una carta"]
             }],
         "testo_carta": "ARTE DELLA PREMONIZIONE. GIOCABILE IN OGNI MOMENTO. ELIMINA QUESTA CARTA DAL GIOCO DOPO L'USO. Spendendo 6D, puoi guardare il mazzo di carte da Pescare di un altro giocatore. Per ogni 6D addizionali, puoi rimuovere dal gioco una carta. Dopo aver cercato nel mazzo, rendilo al suo possessore, che deve mescolarlo.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 2,
@@ -2571,10 +1981,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Istantanea",
         "timing": "Turno Proprio",
         "set_espansione": "Inquisition",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": True,
         "effetti": [
             {
                 "nome_effetto": "Assegna Carte",
@@ -2587,13 +1993,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DELLA MANIPOLAZIONE. GIOCABILE AL COSTO DI UN'AZIONE. Spendendo 4D, puoi far scartare tutte le carte in mano a un giocatore.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 6,
@@ -2614,10 +2014,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Istantanea",
         "timing": "Turno Proprio",
         "set_espansione": "Inquisition",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": True,
         "effetti": [
             {
                 "nome_effetto": "Assegna Carte",
@@ -2630,13 +2026,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DELLA MANIPOLAZIONE. GIOCABILE AL COSTO DI UN'AZIONE. Puoi mescolare il Tuo mazzo di carte Scartate con il mazzo di carte da Pescare, per ottenere un nuovo mazzo di carte da Pescare.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 4,
@@ -2657,10 +2047,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Istantanea",
         "timing": "In Ogni Momento",
         "set_espansione": "Inquisition",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Guarisce Guerriero",
@@ -2673,13 +2059,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DELL'ESORCISMO. GIOCABILE IN OGNI MOMENTO SU UN QUALSIASI DOOMTROOPER FERITO. Il Doomtrooper ferito viene guarito. Se invece il Doomtrooper è stato appena ucciso da un'Arma/guerriero che uccide in un colpo, rimane ferito.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 10,
@@ -2700,10 +2080,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Istantanea",
         "timing": "Turno Proprio",
         "set_espansione": "Inquisition",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": True,
         "effetti": [
             {
                 "nome_effetto": "Modifica Azione",
@@ -2716,13 +2092,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DELLA MANIPOLAZIONE. GIOCABILE AL COSTO DI UN'AZIONE SU UN GUERRIERO DI UN ALTRO GIOCATORE Puoi subito far compiere fino a tre Azioni a un solo guerriero di un altro giocatore. Solo l'ultima può essere un'Azione di Attacco. Se il guerriero guadagna dei punti, sono Tuoi. Tu mantieni comunque la Tua Azione Attacco.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 1,
@@ -2743,10 +2113,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Istantanea",
         "timing": "In Ogni Momento",
         "set_espansione": "Inquisition",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Assegna Carte",
@@ -2759,13 +2125,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DELLA MANIPOLAZIONE. GIOCABILE IN OGNI MOMENTO. Per ogni 1D speso, puoi scegliere a caso una carta in mano a un qualsiasi giocatore e fargliela scartare. Questo incantesimo non ha alcun effetto su carte appena giocate.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 1,
@@ -2786,10 +2146,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Istantanea",
         "timing": "Turno Proprio",
         "set_espansione": "Inquisition",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": True,
         "effetti": [
             {
                 "nome_effetto": "Scarto Immediato",
@@ -2802,13 +2158,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DELLA MANIPOLAZIONE. GIOCABILE AL COSTO DI UN'AZIONE. Scegli un qualsiasi guerriero dell'Oscura Legione in Copertura. Questo guerriero è scartato. Questa NON È considerata un'Azione di Attacco. Spesso l'arma migliore di un guerriero sono le paure del suo avversario.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 1,
@@ -2834,10 +2184,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Istantanea",
         "timing": "Turno Proprio",
         "set_espansione": "Golgotha",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": True,
         "effetti": [
             {
                 "nome_effetto": "Bandito",
@@ -2852,13 +2198,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DELLA MANIPOLAZIONE. GIOCABILE AL COSTO DI DUE AZIONI E DI 5D. Colui che lancia l'incantesimo obbliga ogni guerriero dell'Oscura Legione in gioco a tornare in mano al giocatore che lo ha introdotto. Tutte le carte assegnate vengono scartate.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 1,
@@ -2881,10 +2221,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Istantanea",
         "timing": "In Ogni Momento",
         "set_espansione": "Mortificator",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Ripudio",
@@ -2898,13 +2234,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "QUESTO INCANTESIMO PUÒ ESSERE LANCIATO DA UN QUALSIASI GUERRIERO IN GRADO DI LANCIARE INCANTESIMI DELL'ARTE. Lancia quest'incantesimo subito dopo che un giocatore ha giocato una carta Speciale. Questa carta non ha alcun effetto sul gioco e viene scartata. I Punti o le Azioni spesi per giocarla sono perduti. Elimina il Ripudio dal gioco dopo averlo lanciato.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 1,
@@ -2927,10 +2257,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Istantanea",
         "timing": "Prima del Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Suggestione",
@@ -2945,13 +2271,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DELLA MANIPOLAZIONE. GIOCABILE DURANTE UN'AZIONE D'ATTACCO NEMICO, PRIMA CHE SIA ANNUNCIATO IL GUERRIERO ATTACCANTE. Potrai imporre al Tuo avversario di attaccare con un determinato guerriero, mentre Tu sarai libero di scegliere il difensore.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 1,
@@ -2974,10 +2294,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Istantanea",
         "timing": "In Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Telepatia Maggiore",
@@ -2990,13 +2306,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DELLA MANIPOLAZIONE. INCANTESIMO DI COMBATTIMENTO. Il Maestro può cambiare l'attaccante e il difensore con qualsiasi altro guerriero in gioco, anche se il nuovo attaccante normalmente non potrebbe attaccare il nuovo difensore. Il Maestro può anche decidere la Tattica di Combattimento.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 1,
@@ -3019,10 +2329,6 @@ CARTE_ARTE_DATABASE = {
         "durata": "Fine Combattimento",
         "timing": "In Combattimento",
         "set_espansione": "Base",
-        "numero_carta": "",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
         "effetti": [
             {
                 "nome_effetto": "Esplosione",
@@ -3044,13 +2350,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DELLA CINETICA. INCANTESIMO PERSONALE DI COMBATTIMENTO. Per ogni 3D spesi, le C e S del Maestro guadagnano un +5.",
-        "flavour_text": "",
         "keywords": [],
-        "stato_gioco": {
-            "in_gioco": False,
-            "utilizzata": False,
-            "bersagli_attuali": []
-        },
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 1,

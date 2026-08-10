@@ -617,12 +617,12 @@ class Guerriero:
         guerriero.tipo = TipoGuerriero(data["tipo"])
         guerriero.rarity = Rarity(data["rarity"])
         guerriero.set_espansione = data["set_espansione"]
-        guerriero.numero_carta = data["numero_carta"]
+        guerriero.numero_carta = data.get("numero_carta", "")
         guerriero.testo_carta = data["testo_carta"]
-        guerriero.flavour_text = data["flavour_text"]
+        guerriero.flavour_text = data.get("flavour_text", "")
         guerriero.keywords = data["keywords"]
         guerriero.restrizioni = data["restrizioni"]
-        guerriero.equipaggiamento = data["equipaggiamento"]
+        guerriero.equipaggiamento = data.get("equipaggiamento", [])
         guerriero.valore_strategico = data["valore_strategico"]
         guerriero.quantita = data.get("quantita", 0)
         guerriero.quantita_minima_consigliata = data.get("quantita_minima_consigliata", 0)

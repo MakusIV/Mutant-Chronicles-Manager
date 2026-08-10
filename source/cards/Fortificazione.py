@@ -589,7 +589,7 @@ class Fortificazione:
    
         
         # Ripristina proprietà
-        fortificazione.numero_carta = data["numero_carta"]
+        fortificazione.numero_carta = data.get("numero_carta", "")
         #fortificazione.in_gioco = data["in_gioco"]
         #fortificazione.area_corrente = data["area_corrente"]
         #fortificazione.guerriero_assegnato = data["guerriero_assegnato"]
@@ -624,10 +624,10 @@ class Fortificazione:
         fortificazione.restrizioni = data["restrizioni"]
         fortificazione.fazioni_permesse = [Fazione(f) for f in data["fazioni_permesse"]]
         fortificazione.testo_carta = data["testo_carta"]
-        fortificazione.flavour_text = data["flavour_text"]
+        fortificazione.flavour_text = data.get("flavour_text", "")
         fortificazione.keywords = data["keywords"]
-        fortificazione.punti_struttura = data["punti_struttura"]
-        fortificazione.resistenza_attacchi = data["resistenza_attacchi"]
+        fortificazione.punti_struttura = data.get("punti_struttura", 0)
+        fortificazione.resistenza_attacchi = data.get("resistenza_attacchi", False)
         fortificazione.bonus_armatura = data["bonus_armatura"]
         fortificazione.valore_strategico = data["valore_strategico"]
         fortificazione.quantita = data.get("quantita", 0)

@@ -480,7 +480,7 @@ class Equipaggiamento:
         equipaggiamento.valore_strategico = data["valore_strategico"]
         equipaggiamento.fondamentale = data["fondamentale"]
         equipaggiamento.testo_carta = data["testo_carta"]
-        equipaggiamento.flavour_text = data["flavour_text"]
+        equipaggiamento.flavour_text = data.get("flavour_text", "")
         equipaggiamento.keywords = data["keywords"]
         
         # Configura fazioni permesse

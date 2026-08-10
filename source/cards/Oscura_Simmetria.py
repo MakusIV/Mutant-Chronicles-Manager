@@ -688,9 +688,9 @@ class Oscura_Simmetria:
         carta.durata = DurataOscura(data["durata"])
         carta.timing = TimingOscura(data["timing"])
         carta.set_espansione = data["set_espansione"]
-        carta.numero_carta = data["numero_carta"]
+        carta.numero_carta = data.get("numero_carta", "")
         carta.testo_carta = data["testo_carta"]
-        carta.flavour_text = data["flavour_text"]
+        carta.flavour_text = data.get("flavour_text", "")
         carta.keywords = data["keywords"]
         carta.restrizioni = data["restrizioni"]
         #carta.corruzione_applicata = data["corruzione_applicata"]

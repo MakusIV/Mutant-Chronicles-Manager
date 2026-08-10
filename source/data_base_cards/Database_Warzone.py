@@ -20,8 +20,6 @@ DATABASE_WARZONE = {
     "Foresta Di Shinrikyo": {
         "nome": "Foresta Di Shinrikyo",
         "costo_azione": 0,
-        "tipo": "",
-        "terreno": "",
         "rarity": "Common",
         "set_espansione": "Warzone",
         "numero_carta": "",
@@ -51,7 +49,6 @@ DATABASE_WARZONE = {
             "limiti_utilizzo": []
         },
         "valore_strategico": 10,
-        "frequenza_utilizzo": "",
         "quantita": 2,
         "quantita_minima_consigliata": 2,
         "fondamentale": True
@@ -60,8 +57,6 @@ DATABASE_WARZONE = {
     "Cratere Di Anatholia": {
         "nome": "Cratere Di Anatholia",
         "costo_azione": 0,
-        "tipo": "",
-        "terreno": "",
         "rarity": "Common",
         "set_espansione": "Warzone",
         "numero_carta": "",
@@ -97,7 +92,6 @@ DATABASE_WARZONE = {
             "limiti_utilizzo": []
         },
         "valore_strategico": 10,
-        "frequenza_utilizzo": "",
         "quantita": 12,
         "quantita_minima_consigliata": 3,
         "fondamentale": True
@@ -106,8 +100,6 @@ DATABASE_WARZONE = {
     "Phobos & Deimos": {
         "nome": "Phobos & Deimos",
         "costo_azione": 0,
-        "tipo": "",
-        "terreno": "",
         "rarity": "Common",
         "set_espansione": "Warzone",
         "numero_carta": "",
@@ -149,7 +141,6 @@ DATABASE_WARZONE = {
             "limiti_utilizzo": []
         },
         "valore_strategico": 1,
-        "frequenza_utilizzo": "",
         "quantita": 7,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
@@ -158,8 +149,6 @@ DATABASE_WARZONE = {
     "Asteroide Infestato": {
         "nome": "Asteroide Infestato",
         "costo_azione": 0,
-        "tipo": "",
-        "terreno": "",
         "rarity": "Common",
         "set_espansione": "Warzone",
         "numero_carta": "",
@@ -201,7 +190,6 @@ DATABASE_WARZONE = {
             "limiti_utilizzo": []
         },
         "valore_strategico": 1,
-        "frequenza_utilizzo": "",
         "quantita": 7,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
@@ -210,8 +198,6 @@ DATABASE_WARZONE = {
     "Giungla Di Venere": {
         "nome": "Giungla Di Venere",
         "costo_azione": 0,
-        "tipo": "",
-        "terreno": "",
         "rarity": "Common",
         "set_espansione": "Warzone",
         "numero_carta": "",
@@ -253,7 +239,6 @@ DATABASE_WARZONE = {
             "limiti_utilizzo": ["VEICOLI non utilizzabili"]
         },
         "valore_strategico": 1,
-        "frequenza_utilizzo": "",
         "quantita": 8,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
@@ -262,8 +247,6 @@ DATABASE_WARZONE = {
     "Victoria": {
         "nome": "Victoria",
         "costo_azione": 0,
-        "tipo": "",
-        "terreno": "",
         "rarity": "Common",
         "set_espansione": "Warzone",
         "numero_carta": "",
@@ -305,7 +288,6 @@ DATABASE_WARZONE = {
             "limiti_utilizzo": []
         },
         "valore_strategico": 1,
-        "frequenza_utilizzo": "",
         "quantita": 16,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
@@ -314,8 +296,6 @@ DATABASE_WARZONE = {
     "Il Grande Deserto": {
         "nome": "Il Grande Deserto",
         "costo_azione": 0,
-        "tipo": "",
-        "terreno": "",
         "rarity": "Common",
         "set_espansione": "Warzone",
         "numero_carta": "",
@@ -345,7 +325,6 @@ DATABASE_WARZONE = {
             "limiti_utilizzo": []
         },
         "valore_strategico": 1,
-        "frequenza_utilizzo": "",
         "quantita": 3,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
@@ -354,8 +333,6 @@ DATABASE_WARZONE = {
     "Citadella Sanctum": {
         "nome": "Citadella Sanctum",
         "costo_azione": 0,
-        "tipo": "",
-        "terreno": "",
         "rarity": "Uncommon",
         "set_espansione": "Warzone",
         "numero_carta": "",
@@ -391,7 +368,6 @@ DATABASE_WARZONE = {
             "limiti_utilizzo": []
         },
         "valore_strategico": 10,
-        "frequenza_utilizzo": "",
         "quantita": 1,
         "quantita_minima_consigliata": 1,
         "fondamentale": True
@@ -400,8 +376,6 @@ DATABASE_WARZONE = {
     "Fascia Di Asteroidi": {
         "nome": "Fascia Di Asteroidi",
         "costo_azione": 0,
-        "tipo": "",
-        "terreno": "",
         "rarity": "Common",
         "set_espansione": "Warzone",
         "numero_carta": "",
@@ -424,7 +398,6 @@ DATABASE_WARZONE = {
             "limiti_utilizzo": ["Armi da FUOCO non utilizzabili", "Armi da FUOCO/CORPO A CORPO non utilizzabili"]
         },
         "valore_strategico": 1,
-        "frequenza_utilizzo": "",
         "quantita": 5,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
@@ -433,8 +406,6 @@ DATABASE_WARZONE = {
     "Caverne Di Diamanti": {
         "nome": "Caverne Di Diamanti",
         "costo_azione": 0,
-        "tipo": "",
-        "terreno": "",
         "rarity": "Common",
         "set_espansione": "Warzone",
         "numero_carta": "",
@@ -464,7 +435,6 @@ DATABASE_WARZONE = {
             "limiti_utilizzo": []
         },
         "valore_strategico": 1,
-        "frequenza_utilizzo": "",
         "quantita": 14,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
@@ -473,8 +443,6 @@ DATABASE_WARZONE = {
     "Rifugio Sacro": {
         "nome": "Rifugio Sacro",
         "costo_azione": 0,
-        "tipo": "",
-        "terreno": "",
         "rarity": "Uncommon",
         "set_espansione": "Warzone",
         "numero_carta": "",
@@ -523,7 +491,6 @@ DATABASE_WARZONE = {
             "limiti_utilizzo": []
         },
         "valore_strategico": 5,
-        "frequenza_utilizzo": "",
         "quantita": 4,
         "quantita_minima_consigliata": 2,
         "fondamentale": False
@@ -532,8 +499,6 @@ DATABASE_WARZONE = {
     "Terra Di Nessuno": {
         "nome": "Terra Di Nessuno",
         "costo_azione": 0,
-        "tipo": "",
-        "terreno": "",
         "rarity": "Common",
         "set_espansione": "Warzone",
         "numero_carta": "",
@@ -563,7 +528,6 @@ DATABASE_WARZONE = {
             "limiti_utilizzo": []
         },
         "valore_strategico": 1,
-        "frequenza_utilizzo": "",
         "quantita": 5,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
@@ -572,8 +536,6 @@ DATABASE_WARZONE = {
     "Montagne Di Helstrom": {
         "nome": "Montagne Di Helstrom",
         "costo_azione": 0,
-        "tipo": "",
-        "terreno": "",
         "rarity": "Common",
         "set_espansione": "Warzone",
         "numero_carta": "",
@@ -603,7 +565,6 @@ DATABASE_WARZONE = {
             "limiti_utilizzo": []
         },
         "valore_strategico": 10,
-        "frequenza_utilizzo": "",
         "quantita": 7,
         "quantita_minima_consigliata": 3,
         "fondamentale": True
@@ -612,8 +573,6 @@ DATABASE_WARZONE = {
     "Cyberopolis": {
         "nome": "Cyberopolis",
         "costo_azione": 0,
-        "tipo": "",
-        "terreno": "",
         "rarity": "Uncommon",
         "set_espansione": "Warzone",
         "numero_carta": "",
@@ -674,7 +633,6 @@ DATABASE_WARZONE = {
             "limiti_utilizzo": []
         },
         "valore_strategico": 5,
-        "frequenza_utilizzo": "",
         "quantita": 4,
         "quantita_minima_consigliata": 2,
         "fondamentale": False
@@ -683,8 +641,6 @@ DATABASE_WARZONE = {
     "Arcipelago Graveton": {
         "nome": "Arcipelago Graveton",
         "costo_azione": 0,
-        "tipo": "",
-        "terreno": "",
         "rarity": "Common",
         "set_espansione": "Warzone",
         "numero_carta": "",
@@ -737,7 +693,6 @@ DATABASE_WARZONE = {
             "limiti_utilizzo": []
         },
         "valore_strategico": 1,
-        "frequenza_utilizzo": "",
         "quantita": 0,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
@@ -746,8 +701,6 @@ DATABASE_WARZONE = {
     "Linea Difensiva Mccraig": {
         "nome": "Linea Difensiva Mccraig",
         "costo_azione": 0,
-        "tipo": "",
-        "terreno": "",
         "rarity": "Common",
         "set_espansione": "Warzone",
         "numero_carta": "",
@@ -809,7 +762,6 @@ DATABASE_WARZONE = {
             "limiti_utilizzo": []
         },
         "valore_strategico": 1,
-        "frequenza_utilizzo": "",
         "quantita": 0,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
@@ -934,14 +886,14 @@ def filtra_warzone_per_tipo(tipo: str) -> Dict[str, Dict[str, Any]]:
     """Filtra le Warzone per tipo"""
     return {
         nome: dati for nome, dati in DATABASE_WARZONE.items()
-        if dati["tipo"] == tipo
+        if dati.get("tipo", "") == tipo
     }
 
 def filtra_warzone_per_terreno(terreno: str) -> Dict[str, Dict[str, Any]]:
     """Filtra le Warzone per tipo di terreno"""
     return {
         nome: dati for nome, dati in DATABASE_WARZONE.items()
-        if dati["terreno"] == terreno
+        if dati.get("terreno", "") == terreno
     }
 
 def filtra_warzone_per_area(area: str) -> Dict[str, Dict[str, Any]]:
@@ -1051,11 +1003,11 @@ def analizza_bilanciamento_warzone() -> Dict[str, Any]:
         analisi["per_rarity"][rarity] = analisi["per_rarity"].get(rarity, 0) + 1
         
         # Tipo
-        tipo = dati["tipo"]
+        tipo = dati.get("tipo", "")
         analisi["per_tipo"][tipo] = analisi["per_tipo"].get(tipo, 0) + 1
         
         # Terreno
-        terreno = dati["terreno"]
+        terreno = dati.get("terreno", "")
         analisi["per_terreno"][terreno] = analisi["per_terreno"].get(terreno, 0) + 1
         
         # Modificatori medi
@@ -1166,8 +1118,8 @@ def valida_warzone(nome: str) -> Dict[str, Any]:
         errori.append("Warzone dovrebbe avere almeno un effetto su tutti i combattenti")
     
     # Validazione coerenza tipo/terreno
-    tipo = dati["tipo"]
-    terreno = dati["terreno"]
+    tipo = dati.get("tipo", "")
+    terreno = dati.get("terreno", "")
     
     # Coerenze logiche
     if tipo == "Bunker" and terreno != "Coperto":
