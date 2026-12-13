@@ -117,7 +117,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             }
         ],
         "testo_carta": "I Ranger Venusiani sono immuni agli effetti di tutte le carte DONI DELL'OSCURA SIMMETRIA.",
-        "keywords": [],
+        "keywords": ["Ranger Venusiano"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -142,7 +142,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         },
         "abilita": [],
         "testo_carta": "Gli Etoiles Mortant, se sono presenti guerrieri dell'Oscura Legione, possono solo attaccare quest'ultimi (anche se fanno parte del Tuo Schieramento). Se non ve ne sono, agiscono normalmente.",
-        "keywords": [],
+        "keywords": ["Etoiles Mortant"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -279,7 +279,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             }
         ],
         "testo_carta": "COMANDANTE (SERGENTE). Assegna un guerriero Bauhaus non personalità all'Aiuto di Campo. Questo guerriero ed eventuali copie di questo presenti nella tua squadra guadagnano un +4 in C, S, A e V mentre l'Aiuto di Campo è vivo e nella Squadra.",
-        "keywords": [],
+        "keywords": ["Comandante"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -426,7 +426,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         },
         "abilita": [],
         "testo_carta": "Sono le Forze Armate Terrestri Capitol più comuni in tutto il Sistema Solare. Ben armati e equipaggiati, questi guerrieri sono molto temibili.",
-        "keywords": [],
+        "keywords": ["Fanteria"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -527,7 +527,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         },
         "abilita": [],
         "testo_carta": "Al di fuori di ogni inquadramento, questi guerrieri pluridecorati sono alla ricerca del proprio riscatto morale. Parecchi di loro sono infatti stati degradati dalla Corte Marziale.",
-        "keywords": [],
+        "keywords": ["Free Marine"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -552,7 +552,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         },
         "abilita": [],
         "testo_carta": "I Sea Lion (Leoni di Mare) sono una Forza Navale d'Elite attualmente impiegata come truppa anfibia nell'Arcipelago di Venere.",
-        "keywords": [],
+        "keywords": ["Sea Lion"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -586,7 +586,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             }
         ],
         "testo_carta": "PERSONALITÀ. CONSIDERATO UN GUERRIERO DI FANTERIA. Quando Hunter è in gioco, tutta la Tua fanteria è immune agli effetti delle carte dell'Oscura Simmetria.",
-        "keywords": [],
+        "keywords": ["Fanteria"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -778,7 +778,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             }
         ],
         "testo_carta": "PERSONALITÀ. CONSIDERATO UN CORAZZIERE. IMMUNE AI DONI DELL'OSCURA SIMMETRIA MA NON AI DONI DEGLI APOSTOLI. Non potrà mai lanciare incantesimi dell'Arte. Se ferisce avversari con un V pari o inferiore a 7 li uccide automaticamente.",
-        "keywords": [],
+        "keywords": ["Corazziere"],
         "restrizioni": ["Carte delle Arti non Assegnabili"],
         "stato_gioco": {
             "pronto": True
@@ -1048,7 +1048,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             }
         ],
         "testo_carta": "IMMUNE A TUTTE LE CARTE OSCURA SIMMETRIA. CONSIDERATO UN VEICOLO. Non può usare Equipaggiamento e non può mai andare in Copertura. Non potrà mai lanciare incantesimi dell'Arte.",
-        "keywords": [],
+        "keywords": ["Veicolo"],
         "restrizioni": ["Carte Equipaggiamento non Assegnabili", "Non può andare in copertura", "Carte delle Arti non Assegnabili"],
         "stato_gioco": {
             "pronto": True
@@ -1150,7 +1150,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             }
         ],
         "testo_carta": "PERSONALITÀ. CONSIDERATO UN CACCIATORE. Immune ai DONI DELL'OSCURA SIMMETRIA, ma non ai DONI DEGLI APOSTOLI. Mentre è in gioco, tutti i Tuoi CACCIATORI (ma non Vince) guadagnano un + 2 in C, S e A. Non potrà mai lanciare incantesimi dell'Arte.",
-        "keywords": [],
+        "keywords": ["Cacciatore"],
         "restrizioni": ["Carte delle Arti non Assegnabili"],
         "stato_gioco": {
             "pronto": True
@@ -1268,7 +1268,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             }
         ],
         "testo_carta": "Immune agli effetti dei DONI DELL'OSCURA SIMMETRIA.",
-        "keywords": [],
+        "keywords": ["Cacciatore"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -1302,7 +1302,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             }
         ],
         "testo_carta": "Immune agli effetti dei DONI DELL'OSCURA SIMMETRIA.",
-        "keywords": [],
+        "keywords": ["Corazziere"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -1416,7 +1416,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
                 "timing": "Mentre questo guerriero è presente"
             }],
         "testo_carta": "PERSONALITÀ. LEADER CORPORATIVO. Non può mai prendere parte al combattimento né andare in copertura. Mentre il Maresciallo è in gioco tu puoi convertire ogni numero di Azioni non di attacco in Azioni d'attacco, ma queste devono essere compiute da guerrieri Imperiali.",
-        "keywords": [],
+        "keywords": ["Leader Corporativo", "Personalita"],
         "restrizioni": ["Non può prendere parte al combattimento", "Non può andare in copertura"],
         "stato_gioco": {
             "pronto": True
@@ -1450,7 +1450,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             }
         ],
         "testo_carta": "PORTA STENDARDO. Questo guerriero ispira i suoi commilitoni. Tutti i guerrieri Imperiali nella tua Squadra, eccetto il Porta Stendardo, guadagnano un +2 in A mentre questo guerriero è presente. Ulteriori Porta Stendardo incrementano anche il valore A del Porta Stendardo.",
-        "keywords": [],
+        "keywords": ["Porta Stendardo"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -1539,7 +1539,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
                 "timing": "Permanente"
             }],
         "testo_carta": "Quest'uomo guadagna un +1 nella caratteristica C quando attacca i guerrieri dell'Oscura Legione. Se si difende, la sua caratteristica C rimane invariata.",
-        "keywords": [],
+        "keywords": ["Membro del Clan"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -1571,7 +1571,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
                 "timing": "Ogni Momento"
             }],
         "testo_carta": "Immune agli effetti dei DONI DELL'OSCURA SIMMETRIA.",
-        "keywords": [],
+        "keywords": ["Blood Beret"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -1630,7 +1630,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         },
         "abilita": [],
         "testo_carta": "Mentre la maggior parte delle Forze Speciali sono addestrate per affrontare l'Oscura Legione, questi guerrieri sono specializzati nel combattere le Megacorporazioni avversarie.",
-        "keywords": [],
+        "keywords": ["Golden Lion"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -1687,7 +1687,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
                 "timing": "Sempre"
             }],
         "testo_carta": "PERSONALITÀ. CONSIDERATO UN MEMBRO DEL CLAN. Se attacchi con Gallagher, devi attaccare preferibilmente un guerriero dell'Oscura Legione. Se non ve ne sono sei libero di fare ciò che vuoi. Quando Gallagher è in gioco, tutti i Tuoi membri del Clan sono immuni agli effetti delle carte dell'Oscura Simmetria.",
-        "keywords": ["Seguace di Bauhaus"],
+        "keywords": ["Membro del Clan"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -1712,7 +1712,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         },
         "abilita": [],
         "testo_carta": "CONSIDERATO UN'AERONAVE. Può solo attaccare in combattimento a distanza, e non può essere attaccato in Corpo a Corpo. Non può andare in copertura. Armi e carte Equipaggiamento non possono essere giocate sulla Cavalleria Aerea. La Cavalleria Aerea non tiene conto dei bonus delle Fortificazioni.",
-        "keywords": [],
+        "keywords": ["Aeronave"],
         "restrizioni": ["Non può andare in copertura", "Carte Equipaggiamento non Assegnabili", "Bonus relativi alle Fortificazioni non ricevibile"],
         "stato_gioco": {
             "pronto": True
@@ -1744,7 +1744,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
                 "timing": "Sempre"
             }],
         "testo_carta": "PERSONALITÀ. CONSIDERATO CAVALLERIA AEREA E AERONAVE. Può solo attaccare a distanza (Sparare), non può essere attaccato in Corpo a Corpo. Non può Andare in Copertura. Armi e Equipaggiamenti non gli possono essere assegnati. Gli avversari non guadagnano i bonus delle Fortificazioni. Quando è in gioco, tutta la Cavalleria Aerea guadagna un +1 in S e A",
-        "keywords": [],
+        "keywords": ["Aeronave", "Cavalleria Aerea"],
         "restrizioni": ["Non può andare in copertura", "Carte Equipaggiamento non Assegnabili", "Bonus relativi alle Fortificazioni non ricevibile"],
         "stato_gioco": {
             "pronto": True
@@ -1900,7 +1900,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         },
         "abilita": [],
         "testo_carta": "I Samurai della Mishima sono soldati d'Elite che formano la scorta personale dei Lord Ereditari.",
-        "keywords": [],
+        "keywords": ["Samurai"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -1993,7 +1993,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             }
         ],
         "testo_carta": "PERSONALITÀ. CONSIDERATO UN SAMURAI. Mentre Tatsu è in gioco, tutti i Tuoi Samurai sono immuni agli effetti dell'Oscura Simmetria.",
-        "keywords": [],
+        "keywords": ["Samurai"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -2052,7 +2052,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         },
         "abilita": [],
         "testo_carta": "Ogni Missione assegnata a un Hatamoto deve avere la priorità. Se completi un'altra Missione prima di quella dell'Hatamoto, non guadagni i Punti Ricompensa e quella Missione è persa.",
-        "keywords": [],
+        "keywords": ["Hatamoto"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -2078,7 +2078,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         },
         "abilita": [],
         "testo_carta": "Può Attaccare qualsiasi guerriero. Il Ninja attacca sempre per primo i suoi avversari in combattimento. Se l'avversario sopravvive, allora può rispondere all'Attacco del Ninja.",
-        "keywords": [],
+        "keywords": ["Assassino"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -2189,7 +2189,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             }
         ],
         "testo_carta": "PORTA STENDARDO. Questo guerriero ispira i suoi commilitoni. Tutti i guerrieri Mishima nella tua Squadra, eccetto il Porta Stendardo, guadagnano un +2 in A mentre questo guerriero è presente. Ulteriori Porta Stendardo incrementano anche il valore A del Porta Stendardo.",
-        "keywords": [],
+        "keywords": ["Porta Stendardo"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -2256,7 +2256,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         },
         "abilita": [],
         "testo_carta": "PERSONALITÀ. LEADER CORPORATIVO. Non può mai prendere parte al combattimento né andare in copertura. Mentre il Lord è in gioco tu puoi convertire ogni numero di Azioni non di attacco in Azioni d'attacco, ma queste devono essere compiute da guerrieri Mishima.",
-        "keywords": [],
+        "keywords": ["Leader Corporativo", "Personalita"],
         "restrizioni": ["Non può prendere parte al combattimento", "Non può andare in copertura"],
         "stato_gioco": {
             "pronto": True
@@ -2304,7 +2304,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
 
         ],
         "testo_carta": "PERSONALITÀ. CONSIDERATA UNA VALKIRIA. Quando Laura è in gioco, tutte le Tue Valkirie possono usare TUTTE le carte ARTE, e sono immuni alle carte dell'Oscura Simmetria.",
-        "keywords": [],
+        "keywords": ["Valkiria"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -2354,7 +2354,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             }
         ],
         "testo_carta": "PERSONALITÀ. CONSIDERATO UN MORTIFICATOR. Nicholai può lanciare incantesimi Arte della Manipolazione e dell'Esorcismo, più tutti gli incantesimi di Combattimento Personale. I guerrieri feriti da Nicholai sono automaticamente uccisi.",
-        "keywords": [],
+        "keywords": ["Mortificator", "Assassino"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -2422,7 +2422,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             }
         ],
         "testo_carta": "I Mortificator possono utilizzare l'Arte della Cinetica e l'Arte della Manipolazione.",
-        "keywords": [],
+        "keywords": ["Mortificator"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -2490,7 +2490,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             }
         ],
         "testo_carta": "Gli Arcangeli possono utilizzare l'Arte del Cambiamento e l'Arte degli Elementi.",
-        "keywords": [],
+        "keywords": ["Arcangelo"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -2558,7 +2558,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             }
         ],
         "testo_carta": "Le Valkirie possono utilizzare l'Arte del Cambiamento e l'Arte della Premonizione.",
-        "keywords": [],
+        "keywords": ["Valkiria"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -2592,7 +2592,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             }
         ],
         "testo_carta": "Gli Inquisitori possono utilizzare l'Arte dell'Esorcismo e l'Arte Mentale.",
-        "keywords": [],
+        "keywords": ["Inquisitore"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -2944,7 +2944,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
                 "timing": ""
             }],
         "testo_carta": "SEGUACE DI ALGEROTH. Le carte dell'Oscura Simmetria non possono essere assegnate a un Pretorian Stalker. Se hai due Pretorian Stalkers nel Tuo Schieramento, i loro C e S aumentano di un +2.",
-        "keywords": ["Seguace di Algeroth"],
+        "keywords": ["Seguace di Algeroth", "Pretorian Stalker"],
         "restrizioni": ["Solo doni degli Apostoli"],
         "stato_gioco": {
             "pronto": True
@@ -3541,7 +3541,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             }
         ],
         "testo_carta": "SEGUACE DI MUAWIJHE. Considerato un ASSASSINO DELL'ANIMA ZENITHIANO. Mentre è in gioco, i guerrieri feriti dagli ASSASSINI DELL'ANIMA ZENITHIANI sono automaticamente uccisi.",
-        "keywords": ["Seguace di Muawijhe"],
+        "keywords": ["Seguace di Muawijhe", "Zenithiano Assassino dell'Anima"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -3598,7 +3598,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         },
         "abilita": [],
         "testo_carta": "SEGUACE DI MUAWIJHE. Alti oltre tre metri, questi guerrieri enormi incitano le orde senza fine di Legionari Urlanti.",
-        "keywords": ["Seguace di Muawijhe"],
+        "keywords": ["Seguace di Muawijhe", "Zenithiano Assassino dell'Anima"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -3768,7 +3768,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         },
         "abilita": [],
         "testo_carta": "SEGUACE DI DEMNOGONIS. Con Lame Scalper e siringhe piene di veleni mortali, i Tutori sono ben lieti di dare ai feriti l'estrema unzione",
-        "keywords": ["Seguace di Demnogonis"],
+        "keywords": ["Seguace di Demnogonis", "Tutore"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -3875,7 +3875,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             }
         ],
         "testo_carta": "SEGUACE DI ILIAN. Considerato un FIGLIO DI ILIAN. Mentre è in gioco, i guerrieri feriti dai Tuoi FIGLI DI ILIAN sono automaticamente uccisi.",
-        "keywords": ["Seguace di Ilian"],
+        "keywords": ["Seguace di Ilian", "Figlio di Ilian"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -3900,7 +3900,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         },
         "abilita": [],
         "testo_carta": "SEGUACE DI ILIAN. Le carte dell'Oscura Simmetria non possono essere assegnate ai Figli di Ilian",
-        "keywords": ["Seguace di Ilian"],
+        "keywords": ["Seguace di Ilian", "Figlio di Ilian"],
         "restrizioni": ["Solo doni degli Apostoli"],
         "stato_gioco": {
             "pronto": True
@@ -3925,7 +3925,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         },
         "abilita": [],
         "testo_carta": "SEGUACE DI ILIAN. Le Guardie del Tempio di Ilian sono guerrieri estremamente potenti che pattugliano la Cittadella della Signora del Vuoto",
-        "keywords": ["Seguace di Ilian"],
+        "keywords": ["Seguace di Ilian", "Templare"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -4120,7 +4120,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
                 "timing": "Sempre"
             }],
         "testo_carta": "SEGUACE DI SEMAI. Se ferito, l'Intruso Callistoniano può guarirsi, in ogni momento, spendendo 6D.",
-        "keywords": ["Seguace di Semai"],
+        "keywords": ["Seguace di Semai", "Intruso Callistoniano"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -4162,7 +4162,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             }
         ],
         "testo_carta": "SEGUACE DI SEMAI. Considerato un INTRUSO CALLISTONIANO. Mentre è in gioco, tutti i guerrieri feriti dagli INTRUSI CALLISTONIANI sono automaticamente uccisi.",
-        "keywords": ["Seguace di Semai"],
+        "keywords": ["Seguace di Semai", "Intruso Callistoniano"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -4378,7 +4378,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         },
         "abilita": [],
         "testo_carta": "CONSIDERATA ANCHE UNA FORTIFICAZIONE. Una volta in gioco, puoi assegnare la Guardia del Corpo in qualsiasi momento a qualsiasi Doomtrooper. Se vuoi, durante il combattimento combatterà al posto di quel guerriero. Puoi assegnare la Guardia del Corpo a un altro guerriero spendendo 3D.",
-        "keywords": [],
+        "keywords": ["Fortificazione"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -4783,9 +4783,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         },
         "abilita": [],
         "testo_carta": "PERSONALITÀ. CONSIDERATO UNO SHADOW WALKER. Non può mai andare in copertura. Durante il combattimento Toshiro colpisce sempre per primo. Mentre è in gioco tutti i tuoi SHADOW WALKERS uccidono automaticamente qualsiasi guerriero che riescono a ferire.",
-        "keywords": [
-            "Shadow Walker"
-        ],
+        "keywords": ["Shadow Walker", "Assassino"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -5313,7 +5311,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             }
         ],
         "testo_carta": "PERSONALITÀ. CONSIDERATO UN RANGER VENUSIANO. Quando Steiner è in gioco, tutti i Tuoi Rangers Venusiani sono immuni agli effetti delle carte dell'Oscura Simmetria.",
-        "keywords": [],
+        "keywords": ["Ranger Venusiano"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -5347,7 +5345,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             }
         ],
         "testo_carta": "PERSONALITÀ. CONSIDERATO UN GOLDEN LION. Quando Murdoch è in gioco, tutti i Tuoi Golden Lions sono immuni agli effetti delle carte dell'Oscura Simmetria.",
-        "keywords": [],
+        "keywords": ["Golden Lion"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -5442,7 +5440,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             }
         ],
         "testo_carta": "PERSONALITÀ. CONSIDERATA UN ETOILES MORTANT. Mentre Valerie è in gioco, tutti i Tuoi Etoiles Mortant sono considerati immuni agli effetti dell'Oscura Simmetria.",
-        "keywords": [],
+        "keywords": ["Etoiles Mortant"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -5476,7 +5474,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             }
         ],
         "testo_carta": "PERSONALITÀ. CONSIDERATO UN HATAMOTO. Mentre Yojimbo è in gioco, tutti i Tuoi Hatamoto sono immuni agli effetti dell'Oscura Simmetria.",
-        "keywords": [],
+        "keywords": ["Hatamoto"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -5563,7 +5561,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             }
         ],
         "testo_carta": "PERSONALITÁ. CONSIDERATO UN FREE MARINE. Quando Big Bob è in gioco, tutti i Tuoi Free Marines sono immuni agli effetti delle carte dell'Oscura Simmetria.",
-        "keywords": [],
+        "keywords": ["Free Marine"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -5691,9 +5689,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             }
         ],
         "testo_carta": "PERSONALITÁ. CONSIDERATO UN MORTIFICATOR. Crenshaw può utilizzare le ARTI ELEMENTARI e quelle CINETICHE. Crenshaw è un Assassino Professionista. Può attaccare ogni guerriero in gioco. Quando Crenshaw è in gioco, tutti i guerrieri feriti dai Mortificator sono automaticamente morti.",
-        "keywords": [
-            "Mortificator"
-        ],
+        "keywords": ["Mortificator", "Assassino"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True

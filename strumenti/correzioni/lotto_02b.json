@@ -1,0 +1,631 @@
+{
+ "voci": [
+  {
+   "id": "L2b-01",
+   "origine": "wiki K1",
+   "modulo": "Database_Guerriero",
+   "chiave": "Big Bob Watts",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Free Marine"
+   ],
+   "motivo": "keyword mancante"
+  },
+  {
+   "id": "L2b-02",
+   "origine": "wiki K2",
+   "modulo": "Database_Guerriero",
+   "chiave": "Mitch Hunter",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Fanteria"
+   ],
+   "motivo": "keyword mancante"
+  },
+  {
+   "id": "L2b-03",
+   "origine": "wiki K3",
+   "modulo": "Database_Guerriero",
+   "chiave": "Max Steiner",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Ranger Venusiano"
+   ],
+   "motivo": "keyword mancante"
+  },
+  {
+   "id": "L2b-04",
+   "origine": "wiki K4",
+   "modulo": "Database_Guerriero",
+   "chiave": "Valerie Duval",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Etoiles Mortant"
+   ],
+   "motivo": "keyword mancante"
+  },
+  {
+   "id": "L2b-05",
+   "origine": "wiki K5",
+   "modulo": "Database_Guerriero",
+   "chiave": "Free Marine",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Free Marine"
+   ],
+   "motivo": "regola unica: il gruppo nel titolo dà la keyword"
+  },
+  {
+   "id": "L2b-06",
+   "origine": "wiki K5",
+   "modulo": "Database_Guerriero",
+   "chiave": "Sea Lion",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Sea Lion"
+   ],
+   "motivo": "regola unica: il gruppo nel titolo dà la keyword"
+  },
+  {
+   "id": "L2b-07",
+   "origine": "wiki K5",
+   "modulo": "Database_Guerriero",
+   "chiave": "Fanteria",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Fanteria"
+   ],
+   "motivo": "regola unica: il gruppo nel titolo dà la keyword"
+  },
+  {
+   "id": "L2b-08",
+   "origine": "wiki K5",
+   "modulo": "Database_Guerriero",
+   "chiave": "Ranger Venusiano",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Ranger Venusiano"
+   ],
+   "motivo": "regola unica: il gruppo nel titolo dà la keyword"
+  },
+  {
+   "id": "L2b-09",
+   "origine": "wiki K5",
+   "modulo": "Database_Guerriero",
+   "chiave": "Etoiles Mortant",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Etoiles Mortant"
+   ],
+   "motivo": "regola unica: il gruppo nel titolo dà la keyword"
+  },
+  {
+   "id": "L2b-10",
+   "origine": "wiki K5+K71",
+   "modulo": "Database_Guerriero",
+   "chiave": "Figlio di Ilian",
+   "campo": "keywords",
+   "attuale": [
+    "Seguace di Ilian"
+   ],
+   "proposto": [
+    "Seguace di Ilian",
+    "Figlio di Ilian"
+   ],
+   "motivo": "regola unica K5 estesa (approvata): il gruppo di K71 nel titolo dà la keyword"
+  },
+  {
+   "id": "L2b-11",
+   "origine": "wiki K5+K71",
+   "modulo": "Database_Guerriero",
+   "chiave": "Zenithiano Assassino dell'Anima",
+   "campo": "keywords",
+   "attuale": [
+    "Seguace di Muawijhe"
+   ],
+   "proposto": [
+    "Seguace di Muawijhe",
+    "Zenithiano Assassino dell'Anima"
+   ],
+   "motivo": "regola unica K5 estesa (approvata): il gruppo di K71 nel titolo dà la keyword"
+  },
+  {
+   "id": "L2b-12",
+   "origine": "wiki K5+K71",
+   "modulo": "Database_Guerriero",
+   "chiave": "Intruso Callistoniano",
+   "campo": "keywords",
+   "attuale": [
+    "Seguace di Semai"
+   ],
+   "proposto": [
+    "Seguace di Semai",
+    "Intruso Callistoniano"
+   ],
+   "motivo": "regola unica K5 estesa (approvata): il gruppo di K71 nel titolo dà la keyword"
+  },
+  {
+   "id": "L2b-13",
+   "origine": "wiki K6",
+   "modulo": "Database_Guerriero",
+   "chiave": "Aiuto Di Campo",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Comandante"
+   ],
+   "motivo": "stampa COMANDANTE (SERGENTE)"
+  },
+  {
+   "id": "L2b-14",
+   "origine": "wiki K11",
+   "modulo": "Database_Guerriero",
+   "chiave": "Tatsu",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Samurai"
+   ],
+   "motivo": "keyword mancante"
+  },
+  {
+   "id": "L2b-15",
+   "origine": "wiki K11",
+   "modulo": "Database_Guerriero",
+   "chiave": "Samurai",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Samurai"
+   ],
+   "motivo": "keyword mancante"
+  },
+  {
+   "id": "L2b-16",
+   "origine": "wiki K12",
+   "modulo": "Database_Guerriero",
+   "chiave": "Yojimbo",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Hatamoto"
+   ],
+   "motivo": "keyword mancante"
+  },
+  {
+   "id": "L2b-17",
+   "origine": "wiki K12",
+   "modulo": "Database_Guerriero",
+   "chiave": "Hatamoto",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Hatamoto"
+   ],
+   "motivo": "keyword mancante"
+  },
+  {
+   "id": "L2b-18",
+   "origine": "wiki K13",
+   "modulo": "Database_Guerriero",
+   "chiave": "Bushi",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Porta Stendardo"
+   ],
+   "motivo": "keyword mancante"
+  },
+  {
+   "id": "L2b-19",
+   "origine": "wiki K29",
+   "modulo": "Database_Guerriero",
+   "chiave": "Porta Stendardo",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Porta Stendardo"
+   ],
+   "motivo": "keyword mancante"
+  },
+  {
+   "id": "L2b-20",
+   "origine": "wiki K14",
+   "modulo": "Database_Guerriero",
+   "chiave": "Ninja",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Assassino"
+   ],
+   "motivo": "keyword mancante"
+  },
+  {
+   "id": "L2b-21",
+   "origine": "wiki K14",
+   "modulo": "Database_Guerriero",
+   "chiave": "Toshiro",
+   "campo": "keywords",
+   "attuale": [
+    "Shadow Walker"
+   ],
+   "proposto": [
+    "Shadow Walker",
+    "Assassino"
+   ],
+   "motivo": "keyword mancante"
+  },
+  {
+   "id": "L2b-22",
+   "origine": "wiki K15",
+   "modulo": "Database_Guerriero",
+   "chiave": "Lord Nozaki",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Leader Corporativo",
+    "Personalita"
+   ],
+   "motivo": "allineare ai Leader Corporativi (come Colding, Romanov, Executive)"
+  },
+  {
+   "id": "L2b-23",
+   "origine": "wiki K24",
+   "modulo": "Database_Guerriero",
+   "chiave": "Maresciallo di Campo Johnstone",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Leader Corporativo",
+    "Personalita"
+   ],
+   "motivo": "allineare ai Leader Corporativi"
+  },
+  {
+   "id": "L2b-24",
+   "origine": "wiki K21",
+   "modulo": "Database_Guerriero",
+   "chiave": "Sean Gallagher",
+   "campo": "keywords",
+   "attuale": [
+    "Seguace di Bauhaus"
+   ],
+   "proposto": [
+    "Membro del Clan"
+   ],
+   "motivo": "toglie «Seguace di Bauhaus» (senza senso) e aggiunge «Membro del Clan»"
+  },
+  {
+   "id": "L2b-25",
+   "origine": "wiki K25",
+   "modulo": "Database_Guerriero",
+   "chiave": "Golden Lion",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Golden Lion"
+   ],
+   "motivo": "keyword mancante"
+  },
+  {
+   "id": "L2b-26",
+   "origine": "wiki K25",
+   "modulo": "Database_Guerriero",
+   "chiave": "Murdoch",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Golden Lion"
+   ],
+   "motivo": "keyword mancante"
+  },
+  {
+   "id": "L2b-27",
+   "origine": "wiki K26",
+   "modulo": "Database_Guerriero",
+   "chiave": "Blood Beret",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Blood Beret"
+   ],
+   "motivo": "keyword mancante"
+  },
+  {
+   "id": "L2b-28",
+   "origine": "wiki K27",
+   "modulo": "Database_Guerriero",
+   "chiave": "Membro del Clan",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Membro del Clan"
+   ],
+   "motivo": "keyword mancante"
+  },
+  {
+   "id": "L2b-29",
+   "origine": "wiki K28",
+   "modulo": "Database_Guerriero",
+   "chiave": "Cavalleria Aerea",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Aeronave"
+   ],
+   "motivo": "keyword mancante"
+  },
+  {
+   "id": "L2b-30",
+   "origine": "wiki K28",
+   "modulo": "Database_Guerriero",
+   "chiave": "Pilota Trevor Bartholomew",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Aeronave",
+    "Cavalleria Aerea"
+   ],
+   "motivo": "keyword mancante"
+  },
+  {
+   "id": "L2b-31",
+   "origine": "wiki K35",
+   "modulo": "Database_Guerriero",
+   "chiave": "Vince Diamond",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Cacciatore"
+   ],
+   "motivo": "keyword mancante"
+  },
+  {
+   "id": "L2b-32",
+   "origine": "wiki K36",
+   "modulo": "Database_Guerriero",
+   "chiave": "Cyril Dent",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Corazziere"
+   ],
+   "motivo": "keyword mancante"
+  },
+  {
+   "id": "L2b-33",
+   "origine": "wiki K37",
+   "modulo": "Database_Guerriero",
+   "chiave": "Corazziere",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Corazziere"
+   ],
+   "motivo": "keyword mancante"
+  },
+  {
+   "id": "L2b-34",
+   "origine": "wiki K37",
+   "modulo": "Database_Guerriero",
+   "chiave": "Cacciatore",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Cacciatore"
+   ],
+   "motivo": "keyword mancante"
+  },
+  {
+   "id": "L2b-35",
+   "origine": "wiki K39",
+   "modulo": "Database_Guerriero",
+   "chiave": "Droide Eradicator",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Veicolo"
+   ],
+   "motivo": "keyword mancante"
+  },
+  {
+   "id": "L2b-36",
+   "origine": "wiki K47",
+   "modulo": "Database_Guerriero",
+   "chiave": "Crenshaw Il Mortificator",
+   "campo": "keywords",
+   "attuale": [
+    "Mortificator"
+   ],
+   "proposto": [
+    "Mortificator",
+    "Assassino"
+   ],
+   "motivo": "keyword mancante"
+  },
+  {
+   "id": "L2b-37",
+   "origine": "wiki K49",
+   "modulo": "Database_Guerriero",
+   "chiave": "Mortificator",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Mortificator"
+   ],
+   "motivo": "keyword mancante"
+  },
+  {
+   "id": "L2b-38",
+   "origine": "wiki K50+K124",
+   "modulo": "Database_Guerriero",
+   "chiave": "Nicholai",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Mortificator",
+    "Assassino"
+   ],
+   "motivo": "considerato Mortificator (K50) e Assassino (K124)"
+  },
+  {
+   "id": "L2b-39",
+   "origine": "wiki K52",
+   "modulo": "Database_Guerriero",
+   "chiave": "Laura Vestale Benedetta",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Valkiria"
+   ],
+   "motivo": "keyword mancante"
+  },
+  {
+   "id": "L2b-40",
+   "origine": "wiki K58",
+   "modulo": "Database_Guerriero",
+   "chiave": "Inquisitore",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Inquisitore"
+   ],
+   "motivo": "keyword del gruppo"
+  },
+  {
+   "id": "L2b-41",
+   "origine": "wiki K58",
+   "modulo": "Database_Guerriero",
+   "chiave": "Valkiria",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Valkiria"
+   ],
+   "motivo": "keyword del gruppo"
+  },
+  {
+   "id": "L2b-42",
+   "origine": "wiki K58",
+   "modulo": "Database_Guerriero",
+   "chiave": "Arcangelo",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Arcangelo"
+   ],
+   "motivo": "keyword del gruppo"
+  },
+  {
+   "id": "L2b-43",
+   "origine": "wiki K64",
+   "modulo": "Database_Guerriero",
+   "chiave": "Guardia Del Corpo",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Fortificazione"
+   ],
+   "motivo": "«CONSIDERATA ANCHE UNA FORTIFICAZIONE»"
+  },
+  {
+   "id": "L2b-44",
+   "origine": "wiki K71",
+   "modulo": "Database_Guerriero",
+   "chiave": "Rampollo di Ilian",
+   "campo": "keywords",
+   "attuale": [
+    "Seguace di Ilian"
+   ],
+   "proposto": [
+    "Seguace di Ilian",
+    "Figlio di Ilian"
+   ],
+   "motivo": "«considerato un FIGLIO DI ILIAN»"
+  },
+  {
+   "id": "L2b-45",
+   "origine": "wiki K71",
+   "modulo": "Database_Guerriero",
+   "chiave": "Comandante Zenithiano",
+   "campo": "keywords",
+   "attuale": [
+    "Seguace di Muawijhe"
+   ],
+   "proposto": [
+    "Seguace di Muawijhe",
+    "Zenithiano Assassino dell'Anima"
+   ],
+   "motivo": "«considerato un ASSASSINO DELL'ANIMA ZENITHIANO»"
+  },
+  {
+   "id": "L2b-46",
+   "origine": "wiki K71",
+   "modulo": "Database_Guerriero",
+   "chiave": "Conquistatore Callistoniano",
+   "campo": "keywords",
+   "attuale": [
+    "Seguace di Semai"
+   ],
+   "proposto": [
+    "Seguace di Semai",
+    "Intruso Callistoniano"
+   ],
+   "motivo": "«considerato un INTRUSO CALLISTONIANO»"
+  },
+  {
+   "id": "L2b-47",
+   "origine": "wiki K77",
+   "modulo": "Database_Guerriero",
+   "chiave": "Pretorian Stalker",
+   "campo": "keywords",
+   "attuale": [
+    "Seguace di Algeroth"
+   ],
+   "proposto": [
+    "Seguace di Algeroth",
+    "Pretorian Stalker"
+   ],
+   "motivo": "keyword mancante"
+  },
+  {
+   "id": "L2b-48",
+   "origine": "wiki K77",
+   "modulo": "Database_Guerriero",
+   "chiave": "Tutore",
+   "campo": "keywords",
+   "attuale": [
+    "Seguace di Demnogonis"
+   ],
+   "proposto": [
+    "Seguace di Demnogonis",
+    "Tutore"
+   ],
+   "motivo": "keyword mancante"
+  },
+  {
+   "id": "L2b-49",
+   "origine": "wiki K77",
+   "modulo": "Database_Guerriero",
+   "chiave": "Templare",
+   "campo": "keywords",
+   "attuale": [
+    "Seguace di Ilian"
+   ],
+   "proposto": [
+    "Seguace di Ilian",
+    "Templare"
+   ],
+   "motivo": "keyword mancante"
+  }
+ ]
+}
