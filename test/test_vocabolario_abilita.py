@@ -242,3 +242,70 @@ def test_requisiti_speciali_delle_reliquie_resta_vuoto():
     assert not popolati, (
         "queste Reliquie ora dichiarano `requisiti_speciali`, la cui logica non è mai "
         f"stata esercitata: {sorted(popolati)}")
+
+
+# --------------------------------------------------------------------------
+# Confronto normalizzato dei nomi (5.1.10, Lotto 3a)
+# --------------------------------------------------------------------------
+
+_VOC_PROVA = {"azioni": [(("converte azioni in azioni d'attacco",), 1.3, "esatto")],
+              "arte": [(("lancia arte e/o incantesimo dell'arte specifica",), 1.2, "esatto")]}
+
+
+@pytest.mark.parametrize("tipo,nome", [
+    ("azioni", "Converte Azioni in Azioni d'Attacco"),          # maiuscole
+    ("azioni", "converte azioni in azioni di attacco"),         # «di attacco»
+    ("azioni", "converte  azioni in azioni d'attacco"),         # spazio doppio
+    ("azioni", " converte azioni in azioni d’attacco "),   # apostrofo tipografico, spazi ai bordi
+    ("Azioni", "converte azioni in azioni d'attacco"),          # maiuscole nel tipo
+    ("azioni", "converte azioni in azioni d\u2018attacco"),    # altri apostrofi: ‘ ` ´
+    ("azioni", "converte azioni in azioni d`attacco"),
+    ("azioni", "converte azioni in azioni d\u00b4attacco"),
+    ("arte", "Lancia Arte e/o Incantesimo dell'Arte  specifica"),   # il caso del Mortificator
+])
+def test_il_confronto_dei_nomi_e_normalizzato(tipo, nome):
+    from source.logic.vocabolario_potenza import applica_bonus_abilita
+    assert applica_bonus_abilita(1.0, tipo, nome, _VOC_PROVA) != 1.0
+
+
+def test_la_normalizzazione_non_confonde_nomi_diversi():
+    from source.logic.vocabolario_potenza import applica_bonus_abilita
+    assert applica_bonus_abilita(1.0, "azioni", "converte azioni", _VOC_PROVA) == 1.0
+    assert applica_bonus_abilita(1.0, "arte", "lancia arte", _VOC_PROVA) == 1.0
+    assert applica_bonus_abilita(1.0, "arte", "lancia arte e/o incantesimo dell'arte", _VOC_PROVA) == 1.0
+
+
+def test_il_tipo_non_viene_cercato_altrove():
+    """Un nome noto sotto un altro tipo non pesa: il tipo sbagliato si corregge nel database (5.1.15)."""
+    from source.logic.vocabolario_potenza import applica_bonus_abilita
+    assert applica_bonus_abilita(1.0, "modificatore", "converte azioni in azioni d'attacco", _VOC_PROVA) == 1.0
+
+
+def test_il_vocabolario_e_scritto_in_forma_normalizzata():
+    """Una stringa che non coincide con la propria forma normalizzata (maiuscole, spazi doppi,
+    «di attacco») funzionerebbe solo grazie alla normalizzazione: meglio scriverla com'è."""
+    from source.logic import vocabolario_potenza as V
+    storte = [f"{et}[{tipo!r}]: {s!r}"
+              for et, voc in (("Guerriero", V.VOCABOLARIO_GUERRIERO), ("Equipaggiamento", V.VOCABOLARIO_EQUIPAGGIAMENTO),
+                              ("Fortificazione", V.VOCABOLARIO_FORTIFICAZIONE), ("Reliquia", V.VOCABOLARIO_RELIQUIA),
+                              ("Warzone", V.VOCABOLARIO_WARZONE))
+              for tipo, regole in voc.items() for nomi, _, _ in regole for s in nomi
+              if V.normalizza_nome(s) != s]
+    assert not storte, "stringhe del vocabolario non in forma normalizzata:\n  " + "\n  ".join(storte)
+
+
+def test_la_normalizzazione_vale_anche_per_la_tabella():
+    from source.logic.vocabolario_potenza import applica_bonus_abilita
+    tabella = {"azioni": [(("Converte  Azioni in Azioni di Attacco",), 1.3, "esatto"),
+                          (("Immune alla Cecità",), 1.2, "sottostringa")]}
+    assert applica_bonus_abilita(1.0, "azioni", "converte azioni in azioni d'attacco", tabella) == pytest.approx(1.3)
+    assert applica_bonus_abilita(1.0, "azioni", "immune alla cecità totale", tabella) == pytest.approx(1.2)
+    # lettera accentata scritta in forma scomposta (a + accento): stessa parola
+    assert applica_bonus_abilita(1.0, "azioni", "immune alla cecita\u0300 totale", tabella) == pytest.approx(1.2)
+
+
+def test_i_guerrieri_che_guariscono_un_altro_guerriero_pesano_come_gli_equipaggiamenti():
+    """«Guarisce guerriero» (Medico da Campo) vale ×1,3, come per gli Equipaggiamenti."""
+    from source.logic.vocabolario_potenza import applica_bonus_abilita, VOCABOLARIO_GUERRIERO
+    assert applica_bonus_abilita(1.0, "guarigione", "Guarisce guerriero", VOCABOLARIO_GUERRIERO) == pytest.approx(1.3)
+    assert applica_bonus_abilita(1.0, "guarigione", "Guarisce se stesso", VOCABOLARIO_GUERRIERO) == pytest.approx(1.3)

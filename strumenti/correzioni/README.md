@@ -41,6 +41,7 @@ Il campo `operazione` della voce sceglie cosa fare (`sostituisci` se manca):
 |---|---|---|
 | `sostituisci` | `campo`, `attuale`, `proposto` | cambia un valore, anche annidato (`abilita[1].nome`, `stats.valore`); scalare, lista o dizionario di letterali (lista resa su una riga) |
 | `rimuovi_elemento` | `campo` (finisce con `[i]`), `attuale` (l'elemento atteso), `proposto` (la LISTA attesa dopo la rimozione) | toglie l'elemento `i` della lista, con la sua virgola; se era l'unico resta `[]`; già applicata solo se la lista è già `proposto`; saltata se `attuale` non coincide e la lista non è `proposto` |
+| `inserisci_elemento` | `campo` (finisce con `[i]`: la posizione, `[N]` per accodare), `attuale` (la LISTA attesa prima), `proposto` (l'elemento da inserire) | aggiunge un elemento a una lista; una lista vuota, o con un elemento per riga, si scrive su più righe con l'indentazione del file (4 spazi o tabulazione, fine riga del file), una lista su una riga sola resta su una riga; già applicata solo se la lista è già quella attesa dopo l'inserimento (`attuale` con `proposto` in posizione `i`); saltata se la lista non è né l'una né l'altra |
 | `rimuovi_carta` | `attuale` (il campo `nome` della carta) | toglie la carta dal database, con la riga vuota che la separava; già applicata se la chiave non c'è più E nessun'altra carta ha quel `nome` (una chiave scritta male è una discordanza) |
 | `rinomina_chiave` | `chiave` (vecchia), `proposto` (nuova) | cambia la chiave della carta, restando al suo posto; il campo `nome` interno si cambia con una voce `sostituisci` a parte, che usa la chiave nuova; salta se la nuova esiste già; le catene A -> B -> C si seguono per intero (una catena circolare è una voce malformata) |
 
@@ -72,7 +73,10 @@ Limiti noti:
 - il confronto «cambia solo il punto indicato» sul campo toccato (`abilita[1].nome`: nient'altro dentro
   `abilita` deve cambiare) richiede che il campo sia fatto di soli letterali; se contiene un nome come
   `DOOMTROOPER` resta il controllo sugli altri campi della carta;
-- nessun inserimento di elementi, campi o carte; i valori da sostituire sono letterali.
+- nessun inserimento di campi o carte; i valori da sostituire sono letterali;
+- due voci `inserisci_elemento` sulla stessa lista non si possono rieseguire in blocco: dopo la prima, la
+  lista contiene entrambi gli elementi e la PRIMA voce non è né `attuale` né «già applicata» (risulta saltata; la seconda
+  è «già applicata»). Si evita con una sola voce `sostituisci` sull'intero campo, o con un solo inserimento per lista.
 
 ## File di voci
 

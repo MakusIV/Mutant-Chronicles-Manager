@@ -934,3 +934,311 @@ def test_r7_rimuovi_carta_togliendo_la_carta_sbagliata_e_saltata(guerrieri, monk
     _, _, saltate = applica_voci.applica_voci([vg(chiave, attuale=chiave, operazione="rimuovi_carta")], guerrieri)
     assert "elenco delle carte" in saltate[0][1]
     assert leggi_g(guerrieri) == DATABASE_GUERRIERI
+
+
+# --- inserisci_elemento (Lotto 3a) --------------------------------------------------------------------
+
+DATABASE_INSERIMENTI = '''\
+# testa del file
+GUERRIERI_DATABASE = {
+    "Vuoto": {
+        "nome": "Vuoto",
+        "abilita": [],
+        "keywords": ["Uno", "Due"],
+        "quantita": 1,
+    },
+
+    "Pieno": {
+        "nome": "Pieno",
+        "abilita": [
+            {
+                "nome": "Prima",
+                "tipo": "Azioni"
+            },
+            # commento fra gli elementi
+            {
+                "nome": "Seconda",
+                "tipo": "Arte"
+            },
+        ],
+        "keywords": [],
+        "quantita": 2,
+    },
+
+    "Solo": {
+        "nome": "Solo",
+        "tags": ["a"],
+        "abilita": [{"nome": "Unica", "tipo": "Azioni"}],
+        "conta": [1],
+    },
+
+    "Nidi": {
+        "nome": "Nidi",
+        "abilita": [{"nome": "A", "tags": ["x"]}, {"nome": "B", "tags": []}],
+    },
+}
+'''
+NUOVA_ABILITA = {"nome": "Nuova", "descrizione": "Più è meglio: così", "tipo": "Azioni", "costo_destino": 0,
+                 "target": "Guerrieri Mishima", "timing": "Sempre"}
+PRIMA = {"nome": "Prima", "tipo": "Azioni"}
+SECONDA = {"nome": "Seconda", "tipo": "Arte"}
+
+
+@pytest.fixture
+def inserimenti(tmp_path):
+    (tmp_path / "Database_Guerriero.py").write_text(DATABASE_INSERIMENTI, encoding="utf-8")
+    return tmp_path
+
+
+def vi(chiave, campo, attuale, proposto, **resto):
+    return {"id": "I", "operazione": "inserisci_elemento", "modulo": "Database_Guerriero", "chiave": chiave,
+            "campo": campo, "attuale": attuale, "proposto": proposto, **resto}
+
+
+def db_inserimenti(cartella):
+    return db_guerrieri(cartella)
+
+
+def copia_inserimenti():
+    spazio = {}
+    exec(compile(DATABASE_INSERIMENTI, "finto", "exec"), spazio)
+    return spazio["GUERRIERI_DATABASE"]
+
+
+def test_inserisci_in_una_lista_vuota_scrive_su_piu_righe_con_l_indentazione_del_file(inserimenti):
+    applicate, _, saltate = applica_voci.applica_voci([vi("Vuoto", "abilita[0]", [], NUOVA_ABILITA)], inserimenti)
+    assert len(applicate) == 1 and saltate == []
+    atteso = DATABASE_INSERIMENTI.replace('''        "abilita": [],
+        "keywords": ["Uno", "Due"],''', '''        "abilita": [
+            {
+                "nome": "Nuova",
+                "descrizione": "Più è meglio: così",
+                "tipo": "Azioni",
+                "costo_destino": 0,
+                "target": "Guerrieri Mishima",
+                "timing": "Sempre"
+            }
+        ],
+        "keywords": ["Uno", "Due"],''')
+    assert leggi_g(inserimenti) == atteso
+    voluto = copia_inserimenti(); voluto["Vuoto"]["abilita"] = [NUOVA_ABILITA]
+    solo_cambia(inserimenti, voluto)
+
+
+def test_accoda_a_una_lista_su_piu_righe_conserva_virgola_finale_e_commento(inserimenti):
+    applicate, _, saltate = applica_voci.applica_voci(
+        [vi("Pieno", "abilita[2]", [PRIMA, SECONDA], {"nome": "Terza", "tipo": "Azioni"})], inserimenti)
+    assert len(applicate) == 1 and saltate == []
+    atteso = DATABASE_INSERIMENTI.replace('''                "tipo": "Arte"
+            },
+        ],''', '''                "tipo": "Arte"
+            },
+            {
+                "nome": "Terza",
+                "tipo": "Azioni"
+            },
+        ],''')
+    assert leggi_g(inserimenti) == atteso
+
+
+@pytest.mark.parametrize("indice,ordine", [(0, ["Nuova", "Prima", "Seconda"]), (1, ["Prima", "Nuova", "Seconda"]),
+                                           (2, ["Prima", "Seconda", "Nuova"])])
+def test_inserisci_nella_posizione_indicata(inserimenti, indice, ordine):
+    applicate, _, saltate = applica_voci.applica_voci(
+        [vi("Pieno", f"abilita[{indice}]", [PRIMA, SECONDA], {"nome": "Nuova", "tipo": "Azioni"})], inserimenti)
+    assert len(applicate) == 1 and saltate == []
+    assert [a["nome"] for a in db_inserimenti(inserimenti)["Pieno"]["abilita"]] == ordine
+    assert "# commento fra gli elementi" in leggi_g(inserimenti) and "# testa del file" in leggi_g(inserimenti)
+    assert db_inserimenti(inserimenti)["Vuoto"] == copia_inserimenti()["Vuoto"]
+
+
+def test_inserisci_in_una_lista_su_una_riga_resta_su_una_riga(inserimenti):
+    applica_voci.applica_voci([vi("Vuoto", "keywords[1]", ["Uno", "Due"], "Mezzo")], inserimenti)
+    applica_voci.applica_voci([vi("Vuoto", "keywords[3]", ["Uno", "Mezzo", "Due"], "Fine")], inserimenti)
+    assert '"keywords": ["Uno", "Mezzo", "Due", "Fine"],' in leggi_g(inserimenti)
+
+
+def test_inserisci_una_stringa_in_una_lista_vuota(inserimenti):
+    applica_voci.applica_voci([vi("Pieno", "keywords[0]", [], "Prima")], inserimenti)
+    assert '''        "keywords": [
+            "Prima"
+        ],''' in leggi_g(inserimenti)
+
+
+def test_inserisci_con_attuale_diverso_e_saltato_e_non_scrive(inserimenti):
+    _, _, saltate = applica_voci.applica_voci([vi("Pieno", "abilita[1]", [PRIMA], NUOVA_ABILITA)], inserimenti)
+    assert len(saltate) == 1 and "non coincide" in saltate[0][1]
+    assert leggi_g(inserimenti) == DATABASE_INSERIMENTI
+
+
+def test_inserisci_oltre_la_fine_e_saltato(inserimenti):
+    _, _, saltate = applica_voci.applica_voci([vi("Pieno", "abilita[3]", [PRIMA, SECONDA], NUOVA_ABILITA)], inserimenti)
+    assert len(saltate) == 1 and "oltre la fine" in saltate[0][1]
+    assert leggi_g(inserimenti) == DATABASE_INSERIMENTI
+
+
+def test_inserisci_e_gia_applicata_solo_se_la_lista_e_quella_attesa(inserimenti):
+    voce_ = vi("Vuoto", "abilita[0]", [], NUOVA_ABILITA)
+    applica_voci.applica_voci([voce_], inserimenti)
+    dopo = leggi_g(inserimenti)
+    applicate, gia, saltate = applica_voci.applica_voci([voce_], inserimenti)
+    assert (applicate, len(gia), saltate) == ([], 1, [])
+    assert leggi_g(inserimenti) == dopo
+    # un elemento diverso nella stessa posizione NON è «già applicata»
+    diversa = vi("Vuoto", "abilita[0]", [], {**NUOVA_ABILITA, "nome": "Altra"})
+    applicate, gia, saltate = applica_voci.applica_voci([diversa], inserimenti)
+    assert (applicate, gia) == ([], []) and len(saltate) == 1
+
+
+def test_inserisci_non_tocca_il_resto_del_database_ne_i_campi_della_carta(inserimenti):
+    applica_voci.applica_voci([vi("Pieno", "abilita[0]", [PRIMA, SECONDA], NUOVA_ABILITA)], inserimenti)
+    atteso = copia_inserimenti(); atteso["Pieno"]["abilita"].insert(0, NUOVA_ABILITA)
+    solo_cambia(inserimenti, atteso)
+    assert list(db_inserimenti(inserimenti)["Pieno"]) == list(copia_inserimenti()["Pieno"])
+
+
+def test_inserisci_conserva_i_fine_riga_crlf(tmp_path):
+    (tmp_path / "Database_Guerriero.py").write_bytes(DATABASE_INSERIMENTI.replace("\n", "\r\n").encode("utf-8"))
+    applicate, _, _ = applica_voci.applica_voci([vi("Vuoto", "abilita[0]", [], NUOVA_ABILITA)], tmp_path)
+    assert len(applicate) == 1
+    grezzo = (tmp_path / "Database_Guerriero.py").read_bytes()
+    assert grezzo.count(b"\n") == grezzo.count(b"\r\n") and b"Nuova" in grezzo
+
+
+def test_inserisci_usa_la_tabulazione_se_il_file_la_usa(tmp_path):
+    testo = 'GUERRIERI_DATABASE = {\n\t"A": {\n\t\t"nome": "A",\n\t\t"abilita": [],\n\t},\n}\n'
+    (tmp_path / "Database_Guerriero.py").write_text(testo, encoding="utf-8")
+    applica_voci.applica_voci([vi("A", "abilita[0]", [], {"nome": "X", "tipo": "Y"})], tmp_path)
+    assert '\t\t"abilita": [\n\t\t\t{\n\t\t\t\t"nome": "X",\n\t\t\t\t"tipo": "Y"\n\t\t\t}\n\t\t],' in leggi_g(tmp_path)
+
+
+def test_inserisci_in_una_lista_con_elementi_non_letterali_e_saltato(tmp_path):
+    testo = 'X = 1\nGUERRIERI_DATABASE = {\n    "A": {\n        "nome": "A",\n        "keywords": [X, "b"],\n    },\n}\n'
+    (tmp_path / "Database_Guerriero.py").write_text(testo, encoding="utf-8")
+    _, _, saltate = applica_voci.applica_voci([vi("A", "keywords[0]", [1, "b"], "c")], tmp_path)
+    assert len(saltate) == 1 and "letterale" in saltate[0][1]
+
+
+def test_inserisci_su_un_campo_che_non_e_una_lista_e_saltato(inserimenti):
+    _, _, saltate = applica_voci.applica_voci([vi("Vuoto", "nome[0]", [], "x")], inserimenti)
+    assert len(saltate) == 1 and "lista" in saltate[0][1]
+
+
+def test_inserisci_carta_o_campo_inesistenti_sono_saltati(inserimenti):
+    _, _, saltate = applica_voci.applica_voci([vi("Non c'è", "abilita[0]", [], "x"),
+                                               vi("Vuoto", "inventato[0]", [], "x")], inserimenti)
+    assert [m for _, m in saltate] == ["carta non trovata nel database", "campo non trovato sulla carta"]
+
+
+@pytest.mark.parametrize("campo,attuale", [("abilita", []), ("abilita[x]", []), ("abilita[0]", "non una lista")])
+def test_inserisci_malformata_ferma_tutto_senza_scrivere(inserimenti, campo, attuale):
+    with pytest.raises(ValueError):
+        applica_voci.applica_voci([vi("Vuoto", "keywords[1]", ["Uno", "Due"], "x"), vi("Vuoto", campo, attuale, "x")],
+                                  inserimenti)
+    assert leggi_g(inserimenti) == DATABASE_INSERIMENTI
+
+
+def test_inserisci_sintassi_rotta_intercettata(inserimenti, monkeypatch):
+    monkeypatch.setattr(applica_voci, "_inserisci_elemento", lambda testo, lista, indice, elemento: testo + "[")
+    _, _, saltate = applica_voci.applica_voci([vi("Vuoto", "abilita[0]", [], NUOVA_ABILITA)], inserimenti)
+    assert len(saltate) == 1 and "sintassi" in saltate[0][1]
+    assert leggi_g(inserimenti) == DATABASE_INSERIMENTI
+
+
+def test_inserisci_lista_diversa_da_attesa_dopo_l_inserimento_e_saltata(inserimenti, monkeypatch):
+    originale = applica_voci._inserisci_elemento
+    monkeypatch.setattr(applica_voci, "_inserisci_elemento",
+                        lambda testo, lista, indice, elemento: originale(testo, lista, indice, {"nome": "Altro"}))
+    _, _, saltate = applica_voci.applica_voci([vi("Vuoto", "abilita[0]", [], NUOVA_ABILITA)], inserimenti)
+    assert len(saltate) == 1 and "non è quella attesa" in saltate[0][1]
+    assert leggi_g(inserimenti) == DATABASE_INSERIMENTI
+
+
+def test_inserisci_altra_carta_toccata_e_saltata(inserimenti, monkeypatch):
+    originale = applica_voci._inserisci_elemento
+
+    def sbagliata(testo, lista, indice, elemento):
+        return originale(testo, lista, indice, elemento).replace('"quantita": 2', '"quantita": 3')
+
+    monkeypatch.setattr(applica_voci, "_inserisci_elemento", sbagliata)
+    _, _, saltate = applica_voci.applica_voci([vi("Vuoto", "abilita[0]", [], NUOVA_ABILITA)], inserimenti)
+    assert len(saltate) == 1 and "altre carte o campi" in saltate[0][1]
+
+
+def test_inserisci_un_commento_perso_e_saltato(inserimenti, monkeypatch):
+    originale = applica_voci._inserisci_elemento
+    monkeypatch.setattr(applica_voci, "_inserisci_elemento",
+                        lambda testo, lista, indice, elemento: originale(testo, lista, indice, elemento)
+                        .replace("# commento fra gli elementi", ""))
+    _, _, saltate = applica_voci.applica_voci([vi("Pieno", "abilita[0]", [PRIMA, SECONDA], NUOVA_ABILITA)], inserimenti)
+    assert len(saltate) == 1 and "commento" in saltate[0][1]
+
+
+def test_inserisci_campo_toccato_cambiato_fuori_dal_punto_e_saltato(inserimenti, monkeypatch):
+    originale = applica_voci._inserisci_elemento
+    monkeypatch.setattr(applica_voci, "_inserisci_elemento",
+                        lambda testo, lista, indice, elemento: originale(testo, lista, indice, elemento)
+                        .replace('"nome": "Seconda"', '"nome": "Cambiata"'))
+    _, _, saltate = applica_voci.applica_voci([vi("Pieno", "abilita[0]", [PRIMA, SECONDA], NUOVA_ABILITA)], inserimenti)
+    assert len(saltate) == 1 and "non è quella attesa" in saltate[0][1]
+
+
+def test_inserisci_il_file_riletto_con_la_riga_di_comando(inserimenti, tmp_path):
+    percorso = tmp_path / "voci.json"
+    percorso.write_text(json.dumps({"voci": [vi("Vuoto", "abilita[0]", [], NUOVA_ABILITA)]}), encoding="utf-8")
+    argomenti = [str(percorso), "--cartella-database", str(inserimenti)]
+    assert applica_voci.main(argomenti) == 0
+    assert applica_voci.main(argomenti) == 0            # rieseguita: già applicata
+    assert db_inserimenti(inserimenti)["Vuoto"]["abilita"] == [NUOVA_ABILITA]
+
+
+@pytest.mark.parametrize("indice,atteso", [(0, '["b", "a"]'), (1, '["a", "b"]')])
+def test_inserisci_in_una_lista_di_un_solo_elemento_su_una_riga(inserimenti, indice, atteso):
+    applica_voci.applica_voci([vi("Solo", f"tags[{indice}]", ["a"], "b")], inserimenti)
+    assert f'"tags": {atteso},' in leggi_g(inserimenti)
+
+
+def test_inserisci_in_una_lista_di_dizionari_su_una_riga_resta_su_una_riga(inserimenti):
+    applica_voci.applica_voci([vi("Solo", "abilita[1]", [{"nome": "Unica", "tipo": "Azioni"}], {"nome": "Due"})],
+                              inserimenti)
+    assert '"abilita": [{"nome": "Unica", "tipo": "Azioni"}, {"nome": "Due"}],' in leggi_g(inserimenti)
+
+
+def test_inserisci_prima_di_un_elemento_scrive_l_esatto_testo_con_il_commento_al_suo_posto(inserimenti):
+    applica_voci.applica_voci([vi("Pieno", "abilita[1]", [PRIMA, SECONDA], {"nome": "Nuova", "tipo": "Azioni"})],
+                              inserimenti)
+    assert '''            # commento fra gli elementi
+            {
+                "nome": "Nuova",
+                "tipo": "Azioni"
+            },
+            {
+                "nome": "Seconda",''' in leggi_g(inserimenti)
+
+
+def test_inserisci_non_e_gia_applicata_se_il_tipo_dell_elemento_e_diverso(inserimenti):
+    """`[1]` e `[True]` sono uguali per Python ma non per lo script."""
+    _, gia, saltate = applica_voci.applica_voci([vi("Solo", "conta[0]", [], True)], inserimenti)
+    assert gia == [] and len(saltate) == 1
+
+
+def test_inserisci_senza_attuale_e_malformata(inserimenti):
+    voce_ = vi("Vuoto", "keywords[0]", ["Uno", "Due"], "x")
+    del voce_["attuale"]
+    with pytest.raises(ValueError, match="mancano attuale"):
+        applica_voci.applica_voci([voce_], inserimenti)
+
+
+def test_inserisci_in_una_lista_annidata_e_controlla_anche_il_resto_del_campo(inserimenti, monkeypatch):
+    voce_ = vi("Nidi", "abilita[0].tags[1]", ["x"], "y")
+    applicate, _, saltate = applica_voci.applica_voci([voce_], inserimenti)
+    assert len(applicate) == 1 and saltate == []
+    assert '"abilita": [{"nome": "A", "tags": ["x", "y"]}, {"nome": "B", "tags": []}],' in leggi_g(inserimenti)
+    # se l'inserimento portasse un'altra modifica nello stesso campo `abilita`, la voce è saltata
+    (inserimenti / "Database_Guerriero.py").write_text(DATABASE_INSERIMENTI, encoding="utf-8")
+    originale = applica_voci._inserisci_elemento
+    monkeypatch.setattr(applica_voci, "_inserisci_elemento",
+                        lambda testo, lista, indice, elemento: originale(testo, lista, indice, elemento)
+                        .replace('"nome": "B"', '"nome": "C"'))
+    _, _, saltate = applica_voci.applica_voci([voce_], inserimenti)
+    assert len(saltate) == 1 and "fuori dal punto indicato" in saltate[0][1]

@@ -13,6 +13,10 @@ Operazioni (campo `operazione` della voce, `sostituisci` se assente):
   - `rimuovi_elemento`: toglie un elemento da una lista (`campo` finisce con `[indice]`,
     `attuale` è l'elemento atteso, `proposto` la lista attesa dopo la rimozione); se era l'ultimo
     la lista resta `[]`;
+  - `inserisci_elemento`: aggiunge un elemento a una lista (`campo` finisce con `[i]`, la posizione
+    d'inserimento, `[N]` per accodare; `attuale` è la lista attesa PRIMA, `proposto` l'elemento da
+    inserire); una lista vuota o con un elemento per riga si scrive su più righe, con l'indentazione
+    del file;
   - `rimuovi_carta`: toglie una carta dal database (`attuale` è il suo campo `nome`);
   - `rinomina_chiave`: cambia la chiave della carta (`chiave` -> `proposto`); il campo `nome`
     interno si cambia con una voce `sostituisci` a parte, che usa la chiave nuova.
@@ -46,8 +50,7 @@ Uso (dalla radice del repository):
 Codice di uscita: 0 se nessuna voce è stata saltata, 1 se almeno una lo è, 2 se un file
 di voci è malformato.
 
-Limiti noti (si estendono nei lotti che ne hanno bisogno): nessun inserimento di elementi,
-campi o carte; i valori da sostituire devono essere letterali (niente nomi come DOOMTROOPER).
+Limiti noti (si estendono nei lotti che ne hanno bisogno): nessun inserimento di campi o carte; i valori da sostituire devono essere letterali (niente nomi come DOOMTROOPER).
 """
 
 from __future__ import annotations
@@ -110,12 +113,13 @@ def _letterale(valore: Any) -> str:
     return repr(valore)
 
 
-OPERAZIONI = ("sostituisci", "rimuovi_elemento", "rimuovi_carta", "rinomina_chiave")
+OPERAZIONI = ("sostituisci", "rimuovi_elemento", "inserisci_elemento", "rimuovi_carta", "rinomina_chiave")
 
 # Chiavi obbligatorie per operazione (`modulo` e `chiave` servono sempre).
 CHIAVI_OBBLIGATORIE = {
     "sostituisci": ("modulo", "chiave", "campo", "attuale", "proposto"),
     "rimuovi_elemento": ("modulo", "chiave", "campo", "attuale", "proposto"),
+    "inserisci_elemento": ("modulo", "chiave", "campo", "attuale", "proposto"),
     "rimuovi_carta": ("modulo", "chiave", "attuale"),
     "rinomina_chiave": ("modulo", "chiave", "proposto"),
 }
@@ -161,8 +165,8 @@ def _controlla_voci(voci: List[Dict[str, Any]]) -> None:
                 percorso = _percorso(voce["campo"])
             except ValueError as errore:
                 raise ValueError(f"{etichetta}: {errore}") from None
-            if operazione == "rimuovi_elemento" and percorso[-1][0] != "i":
-                raise ValueError(f"{etichetta}: `rimuovi_elemento` vuole un percorso che finisce con [indice]")
+            if operazione in ("rimuovi_elemento", "inserisci_elemento") and percorso[-1][0] != "i":
+                raise ValueError(f"{etichetta}: `{operazione}` vuole un percorso che finisce con [indice]")
             if operazione == "sostituisci" and percorso[-1][0] != "k":
                 raise ValueError(f"{etichetta}: `sostituisci` vuole un percorso che finisce con un campo "
                                  "(per togliere un elemento di lista c'è `rimuovi_elemento`)")
@@ -170,6 +174,8 @@ def _controlla_voci(voci: List[Dict[str, Any]]) -> None:
             raise ValueError(f"{etichetta}: `proposto` deve essere la nuova chiave (testo non vuoto)")
         if operazione == "rimuovi_elemento" and not isinstance(voce["proposto"], list):
             raise ValueError(f"{etichetta}: per `rimuovi_elemento` `proposto` è la lista attesa dopo la rimozione")
+        if operazione == "inserisci_elemento" and not isinstance(voce["attuale"], list):
+            raise ValueError(f"{etichetta}: per `inserisci_elemento` `attuale` è la lista attesa prima dell'inserimento")
     rinomine = _mappa_rinomine(voci)
     for (modulo, vecchia), _ in rinomine.items():
         _, catena = _segui_rinomine(modulo, vecchia, rinomine, ())
@@ -298,6 +304,48 @@ def _togli_elemento(testo: str, lista: ast.List, indice: int) -> str:
     return testo[:a] + sostituto + testo[b:]
 
 
+def _elemento_su_piu_righe(valore: Any, rientro: str, unita: str, a_capo: str) -> str:
+    """Un elemento di lista come lo scrivono i database: un dizionario ha una chiave per riga."""
+    if not isinstance(valore, dict) or not valore:
+        return _render(valore)
+    righe = [f"{rientro}{unita}{_render(k)}: {_render(v)}" for k, v in valore.items()]
+    return "{" + a_capo + ("," + a_capo).join(righe) + a_capo + rientro + "}"
+
+
+def _inserisci_elemento(testo: str, lista: ast.List, indice: int, elemento: Any) -> str:
+    """
+    Inserisce `elemento` in posizione `indice` (`len` = in fondo). Una lista vuota, o con ogni elemento
+    su una riga sua (col rientro del primo), si scrive su più righe con l'indentazione del file (4 spazi o una tabulazione per
+    livello); una lista su una riga sola resta su una riga.
+    """
+    pos = _Posizioni(testo)
+    a_capo = "\r\n" if "\r\n" in testo else "\n"
+    elementi = lista.elts
+    riga_lista = testo[pos.inizio_riga(pos.inizio(lista)):pos.inizio(lista)]
+    rientro_lista = riga_lista[:len(riga_lista) - len(riga_lista.lstrip())]
+    unita = "\t" if rientro_lista.startswith("\t") else "    "
+    if not elementi:
+        rientro = rientro_lista + unita
+        corpo = rientro + _elemento_su_piu_righe(elemento, rientro, unita, a_capo)
+        return (testo[:pos.inizio(lista)] + "[" + a_capo + corpo + a_capo + rientro_lista + "]"
+                + testo[pos.fine(lista):])
+    inizi_riga = [testo[pos.inizio_riga(pos.inizio(e)):pos.inizio(e)] for e in elementi]
+    if all(not prima.strip() for prima in inizi_riga):
+        rientro = inizi_riga[0]
+        scritto = _elemento_su_piu_righe(elemento, rientro, unita, a_capo)
+        if indice < len(elementi):
+            punto = pos.inizio(elementi[indice])
+            return testo[:punto] + scritto + "," + a_capo + rientro + testo[punto:]
+        punto = pos.fine(elementi[-1])
+        return testo[:punto] + "," + a_capo + rientro + scritto + testo[punto:]
+    scritto = _render(elemento)
+    if indice < len(elementi):
+        punto = pos.inizio(elementi[indice])
+        return testo[:punto] + scritto + ", " + testo[punto:]
+    punto = pos.fine(elementi[-1])
+    return testo[:punto] + ", " + scritto + testo[punto:]
+
+
 def _togli_carta(testo: str, nodo_database: ast.Dict, indice: int) -> Optional[str]:
     """
     Toglie la voce `indice` del dizionario: dall'inizio della riga della chiave alla riga
@@ -354,7 +402,7 @@ def _resto_invariato(prima: str, dopo: str, variabile: str, operazione: str, chi
         return "dopo la modifica l'elenco delle carte non è quello atteso"
     for k, campi in d.items():
         k_prima = chiave if (operazione == "rinomina_chiave" and k == chiave_nuova) else k
-        if k_prima == chiave and operazione in ("sostituisci", "rimuovi_elemento"):
+        if k_prima == chiave and operazione in ("sostituisci", "rimuovi_elemento", "inserisci_elemento"):
             vecchi = {c: x for c, x in p[k_prima].items() if c != campo_radice}
             nuovi = {c: x for c, x in campi.items() if c != campo_radice}
             if list(p[k_prima]) != list(campi) or vecchi != nuovi:
@@ -369,7 +417,7 @@ def _radice_come_atteso(prima: str, dopo: str, variabile: str, chiave: str, perc
     """
     `_resto_invariato` guarda i campi di primo livello e lascia fuori quello toccato. Qui si
     controlla anche quello: letto prima e dopo come valore, deve differire solo nel punto del
-    percorso (sostituito con `proposto`, o con l'elemento tolto). Dà il motivo della discordanza.
+    percorso (sostituito con `proposto`, con l'elemento tolto o con quello inserito). Dà il motivo della discordanza.
     Se il campo contiene qualcosa che non è un letterale (un nome come DOOMTROOPER) il confronto
     non è possibile e la verifica resta quella di `_resto_invariato` (limite documentato nel README).
     """
@@ -390,6 +438,8 @@ def _radice_come_atteso(prima: str, dopo: str, variabile: str, chiave: str, perc
             ultimo = percorso[-1][1]
             if operazione == "sostituisci":
                 contenitore[ultimo] = proposto
+            elif operazione == "inserisci_elemento":
+                contenitore.insert(ultimo, proposto)
             else:
                 del contenitore[ultimo]
     except (KeyError, IndexError, TypeError):
@@ -497,6 +547,27 @@ def _elabora(testo: str, voce: Dict[str, Any], variabile: str, successive: List[
                     return "saltata", f"`attuale` non coincide: nel database c'è {valore!r:.100}"
                 pos = _Posizioni(testo)
                 nuovo = testo[:pos.inizio(nodo)] + _render(voce["proposto"]) + testo[pos.fine(nodo):]
+            elif operazione == "inserisci_elemento":
+                try:
+                    lista = _risolvi(nodo_carta, percorso[:-1])
+                except _NonTrovato as errore:
+                    return "saltata", str(errore)
+                if not isinstance(lista, ast.List):
+                    return "saltata", "il percorso non porta a una lista"
+                try:
+                    elementi = [_letterale_di(e) for e in lista.elts]
+                except _NonTrovato as errore:
+                    return "saltata", str(errore)
+                indice = percorso[-1][1]
+                if indice > len(voce["attuale"]):
+                    return "saltata", f"l'indice [{indice}] è oltre la fine della lista attesa (`attuale`)"
+                atteso_dopo = voce["attuale"][:indice] + [voce["proposto"]] + voce["attuale"][indice:]
+                if _uguali(elementi, atteso_dopo):
+                    return "gia", None              # la lista è già quella attesa dopo l'inserimento
+                if not _uguali(elementi, voce["attuale"]):
+                    return "saltata", ("`attuale` non coincide con la lista e la lista non è "
+                                       "quella attesa dopo l'inserimento")
+                nuovo = _inserisci_elemento(testo, lista, indice, voce["proposto"])
             else:  # rimuovi_elemento
                 try:
                     lista = _risolvi(nodo_carta, percorso[:-1])
@@ -536,10 +607,14 @@ def _elabora(testo: str, voce: Dict[str, Any], variabile: str, successive: List[
             atteso = elementi[:indice] + elementi[indice + 1:]
             if not _uguali(_letterale_di(lista_nuova), atteso):
                 return "saltata", "dopo la rimozione la lista non è quella attesa"
+        elif operazione == "inserisci_elemento":
+            lista_nuova = _risolvi(_carta(ast.parse(nuovo), variabile, chiave)[1], _percorso(voce["campo"])[:-1])
+            if not _uguali(_letterale_di(lista_nuova), atteso_dopo):
+                return "saltata", "dopo l'inserimento la lista non è quella attesa"
         motivo = _resto_invariato(testo, nuovo, variabile, operazione, chiave, campo_radice, chiave_dopo)
-        if not motivo and operazione in ("sostituisci", "rimuovi_elemento"):
+        if not motivo and operazione in ("sostituisci", "rimuovi_elemento", "inserisci_elemento"):
             motivo = _radice_come_atteso(testo, nuovo, variabile, chiave, _percorso(voce["campo"]), operazione,
-                                         voce.get("proposto") if operazione == "sostituisci" else None)
+                                         voce.get("proposto") if operazione != "rimuovi_elemento" else None)
     except _NonTrovato as errore:
         return "saltata", f"dopo la modifica: {errore}"
     if motivo:

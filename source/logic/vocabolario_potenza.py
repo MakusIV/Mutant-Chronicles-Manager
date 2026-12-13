@@ -19,7 +19,25 @@ condiviso (_calcola_potenza_carta in Creatore_Mazzo.py) e non sono toccati da qu
 modulo.
 """
 
+import re
+import unicodedata
+from functools import lru_cache
 from typing import Dict, List, Tuple
+
+_APOSTROFI = str.maketrans({"\u2019": "'", "\u2018": "'", "`": "'", "\u00b4": "'"})
+
+
+@lru_cache(maxsize=None)
+def normalizza_nome(testo: str) -> str:
+    """
+    Forma unica di confronto per i nomi delle abilità e per le stringhe del vocabolario:
+    minuscole, apostrofi tipografici resi con l'apostrofo semplice, spazi multipli e ai bordi
+    ridotti a uno, «di attacco» reso «d'attacco» (come stampato sulle carte).
+    """
+    t = unicodedata.normalize("NFC", testo).translate(_APOSTROFI).lower()
+    t = " ".join(t.split())
+    return re.sub(r"\bdi attacco\b", "d'attacco", t)
+
 
 # (nomi che fanno scattare la regola, moltiplicatore, modalità di confronto).
 # modalità "esatto": il nome dell'abilità deve comparire per intero in `nomi`
@@ -38,12 +56,18 @@ def applica_bonus_abilita(potenza: float, tipo: str, nome: str, vocabolario: Voc
     (es. "combattimento", "guarigione", "punti") gli insiemi di nomi non si
     sovrapponevano mai in nessuno dei 5 metodi, quindi valutarle come elif produce
     lo stesso risultato.
+
+    Il confronto è normalizzato (`normalizza_nome`) sia sul tipo e sul nome in ingresso sia
+    sulle stringhe della tabella: maiuscole, spazi doppi, apostrofi tipografici e «di attacco»
+    non fanno perdere il moltiplicatore. Il TIPO resta quello della carta: un nome noto sotto
+    un altro tipo non pesa (5.1.15: si corregge il tipo nel database, e un test lo controlla).
     """
+    tipo, nome = normalizza_nome(tipo), normalizza_nome(nome)
     for nomi, moltiplicatore, modo in vocabolario.get(tipo, []):
         if modo == "esatto":
-            colpisce = nome in nomi
+            colpisce = nome in {normalizza_nome(n) for n in nomi}
         else:
-            colpisce = any(frammento in nome for frammento in nomi)
+            colpisce = any(normalizza_nome(frammento) in nome for frammento in nomi)
         if colpisce:
             return potenza * moltiplicatore
     return potenza
@@ -68,6 +92,7 @@ VOCABOLARIO_GUERRIERO: Vocabolario = {
     ],
     "guarigione": [
         (("guarisce se stesso",), 1.3, "sottostringa"),
+        (("guarisce guerriero",), 1.3, "esatto"),
     ],
     "arte": [
         (("lancia arte e/o incantesimo dell'arte",), 1.3, "esatto"),
