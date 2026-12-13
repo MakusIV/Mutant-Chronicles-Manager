@@ -25,8 +25,23 @@ python3 strumenti/correzioni/applica_voci.py strumenti/correzioni/lotto_01.json 
     strumenti/correzioni/lotto_01b.json strumenti/correzioni/lotto_01c.json   # esce 0
 ```
 
-Limiti: solo campi di primo livello, valori scalari, nessuna eliminazione o inserimento.
-Si estende nei lotti che ne hanno bisogno.
+## Operazioni (dal Lotto 2)
+
+Il campo `operazione` della voce sceglie cosa fare (`sostituisci` se manca):
+
+| `operazione` | Campi della voce | Effetto |
+|---|---|---|
+| `sostituisci` | `campo`, `attuale`, `proposto` | cambia un valore, anche annidato (`abilita[1].nome`, `stats.valore`); scalare, lista o dizionario di letterali (lista resa su una riga) |
+| `rimuovi_elemento` | `campo` (finisce con `[i]`), `attuale` (l'elemento atteso) | toglie l'elemento `i` della lista, con la sua virgola; se era l'unico resta `[]`; già applicata se l'elemento non c'è più |
+| `rimuovi_carta` | `attuale` (il campo `nome` della carta) | toglie la carta dal database, con la riga vuota che la separava; già applicata se la carta non c'è più |
+| `rinomina_chiave` | `chiave` (vecchia), `proposto` (nuova) | cambia la chiave della carta, restando al suo posto; il campo `nome` interno si cambia con una voce `sostituisci` a parte, che usa la chiave nuova; salta se la nuova esiste già |
+
+Controlli in più: dopo ogni voce il resto del database (stesse carte, stesso ordine, stessi
+campi) deve risultare identico all'albero `ast` di prima, tranne la modifica attesa; le
+rimozioni non possono portare via un commento; un percorso o un'operazione non validi fermano
+tutto prima di scrivere (uscita 2). Le voci che seguono una rinomina usano la chiave nuova.
+
+Limiti: nessun inserimento di elementi, campi o carte; i valori da sostituire sono letterali.
 
 ## File di voci
 

@@ -132,12 +132,6 @@ def test_a_secco_non_scrive(cartella):
     assert leggi(cartella) == DATABASE_FINTO
 
 
-def test_percorso_annidato_non_supportato(cartella):
-    _, _, saltate = applica_voci.applica_voci(
-        [voce("Altra", "stats.valore", 1, 2)], cartella)
-    assert "annidato" in saltate[0][1]
-
-
 def test_riga_di_comando_codice_di_uscita(cartella, tmp_path):
     file_voci = tmp_path / "voci.json"
     file_voci.write_text(json.dumps({"voci": [voce("Altra", "rarity", "Common", "Rare")]}), encoding="utf-8")
@@ -247,3 +241,402 @@ def test_separatori_di_riga_insoliti_non_sfalsano_le_righe(tmp_path):
         [voce("Dopo", "rarity", "Common", "Rare")], tmp_path)
     assert len(applicate) == 1 and saltate == []
     assert (tmp_path / "Database_Speciale.py").read_text(encoding="utf-8") == database.replace('"Common"', '"Rare"')
+
+
+# =====================================================================================
+# Lotto 2: percorsi annidati, liste, rimozione di elementi e carte, rinomina di chiavi
+# =====================================================================================
+
+DATABASE_GUERRIERI = '''\
+# intestazione
+GUERRIERI_DATABASE = {
+    # === GRUPPO A ===
+    "Alfa": {
+        "nome": "Alfa",
+        "stats": {"valore": 3, "armatura": 4},
+        "abilita": [
+            {
+                "nome": "Prima",
+                "descrizione": "Più è meglio, sì",
+            },
+            {
+                "nome": "Seconda",
+                "descrizione": "due",
+            },
+            {
+                "nome": "Terza",
+                "descrizione": "tre",
+            }
+        ],
+        "keywords": ["Uno", "Due"],
+        "restrizioni": [],
+        "quantita": 2,
+    },
+
+    # === GRUPPO B ===
+    "Beta": {
+        "nome": "Beta",
+        "abilita": [
+            {"nome": "Sola", "descrizione": "x"}
+        ],
+        "keywords": [],
+        "quantita": 1,
+    },
+
+    "Gamma": {
+        "nome": "Gamma",
+        "keywords": ["Solo"],
+        "tags": ["a", "b", "c"],
+    },
+}
+'''
+
+
+@pytest.fixture
+def guerrieri(tmp_path):
+    (tmp_path / "Database_Guerriero.py").write_text(DATABASE_GUERRIERI, encoding="utf-8")
+    return tmp_path
+
+
+def vg(chiave, campo=None, attuale=None, proposto=None, operazione=None, **resto):
+    v = {"id": "G", "modulo": "Database_Guerriero", "chiave": chiave}
+    for nome, valore in (("campo", campo), ("attuale", attuale), ("proposto", proposto), ("operazione", operazione)):
+        if valore is not None or nome in ("attuale", "proposto") and campo is not None:
+            v[nome] = valore
+    v.update(resto)
+    return v
+
+
+def db_guerrieri(cartella):
+    spazio = {}
+    exec(compile((cartella / "Database_Guerriero.py").read_text(encoding="utf-8"), "finto", "exec"), spazio)
+    return spazio["GUERRIERI_DATABASE"]
+
+
+def leggi_g(cartella):
+    return (cartella / "Database_Guerriero.py").read_text(encoding="utf-8")
+
+
+def solo_cambia(cartella, atteso_dopo):
+    """Il database dopo la modifica è esattamente `atteso_dopo` (dizionario Python)."""
+    assert db_guerrieri(cartella) == atteso_dopo
+
+
+def copia_db():
+    spazio = {}
+    exec(compile(DATABASE_GUERRIERI, "finto", "exec"), spazio)
+    return spazio["GUERRIERI_DATABASE"]
+
+
+# --- percorsi annidati ------------------------------------------------------------------
+
+def test_sostituisci_un_campo_annidato_in_dizionario(guerrieri):
+    applicate, _, saltate = applica_voci.applica_voci(
+        [vg("Alfa", "stats.valore", 3, 9)], guerrieri)
+    assert len(applicate) == 1 and saltate == []
+    atteso = copia_db(); atteso["Alfa"]["stats"]["valore"] = 9
+    solo_cambia(guerrieri, atteso)
+    assert leggi_g(guerrieri) == DATABASE_GUERRIERI.replace('"valore": 3', '"valore": 9')
+
+
+def test_sostituisci_un_campo_dentro_un_elemento_di_lista(guerrieri):
+    nuovo = "Mentre è in gioco: più è meglio, così"
+    applicate, _, saltate = applica_voci.applica_voci(
+        [vg("Alfa", "abilita[1].descrizione", "due", nuovo),
+         vg("Alfa", "abilita[0].nome", "Prima", "Primissima")], guerrieri)
+    assert len(applicate) == 2 and saltate == []
+    atteso = copia_db()
+    atteso["Alfa"]["abilita"][1]["descrizione"] = nuovo
+    atteso["Alfa"]["abilita"][0]["nome"] = "Primissima"
+    solo_cambia(guerrieri, atteso)
+
+
+def test_percorso_inesistente_o_indice_fuori_lista_e_saltato(guerrieri):
+    _, _, saltate = applica_voci.applica_voci(
+        [vg("Alfa", "abilita[7].nome", "x", "y"),
+         vg("Alfa", "stats.inventato", 1, 2),
+         vg("Alfa", "nome.sotto", "a", "b"),
+         vg("Alfa", "keywords[5]", "Uno", operazione="rimuovi_elemento")], guerrieri)
+    assert len(saltate) == 4
+    assert leggi_g(guerrieri) == DATABASE_GUERRIERI
+
+
+@pytest.mark.parametrize("campo", ["", "a..b", "a[", "[0]", "a[x]", "a.[0]", "1a", "a b"])
+def test_percorso_malformato_ferma_tutto(guerrieri, campo):
+    with pytest.raises(ValueError, match="percorso"):
+        applica_voci.applica_voci([vg("Alfa", "nome", "Alfa", "Z"), vg("Alfa", campo, 1, 2)], guerrieri)
+    assert leggi_g(guerrieri) == DATABASE_GUERRIERI
+
+
+def test_sostituisci_una_lista_intera(guerrieri):
+    applicate, _, saltate = applica_voci.applica_voci(
+        [vg("Alfa", "keywords", ["Uno", "Due"], ["Due", "Tre è così"]),
+         vg("Alfa", "restrizioni", [], ["Non può attaccare"]),
+         vg("Beta", "keywords", [], ["Nuova"])], guerrieri)
+    assert len(applicate) == 3 and saltate == []
+    atteso = copia_db()
+    atteso["Alfa"]["keywords"] = ["Due", "Tre è così"]
+    atteso["Alfa"]["restrizioni"] = ["Non può attaccare"]
+    atteso["Beta"]["keywords"] = ["Nuova"]
+    solo_cambia(guerrieri, atteso)
+    assert '"keywords": ["Due", "Tre è così"],' in leggi_g(guerrieri)
+
+
+def test_una_lista_con_ordine_diverso_non_coincide(guerrieri):
+    _, _, saltate = applica_voci.applica_voci([vg("Alfa", "keywords", ["Due", "Uno"], ["X"])], guerrieri)
+    assert "non coincide" in saltate[0][1]
+
+
+def test_lista_e_tupla_o_tipi_diversi_non_coincidono(guerrieri):
+    _, _, saltate = applica_voci.applica_voci([vg("Alfa", "stats", {"valore": True, "armatura": 4}, {})], guerrieri)
+    assert "non coincide" in saltate[0][1]          # 3 non è True anche dentro un dizionario
+
+
+def test_sostituisci_una_lista_gia_applicata(guerrieri):
+    voce_lista = vg("Alfa", "keywords", ["Uno", "Due"], ["Nuova"])
+    applica_voci.applica_voci([voce_lista], guerrieri)
+    applicate, gia, saltate = applica_voci.applica_voci([voce_lista], guerrieri)
+    assert (len(applicate), len(gia), len(saltate)) == (0, 1, 0)
+
+
+# --- rimuovi_elemento ---------------------------------------------------------------------
+
+@pytest.mark.parametrize("indice", [0, 1, 2])
+def test_rimuovi_un_elemento_di_lista_di_dizionari_multiriga(guerrieri, indice):
+    originale = copia_db()["Alfa"]["abilita"][indice]
+    applicate, _, saltate = applica_voci.applica_voci(
+        [vg("Alfa", f"abilita[{indice}]", originale, operazione="rimuovi_elemento")], guerrieri)
+    assert len(applicate) == 1 and saltate == []
+    atteso = copia_db(); del atteso["Alfa"]["abilita"][indice]
+    solo_cambia(guerrieri, atteso)
+    assert "# === GRUPPO B ===" in leggi_g(guerrieri)
+
+
+def test_rimuovi_l_unico_elemento_lascia_la_lista_vuota(guerrieri):
+    applicate, _, _ = applica_voci.applica_voci(
+        [vg("Beta", "abilita[0]", {"nome": "Sola", "descrizione": "x"}, operazione="rimuovi_elemento")], guerrieri)
+    assert len(applicate) == 1
+    assert '"abilita": [],' in leggi_g(guerrieri)
+    atteso = copia_db(); atteso["Beta"]["abilita"] = []
+    solo_cambia(guerrieri, atteso)
+
+
+def test_rimuovi_elementi_di_una_lista_su_una_riga(guerrieri):
+    applicate, _, saltate = applica_voci.applica_voci(
+        [vg("Gamma", "tags[1]", "b", operazione="rimuovi_elemento"),
+         vg("Gamma", "tags[1]", "c", operazione="rimuovi_elemento"),
+         vg("Gamma", "tags[0]", "a", operazione="rimuovi_elemento")], guerrieri)
+    assert len(applicate) == 3 and saltate == []
+    atteso = copia_db(); atteso["Gamma"]["tags"] = []
+    solo_cambia(guerrieri, atteso)
+
+
+def test_rimuovi_elemento_con_attuale_diverso_e_saltato(guerrieri):
+    _, gia, saltate = applica_voci.applica_voci(
+        [vg("Alfa", "abilita[0]", {"nome": "Seconda", "descrizione": "due"}, operazione="rimuovi_elemento")], guerrieri)
+    assert gia == [] and "non coincide" in saltate[0][1]
+    assert leggi_g(guerrieri) == DATABASE_GUERRIERI
+
+
+def test_rimuovi_elemento_gia_tolto_non_e_una_discordanza(guerrieri):
+    voce_rimozione = vg("Gamma", "tags[2]", "c", operazione="rimuovi_elemento")
+    applica_voci.applica_voci([voce_rimozione], guerrieri)
+    applicate, gia, saltate = applica_voci.applica_voci([voce_rimozione], guerrieri)
+    assert (len(applicate), len(gia), len(saltate)) == (0, 1, 0)
+
+
+def test_rimuovi_elemento_non_porta_via_un_commento(tmp_path):
+    (tmp_path / "Database_Guerriero.py").write_text(
+        'GUERRIERI_DATABASE = {\n    "X": {\n        "tags": [\n            "a",  # nota\n            "b",\n        ],\n    },\n}\n',
+        encoding="utf-8")
+    _, _, saltate = applica_voci.applica_voci(
+        [vg("X", "tags[0]", "a", operazione="rimuovi_elemento")], tmp_path)
+    assert "commento" in saltate[0][1]
+    assert "# nota" in (tmp_path / "Database_Guerriero.py").read_text(encoding="utf-8")
+
+
+def test_rimuovi_elemento_richiede_indice_nel_percorso(guerrieri):
+    with pytest.raises(ValueError, match="indice"):
+        applica_voci.applica_voci([vg("Alfa", "keywords", ["Uno", "Due"], operazione="rimuovi_elemento")], guerrieri)
+
+
+# --- rimuovi_carta ----------------------------------------------------------------------------
+
+@pytest.mark.parametrize("chiave", ["Alfa", "Beta", "Gamma"])
+def test_rimuovi_una_carta(guerrieri, chiave):
+    applicate, _, saltate = applica_voci.applica_voci(
+        [vg(chiave, attuale=chiave, operazione="rimuovi_carta")], guerrieri)
+    assert len(applicate) == 1 and saltate == []
+    atteso = copia_db(); del atteso[chiave]
+    solo_cambia(guerrieri, atteso)
+    testo = leggi_g(guerrieri)
+    assert "# intestazione" in testo and "# === GRUPPO A ===" in testo and "# === GRUPPO B ===" in testo
+    assert "\n\n\n" not in testo                         # non resta una doppia riga vuota
+
+
+def test_rimuovi_carta_con_nome_diverso_e_saltata(guerrieri):
+    _, _, saltate = applica_voci.applica_voci(
+        [vg("Beta", attuale="Altro nome", operazione="rimuovi_carta")], guerrieri)
+    assert "nome" in saltate[0][1]
+    assert leggi_g(guerrieri) == DATABASE_GUERRIERI
+
+
+def test_rimuovi_carta_gia_tolta(guerrieri):
+    voce_carta = vg("Beta", attuale="Beta", operazione="rimuovi_carta")
+    applica_voci.applica_voci([voce_carta], guerrieri)
+    applicate, gia, saltate = applica_voci.applica_voci([voce_carta], guerrieri)
+    assert (len(applicate), len(gia), len(saltate)) == (0, 1, 0)
+
+
+# --- rinomina_chiave ---------------------------------------------------------------------------
+
+def test_rinomina_la_chiave_e_poi_il_campo_nome(guerrieri):
+    voci = [vg("Beta", proposto="Il Beta", operazione="rinomina_chiave"),
+            vg("Il Beta", "nome", "Beta", "Il Beta"),
+            vg("Il Beta", "keywords", [], ["Dopo"])]          # le voci successive usano la chiave nuova
+    applicate, _, saltate = applica_voci.applica_voci(voci, guerrieri)
+    assert len(applicate) == 3 and saltate == []
+    atteso = copia_db()
+    atteso = {("Il Beta" if k == "Beta" else k): v for k, v in atteso.items()}   # ordine conservato
+    atteso["Il Beta"]["nome"] = "Il Beta"; atteso["Il Beta"]["keywords"] = ["Dopo"]
+    effettivo = db_guerrieri(guerrieri)
+    assert effettivo == atteso and list(effettivo) == ["Alfa", "Il Beta", "Gamma"]
+    # riesecuzione sul risultato: niente applicate, niente saltate
+    applicate, gia, saltate = applica_voci.applica_voci(voci, guerrieri)
+    assert (len(applicate), len(gia), len(saltate)) == (0, 3, 0)
+
+
+def test_rinomina_verso_una_chiave_esistente_e_saltata(guerrieri):
+    _, _, saltate = applica_voci.applica_voci(
+        [vg("Beta", proposto="Gamma", operazione="rinomina_chiave")], guerrieri)
+    assert "esiste già" in saltate[0][1]
+    assert leggi_g(guerrieri) == DATABASE_GUERRIERI
+
+
+def test_rinomina_una_carta_che_non_c_e_e_saltata(guerrieri):
+    _, gia, saltate = applica_voci.applica_voci(
+        [vg("Delta", proposto="Il Delta", operazione="rinomina_chiave")], guerrieri)
+    assert gia == [] and "non trovata" in saltate[0][1]
+
+
+def test_rinomina_con_proposto_non_testuale_e_malformata(guerrieri):
+    with pytest.raises(ValueError, match="nuova chiave"):
+        applica_voci.applica_voci([vg("Beta", proposto="", operazione="rinomina_chiave")], guerrieri)
+
+
+# --- garanzie generali delle nuove operazioni ---------------------------------------------------
+
+def test_operazione_sconosciuta_ferma_tutto(guerrieri):
+    with pytest.raises(ValueError, match="operazione"):
+        applica_voci.applica_voci([vg("Alfa", "nome", "Alfa", "Z"),
+                                   vg("Alfa", "nome", "Alfa", "Z", operazione="cancella")], guerrieri)
+    assert leggi_g(guerrieri) == DATABASE_GUERRIERI
+
+
+def test_a_secco_non_scrive_le_nuove_operazioni(guerrieri):
+    voci = [vg("Alfa", "abilita[0]", copia_db()["Alfa"]["abilita"][0], operazione="rimuovi_elemento"),
+            vg("Gamma", attuale="Gamma", operazione="rimuovi_carta"),
+            vg("Beta", proposto="Il Beta", operazione="rinomina_chiave")]
+    applicate, _, saltate = applica_voci.applica_voci(voci, guerrieri, a_secco=True)
+    assert len(applicate) == 3 and saltate == []
+    assert leggi_g(guerrieri) == DATABASE_GUERRIERI
+
+
+def test_se_il_resto_del_database_cambia_la_voce_e_saltata(guerrieri, monkeypatch):
+    """Rete di sicurezza: una modifica che toccasse anche altro (qui simulata con un
+    `_togli_elemento` che si porta via un'altra carta) viene scartata."""
+    originale = applica_voci._togli_elemento
+
+    def troppo(testo, lista, indice):
+        return originale(testo, lista, indice).replace('"quantita": 1,', '"quantita": 99,')
+
+    monkeypatch.setattr(applica_voci, "_togli_elemento", troppo)
+    _, _, saltate = applica_voci.applica_voci(
+        [vg("Alfa", "abilita[0]", copia_db()["Alfa"]["abilita"][0], operazione="rimuovi_elemento")], guerrieri)
+    assert "altre carte" in saltate[0][1]
+    assert leggi_g(guerrieri) == DATABASE_GUERRIERI
+
+
+def test_rimozione_con_virgola_perduta_e_intercettata(guerrieri, monkeypatch):
+    """Se la rimozione lasciasse una lista diversa da quella attesa, la voce è saltata."""
+    monkeypatch.setattr(applica_voci, "_togli_elemento", lambda testo, lista, indice: testo.replace(
+        '"keywords": ["Solo"],', '"keywords": ["Solo"],'))
+    _, _, saltate = applica_voci.applica_voci(
+        [vg("Gamma", "tags[0]", "a", operazione="rimuovi_elemento")], guerrieri)
+    assert "lista non è quella attesa" in saltate[0][1]
+
+
+def test_crlf_con_le_nuove_operazioni(tmp_path):
+    originale = DATABASE_GUERRIERI.replace("\n", "\r\n").encode("utf-8")
+    percorso = tmp_path / "Database_Guerriero.py"
+    percorso.write_bytes(b"\xef\xbb\xbf" + originale)
+    voci = [vg("Alfa", "abilita[1]", copia_db()["Alfa"]["abilita"][1], operazione="rimuovi_elemento"),
+            vg("Beta", attuale="Beta", operazione="rimuovi_carta"),
+            vg("Gamma", proposto="Il Gamma", operazione="rinomina_chiave"),
+            vg("Alfa", "keywords", ["Uno", "Due"], ["Tre"])]
+    applicate, _, saltate = applica_voci.applica_voci(voci, tmp_path)
+    assert len(applicate) == 4 and saltate == []
+    risultato = percorso.read_bytes()
+    assert risultato.startswith(b"\xef\xbb\xbf")
+    assert risultato.count(b"\n") == risultato.count(b"\r\n")       # nessun LF isolato
+    spazio = {}
+    exec(compile(risultato[3:].decode("utf-8"), "finto", "exec"), spazio)
+    assert list(spazio["GUERRIERI_DATABASE"]) == ["Alfa", "Il Gamma"]
+
+
+def test_riga_di_comando_con_le_nuove_operazioni(guerrieri, tmp_path):
+    file_voci = tmp_path / "voci.json"
+    file_voci.write_text(json.dumps({"voci": [
+        vg("Gamma", "tags[2]", "c", operazione="rimuovi_elemento"),
+        vg("Beta", proposto="Il Beta", operazione="rinomina_chiave")]}), encoding="utf-8")
+    assert applica_voci.main([str(file_voci), "--cartella-database", str(guerrieri)]) == 0
+    assert applica_voci.main([str(file_voci), "--cartella-database", str(guerrieri)]) == 0   # già applicate
+    assert list(db_guerrieri(guerrieri)) == ["Alfa", "Il Beta", "Gamma"]
+
+
+# --- testo esatto dopo le rimozioni (virgole, righe vuote) ---------------------------------------
+
+def test_rimozione_di_elementi_di_lista_su_una_riga_testo_esatto(guerrieri):
+    applica_voci.applica_voci([vg("Gamma", "tags[2]", "c", operazione="rimuovi_elemento")], guerrieri)
+    assert leggi_g(guerrieri) == DATABASE_GUERRIERI.replace('"tags": ["a", "b", "c"],', '"tags": ["a", "b"],')
+    applica_voci.applica_voci([vg("Gamma", "tags[0]", "a", operazione="rimuovi_elemento")], guerrieri)
+    assert leggi_g(guerrieri) == DATABASE_GUERRIERI.replace('"tags": ["a", "b", "c"],', '"tags": ["b"],')
+
+
+BLOCCO_BETA = '''    # === GRUPPO B ===
+    "Beta": {
+        "nome": "Beta",
+        "abilita": [
+            {"nome": "Sola", "descrizione": "x"}
+        ],
+        "keywords": [],
+        "quantita": 1,
+    },
+
+'''
+BLOCCO_GAMMA = '''    "Gamma": {
+        "nome": "Gamma",
+        "keywords": ["Solo"],
+        "tags": ["a", "b", "c"],
+    },
+'''
+
+
+def test_rimuovi_carta_testo_esatto(guerrieri):
+    applica_voci.applica_voci([vg("Beta", attuale="Beta", operazione="rimuovi_carta")], guerrieri)
+    # la carta e la riga vuota che la seguiva; il commento di gruppo che la precedeva resta
+    assert leggi_g(guerrieri) == DATABASE_GUERRIERI.replace(
+        BLOCCO_BETA, "    # === GRUPPO B ===\n")
+
+
+def test_rimuovi_ultima_carta_testo_esatto(guerrieri):
+    applica_voci.applica_voci([vg("Gamma", attuale="Gamma", operazione="rimuovi_carta")], guerrieri)
+    assert leggi_g(guerrieri) == DATABASE_GUERRIERI.replace("\n" + BLOCCO_GAMMA, "")
+
+
+def test_rinomina_che_produce_una_chiave_diversa_da_quella_chiesta_e_saltata(guerrieri, monkeypatch):
+    monkeypatch.setattr(applica_voci, "_letterale", lambda valore: '"Zeta"')
+    _, _, saltate = applica_voci.applica_voci(
+        [vg("Beta", proposto="Il Beta", operazione="rinomina_chiave")], guerrieri)
+    assert "elenco delle carte" in saltate[0][1]
+    assert leggi_g(guerrieri) == DATABASE_GUERRIERI

@@ -7,6 +7,15 @@ Ogni voce è `{id, modulo, chiave, campo, attuale, proposto, ...}` (vedi README.
 Lo script modifica il sorgente in modo chirurgico: individua con `ast` lo span esatto del
 valore del campo e lo sostituisce, lasciando invariato tutto il resto del file.
 
+Operazioni (campo `operazione` della voce, `sostituisci` se assente):
+  - `sostituisci`: il valore di un campo, anche annidato (`abilita[1].nome`, `stats.valore`),
+    scalare oppure lista/dizionario di letterali; `attuale` e `proposto` sono i due valori;
+  - `rimuovi_elemento`: toglie un elemento da una lista (`campo` finisce con `[indice]`,
+    `attuale` è l'elemento atteso); se era l'ultimo la lista resta `[]`;
+  - `rimuovi_carta`: toglie una carta dal database (`attuale` è il suo campo `nome`);
+  - `rinomina_chiave`: cambia la chiave della carta (`chiave` -> `proposto`); il campo `nome`
+    interno si cambia con una voce `sostituisci` a parte, che usa la chiave nuova.
+
 Garanzie:
   - una voce si applica solo se `attuale` coincide con il valore che il campo ha in quel
     momento (dopo le voci precedenti dello stesso file); altrimenti è saltata e segnalata;
@@ -14,7 +23,10 @@ Garanzie:
     essere esattamente `proposto`; se non lo è, la voce è saltata;
   - un file viene scritto su disco solo alla fine, dopo che tutte le sue voci sono state
     elaborate, e solo se qualcosa è cambiato; con `--a-secco` non si scrive nulla;
-  - le voci malformate (chiavi mancanti) fermano lo script PRIMA di leggere o scrivere
+  - oltre alla modifica attesa, il resto del database deve restare identico (stesse carte,
+    stesso ordine, stessi campi, confronto sull'albero `ast`), altrimenti la voce è saltata;
+    le operazioni di rimozione non possono portare via un commento;
+  - le voci malformate (chiavi mancanti, operazione o percorso non validi) fermano lo script PRIMA di leggere o scrivere
     qualunque file;
   - fine riga (LF o CRLF) e BOM dei file si conservano byte per byte;
   - le voci non vengono mai forzate: nessuna modifica «per far tornare i conti».
@@ -33,19 +45,21 @@ Uso (dalla radice del repository):
 Codice di uscita: 0 se nessuna voce è stata saltata, 1 se almeno una lo è, 2 se un file
 di voci è malformato.
 
-Limiti noti (si estendono nei lotti che ne hanno bisogno): solo campi di primo livello di
-una carta (niente percorsi annidati come `stats.valore`), solo valori scalari (stringhe,
-numeri, booleani, None), nessuna eliminazione o inserimento di voci.
+Limiti noti (si estendono nei lotti che ne hanno bisogno): nessun inserimento di elementi,
+campi o carte; i valori da sostituire devono essere letterali (niente nomi come DOOMTROOPER).
 """
 
 from __future__ import annotations
 
 import argparse
 import ast
+import io
 import json
+import re
 import sys
+import tokenize
 from pathlib import Path
-from typing import Any, Dict, List, Tuple
+from typing import Any, Dict, List, Optional, Tuple
 
 RADICE_PROGETTO = Path(__file__).resolve().parents[2]
 if str(RADICE_PROGETTO) not in sys.path:
@@ -63,35 +77,6 @@ from source.gui.editor_carte_gui import (  # noqa: E402
 DATABASE_PER_MODULO: Dict[str, Tuple[str, str]] = {
     t.file[:-3]: (t.file, t.variabile) for t in TIPOLOGIE
 }
-
-
-def _sostituisci_nodo(testo: str, nodo: ast.expr, frammento: str) -> str:
-    """
-    Sostituisce nel sorgente il testo del nodo `nodo` con `frammento`.
-
-    Due insidie di `_sostituisci_span` dell'editor, aggirate qui senza toccarlo:
-      - `ast` dà le colonne come offset in **byte UTF-8**, la funzione le usa come indici
-        di **carattere**: con testi accentati sulla stessa riga la sostituzione taglia nel
-        posto sbagliato (PERSONALITÀ, «è», …). Qui gli offset sono convertiti;
-      - divide il testo con `str.splitlines()`, che spezza anche su \x0c, \x1c-\x1e,
-        \x85, U+2028, U+2029, mentre `ast` conta solo \n (e \r\n): una stringa con uno di
-        quei caratteri sposterebbe tutti i numeri di riga. Qui si divide solo su \n; un
-        eventuale \r finale (CRLF) resta attaccato alla sua riga e non viene toccato.
-    """
-    righe = testo.split("\n")
-
-    def a_caratteri(numero_riga: int, colonna_byte: int) -> int:
-        return len(righe[numero_riga - 1].encode("utf-8")[:colonna_byte].decode("utf-8"))
-
-    inizio = a_caratteri(nodo.lineno, nodo.col_offset)
-    fine = a_caratteri(nodo.end_lineno, nodo.end_col_offset)
-    if nodo.lineno == nodo.end_lineno:
-        righe[nodo.lineno - 1] = righe[nodo.lineno - 1][:inizio] + frammento + righe[nodo.lineno - 1][fine:]
-    else:
-        prima = righe[nodo.lineno - 1][:inizio]
-        dopo = righe[nodo.end_lineno - 1][fine:]
-        righe[nodo.lineno - 1:nodo.end_lineno] = [prima + frammento + dopo]
-    return "\n".join(righe)
 
 
 def _legge(percorso: Path) -> Tuple[str, bool]:
@@ -117,22 +102,38 @@ def _letterale(valore: Any) -> str:
     return repr(valore)
 
 
-def _valore_corrente(testo: str, variabile: str, chiave: str, campo: str):
-    """Il nodo AST del valore del campo, oppure (None, motivo) se non lo si trova."""
-    albero = ast.parse(testo)
-    nodo_database = _trova_nodo_database(albero, variabile)
-    nodo_carta = _trova_valore(nodo_database, chiave)
-    if nodo_carta is None or not isinstance(nodo_carta, ast.Dict):
-        return None, "carta non trovata nel database"
-    nodo_valore = _trova_valore(nodo_carta, campo)
-    if nodo_valore is None:
-        return None, "campo non trovato sulla carta"
-    if not isinstance(nodo_valore, ast.Constant):
-        return None, f"il valore non è un letterale semplice ({type(nodo_valore).__name__})"
-    return nodo_valore, None
+OPERAZIONI = ("sostituisci", "rimuovi_elemento", "rimuovi_carta", "rinomina_chiave")
+
+# Chiavi obbligatorie per operazione (`modulo` e `chiave` servono sempre).
+CHIAVI_OBBLIGATORIE = {
+    "sostituisci": ("modulo", "chiave", "campo", "attuale", "proposto"),
+    "rimuovi_elemento": ("modulo", "chiave", "campo", "attuale"),
+    "rimuovi_carta": ("modulo", "chiave", "attuale"),
+    "rinomina_chiave": ("modulo", "chiave", "proposto"),
+}
+
+_SEGMENTO = re.compile(r"([A-Za-z_][A-Za-z0-9_]*)|\[(\d+)\]")
 
 
-CHIAVI_OBBLIGATORIE = ("modulo", "chiave", "campo", "attuale", "proposto")
+def _percorso(campo: str) -> List[Tuple[str, Any]]:
+    """
+    Scompone un percorso come `abilita[1].nome` in [("k", "abilita"), ("i", 1), ("k", "nome")].
+    ValueError se la sintassi non è valida (la voce è considerata malformata).
+    """
+    if not isinstance(campo, str) or not campo:
+        raise ValueError(f"percorso non valido: {campo!r}")
+    segmenti: List[Tuple[str, Any]] = []
+    for parte in campo.split("."):
+        posizione = 0
+        if not parte:
+            raise ValueError(f"percorso non valido: {campo!r}")
+        while posizione < len(parte):
+            m = _SEGMENTO.match(parte, posizione)
+            if m is None or (m.group(2) is not None and posizione == 0):
+                raise ValueError(f"percorso non valido: {campo!r}")
+            segmenti.append(("k", m.group(1)) if m.group(1) is not None else ("i", int(m.group(2))))
+            posizione = m.end()
+    return segmenti
 
 
 def _controlla_voci(voci: List[Dict[str, Any]]) -> None:
@@ -140,10 +141,297 @@ def _controlla_voci(voci: List[Dict[str, Any]]) -> None:
     for posizione, voce in enumerate(voci, start=1):
         if not isinstance(voce, dict):
             raise ValueError(f"voce n. {posizione}: non è un oggetto")
-        mancanti = [k for k in CHIAVI_OBBLIGATORIE if k not in voce]
+        etichetta = f"voce n. {posizione} ({voce.get('id', 'senza id')})"
+        operazione = voce.get("operazione", "sostituisci")
+        if operazione not in OPERAZIONI:
+            raise ValueError(f"{etichetta}: operazione sconosciuta {operazione!r}")
+        mancanti = [k for k in CHIAVI_OBBLIGATORIE[operazione] if k not in voce]
         if mancanti:
-            raise ValueError(f"voce n. {posizione} ({voce.get('id', 'senza id')}): "
-                             f"mancano {', '.join(mancanti)}")
+            raise ValueError(f"{etichetta}: mancano {', '.join(mancanti)}")
+        if "campo" in CHIAVI_OBBLIGATORIE[operazione]:
+            try:
+                percorso = _percorso(voce["campo"])
+            except ValueError as errore:
+                raise ValueError(f"{etichetta}: {errore}") from None
+            if operazione == "rimuovi_elemento" and percorso[-1][0] != "i":
+                raise ValueError(f"{etichetta}: `rimuovi_elemento` vuole un percorso che finisce con [indice]")
+            if operazione == "sostituisci" and percorso[-1][0] != "k":
+                raise ValueError(f"{etichetta}: `sostituisci` vuole un percorso che finisce con un campo "
+                                 "(per togliere un elemento di lista c'è `rimuovi_elemento`)")
+        if operazione == "rinomina_chiave" and not (isinstance(voce["proposto"], str) and voce["proposto"]):
+            raise ValueError(f"{etichetta}: `proposto` deve essere la nuova chiave (testo non vuoto)")
+
+
+# --- lettura dell'albero -----------------------------------------------------------------
+
+class _NonTrovato(Exception):
+    """Carta, campo o indice assenti."""
+
+
+def _carta(albero: ast.Module, variabile: str, chiave: str) -> Tuple[ast.Dict, ast.Dict]:
+    nodo_database = _trova_nodo_database(albero, variabile)
+    nodo_carta = _trova_valore(nodo_database, chiave)
+    if nodo_carta is None or not isinstance(nodo_carta, ast.Dict):
+        raise _NonTrovato("carta non trovata nel database")
+    return nodo_database, nodo_carta
+
+
+def _risolvi(nodo: ast.expr, percorso: List[Tuple[str, Any]]) -> ast.expr:
+    """Il nodo raggiunto seguendo il percorso a partire dal dizionario della carta."""
+    for tipo, parte in percorso:
+        if tipo == "k":
+            figlio = _trova_valore(nodo, parte) if isinstance(nodo, ast.Dict) else None
+            if figlio is None:
+                raise _NonTrovato("campo non trovato sulla carta")
+        else:
+            if not isinstance(nodo, ast.List) or parte >= len(nodo.elts):
+                raise _NonTrovato(f"indice [{parte}] non trovato nella lista")
+            figlio = nodo.elts[parte]
+        nodo = figlio
+    return nodo
+
+
+def _letterale_di(nodo: ast.expr) -> Any:
+    try:
+        return ast.literal_eval(nodo)
+    except (ValueError, SyntaxError):
+        raise _NonTrovato(f"il valore non è un letterale semplice ({type(nodo).__name__})") from None
+
+
+def _valore_corrente(testo: str, variabile: str, chiave: str, campo: str) -> Tuple[Any, Any]:
+    """(nodo, valore) del campo (anche annidato); `nodo` è None se non lo si trova, e il secondo
+    elemento è allora il motivo."""
+    try:
+        _, nodo_carta = _carta(ast.parse(testo), variabile, chiave)
+        nodo = _risolvi(nodo_carta, _percorso(campo))
+        return nodo, _letterale_di(nodo)
+    except _NonTrovato as errore:
+        return None, str(errore)
+
+
+# --- scrittura -----------------------------------------------------------------------------
+
+class _Posizioni:
+    """Conversione (riga, colonna in byte di `ast`) -> indice di carattere nel testo."""
+
+    def __init__(self, testo: str):
+        self.testo = testo
+        self.righe = testo.split("\n")
+        self.inizi = [0]
+        for riga in self.righe:
+            self.inizi.append(self.inizi[-1] + len(riga) + 1)
+
+    def indice(self, numero_riga: int, colonna_byte: int) -> int:
+        riga = self.righe[numero_riga - 1]
+        return self.inizi[numero_riga - 1] + len(riga.encode("utf-8")[:colonna_byte].decode("utf-8"))
+
+    def inizio(self, nodo: ast.AST) -> int:
+        return self.indice(nodo.lineno, nodo.col_offset)
+
+    def fine(self, nodo: ast.AST) -> int:
+        return self.indice(nodo.end_lineno, nodo.end_col_offset)
+
+    def inizio_riga(self, indice: int) -> int:
+        return self.testo.rfind("\n", 0, indice) + 1
+
+
+def _commenti(testo: str) -> List[str]:
+    return [t.string for t in tokenize.generate_tokens(io.StringIO(testo).readline) if t.type == tokenize.COMMENT]
+
+
+def _render(valore: Any) -> str:
+    """Il valore come letterale Python su una riga (liste e dizionari compresi)."""
+    if isinstance(valore, list):
+        return "[" + ", ".join(_render(v) for v in valore) + "]"
+    if isinstance(valore, dict):
+        return "{" + ", ".join(f"{_render(k)}: {_render(v)}" for k, v in valore.items()) + "}"
+    return _letterale(valore)
+
+
+def _togli_elemento(testo: str, lista: ast.List, indice: int) -> str:
+    """Toglie l'elemento `indice` dal letterale di lista, con la sua virgola."""
+    pos = _Posizioni(testo)
+    elementi = lista.elts
+    if len(elementi) == 1:
+        a, b, sostituto = pos.inizio(lista), pos.fine(lista), "[]"
+    elif indice < len(elementi) - 1:
+        a, b, sostituto = pos.inizio(elementi[indice]), pos.inizio(elementi[indice + 1]), ""
+    else:
+        a, b, sostituto = pos.fine(elementi[indice - 1]), pos.fine(elementi[indice]), ""
+    return testo[:a] + sostituto + testo[b:]
+
+
+def _togli_carta(testo: str, nodo_database: ast.Dict, indice: int) -> Optional[str]:
+    """
+    Toglie la voce `indice` del dizionario: dall'inizio della riga della chiave alla riga
+    che chiude il valore (virgola compresa), più una riga vuota di separazione se segue.
+    None se la carta non sta su righe sue (qualcos'altro condivide la riga).
+    """
+    pos = _Posizioni(testo)
+    chiave, valore = nodo_database.keys[indice], nodo_database.values[indice]
+    a = pos.inizio_riga(pos.inizio(chiave))
+    if testo[a:pos.inizio(chiave)].strip():
+        return None
+    b = pos.fine(valore)
+    m = re.match(r"[ \t]*,?[ \t]*\r?\n", testo[b:])
+    if m is None:
+        return None
+    b += m.end()
+    n = re.match(r"[ \t]*\r?\n", testo[b:])
+    if n is not None:
+        b += n.end()
+    elif indice == len(nodo_database.keys) - 1:
+        # ultima carta: la riga vuota che la separava dalla precedente non serve più
+        m = re.search(r"\n[ \t]*\r?\n$", testo[:a])
+        if m is not None:
+            a = m.start() + 1
+    return testo[:a] + testo[b:]
+
+
+def _impronta(testo: str, variabile: str) -> Dict[Any, Dict[Any, str]]:
+    """Per ogni carta, l'impronta (ast.dump) di ogni suo campo di primo livello."""
+    nodo_database = _trova_nodo_database(ast.parse(testo), variabile)
+    risultato: Dict[Any, Dict[Any, str]] = {}
+    for k, v in zip(nodo_database.keys, nodo_database.values):
+        if isinstance(v, ast.Dict):
+            risultato[k.value] = {c.value: ast.dump(x) for c, x in zip(v.keys, v.values)}
+        else:
+            risultato[k.value] = {None: ast.dump(v)}
+    return risultato
+
+
+def _resto_invariato(prima: str, dopo: str, variabile: str, operazione: str, chiave: str,
+                     campo_radice: Optional[str], chiave_nuova: Optional[str] = None) -> Optional[str]:
+    """
+    Verifica che, oltre alla modifica attesa, il database sia identico (stesse carte, stesso
+    ordine, stessi campi). Restituisce il motivo della discordanza, o None se va bene.
+    """
+    p, d = _impronta(prima, variabile), _impronta(dopo, variabile)
+    if operazione == "rimuovi_carta":
+        atteso = [k for k in p if k != chiave]
+    elif operazione == "rinomina_chiave":
+        atteso = [chiave_nuova if k == chiave else k for k in p]
+    else:
+        atteso = list(p)
+    if list(d) != atteso:
+        return "dopo la modifica l'elenco delle carte non è quello atteso"
+    for k, campi in d.items():
+        k_prima = chiave if (operazione == "rinomina_chiave" and k == chiave_nuova) else k
+        if k_prima == chiave and operazione in ("sostituisci", "rimuovi_elemento"):
+            vecchi = {c: x for c, x in p[k_prima].items() if c != campo_radice}
+            nuovi = {c: x for c, x in campi.items() if c != campo_radice}
+            if list(p[k_prima]) != list(campi) or vecchi != nuovi:
+                return "dopo la modifica altri campi della carta sono cambiati"
+        elif p[k_prima] != campi:
+            return "dopo la modifica altre carte o campi sono cambiati"
+    return None
+
+
+# --- una voce ----------------------------------------------------------------------------------
+
+def _elabora(testo: str, voce: Dict[str, Any], variabile: str, successive: List[Dict[str, Any]]
+             ) -> Tuple[str, Any]:
+    """
+    Applica una voce al testo di un database.
+    Returns: ("applicata", testo_nuovo) | ("gia", None) | ("saltata", motivo)
+    """
+    operazione = voce.get("operazione", "sostituisci")
+    chiave = voce["chiave"]
+    try:
+        albero = ast.parse(testo)
+        nodo_database, nodo_carta = None, None
+        chiavi = [k.value for k in _trova_nodo_database(albero, variabile).keys]
+    except (ValueError, SyntaxError) as errore:
+        return "saltata", f"database non leggibile: {errore}"
+
+    if operazione == "rinomina_chiave":
+        nuova = voce["proposto"]
+        if chiave not in chiavi:
+            return ("gia", None) if nuova in chiavi else ("saltata", "carta non trovata nel database")
+        if nuova in chiavi:
+            return "saltata", "la nuova chiave esiste già nel database"
+        nodo_database = _trova_nodo_database(albero, variabile)
+        nodo = nodo_database.keys[chiavi.index(chiave)]
+        pos = _Posizioni(testo)
+        nuovo = testo[:pos.inizio(nodo)] + _letterale(nuova) + testo[pos.fine(nodo):]
+        campo_radice = None
+    else:
+        try:
+            nodo_database, nodo_carta = _carta(albero, variabile, chiave)
+        except _NonTrovato as errore:
+            # rimuovi_carta: una carta assente a lavoro fatto è «già applicata»
+            return ("gia", None) if operazione == "rimuovi_carta" else ("saltata", str(errore))
+
+        if operazione == "rimuovi_carta":
+            nodo_nome = _trova_valore(nodo_carta, "nome")
+            if not isinstance(nodo_nome, ast.Constant) or not _uguali(nodo_nome.value, voce["attuale"]):
+                return "saltata", "`attuale` non coincide con il campo `nome` della carta"
+            nuovo = _togli_carta(testo, nodo_database, chiavi.index(chiave))
+            if nuovo is None:
+                return "saltata", "la carta non sta su righe sue: non si toglie in automatico"
+            campo_radice = None
+        else:
+            percorso = _percorso(voce["campo"])
+            campo_radice = percorso[0][1]
+            if operazione == "sostituisci":
+                try:
+                    nodo = _risolvi(nodo_carta, percorso)
+                    valore = _letterale_di(nodo)
+                except _NonTrovato as errore:
+                    return "saltata", str(errore)
+                if not _uguali(valore, voce["attuale"]):
+                    # Già applicata: il valore è `proposto`, oppure è quello di una voce
+                    # successiva sullo stesso campo (normalizzazione che parte dal testo della prima).
+                    ulteriori = [v["proposto"] for v in successive
+                                 if v.get("operazione", "sostituisci") == "sostituisci"
+                                 and (v["modulo"], v["chiave"], v["campo"]) == (voce["modulo"], chiave, voce["campo"])]
+                    if any(_uguali(valore, p) for p in [voce["proposto"], *ulteriori]):
+                        return "gia", None
+                    return "saltata", f"`attuale` non coincide: nel database c'è {valore!r:.100}"
+                pos = _Posizioni(testo)
+                nuovo = testo[:pos.inizio(nodo)] + _render(voce["proposto"]) + testo[pos.fine(nodo):]
+            else:  # rimuovi_elemento
+                try:
+                    lista = _risolvi(nodo_carta, percorso[:-1])
+                except _NonTrovato as errore:
+                    return "saltata", str(errore)
+                if not isinstance(lista, ast.List):
+                    return "saltata", "il percorso non porta a una lista"
+                try:
+                    elementi = [_letterale_di(e) for e in lista.elts]
+                except _NonTrovato as errore:
+                    return "saltata", str(errore)
+                indice = percorso[-1][1]
+                if indice >= len(elementi) or not _uguali(elementi[indice], voce["attuale"]):
+                    if not any(_uguali(e, voce["attuale"]) for e in elementi):
+                        return "gia", None          # l'elemento non c'è più
+                    return "saltata", f"`attuale` non coincide con l'elemento [{indice}]"
+                nuovo = _togli_elemento(testo, lista, indice)
+
+    # --- controlli sul risultato -----------------------------------------------------------
+    try:
+        ast.parse(nuovo)
+    except SyntaxError as errore:
+        return "saltata", f"la sostituzione rompe la sintassi: {errore.msg} (riga {errore.lineno})"
+    if operazione != "sostituisci" and _commenti(nuovo) != _commenti(testo):
+        return "saltata", "la modifica porterebbe via un commento: non si fa in automatico"
+    chiave_dopo = voce["proposto"] if operazione == "rinomina_chiave" else chiave
+    try:
+        if operazione == "sostituisci":
+            nodo_nuovo, esito = _valore_corrente(nuovo, variabile, chiave, voce["campo"])
+            if nodo_nuovo is None or not _uguali(esito, voce["proposto"]):
+                return "saltata", "dopo la sostituzione il valore letto non è `proposto`"
+        elif operazione == "rimuovi_elemento":
+            lista_nuova = _risolvi(_carta(ast.parse(nuovo), variabile, chiave)[1], _percorso(voce["campo"])[:-1])
+            atteso = elementi[:indice] + elementi[indice + 1:]
+            if not _uguali(_letterale_di(lista_nuova), atteso):
+                return "saltata", "dopo la rimozione la lista non è quella attesa"
+        motivo = _resto_invariato(testo, nuovo, variabile, operazione, chiave, campo_radice, chiave_dopo)
+    except _NonTrovato as errore:
+        return "saltata", f"dopo la modifica: {errore}"
+    if motivo:
+        return "saltata", motivo
+    return "applicata", nuovo
 
 
 def applica_voci(voci: List[Dict[str, Any]], cartella_database: Path = CARTELLA_DATABASE,
@@ -171,47 +459,19 @@ def applica_voci(voci: List[Dict[str, Any]], cartella_database: Path = CARTELLA_
         if modulo not in DATABASE_PER_MODULO:
             saltate.append((voce, f"modulo sconosciuto: {modulo}"))
             continue
-        if "." in voce["campo"] or "[" in voce["campo"]:
-            saltate.append((voce, "percorso annidato non supportato da questa versione"))
-            continue
-
         nome_file, variabile = DATABASE_PER_MODULO[modulo]
         if nome_file not in testi:
             originali[nome_file], con_bom[nome_file] = _legge(cartella_database / nome_file)
             testi[nome_file] = originali[nome_file]
-        testo = testi[nome_file]
 
-        try:
-            nodo, motivo = _valore_corrente(testo, variabile, voce["chiave"], voce["campo"])
-        except (ValueError, SyntaxError) as errore:
-            saltate.append((voce, f"database non leggibile: {errore}"))
-            continue
-        if nodo is None:
-            saltate.append((voce, motivo))
-            continue
-        if not _uguali(nodo.value, voce["attuale"]):
-            # Già applicata: il valore è `proposto`, oppure è quello di una voce successiva
-            # sullo stesso campo (una normalizzazione che parte dal testo della prima).
-            successivi = [v["proposto"] for v in voci[posizione + 1:]
-                          if (v["modulo"], v["chiave"], v["campo"]) == (modulo, voce["chiave"], voce["campo"])]
-            if any(_uguali(nodo.value, p) for p in [voce["proposto"], *successivi]):
-                gia_applicate.append(voce)
-            else:
-                saltate.append((voce, f"`attuale` non coincide: nel database c'è {nodo.value!r:.100}"))
-            continue
-
-        nuovo = _sostituisci_nodo(testo, nodo, _letterale(voce["proposto"]))
-        try:
-            nodo_nuovo, motivo = _valore_corrente(nuovo, variabile, voce["chiave"], voce["campo"])
-        except SyntaxError as errore:
-            saltate.append((voce, f"la sostituzione rompe la sintassi: {errore.msg} (riga {errore.lineno})"))
-            continue
-        if nodo_nuovo is None or not _uguali(nodo_nuovo.value, voce["proposto"]):
-            saltate.append((voce, "dopo la sostituzione il valore letto non è `proposto`"))
-            continue
-
-        testi[nome_file] = nuovo
-        applicate.append(voce)
+        esito, dato = _elabora(testi[nome_file], voce, variabile, voci[posizione + 1:])
+        if esito == "applicata":
+            testi[nome_file] = dato
+            applicate.append(voce)
+        elif esito == "gia":
+            gia_applicate.append(voce)
+        else:
+            saltate.append((voce, dato))
 
     if not a_secco:
         for nome_file, testo in testi.items():
