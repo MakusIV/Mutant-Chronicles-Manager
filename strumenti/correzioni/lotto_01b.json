@@ -1,0 +1,26 @@
+{
+ "lotto": "1b",
+ "fonte": "wiki/_lavoro/confronto_db/correzioni_db.json (WIKI_LLM_DOOMTROOPER), generato il 2026-12-07; voce W057 scartata perché superata da W145 (stessa carta e campo, decisione dell'utente)",
+ "voci": [
+  {
+   "id": "W150",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Agente Speciale Wolfe",
+   "campo": "rarity",
+   "attuale": "Rare",
+   "proposto": "Extra-collection",
+   "motivo": "decisione dell'utente del 07/12/2026 (wiki/_lavoro/rarita/decisioni_carte.tsv)"
+  },
+  {
+   "id": "W231",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Golgotha",
+   "campo": "rarity",
+   "attuale": "Rare",
+   "proposto": "Extra-collection",
+   "motivo": "decisione dell'utente del 07/12/2026 (wiki/_lavoro/rarita/decisioni_carte.tsv)"
+  }
+ ]
+}

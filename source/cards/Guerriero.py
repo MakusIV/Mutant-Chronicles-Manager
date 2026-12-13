@@ -119,6 +119,7 @@ class Rarity(Enum):
     RARE = "Rare"
     ULTRA_RARE = "Ultra Rare"
     PROMO = "Promo"
+    EXTRA_COLLECTION = "Extra-collection"
 
 
 class AreaGioco(Enum):

@@ -6089,7 +6089,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Agente Speciale Wolfe",
         "fazione": "Bauhaus",
         "tipo": "Personalita",
-        "rarity": "Rare",
+        "rarity": "Extra-collection",
         "set_espansione": "Base",
         "stats": {
             "combattimento": 9,
@@ -6131,7 +6131,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Golgotha",
         "fazione": "Oscura Legione",
         "tipo": "Personalita",
-        "rarity": "Rare",
+        "rarity": "Extra-collection",
         "set_espansione": "Base",
         "stats": {
             "combattimento": 14,

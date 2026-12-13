@@ -537,7 +537,7 @@ class CollezioneGiocatore:
                 }
             
             # Carta più rara (in termini di rarità, non quantità)
-            rarità_priorità = {'Ultra Rare': 4, 'Rare': 3, 'Uncommon': 2, 'Common': 1}
+            rarità_priorità = {'Extra-collection': 5, 'Ultra Rare': 4, 'Rare': 3, 'Uncommon': 2, 'Common': 1}
             rarity_attuale = rarità_priorità.get(info.get('rarity', ''), 0)
             rarity_max = rarità_priorità.get(stats['carta_più_rara'].get('rarity', ''), 0)
             
