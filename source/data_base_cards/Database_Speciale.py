@@ -2755,7 +2755,7 @@ DATABASE_SPECIALI = {
         "bersaglio": "Qualsiasi Doomtrooper",
         "durata": "Permanente",
         "timing": "Dopo Uccisione",
-        "set_espansione": "Base",
+        "set_espansione": "Inquisition",
         "max_copie_per_combattimento": 1,
         "max_copie_per_turno": 1,
         "richiede_azione": False,
