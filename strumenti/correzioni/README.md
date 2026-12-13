@@ -22,8 +22,15 @@ file nello stesso ordine, perché le normalizzazioni dipendono dalle voci del wi
 
 ```bash
 python3 strumenti/correzioni/applica_voci.py strumenti/correzioni/lotto_01.json \
-    strumenti/correzioni/lotto_01b.json strumenti/correzioni/lotto_01c.json   # esce 0
+    strumenti/correzioni/lotto_01b.json strumenti/correzioni/lotto_01c.json \
+    strumenti/correzioni/lotto_02a.json strumenti/correzioni/lotto_02b.json \
+    strumenti/correzioni/lotto_02d.json strumenti/correzioni/lotto_02c.json   # esce 0
 ```
+
+L'ordine del Lotto 2 è a, b, d, c: la `d` rinomina i due Nefariti e la `c` usa i nomi nuovi. Le voci
+del Lotto 1 che parlano dei Nefariti col nome vecchio (`W088`, `W089`) risultano «già applicate»
+anche dopo la rinomina: se la carta non c'è più col nome vecchio ma una voce `rinomina_chiave`
+dell'elenco la sposta, la voce si ricontrolla sul nome nuovo.
 
 ## Operazioni (dal Lotto 2)
 
@@ -50,6 +57,10 @@ Limiti: nessun inserimento di elementi, campi o carte; i valori da sostituire so
 | `lotto_01.json` | Lotto 1a: 326 voci del wiki (`origine: "wiki"`: `rarity`, `testo_carta`, `set_espansione`) più 19 voci `origine: "normalizzazione accenti"`, applicate subito dopo la voce del wiki sulla stessa carta (`attuale` = testo proposto dal wiki). |
 | `lotto_01b.json` | Lotto 1b: le 2 voci Extra-collection (*Golgotha*, *Agente Speciale Wolfe*). Richiedono il membro `Rarity.EXTRA_COLLECTION`. |
 | `lotto_01c.json` | Lotto 1c (revisione): 2 voci `normalizzazione accenti`, «E'» -> «È» nei soli testi già toccati dal Lotto 1 (*Erwin Stahler*, *Ritorsione*). Applicare dopo `lotto_01.json`. Gli altri testi con «E'» o «PERSONALITA» non toccati dal Lotto 1 sono fuori ambito. |
+| `lotto_02a.json` | Lotto 2a: 4 voci, identità (F1 *Valerie Duval* Bauhaus; K45; K46). |
+| `lotto_02b.json` | Lotto 2b: 49 voci, `keywords` di gruppo (K1-K6, K11-K15, K21, K24-K29, K35-K39, K47-K52, K58, K64, K71, K77; K5 esteso a tre carte). **Senza K68** (Apostoli), rinviata al Lotto 4. |
+| `lotto_02d.json` | Lotto 2d: 5 voci, i due Nefariti rinominati (K70) e la Speciale doppia *Medico Da Campo* tolta (K62). Va prima della `c`. |
+| `lotto_02c.json` | Lotto 2c: 13 voci, abilità e restrizioni (K17, K22, K32-K34, K66, K69, K71, K90, K124). *Il Nefarita Di Semai* col nome nuovo. |
 
 Le voci `W<nnn>` portano l'indice nel `correzioni_db.json` del wiki (generato il 2026-12-07,
 sola lettura). La `W057` (*Spada Violator*, «IMPERIALE») è scartata: superata dalla `W145`

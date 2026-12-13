@@ -298,8 +298,8 @@ def guerrieri(tmp_path):
     return tmp_path
 
 
-def vg(chiave, campo=None, attuale=None, proposto=None, operazione=None, **resto):
-    v = {"id": "G", "modulo": "Database_Guerriero", "chiave": chiave}
+def vg(chiave, campo=None, attuale=None, proposto=None, operazione=None, id=None, **resto):
+    v = {"id": id or "G", "modulo": "Database_Guerriero", "chiave": chiave}
     for nome, valore in (("campo", campo), ("attuale", attuale), ("proposto", proposto), ("operazione", operazione)):
         if valore is not None or nome in ("attuale", "proposto") and campo is not None:
             v[nome] = valore
@@ -640,3 +640,35 @@ def test_rinomina_che_produce_una_chiave_diversa_da_quella_chiesta_e_saltata(gue
         [vg("Beta", proposto="Il Beta", operazione="rinomina_chiave")], guerrieri)
     assert "elenco delle carte" in saltate[0][1]
     assert leggi_g(guerrieri) == DATABASE_GUERRIERI
+
+
+# --- rieseguire dopo una rinomina -------------------------------------------------------------
+
+def test_voci_su_una_carta_poi_rinominata_sono_gia_applicate_a_lavoro_fatto(guerrieri):
+    """Il Lotto 1 parla del «Nefarita di Semai», il Lotto 2d lo rinomina: rieseguire tutti i file
+    sul repository corretto non deve dare una discordanza per le voci col nome vecchio."""
+    voci = [vg("Beta", "keywords", [], ["Prima"], id="W"),
+            vg("Beta", "keywords", ["Prima"], ["Seconda"], id="N"),         # normalizzazione in catena
+            vg("Beta", "abilita[0]", {"nome": "Sola", "descrizione": "x"}, operazione="rimuovi_elemento"),
+            vg("Beta", proposto="Il Beta", operazione="rinomina_chiave")]
+    applicate, gia, saltate = applica_voci.applica_voci(voci, guerrieri)
+    assert (len(applicate), len(gia), len(saltate)) == (4, 0, 0)
+    dopo = leggi_g(guerrieri)
+    applicate, gia, saltate = applica_voci.applica_voci(voci, guerrieri)
+    assert (len(applicate), len(gia), len(saltate)) == (0, 4, 0)
+    assert leggi_g(guerrieri) == dopo
+
+
+def test_carta_rinominata_ma_voce_non_applicata_e_una_discordanza(guerrieri):
+    """La carta ha già il nome nuovo, ma il valore non è quello della voce: non è «già applicata»."""
+    applica_voci.applica_voci([vg("Beta", proposto="Il Beta", operazione="rinomina_chiave")], guerrieri)
+    voci = [vg("Beta", "keywords", ["Altro"], ["X"]),
+            vg("Beta", proposto="Il Beta", operazione="rinomina_chiave")]
+    applicate, gia, saltate = applica_voci.applica_voci(voci, guerrieri)
+    assert applicate == [] and len(gia) == 1
+    assert len(saltate) == 1 and "rinominata" in saltate[0][1]
+
+
+def test_carta_assente_senza_rinomina_resta_una_discordanza(guerrieri):
+    _, gia, saltate = applica_voci.applica_voci([vg("Delta", "keywords", [], ["X"])], guerrieri)
+    assert gia == [] and "non trovata" in saltate[0][1]

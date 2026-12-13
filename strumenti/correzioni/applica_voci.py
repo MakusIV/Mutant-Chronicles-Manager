@@ -329,10 +329,13 @@ def _resto_invariato(prima: str, dopo: str, variabile: str, operazione: str, chi
 
 # --- una voce ----------------------------------------------------------------------------------
 
-def _elabora(testo: str, voce: Dict[str, Any], variabile: str, successive: List[Dict[str, Any]]
-             ) -> Tuple[str, Any]:
+def _elabora(testo: str, voce: Dict[str, Any], variabile: str, successive: List[Dict[str, Any]],
+             rinomine: Optional[Dict[str, str]] = None) -> Tuple[str, Any]:
     """
     Applica una voce al testo di un database.
+    `rinomine` è {(modulo, vecchia chiave): nuova} delle voci `rinomina_chiave` dell'elenco (di tutto
+    l'elenco, anche le precedenti): serve a riconoscere come già applicata una voce che parla
+    di una carta poi rinominata, quando si riesegue sul repository già corretto.
     Returns: ("applicata", testo_nuovo) | ("gia", None) | ("saltata", motivo)
     """
     operazione = voce.get("operazione", "sostituisci")
@@ -360,7 +363,19 @@ def _elabora(testo: str, voce: Dict[str, Any], variabile: str, successive: List[
             nodo_database, nodo_carta = _carta(albero, variabile, chiave)
         except _NonTrovato as errore:
             # rimuovi_carta: una carta assente a lavoro fatto è «già applicata»
-            return ("gia", None) if operazione == "rimuovi_carta" else ("saltata", str(errore))
+            if operazione == "rimuovi_carta":
+                return "gia", None
+            nuova_chiave = (rinomine or {}).get((voce["modulo"], chiave))
+            if nuova_chiave is not None and nuova_chiave in chiavi:
+                # La carta è stata rinominata: la voce è già applicata solo se lo è sulla chiave nuova.
+                con_chiave_nuova = [{**v, "chiave": nuova_chiave} if (v["modulo"], v["chiave"]) == (voce["modulo"], chiave)
+                                    else v for v in successive]
+                esito, dato = _elabora(testo, {**voce, "chiave": nuova_chiave}, variabile, con_chiave_nuova)
+                if esito == "gia":
+                    return "gia", None
+                return "saltata", (f"la carta è stata rinominata in {nuova_chiave!r} e lì la voce "
+                                   f"non risulta già applicata ({dato if esito == 'saltata' else 'da applicare'})")
+            return "saltata", str(errore)
 
         if operazione == "rimuovi_carta":
             nodo_nome = _trova_valore(nodo_carta, "nome")
@@ -454,6 +469,8 @@ def applica_voci(voci: List[Dict[str, Any]], cartella_database: Path = CARTELLA_
     gia_applicate: List[Dict[str, Any]] = []
     saltate: List[Tuple[Dict[str, Any], str]] = []
 
+    rinomine = {(v["modulo"], v["chiave"]): v["proposto"] for v in voci if v.get("operazione") == "rinomina_chiave"}
+
     for posizione, voce in enumerate(voci):
         modulo = voce["modulo"]
         if modulo not in DATABASE_PER_MODULO:
@@ -464,7 +481,7 @@ def applica_voci(voci: List[Dict[str, Any]], cartella_database: Path = CARTELLA_
             originali[nome_file], con_bom[nome_file] = _legge(cartella_database / nome_file)
             testi[nome_file] = originali[nome_file]
 
-        esito, dato = _elabora(testi[nome_file], voce, variabile, voci[posizione + 1:])
+        esito, dato = _elabora(testi[nome_file], voce, variabile, voci[posizione + 1:], rinomine)
         if esito == "applicata":
             testi[nome_file] = dato
             applicate.append(voce)
