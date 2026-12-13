@@ -18,6 +18,37 @@ class Set_Espansione(Enum):
     GOLGOTHA = "Golgotha"
     APOCALYPSE = "Apocalypse"
 
+# Ordine in cui le espansioni sono uscite. Vale il criterio incrementale (5.1.25): scegliere
+# un'espansione vuol dire giocare anche con il Set base e con tutte quelle che la precedono.
+ORDINE_ESPANSIONI = [Set_Espansione.BASE.value, Set_Espansione.INQUISITION.value,
+                     Set_Espansione.WARZONE.value, Set_Espansione.MORTIFICATOR.value,
+                     Set_Espansione.GOLGOTHA.value]
+
+
+def espansioni_effettive(scelte) -> List[str]:
+    """
+    Le espansioni di cui si usano le carte, data la scelta dell'utente.
+
+    Conta la piu' alta tra le scelte (secondo `ORDINE_ESPANSIONI`) e si include tutto cio' che la
+    precede: ["Warzone"] da' Base, Inquisition e Warzone. Accetta stringhe o membri di
+    `Set_Espansione` e restituisce stringhe.
+
+    - lista vuota o None: tutte le espansioni;
+    - "Apocalypse": non ha carte e vale solo come «tutte le espansioni»;
+    - un valore che non e' un'espansione: ValueError con l'elenco dei valori ammessi.
+    """
+    valori = [str(getattr(scelta, "value", scelta)) for scelta in (scelte or [])]
+    if not valori:
+        return list(ORDINE_ESPANSIONI)
+    ammessi = ORDINE_ESPANSIONI + [Set_Espansione.APOCALYPSE.value]
+    ignoti = [valore for valore in valori if valore not in ammessi]
+    if ignoti:
+        raise ValueError(f"Espansione sconosciuta: {ignoti}. Valori ammessi: {ammessi}")
+    if Set_Espansione.APOCALYPSE.value in valori:
+        return list(ORDINE_ESPANSIONI)
+    return ORDINE_ESPANSIONI[: max(ORDINE_ESPANSIONI.index(valore) for valore in valori) + 1]
+
+
 # Mortificator che, per il testo della carta, non attaccano la Fratellanza (Crenshaw Il Redentore,
 # set Mortificator: «Il Redentore non Attaccherà mai un guerriero della Fratellanza»). Non va confuso
 # con «Crenshaw Il Mortificator» (set Base), che «può attaccare ogni guerriero in gioco».
@@ -236,6 +267,9 @@ class Guerriero:
         # Attributi speciali per espansioni
         self.keywords: List[str] = [] # la specificazione di essere un seguace di un determinato apostolo è definita qui    " Seguace di Algeroth", etc.    
         self.restrizioni: List[str] = []
+        # Espansioni che devono essere in uso perche' la carta sia disponibile in un mazzo (la carta
+        # appartiene a un'espansione ma richiama cio' che esce con un'altra: vedi `Golgotha`).
+        self.requisiti_espansione: List[str] = []
         
         # Gestione Personalità
         self.e_personalita = False
@@ -597,6 +631,7 @@ class Guerriero:
             "flavour_text": self.flavour_text,
             "keywords": self.keywords,
             "restrizioni": self.restrizioni,
+            "requisiti_espansione": self.requisiti_espansione,
             "equipaggiamento": self.equipaggiamento,
             "stato_gioco": {
                 "area_gioco": self.area_gioco.value,
@@ -637,6 +672,7 @@ class Guerriero:
         guerriero.flavour_text = data.get("flavour_text", "")
         guerriero.keywords = data["keywords"]
         guerriero.restrizioni = data["restrizioni"]
+        guerriero.requisiti_espansione = data.get("requisiti_espansione", [])
         guerriero.equipaggiamento = data.get("equipaggiamento", [])
         guerriero.valore_strategico = data["valore_strategico"]
         guerriero.quantita = data.get("quantita", 0)

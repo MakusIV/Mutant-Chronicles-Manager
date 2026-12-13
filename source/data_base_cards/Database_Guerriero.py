@@ -6086,6 +6086,9 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             "Nefarita"
         ],
         "restrizioni": [],
+        "requisiti_espansione": [
+            "Inquisition"
+        ],
         "stato_gioco": {
             "pronto": True
         },

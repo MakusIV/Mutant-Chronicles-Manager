@@ -7,12 +7,10 @@ altri filtri. Il test centrale lo prova per confronto: il filtro dà lo stesso r
 con la rarità Extra-collection e con la rarità precedente (Rare), per ogni lista di
 espansioni.
 
-Eccezione (13/12/2026): Golgotha richiede anche Inquisition, perché «può solo essere
-ferita da una Reliquia». Non è ancora implementata: arriva con il Lotto 4c, che non
-tocca `filtra_carte_per_espansioni` prima di allora. Oggi il filtro include Golgotha
-con ['Base'] soltanto perché la carta ha `set_espansione` «Base»; quel caso NON è
-fissato qui come corretto: è un xfail strict, che il Lotto 4c trasforma in verde (e
-allora va tolto il marcatore).
+Eccezione (13/12/2026, Lotto 4d): Golgotha richiede anche Inquisition, perche' «puo' solo essere
+ferita da una Reliquia». Lo dichiara il campo `requisiti_espansione` della carta (["Inquisition"]):
+con ['Base'] soltanto la carta non e' disponibile, con ogni altra scelta si'. Gli altri casi di
+`test_la_rarita_non_esclude_mai_una_carta` restano veri: la rarita' non cambia mai l'esito.
 """
 
 import pytest
@@ -65,8 +63,9 @@ def test_golgotha_disponibile_con_base_e_inquisition(creatore):
     assert _disponibile(creatore, "Golgotha", ["Base", "Inquisition"])
 
 
-@pytest.mark.xfail(strict=True, reason="Lotto 4c: Golgotha richiede Inquisition")
 def test_golgotha_non_e_disponibile_con_il_solo_set_base(creatore):
+    """Il guerriero Golgotha (Oscura Legione, Extra-collection) puo' essere ferito solo da una Reliquia:
+    le Reliquie escono con Inquisition, quindi con il solo Set base la carta non e' disponibile."""
     assert not _disponibile(creatore, "Golgotha", ["Base"])
 
 

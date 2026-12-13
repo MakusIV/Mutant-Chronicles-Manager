@@ -37,7 +37,7 @@ from source.logic.vocabolario_potenza import (
     VOCABOLARIO_FORTIFICAZIONE, VOCABOLARIO_RELIQUIA, VOCABOLARIO_WARZONE,
 )
 from source.cards.Guerriero import (
-    Guerriero, Fazione, Set_Espansione, Rarity, TipoGuerriero, DisciplinaArte, DOOMTROOPER,
+    espansioni_effettive, Guerriero, Fazione, Set_Espansione, Rarity, TipoGuerriero, DisciplinaArte, DOOMTROOPER,
     vale_come_doomtrooper
 )
 from source.cards.Equipaggiamento import Equipaggiamento
@@ -1046,21 +1046,25 @@ class CreatoreMazzo:
         Returns:
             Lista di carte filtrate
         """
-        if not espansioni_richieste:
-            return carte
+        # Criterio incrementale (5.1.25): ogni espansione include le precedenti; lista vuota = tutte.
+        # L'operazione e' idempotente, quindi vale anche per chi chiama senza averla applicata.
+        espansioni_valide = set(espansioni_effettive(espansioni_richieste))
             
         # `set_espansione` è una stringa in sette classi carta su nove, ma un enum
         # Set_Espansione in Fortificazione e Reliquia: entrambi i lati del confronto
         # vanno normalizzati al valore testuale, altrimenti quelle due classi
         # verrebbero sempre escluse.
-        espansioni_valide = {str(getattr(e, 'value', e)) for e in espansioni_richieste}
 
         carte_filtrate = []
         for carta in carte:
             if hasattr(carta, 'set_espansione'):
                 set_carta = str(getattr(carta.set_espansione, 'value', carta.set_espansione))
 
-                if set_carta in espansioni_valide:
+                # Una carta che richiama un'altra espansione (`requisiti_espansione`) e' disponibile
+                # solo se anche quella e' in uso.
+                requisiti = set(getattr(carta, 'requisiti_espansione', None) or [])
+
+                if set_carta in espansioni_valide and requisiti <= espansioni_valide:
                     carte_filtrate.append(carta)
 
         return carte_filtrate
@@ -1926,7 +1930,8 @@ def crea_mazzo_da_gioco(collezione: Any,
         collezione: Oggetto CollezioneGiocatore contenente tutte le carte
         numero_carte_max: Numero massimo di carte nel mazzo
         numero_carte_min: Numero minimo di carte nel mazzo
-        espansioni_richieste: Lista delle espansioni da utilizzare (es: ['Base', 'Inquisition', 'Warzone'])
+        espansioni_richieste: Espansioni scelte (es: ['Warzone']): valgono anche il Set base e le
+            precedenti (ordine Base, Inquisition, Warzone, Mortificator, Golgotha); lista vuota = tutte
         orientamento_doomtrooper: Fazioni Doomtrooper preferite (opzionale)
         orientamento_arte: Discipline Arte preferite (opzionale)
         orientamento_apostolo: Apostoli preferiti (opzionale)
@@ -1952,6 +1957,11 @@ def crea_mazzo_da_gioco(collezione: Any,
             'errori': ["Il numero minimo di carte non può essere maggiore del numero massimo"]
         }
     
+    # Criterio incrementale (5.1.25): scegliere un'espansione include anche il Set base e tutte le
+    # precedenti; lista vuota = tutte; un valore sconosciuto solleva ValueError. Da qui in poi
+    # l'elenco e' quello effettivo, di stringhe (anche se il chiamante ha passato enum).
+    espansioni_richieste = espansioni_effettive(espansioni_richieste)
+
     # Determina il numero target di carte
     numero_carte_target = random.randint(numero_carte_min, numero_carte_max)
     
