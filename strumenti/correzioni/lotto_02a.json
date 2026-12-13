@@ -1,0 +1,44 @@
+{
+ "voci": [
+  {
+   "id": "L2a-01",
+   "origine": "wiki F1",
+   "modulo": "Database_Guerriero",
+   "chiave": "Valerie Duval",
+   "campo": "fazione",
+   "attuale": "Cybertronic",
+   "proposto": "Bauhaus",
+   "motivo": "l'icona stampata è Bauhaus: il database diceva Cybertronic"
+  },
+  {
+   "id": "L2a-02",
+   "origine": "wiki K45",
+   "modulo": "Database_Guerriero",
+   "chiave": "L'Inquisitore Massimo",
+   "campo": "tipo",
+   "attuale": "Personalita",
+   "proposto": "Normale",
+   "motivo": "non è una Personalità (verificato sull'immagine)"
+  },
+  {
+   "id": "L2a-03",
+   "origine": "wiki K46",
+   "modulo": "Database_Guerriero",
+   "chiave": "Crenshaw Il Mortificator",
+   "campo": "tipo",
+   "attuale": "Mortificator",
+   "proposto": "Personalita",
+   "motivo": "è una Personalità: «Mortificator» non è un tipo di guerriero di questa carta"
+  },
+  {
+   "id": "L2a-04",
+   "origine": "wiki K46",
+   "modulo": "Database_Guerriero",
+   "chiave": "Crenshaw Il Redentore",
+   "campo": "tipo",
+   "attuale": "Mortificator",
+   "proposto": "Personalita",
+   "motivo": "è una Personalità: «Mortificator» non è un tipo di guerriero di questa carta"
+  }
+ ]
+}

@@ -2368,7 +2368,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
     "L'Inquisitore Massimo": {
         "nome": "L'Inquisitore Massimo",
         "fazione": "Fratellanza", 
-        "tipo": "Personalita",
+        "tipo": "Normale",
         "rarity": "Rare",
         "set_espansione": "Base",
         "stats": {
@@ -5081,7 +5081,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
     "Crenshaw Il Redentore": {
         "nome": "Crenshaw Il Redentore",
         "fazione": "Fratellanza",
-        "tipo": "Mortificator",
+        "tipo": "Personalita",
         "rarity": "Uncommon",
         "set_espansione": "Mortificator",
         "stats": {
@@ -5421,7 +5421,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
 
     "Valerie Duval": {
         "nome": "Valerie Duval",
-        "fazione": "Cybertronic",
+        "fazione": "Bauhaus",
         "tipo": "Personalita",
         "rarity": "Rare",
         "set_espansione": "Base",
@@ -5671,7 +5671,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
     "Crenshaw Il Mortificator": {
         "nome": "Crenshaw Il Mortificator",
         "fazione": "Fratellanza",
-        "tipo": "Mortificator",
+        "tipo": "Personalita",
         "rarity": "Rare",
         "set_espansione": "Base",
         "stats": {
