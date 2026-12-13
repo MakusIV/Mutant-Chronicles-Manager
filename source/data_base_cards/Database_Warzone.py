@@ -130,7 +130,7 @@ DATABASE_WARZONE = {
             }
         ],
         "effetti_combattimento": [],
-        "testo_carta": "WARZONE: MARTE. ASSEGNABILE AL TUO SCHIERAMENTO SE SEI UN GRANDE STRATEGA. SEGUACI DI SEMAI e MUAWIJHE che si difendono in questa WARZONE dall'attacco di Doomtrooper, guadagnano un ulteriore + 5 in C, S e A.",
+        "testo_carta": "WARZONE: MARTE. ASSEGNABILE AL TUO SCHIERAMENTO SE SEI UN GRANDE STRATEGA. SEGUACI DI SEMAI e MUAWIJHE che si difendono in questo WARZONE dall'attacco di Doomtrooper, guadagnano un ulteriore + 5 in C, S e A.",
         "flavour_text": "",
         "keywords": ["Seguaci di Semai", "Seguaci di Muawijhe", "Ulteriore incremento per specifico guerriero, fazione o corporazione"],
         "restrizioni": {
@@ -179,7 +179,7 @@ DATABASE_WARZONE = {
             }
         ],
         "effetti_combattimento": [],
-        "testo_carta": "WARZONE: FASCIA DI ASTEROIDI. ASSEGNABILE AL TUO SCHIERAMENTO SE SEI UN GRANDE STRATEGA. Guerrieri che si difendono in questa WARZONE contro attaccanti Imperiale, guadagnano un ulteriore + 5 in C, S e A.",
+        "testo_carta": "WARZONE: FASCIA DI ASTEROIDI. ASSEGNABILE AL TUO SCHIERAMENTO SE SEI UN GRANDE STRATEGA. Guerrieri che si difendono in questa WARZONE contro attaccanti Imperiali, guadagnano un ulteriore + 5 in C, S e A.",
         "flavour_text": "",
         "keywords": ["Ulteriore incremento", "Guerrieri contro attaccanti Imperiale"],
         "restrizioni": {
@@ -277,7 +277,7 @@ DATABASE_WARZONE = {
             }
         ],
         "effetti_combattimento": [],
-        "testo_carta": "WARZONE: FASCIA DI ASTEROIDI. ASSEGNABILE ALLA TUA SQUADRA SE SEI UN GRANDE STRATEGA. Guerrieri Imperiale che si difendono in questa WARZONE guadagnano un + 3 in C, S e A.",
+        "testo_carta": "WARZONE: FASCIA DI ASTEROIDI. ASSEGNABILE ALLA TUA SQUADRA SE SEI UN GRANDE STRATEGA. Guerrieri Imperiali che si difendono in questa WARZONE guadagnano un + 3 in C, S e A.",
         "flavour_text": "",
         "keywords": ["Ulteriore incremento per specifico guerriero, fazione o corporazione", "Guerrieri Imperiale"],
         "restrizioni": {
@@ -622,7 +622,7 @@ DATABASE_WARZONE = {
                 "tipo_effetto": "Combattimento"
             }
         ],
-        "testo_carta": "WARZONE: MARTE. ASSEGNABILE ALLA TUA SQUADRA SE SEI UN GRANDE STRATEGA. I guerrieri Cybertronic che si difendono in questa WARZONE guadagnano un + 3 in C, S, A e V. Se l'Avamposto Turf di Marte è giocato su questa WARZONE, solo i guerrieri Cybertronic (non quelli Capitol) potranno ignorare i modificatori negativi e uccidere automaticamente tutti i guerrieri avversari feriti in combattimento.",
+        "testo_carta": "WARZONE: MARTE. ASSEGNABILE ALLA TUA SQUADRA SE SEI UN GRANDE STRATEGA. I guerrieri Cybertronic che si difendono in questa WARZONE guadagnano un + 3 in C, S, A e V. Se l'Avamposto Turf di Marte è giocato su questa WARZONE, solo i guerrieri Cybertronic (non quelli Capitol) potranno ignorare i modificatori negativi e uccideranno automaticamente tutti i guerrieri avversari feriti in combattimento.",
         "flavour_text": "",
         "keywords": ["Ulteriore incremento per specifico guerriero, fazione o corporazione", "Cybertronic"],
         "restrizioni": {

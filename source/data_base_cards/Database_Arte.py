@@ -67,7 +67,7 @@ CARTE_ARTE_DATABASE = {
                 "limitazioni": []
             }
         ],
-        "testo_carta": "ARTE DEGLI ELEMENTI. INCANTESIMO PERSONALE DI COMBATTIMENTO. Per ogni 2D il Maestro guadagna un +2 in A.",
+        "testo_carta": "ARTE DEGLI ELEMENTI. INCANTESIMO PERSONALE DI COMBATTIMENTO. Per ogni 2D spesi, il Maestro guadagna un +2 in A.",
         "keywords": ["Incantesimo personale di combattimento"],
         "restrizioni": [],
         "contatori_speciali": {},
@@ -199,7 +199,7 @@ CARTE_ARTE_DATABASE = {
                 "limitazioni": ["Il possessore del guerriero guadagna il doppio di V in Punti Destino se l'attaccante è ferito o ucciso"]
             }
         ],
-        "testo_carta": "ARTE DEL CAMBIAMENTO. GIOCABILE ALL'INIZIO DELLA TUA AZIONE D'ATTACCO AL COSTO DI 6D. Puoi forzare un guerriero nemico ad attaccare un guerriero a tua scelta. Se l'attaccante è ferito o ucciso, il possessore del guerriero guadagna il doppio di V in Punti Destino. Se il difensore è ferito o ucciso, Tu riceverai un numero di Punti Destino pari al V del guerriero. Il possessore di questo guerriero guadagna tutti i punti promozione.",
+        "testo_carta": "ARTE DEL CAMBIAMENTO. GIOCABILE ALL'INIZIO DELLA TUA AZIONE D'ATTACCO AL COSTO DI 6D. Puoi forzare un guerriero nemico ad attaccare un guerriero a tua scelta. Se l'attaccante è ferito o ucciso, il possessore di questo guerriero guadagna il doppio di V in Punti Destino. Se il difensore è ferito o ucciso, Tu riceverai un numero di Punti Destino pari al V di questo guerriero.",
         "keywords": [],
         "restrizioni": [],
         "contatori_speciali": {},
@@ -265,7 +265,7 @@ CARTE_ARTE_DATABASE = {
                 "limitazioni": ["L'avversario può rimescolare dopo"]
             }
         ],
-        "testo_carta": "ARTE DELLA PREMONIZIONE. ASSEGNABILE IN OGNI MOMENTO. Per ogni 10D, puoi esaminare il mazzo di carte dell'avversario che dopo potrà nuovamente mescolare e tagliare il mazzo.",
+        "testo_carta": "ARTE DELLA PREMONIZIONE. ASSEGNABILE IN OGNI MOMENTO. Per ogni 10D, puoi esaminare il mazzo di gioco dell'avversario che dopo potrà nuovamente mescolare e tagliare il mazzo.",
         "keywords": [],
         "restrizioni": [],
         "contatori_speciali": {},
@@ -628,7 +628,7 @@ CARTE_ARTE_DATABASE = {
                 "limitazioni": []
             }
         ],
-        "testo_carta": "ARTE DELL'ESORCISMO. INCANTESIMO DI COMBATTIMENTO. Per ogni 2D spesi, il guerriero guadagna un +1 in A o diventa immune agli effetti di un DONO DI ALGEROTH.",
+        "testo_carta": "ARTE DELL'ESORCISMO. INCANTESIMO DI COMBATTIMENTO. Per ogni 2D spesi, il guerriero guadagna un +1 in A o diviene immune a un DONO DI ALGEROTH.",
         "keywords": [],
         "restrizioni": [],
         "contatori_speciali": {},
@@ -727,7 +727,7 @@ CARTE_ARTE_DATABASE = {
                 "limitazioni": []
             }
         ],
-        "testo_carta": "ARTE DEGLI ELEMENTI. INCANTESIMO PERSONALE DI COMBATTIMENTO. Il Maestro guadagnaa automaticamente un +1 in A. Per ogni 2D spesi guadagna un +1 addizionale.",
+        "testo_carta": "ARTE DEGLI ELEMENTI. INCANTESIMO PERSONALE DI COMBATTIMENTO. Il Maestro guadagna automaticamente un +1 in A. Per ogni 2D spesi guadagna un +1 addizionale.",
         "keywords": [],
         "restrizioni": [],
         "contatori_speciali": {},
@@ -760,7 +760,7 @@ CARTE_ARTE_DATABASE = {
                 "limitazioni": []
             }
         ],
-        "testo_carta": "ARTE DEGLI ELEMENTI. INCANTESIMO PERSONALE DI COMBATTIMENTO. Per ogni 2D il Maestro guadagna un +2 in C.",
+        "testo_carta": "ARTE DEGLI ELEMENTI. INCANTESIMO PERSONALE DI COMBATTIMENTO. Per ogni 2D spesi, il Maestro guadagna un +2 in C.",
         "keywords": [],
         "restrizioni": [],
         "contatori_speciali": {},
@@ -793,7 +793,7 @@ CARTE_ARTE_DATABASE = {
                 "limitazioni": []
             }
         ],
-        "testo_carta": "ARTE DELLA CINETICA. INCANTESIMO PERSONALE DI COMBATTIMENTO. Per ogni punto D speso, le caratteristiche del Maestro C, S, A saranno incrementate di un +1.",
+        "testo_carta": "ARTE CINETICA. Incantesimo personale di combattimento. Per ogni punto D speso, le caratteristiche del Maestro C, S, A saranno incrementate di un +1.",
         "keywords": [],
         "restrizioni": [],
         "contatori_speciali": {},
@@ -826,7 +826,7 @@ CARTE_ARTE_DATABASE = {
                 "limitazioni": ["L'avversario può scegliere l'attaccante", "Se l'attacco diventa proibito l'effetto decade"]
             }
         ],
-        "testo_carta": "ARTE DELLA MANIPOLAZIONE. GIOCABILE IN OGNI MOMENTO. Potrai imporre al Tuo avversario di attaccare uno specifico guerriero nel Suo prossimo Turno. Il Tuo avversario è libero di decidere l'attaccante. Se l'attacco designato, nel Turno dell'avversario, diventa proibito il Tuo avversario potrà fare quello che vuole.",
+        "testo_carta": "ARTE DELLA MANIPOLAZIONE. Giocabile in ogni momento. Potrai imporre al Tuo avversario di attaccare uno specifico guerriero nel Suo prossimo Turno. Il Tuo avversario è libero di decidere l'attaccante.",
         "keywords": [],
         "restrizioni": [],
         "contatori_speciali": {},
@@ -892,7 +892,7 @@ CARTE_ARTE_DATABASE = {
                 "limitazioni": []
             }
         ],
-        "testo_carta": "ARTE DELLA CINETICA. INCANTESIMO DI COMBATTIMENTO PERSONALE. GIOCABILE AL COSTO DI 4D. Il Maestro può assumere le sembianze di un membro della Fratellanza già in gioco per il resto della partita. Per 6D quello di un Doomtrooper, per 10D quelle di un membro dell'Oscura Legione. Il Maestro acquisisce C, S, A e V dell'originale.",
+        "testo_carta": "ARTE DELLA CINETICA. INCANTESIMO DI COMBATTIMENTO PERSONALE. Al costo di 4D, il Maestro può assumere le sembianze di un membro della Fratellanza già in gioco. Per 6D quelle di un Doomtrooper, per 10D quelle di un membro dell'Oscura Legione. Il Maestro acquisisce C, S, A e V dell'originale.",
         "keywords": [],
         "restrizioni": [],
         "contatori_speciali": {},
@@ -958,7 +958,7 @@ CARTE_ARTE_DATABASE = {
                 "limitazioni": []
             }
         ],
-        "testo_carta": "ARTE DELLA CINETICA. INCANTESIMO PERSONALE DI COMBATTIMENTO. Per ogni D speso, il Maestro guadagna un +1 in S.",
+        "testo_carta": "ARTE DELLA CINETICA. INCANTESIMO PERSONALE DI COMBATTIMENTO. Per ogni punto D speso, il Maestro guadagna un +1 sulla caratteristica S.",
         "keywords": [],
         "restrizioni": [],
         "contatori_speciali": {},
@@ -1066,7 +1066,7 @@ CARTE_ARTE_DATABASE = {
                 "limitazioni": ["Solo per un combattimento"]
             }
         ],
-        "testo_carta": "ARTE MENTALE. GIOCABILE DURANTE IL COMBATTIMENTO. Il guerriero non può essere ferito o ucciso durante questo combattimento.",
+        "testo_carta": "ARTE MENTALE. Giocabile in ogni momento. Il Maestro non può essere ferito o ucciso fino all'inizio del Tuo prossimo Turno.",
         "keywords": [],
         "restrizioni": [],
         "contatori_speciali": {},
@@ -1099,7 +1099,7 @@ CARTE_ARTE_DATABASE = {
                 "limitazioni": []
             }
         ],
-        "testo_carta": "ARTE MENTALE. GIOCABILE ALL'INIZIO DEL TUO TURNO. Per il resto del turno, tutti gli incantesimi lanciati da questo Maestro costeranno 1D meno di quello previsto, tenendo conto che comunque deve essere sempre speso almento un punto D",
+        "testo_carta": "ARTE MENTALE. GIOCABILE ALL'INIZIO DEL TUO TURNO. Per il resto del Turno, tutti gli Incantesimi lanciati da questo Maestro, costeranno 1D meno di quello previsto, tenendo conto che, comunque, deve essere sempre speso almeno un Punto D.",
         "keywords": [],
         "restrizioni": [],
         "contatori_speciali": {},
@@ -1165,7 +1165,7 @@ CARTE_ARTE_DATABASE = {
                 "limitazioni": ["Solo dopo che entrambi i giocatori hanno giocato tutte le carte di modifica al combattimento"]
             }
         ],
-        "testo_carta": "ARTE MENTALE. GIOCABILE DURANTE IL COMBATTIMENTO. Il Maestro colpisce per primo. Se il Maestro ferisce l'avversario, il combattimento ha termine. Altrimenti, si controlla il risultato anche per l'avversario. Quanto sopra accade solo dopo che entrambi i giocatori hanno giocato tutte le carte di modifica al combattimento.",
+        "testo_carta": "ARTE MENTALE. Incantesimo Personale di combattimento. Il Maestro colpisce il Suo avversario per primo. Se il Maestro lo ferisce, il combattimento termina. Altrimenti, si controlla il risultato anche per l'avversario. Quanto sopra accade solo dopo che entrambi i giocatori hanno giocato tutte le carte di modifica al combattimento.",
         "keywords": [],
         "restrizioni": [],
         "contatori_speciali": {},
@@ -1299,7 +1299,7 @@ CARTE_ARTE_DATABASE = {
                 "limitazioni": ["Solo Doomtrooper non-Personalità", "Deve pagare V in D (o doppio dal mazzo da pescare)", "Puoi evocare un solo guerriero"]
             }
         ],
-        "testo_carta": "ARTE D'EVOCAZIONE. GIOCABILE IN OGNI MOMENTO. ELIMINA QUESTA CARTA DAL GIOCO DOPO L'USO. Spendendo 2D, puoi introdurre nella Tua Squadra un Doomtrooper non-Personalità prelevandolo dal Tuo mazzo di carte Scartate. Paghi il suo V in D. Puoi prelevarlo dal Tuo mazzo di carte da Pescare ma pagando il doppio del suo V in D. Devi pagare i punti D o le Azioni necessarie. Puoi evocare un solo guerriero.",
+        "testo_carta": "ARTE D'EVOCAZIONE. GIOCABILE IN OGNI MOMENTO. ELIMINA QUESTA CARTA DAL GIOCO DOPO L'USO. Spendendo 2D, puoi introdurre nella Tua Squadra un Doomtrooper non-Personalità prelevandolo dal Tuo mazzo di carte Scartate. Paga il suo V in D. Puoi prelevarlo dal Tuo mazzo di carte da Pescare, ma devi pagare il doppio del suo costo in D. Puoi evocare un solo guerriero.",
         "keywords": [],
         "restrizioni": [],
         "contatori_speciali": {},
@@ -1332,7 +1332,7 @@ CARTE_ARTE_DATABASE = {
                 "limitazioni": ["Solo Doomtrooper Personalita", "Deve pagare V in D (o doppio dal mazzo da pescare)", "Puoi evocare un solo guerriero"]
             }
         ],
-        "testo_carta": "ARTE D'EVOCAZIONE. GIOCABILE IN OGNI MOMENTO. ELIMINA QUESTA CARTA DAL GIOCO DOPO L'USO. Spendendo 2D, puoi introdurre nella Tua Squadra un Doomtrooper Personalità prelevandolo dal Tuo mazzo di carte Scartate. Paghi il suo V in D. Puoi prelevarlo dal Tuo mazzo di carte da Pescare ma pagando il doppio del suo V in D. Devi pagare i punti D o le Azioni necessarie. Puoi evocare un solo guerriero.",
+        "testo_carta": "ARTE D'EVOCAZIONE. GIOCABILE IN OGNI MOMENTO. ELIMINA QUESTA CARTA DAL GIOCO DOPO L'USO. Spendendo 2D, puoi aggiungere un Doomtrooper Personalità dal Tuo mazzo di carte Scartate, direttamente nella Tua Squadra, pagando il Valore in D del guerriero. Oppure, prenderla dal Tuo mazzo di carte da Pescare, ma pagando il doppio del suo Valore in D.",
         "keywords": [],
         "restrizioni": [],
         "contatori_speciali": {},
@@ -1464,7 +1464,7 @@ CARTE_ARTE_DATABASE = {
                 "limitazioni": ["Deve subito pagare i costi della carta Arte"]
             }
         ],
-        "testo_carta": "ARTE D'EVOCAZIONE. GIOCABILE IN OGNI MOMENTO. ELIMINA QUESTA CARTA DAL GIOCO DOPO L'USO. Al costo di 2D, puoi riprendere una carta Arte dal Tuo mazzo di carte scartate, oppure al costo di 4D, prenderla dal Tuo mazzo di carte da Pescare. Devi subito pagando i Punti D o le Azioni necessarie.",
+        "testo_carta": "ARTE D'EVOCAZIONE. GIOCABILE IN OGNI MOMENTO. ELIMINA QUESTA CARTA DAL GIOCO DOPO L'USO. Al costo di 2D, puoi riprendere una carta Arte dal Tuo mazzo di carte Scartate, oppure, al costo di 4D, prenderla dal mazzo di carte da Pescare. Devi giocarla subito pagando i Punti D o le Azioni necessarie. L'INCANTESIMO DEV'ESSERE CONSENTITO AL MAESTRO.",
         "keywords": [],
         "restrizioni": [],
         "contatori_speciali": {},
@@ -1497,7 +1497,7 @@ CARTE_ARTE_DATABASE = {
                 "limitazioni": []
             }
         ],
-        "testo_carta": "ARTE D'EVOCAZIONE. GIOCABILE IN OGNI MOMENTO. ELIMINA QUESTA CARTA DAL GIOCO DOPO L'USO. Puoi riprendere una carta Fortificazione dal Tuo mazzo di carte Scartate e giocarla immediatamente.",
+        "testo_carta": "ARTE D'EVOCAZIONE. GIOCABILE IN OGNI MOMENTO. ELIMINA QUESTA CARTA DAL GIOCO DOPO L'USO. Per 3D, puoi riprendere una carta Fortificazione dal Tuo mazzo di carte Scartate e giocarla immediatamente. Oppure, spendendo 6D, puoi prenderla dal Tuo mazzo di carte da Pescare. Devi pagare il costo in D o in Azioni che è indicato sulla carta Fortificazione.",
         "keywords": [],
         "restrizioni": [],
         "contatori_speciali": {},
@@ -1530,7 +1530,7 @@ CARTE_ARTE_DATABASE = {
                 "limitazioni": ["Efficace anche contro avversari Immuni all'Arte"]
             }
         ],
-        "testo_carta": "ARTE DELLA PREMONIZIONE. INCANTESIMO DI COMBATTIMENTO. Spendi 6D per prevedere un Attacco e sfuggirgli prima che abbia inizio. L'Azione di Attacco è subito annullata. Questa carta ha effetto anche quando viene giocata contro un avversario Immune all'Arte.",
+        "testo_carta": "ARTE DELLA PREMONIZIONE. INCANTESIMO DI COMBATTIMENTO. Spendi 6D per prevedere un Attacco e sfuggirgli prima che abbia inizio. L'Azione di Attacco è subito annullata come le carte che modificano i combattimenti già giocate. Questa carta ha effetto anche quando viene giocata contro un avversario Immune all'Arte.",
         "keywords": [],
         "restrizioni": [],
         "contatori_speciali": {},
@@ -2212,7 +2212,7 @@ CARTE_ARTE_DATABASE = {
         "valore": 0,
         "tipo": "Normale",
         "disciplina": "Tutte le Discipline",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazione_richiesta": "Fratellanza",
         "fazioni_permesse": [
             "Fratellanza"
@@ -2248,7 +2248,7 @@ CARTE_ARTE_DATABASE = {
         "valore": 0,
         "tipo": "Normale",
         "disciplina": "Manipolazione",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazione_richiesta": "Fratellanza",
         "fazioni_permesse": [
             "Fratellanza"
@@ -2285,7 +2285,7 @@ CARTE_ARTE_DATABASE = {
         "valore": 0,
         "tipo": "Incantesimo di Combattimento",
         "disciplina": "Manipolazione",
-        "rarity": "Common",
+        "rarity": "Rare",
         "fazione_richiesta": "Fratellanza",
         "fazioni_permesse": [
             "Fratellanza"
@@ -2320,7 +2320,7 @@ CARTE_ARTE_DATABASE = {
         "valore": 0,
         "tipo": "Incantesimo Personale di Combattimento",
         "disciplina": "Cinetica",
-        "rarity": "Common",
+        "rarity": "Rare",
         "fazione_richiesta": "Fratellanza",
         "fazioni_permesse": [
             "Fratellanza"

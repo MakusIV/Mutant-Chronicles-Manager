@@ -312,7 +312,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
                 "timing": "Azione dedicata allo spionaggio"
             }
         ],
-        "testo_carta": "PERSONALITÀ. Famosa attrice della Bauhaus assoldата come spia. Per ogni Azione dedicata allo spionaggio, i tuoi Doomtrooper (ma non Eva) guadagnano un +2 in C, S e A fino all'inizio del tuo prossimo turno. Per attaccare Eva l'avversario deve spendere un Punto Promozione.",
+        "testo_carta": "PERSONALITÀ. Famosa attrice della Bauhaus assoldata come spia. Per ogni Azione dedicata allo spionaggio, i tuoi Doomtrooper (ma non Eva) guadagnano un + 2 in C, S e A fino all'inizio del tuo prossimo turno. Per attaccare Eva l'avversario deve spendere un Punto Promozione.",
         "keywords": [],
         "restrizioni": [],
         "stato_gioco": {
@@ -337,7 +337,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             "valore": 4
         },
         "abilita": [],
-        "testo_carta": "Se un Doomtrooper ferisce o uccide un guerriero Bauhaus, il poliziotto può IMPRIGIONARE il Doomtrooper. Quando lo imprigioni puoi scegliere di scartare alcune o tutte le carte assegnate a associare al guerriero imprigionato sono scartate. I prigionieri non possono attaccare e non possono essere attaccati. Se il Poliziotto viene scartato o ucciso tutti i suoi prigionieri tornano nella Squadra di appartenenza.",
+        "testo_carta": "Se un Doomtrooper ferisce o uccide un guerriero Bauhaus, il poliziotto può IMPRIGIONARE il Doomtrooper. Quando lo imprigioni puoi scegliere di scartare alcune o tutte le carte assegnate o associate al guerriero. I prigionieri non possono attaccare o essere attaccati. Se il Poliziotto viene scartato o ucciso tutti i suoi prigionieri tornano nella Squadra di appartenenza.",
         "keywords": [],
         "restrizioni": [],
         "stato_gioco": {
@@ -739,7 +739,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
                 "timing": "Mentre questo guerriero è presente"
             }
         ],
-        "testo_carta": "COMANDANTE (CAPITANO). Mentre è in gioco, tutti i guerrieri Capitol nella tua squadra equipaggiati con AERONAVI e tutti i guerrieri Capitol considerati AERONAVI o VEICOLI, guadagnano un +3 in C, S, A e V mentre il Capo Squadriglia non incrementa i propri valori, ma ulteriori Capi Squadriglia introdotti in gioco possono farlo.",
+        "testo_carta": "COMANDANTE (CAPITANO). Mentre è in gioco, tutti i guerrieri Capitol nella tua squadra equipaggiati con AERONAVI e tutti i guerrieri Capitol considerati AERONAVI o VEICOLI, guadagnano un + 3 in C, S, A e V. Il Capo Squadriglia non incrementa i propri valori, ma ulteriori Capi Squadriglia introdotti in gioco possono farlo.",
         "keywords": ["Comandante"],
         "restrizioni": [],
         "stato_gioco": {
@@ -1376,7 +1376,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
                 "target": "Guerriero",
                 "timing": "Sempre"
             }        ],
-        "testo_carta": "PERSONALITÀ. LEADER CORPORATIVO. Non può mai prendere parte al combattimento né andare in copertura. Mentre l'Executive è in gioco tu puoi convertire ogni numero di azioni non di attacco in azioni di attacco, ma queste devono essere compiute da guerrieri Cybertronic.",
+        "testo_carta": "PERSONALITÀ. LEADER CORPORATIVO. Non può mai prendere parte al combattimento né andare in copertura. Mentre l'Executive è in gioco tu puoi convertire ogni numero di Azioni non di attacco in Azioni d'attacco, ma queste devono essere compiute da guerrieri Cybertronic.",
         "keywords": ["Leader Corporativo", "Personalita"],
         "restrizioni": ["Non può prendere parte al combattimento", "Non può andare in copertura"],
         "stato_gioco": {
@@ -1399,7 +1399,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Maresciallo di Campo Johnstone",
         "fazione": "Imperiale", 
         "tipo": "Personalita",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Warzone",
         "stats": {
             "combattimento": 0,
@@ -1506,7 +1506,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             "valore": 2
         },
         "abilita": [],
-        "testo_carta": "Le Guardie inesperte non possono mai andare in Copertura e non possono mai utilizzare fortificationi.",
+        "testo_carta": "Le Guardie Inesperte non Andranno mai in Copertura e non utilizzeranno i bonus delle Fortificazioni.",
         "keywords": [],
         "restrizioni": ["Non può andare in copertura", "Bonus relativi alle Fortificazioni non ricevibile"],
         "stato_gioco": {
@@ -1538,7 +1538,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
                 "target": "Self",
                 "timing": "Permanente"
             }],
-        "testo_carta": "Quest'uomo guadagna un +1 in C e A per ogni altro membro del Clan che è assegnato alla sua stessa sezione. Se ci sono cinque guerrieri assegnati, il Membro del Clan guadagna un +4 in C e A.",
+        "testo_carta": "Quest'uomo guadagna un +1 nella caratteristica C quando attacca i guerrieri dell'Oscura Legione. Se si difende, la sua caratteristica C rimane invariata.",
         "keywords": [],
         "restrizioni": [],
         "stato_gioco": {
@@ -1604,7 +1604,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
                 "timing": "Sempre"
             }
         ],
-        "testo_carta": "PERSONALITÀ CONSIDERATO UN BLOOD BERET. Quando è in gioco tutti i Blood Beret (ma non lui stesso) guadagnano +1 in C e S",
+        "testo_carta": "PERSONALITÀ. CONSIDERATO UN BLOOD BERET. Quando McBride è in gioco, tutti i Blood Beret, (ma non McBride stesso), guadagnano un +1 in C e S.",
         "keywords": [],
         "restrizioni": [],
         "stato_gioco": {
@@ -1686,7 +1686,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
                 "target": "Se stesso",
                 "timing": "Sempre"
             }],
-        "testo_carta": "PERSONALITÀ. CONSIDERATO UN MEMBRO DEL CLAN. Deve attaccare preferibilmente un membro dell'Oscura Legione, se non ve ne sono sei libero di fare quello che vuoi. Quando Callagher è in gioco tutti i tuoi Membri del Clan sono Immuni agli effetti delle caarte dell'Oscura Simmetria",
+        "testo_carta": "PERSONALITÀ. CONSIDERATO UN MEMBRO DEL CLAN. Se attacchi con Gallagher, devi attaccare preferibilmente un guerriero dell'Oscura Legione. Se non ve ne sono sei libero di fare ciò che vuoi. Quando Gallagher è in gioco, tutti i Tuoi membri del Clan sono immuni agli effetti delle carte dell'Oscura Simmetria.",
         "keywords": ["Seguace di Bauhaus"],
         "restrizioni": [],
         "stato_gioco": {
@@ -1835,7 +1835,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
                 "timing": "Sempre"
             }
         ],
-        "testo_carta": "COMANDANTE (SERGENTE). Assegna un guerriero Imperiale non personalità al Comandante.Questo guerriero e le sue eventuali copie incrementa le caratteristiche di Combattimento, Sparare, Armatura e valore di +4",
+        "testo_carta": "COMANDANTE (SERGENTE). Assegna un guerriero Imperiale non personalità al Comandante. Questo guerriero ed eventuali copie di questo presenti nella tua squadra guadagnano un + 4 in C, S, A e V mentre il Comandante è vivo e nella Squadra.",
         "keywords": ["Comandante"],
         "restrizioni": [],
         "stato_gioco": {
@@ -1869,7 +1869,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
                 "timing": "Fase Combattimento"
             }
         ],
-        "testo_carta": "COMANDANTE (CAPITANO). Mentre questo guerriero è in gioco, tutti i guerrieri imperiali della tua squadra con V<=8 uccidono automaticamente i guerrieri che feriscono.",
+        "testo_carta": "COMANDANTE (CAPITANO). Mentre è in gioco, tutti i guerrieri Imperiali nella tua Squadra con V uguale a 8 o meno, uccidono automaticamente i guerrieri che feriscono.",
         "keywords": ["Comandante"],
         "restrizioni": [],
         "stato_gioco": {
@@ -2303,7 +2303,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             }
 
         ],
-        "testo_carta": "PERSONALITÀ. CONSIDERATA UNA VALKIRIA. Quando Laura è in gioco, tutte le Tue Valkirje possono usare TUTTE le carte ARTE, e sono immuni alle carte dell'Oscura Simmetria.",
+        "testo_carta": "PERSONALITÀ. CONSIDERATA UNA VALKIRIA. Quando Laura è in gioco, tutte le Tue Valkirie possono usare TUTTE le carte ARTE, e sono immuni alle carte dell'Oscura Simmetria.",
         "keywords": [],
         "restrizioni": [],
         "stato_gioco": {
@@ -2557,7 +2557,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
                 "timing": "Turno"
             }
         ],
-        "testo_carta": "Le Valkirje possono utilizzare l'Arte del Cambiamento e l'Arte della Premonizione.",
+        "testo_carta": "Le Valkirie possono utilizzare l'Arte del Cambiamento e l'Arte della Premonizione.",
         "keywords": [],
         "restrizioni": [],
         "stato_gioco": {
@@ -2744,7 +2744,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
                 "timing": "Turno"
             }
         ],
-        "testo_carta": "L'Antiquario può utilizzare l'Arte Cinetica ed d'Evocazione.",
+        "testo_carta": "L'Antiquario può utilizzare l'Arte Cinetica e d'Evocazione.",
         "keywords": [],
         "restrizioni": [],
         "stato_gioco": {
@@ -2786,7 +2786,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
                 "timing": "Sempre"
             }
         ],
-        "testo_carta": "PERSONALITÀ. Mentre è in gioco, tutti i guerrieri della Fratellanza possono usare tutti gli aspetti dell'Arte. Il Cardinale Durand può eliminare in ogni momento qualsiasi immunità all'Arte per il tempo che vuole. Se ucciso o scartato, rimetti il Cardinale nel Tuo mazzo di carte da Pescare.",
+        "testo_carta": "PERSONALITÀ. Mentre è in gioco, tutti i guerrieri della Fratellanza possono usare tutti gli aspetti dell'Arte. Il Cardinale Durand può eliminare in ogni momento qualsiasi immunità all'Arte per il tempo che vuole. Se ucciso o scartato, rimescola il Cardinale nel Tuo mazzo di carte da Pescare.",
         "keywords": [],
         "restrizioni": [],
         "stato_gioco": {
@@ -2886,7 +2886,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
                 "timing": "Turno"
             }
         ],
-        "testo_carta": "PERSONALITA. Billy è considerato un Eretico. Egli può ricever DONI DELL'OSCURA SIMMETRIA e spendendo 5D può ricevere un DONO DEGLI APOSTOLI",
+        "testo_carta": "PERSONALITÀ. Billy è considerato un Eretico. Egli può ricevere DONI DELL'OSCURA SIMMETRIA e, spendendo 5D, può ricevere un DONO DEGLI APOSTOLI.",
         "keywords": ["Eretico", "Personalita"],
         "restrizioni": [],
         "stato_gioco": {
@@ -2943,7 +2943,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
                 "target": "Tutto",
                 "timing": ""
             }],
-        "testo_carta": "SEGUACE DI ALGEROTH. Le carte dell'Oscura Simmetria non possono essere assegnate ad un Pretorian Stalker. Se hai due Pretorian Stalkers nel tuo Schieramento i loro C ed S aumentano di +2",
+        "testo_carta": "SEGUACE DI ALGEROTH. Le carte dell'Oscura Simmetria non possono essere assegnate a un Pretorian Stalker. Se hai due Pretorian Stalkers nel Tuo Schieramento, i loro C e S aumentano di un +2.",
         "keywords": ["Seguace di Algeroth"],
         "restrizioni": ["Solo doni degli Apostoli"],
         "stato_gioco": {
@@ -2968,7 +2968,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             "valore": 2
         },
         "abilita": [],
-        "testo_carta": "Le carte dell'Oscura Simmetria non possono essere assegnate ai Legionari non Morti",
+        "testo_carta": "SEGUACE DI ALGEROTH. Le carte dell'Oscura Simmetria non possono essere assegnate ai Legionari non Morti.",
         "keywords": ["Seguace di Algeroth"],
         "restrizioni": ["Solo doni degli Apostoli"],
         "stato_gioco": {
@@ -3018,7 +3018,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Mietitori di Anime",
         "fazione": "Oscura Legione", 
         "tipo": "Seguace",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Warzone",
         "stats": {
             "combattimento": 8,
@@ -3036,7 +3036,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
                 "timing": "Fase Combattimento"
             }
         ],
-        "testo_carta": "SEGUACE DI ALGEROTH. CONSIDERATO UN ERETICO. Guerrieri feriti da Mietitori in combattimento Corpo a Corpo (C) sono automaticamente uccisi.",
+        "testo_carta": "SEGUACE DI ALGEROTH. CONSIDERATO UN ERETICO. Guerrieri feriti dai Mietitori in combattimento Corpo a Corpo (C) sono automaticamente uccisi.",
         "keywords": ["Seguace di Algeroth", "Eretico"],
         "restrizioni": [],
         "stato_gioco": {
@@ -3111,7 +3111,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Techno-Mancer",
         "fazione": "Oscura Legione", 
         "tipo": "Seguace",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Warzone",
         "stats": {
             "combattimento": 3,
@@ -3252,7 +3252,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             "valore": 5
         },
         "abilita": [],
-        "testo_carta": "SEGUACE DI ALGEROTH CONSIDERATO UN ERETICO. Mentre è in gioco, tutti i tuoi Eretici guadagnano un +3 in C, S e A (non il Necromagus)",
+        "testo_carta": "SEGUACE DI ALGEROTH. CONSIDERATO UN ERETICO. Mentre in gioco tutti i tuoi Eretici (non il Necromagus) guadagnano un + 3 in C, S e A.",
         "keywords": ["Seguace di Algeroth", "Eretico"],
         "restrizioni": [],
         "stato_gioco": {
@@ -3362,7 +3362,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
                 "target": "Tutte le Discipline",
                 "timing": "Turno"
             },],
-        "testo_carta": "PERSONALITA. SEGUACE E NEFARIA DI ALGEROTH. Valpurgius è l'Arcimago di Alakhai, può equipaggiare qualsiasi SEGUACE DI ALGEROTH con qualsiasi carta dell'Oscura Simmetria in ogni momento, senza spendere Azioni. Può manipolare l'Arte e lanciare qualsiasi incantesimo dell'Arte.",
+        "testo_carta": "PERSONALITÀ. SEGUACE E NEFARITA DI ALGEROTH. Valpurgius è l'Arcimago di Alakhai, può equipaggiare qualsiasi SEGUACE DI ALGEROTH con qualsiasi carta dell'Oscura Simmetria in ogni momento, senza spendere Azioni. Può manipolare l'Arte e lanciare qualsiasi incantesimo dell'Arte.",
         "keywords": ["Seguace di Algeroth", "Nefarita"],
         "restrizioni": [],
         "stato_gioco": {
@@ -3444,7 +3444,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Golem dell'Oscurita",
         "fazione": "Oscura Legione", 
         "tipo": "Seguace",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Inquisition",
         "stats": {
             "combattimento": 6,
@@ -3480,7 +3480,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Muawijhe-Signore dei Sogni",
         "fazione": "Oscura Legione", 
         "tipo": "Personalita",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Inquisition",
         "stats": {
             "combattimento": 0,
@@ -3572,7 +3572,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
                 "target": "Tutto",
                 "timing": "Una volta a partita"
             }],
-        "testo_carta": "Una volta a partita, al costo di 3 Azioni, puoi invocare il Vento della Pazzia. Ogni Urlatore causa un Punto Danno, se sommandoli il totale è >= A, tutti i guerrieri in gioco sono Feriti. Le carte dell'Oscura Simmetria non possono essere assegnate ai Legionari Urlanti",
+        "testo_carta": "SEGUACE DI MUAWIJHE. Una volta per partita, al costo di 3 Azioni, puoi invocare il VENTO DELLA PAZZIA. Ogni Urlatore causa 1 Punto Danno; se sommandoli il totale è uguale o maggiore ad A, tutti i guerrieri in gioco sono feriti. Le carte dell'Oscura Simmetria non possono essere assegnate ai Legionari Urlanti.",
         "keywords": ["Seguace di Muawijhe"],
         "restrizioni": ["Solo doni degli Apostoli"],
         "stato_gioco": {
@@ -3597,7 +3597,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             "valore": 6
         },
         "abilita": [],
-        "testo_carta": "Alti oltre 3 metri, questi guerrieri enormi incitano le orde senza fine di Legionari Urlanti",
+        "testo_carta": "SEGUACE DI MUAWIJHE. Alti oltre tre metri, questi guerrieri enormi incitano le orde senza fine di Legionari Urlanti.",
         "keywords": ["Seguace di Muawijhe"],
         "restrizioni": [],
         "stato_gioco": {
@@ -3645,7 +3645,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Demnogonis il Corruttore",
         "fazione": "Oscura Legione", 
         "tipo": "Personalita",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Inquisition",
         "stats": {
             "combattimento": 0,
@@ -3742,7 +3742,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
                 "target": "",
                 "timing": "Sempre"
             }],
-        "testo_carta": "Immune agli effetti dell'Arte. Se delle carte dell'Oscura Simmetria sono assegnate al Nefarita di Demnogonis, per ogni Punto D speso su un effetto dell'Oscura Simmetria il Valore raddoppia per quell'effetto. Se Ferito, il Nefarita può guarire se stesso spendendo 7D",
+        "testo_carta": "SEGUACE DI DEMNOGONIS. IMMUNE AGLI EFFETTI DELL'ARTE. Se delle carte dell'Oscura Simmetria sono assegnate al Nefarita di Demnogonis, per ogni Punto D speso su un effetto d'Oscura Simmetria il Valore raddoppia per quell'effetto. Se ferito, il Nefarita può guarire se stesso spendendo 7D.",
         "keywords": ["Seguace di Demnogonis", "Nefarita"],
         "restrizioni": [],
         "stato_gioco": {
@@ -3848,7 +3848,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Rampollo di Ilian",
         "fazione": "Oscura Legione", 
         "tipo": "Seguace",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Inquisition",
         "stats": {
             "combattimento": 4,
@@ -4024,7 +4024,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Ilian-Signora del Vuoto",
         "fazione": "Oscura Legione", 
         "tipo": "Personalita",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Inquisition",
         "stats": {
             "combattimento": 0,
@@ -4119,7 +4119,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
                 "target": "",
                 "timing": "Sempre"
             }],
-        "testo_carta": "SEGUACE DI SEMAI. Se Ferito, l'Intruso Callistoniano può guarire se stesso spendendo, in ogni momento, 6D",
+        "testo_carta": "SEGUACE DI SEMAI. Se ferito, l'Intruso Callistoniano può guarirsi, in ogni momento, spendendo 6D.",
         "keywords": ["Seguace di Semai"],
         "restrizioni": [],
         "stato_gioco": {
@@ -4235,7 +4235,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
                 "target": "",
                 "timing": "Sempre"
             }],
-        "testo_carta": "SEGUACE DI SEMAI. Immune agli effetti dell'Arte. I Doomtrooper uccisi da lui diventano Legionari di Semai sotto il tuo controllo. Scarta il morto, esamina la tua Collezione e introduci un Legionario di Semai nel tuo Schieramento. Se non hai una carta per rappresentarlo, perdi questa possibilità",
+        "testo_carta": "SEGUACE DI SEMAI. IMMUNE AGLI EFFETTI DELLE ARTI. I Doomtroopers uccisi da lui diventano Legionari di Semai sotto il Tuo controllo. Scarta il morto, esamina la Tua Collezione e introduci un Legionario di Semai nel Tuo Schieramento. Se non hai una carta per rappresentarlo, perdi questa possibilità.",
         "keywords": ["Seguace di Semai", "Nefarita"],
         "restrizioni": [],
         "stato_gioco": {
@@ -4393,7 +4393,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "fazione": "Mercenario", 
         "tipo": "Normale",
         "rarity": "Common",
-        "set_espansione": "Base",
+        "set_espansione": "Warzone",
         "stats": {
             "combattimento": 2,
             "sparare": 2, 
@@ -4417,7 +4417,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "fazione": "Mercenario",
         "tipo": "Normale",
         "rarity": "Common",
-        "set_espansione": "Base",
+        "set_espansione": "Warzone",
         "stats": {
             "combattimento": 0,
             "sparare": 0,
@@ -4576,7 +4576,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             "valore": 9
         },
         "abilita": [],
-        "testo_carta": "Può sparare contro ogni guerriero che sta attaccando un altro guerriero Capitol in gioco. Questo attacco viene risolto prima che venga annunciata la tattica di combattimento. Se il Tiratore Scelto sopravvive al combattimento può continuare. Se più di un Tiratore Scelto spara allo stesso bersaglio, il Difensore può scegliere l'ordine di attacco.",
+        "testo_carta": "Può sparare contro ogni guerriero che sta attaccando un altro guerriero Capitol in gioco. Questo attacco viene risolto prima che venga annunciata la tattica di combattimento. Se il guerriero sopravvive al Tiratore Scelto il combattimento può continuare. Se più di un Tiratore Scelto spara allo stesso bersaglio, il Difensore può scegliere l'ordine di attacco.",
         "keywords": [],
         "restrizioni": [],
         "stato_gioco": {
@@ -4846,7 +4846,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
                 "timing": "Ogni Momento"
             }
         ],
-        "testo_carta": "SEGUACE E NEFARITA DI ALGEROTH. PERSONALITÀ. Non partecipa ai combattimenti e non può mai andare in copertura. Può assegnare qualsiasi carta dell'Oscura Simmetria ai tuoi guerrieri dell'Oscura Legione, in qualunque momento e senza nessun costo sia in D che in azioni. Può utilizzare ogni incantesimo dell'Arte su qualsiasi guerriero.",
+        "testo_carta": "SEGUACE E NEFARITA DI ALGEROTH. PERSONALITÀ. Non partecipa ai combattimenti e non può mai andare in copertura. Può assegnare qualsiasi carta dell'Oscura Simmetria a qualsiasi guerriero dell'Oscura Legione, in ogni momento senza nessun costo. Può utilizzare ogni incantesimo dell'Arte su qualsiasi guerriero.",
         "keywords": [
             "Seguace di Algeroth",
             "Nefarita"
@@ -5030,7 +5030,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Wolfe",
         "fazione": "Bauhaus",
         "tipo": "Personalita",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Mortificator",
         "stats": {
             "combattimento": 3,
@@ -5057,7 +5057,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Jake Kramer",
         "fazione": "Capitol",
         "tipo": "Personalita",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Mortificator",
         "stats": {
             "combattimento": 5,
@@ -5082,7 +5082,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Crenshaw Il Redentore",
         "fazione": "Fratellanza",
         "tipo": "Mortificator",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Mortificator",
         "stats": {
             "combattimento": 7,
@@ -5118,7 +5118,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Spirito Di Nathaniel",
         "fazione": "Fratellanza",
         "tipo": "Personalita",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Mortificator",
         "stats": {
             "combattimento": 0,
@@ -5152,7 +5152,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Mercenario",
         "fazione": "Mercenario",
         "tipo": "Personalita",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Mortificator",
         "stats": {
             "combattimento": 15,
@@ -5211,7 +5211,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             "valore": 7
         },
         "abilita": [],
-        "testo_carta": "PERSONALITÀ. Puoi aggiungere Stahler alla Tua Squadra o al Tuo Schieramento. E' considerato sia un Doomtrooper che un Eretico dell'Oscura Legione. Può ricevere i DONI DELL'OSCURA SIMMETRIA e i DONI DI ALGEROTH. Spendendo un'Azione puoi farlo entrare o uscire dalla Tua Squadra o Schieramento.",
+        "testo_carta": "PERSONALITÀ. Puoi aggiungere Stahler alla Tua Squadra o al Tuo Schieramento. E' considerato sia un Doomtrooper che un Eretico dell'Oscura Simmetria. Può ricevere i DONI DELL'OSCURA SIMMETRIA e i DONI DI ALGEROTH. Spendendo un'Azione puoi farlo entrare o uscire dalla Tua Squadra o Schieramento.",
         "keywords": [
             "Eretico",
             "Doomtrooper senza legame"
@@ -5230,7 +5230,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Golgotha Scatenato",
         "fazione": "Oscura Legione",
         "tipo": "Personalita",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Mortificator",
         "stats": {
             "combattimento": 8,
@@ -5267,7 +5267,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Orrore Vesticolare",
         "fazione": "Oscura Legione",
         "tipo": "Seguace",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Mortificator",
         "stats": {
             "combattimento": 4,
@@ -5362,7 +5362,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Pam Afton",
         "fazione": "Capitol",
         "tipo": "Personalita",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Base",
         "stats": {
             "combattimento": 2,
@@ -5396,7 +5396,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Razide",
         "fazione": "Oscura Legione",
         "tipo": "Seguace",
-        "rarity": "Common",
+        "rarity": "Rare",
         "set_espansione": "Base",
         "stats": {
             "combattimento": 9,
@@ -5475,7 +5475,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
                 "timing": "Sempre"
             }
         ],
-        "testo_carta": "PERSONALITÀ. CONSIDERATO UN HATAMOTO. Mentre Yojimbo è in gioco, tutti i Tuoi Hatamoto sono immuni agli effetti delle carte dell'Oscura Simmetria.",
+        "testo_carta": "PERSONALITÀ. CONSIDERATO UN HATAMOTO. Mentre Yojimbo è in gioco, tutti i Tuoi Hatamoto sono immuni agli effetti dell'Oscura Simmetria.",
         "keywords": [],
         "restrizioni": [],
         "stato_gioco": {
@@ -5544,7 +5544,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Big Bob Watts",
         "fazione": "Capitol",
         "tipo": "Personalita",
-        "rarity": "Common",
+        "rarity": "Rare",
         "set_espansione": "Base",
         "stats": {
             "combattimento": 5,
@@ -5578,7 +5578,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Cairath",
         "fazione": "Oscura Legione",
         "tipo": "Seguace",
-        "rarity": "Common",
+        "rarity": "Rare",
         "set_espansione": "Base",
         "stats": {
             "combattimento": 8,
@@ -5672,7 +5672,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Crenshaw Il Mortificator",
         "fazione": "Fratellanza",
         "tipo": "Mortificator",
-        "rarity": "Common",
+        "rarity": "Rare",
         "set_espansione": "Base",
         "stats": {
             "combattimento": 3,
@@ -5708,7 +5708,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Ezoghoul",
         "fazione": "Oscura Legione",
         "tipo": "Seguace",
-        "rarity": "Common",
+        "rarity": "Rare",
         "set_espansione": "Base",
         "stats": {
             "combattimento": 5,
@@ -5735,7 +5735,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Furia Immacolata",
         "fazione": "Oscura Legione",
         "tipo": "Seguace",
-        "rarity": "Common",
+        "rarity": "Rare",
         "set_espansione": "Base",
         "stats": {
             "combattimento": 5,
@@ -5898,7 +5898,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Lane Chung",
         "fazione": "Capitol",
         "tipo": "Personalita",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Base",
         "stats": {
             "combattimento": 3,
@@ -5932,7 +5932,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "L'Innominabile",
         "fazione": "Oscura Legione",
         "tipo": "Personalita",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Inquisition",
         "stats": {
             "combattimento": 0,
@@ -5969,7 +5969,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Carro Armato Grizzly",
         "fazione": "Bauhaus",
         "tipo": "Normale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Inquisition",
         "stats": {
             "combattimento": 8,
@@ -6009,7 +6009,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Charles W. Colding",
         "fazione": "Capitol",
         "tipo": "Personalita",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Warzone",
         "stats": {
             "combattimento": 0,
@@ -6049,7 +6049,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "nome": "Generale Costance Romanov",
         "fazione": "Bauhaus",
         "tipo": "Personalita",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "set_espansione": "Warzone",
         "stats": {
             "combattimento": 0,
@@ -6115,7 +6115,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
                 "timing": "Sempre"
             }
         ],
-        "testo_carta": "PERSONALITÀ. Immune a tutti i Doni dell'Oscura Simmetria, compresi i Doni degli Apostoli. Non può mai diventare un Eretico. Se Wolfe viene ferito, torna immediatamente sano a meno che la ferita non lo uccida sul colpo, nel qual caso Wolfe muore normalmente.",
+        "testo_carta": "PERSONALITÀ. IMMUNE A TUTTI I DONI DELL'OSCURA SIMMETRIA, COMPRESI I DONI DEGLI APOSTOLI. Non può mai diventare un Eretico. Se Wolfe viene ferito, torna immediatamente sano a meno che la ferita uccida sul colpo, nel qual caso Wolfe muore normalmente.",
         "keywords": [],
         "restrizioni": [],
         "stato_gioco": {

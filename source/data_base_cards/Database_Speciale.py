@@ -508,7 +508,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": []
             }
         ],
-        "testo_carta": "GIOCABILE SU OGNI DOOMTROOPER IN OGNI MOMENTO. Il guerriero potrà, d'ora in poi, lanciare gli Incantesimi ARTE MENTALI.",
+        "testo_carta": "GIOCABILE SU OGNI DOOMTROOPER IN OGNI MOMENTO. Il guerriero potrà, d'ora in poi, lanciare gli Incantesimi ARTE MENTALE.",
         "keywords": ["Abilita l'Arte"],
         "restrizioni": [],
         "valore_strategico": 1,
@@ -1310,7 +1310,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": ["Solo difensore"]
             }
         ],
-        "testo_carta": "GIOCABILE SU UN TUO GUERRIERO IN COMBATTIMENTO, MA SOLO SE È IL DIFENSORE. Il guerriero trova un riparo di fortuna. Gira la carta del guerriero, ma per questo primo Turno considera un +3 in V. Se il guerriero sopravvive (anche ferito), allora valgono le regole normali di ANDARE AL COPERTO.",
+        "testo_carta": "GIOCABILE SU UN TUO GUERRIERO IN COMBATTIMENTO, MA SOLO SE È IL DIFENSORE. Il guerriero trova un riparo di fortuna. Gira la carta del guerriero, ma per questo primo Turno considera solo un +3 in A. Se il guerriero sopravvive (anche ferito), allora valgono le regole normali di ANDARE AL COPERTO.",
         "keywords": [],
         "restrizioni": ["Solo difensore"],
         "valore_strategico": 6,
@@ -1508,7 +1508,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": ["Massimo 10 carte durante la fase SCARTARE"]
             }
         ],
-        "testo_carta": "GIOCABILE ALL'INIZIO DELLA TUA FASE \"PESCARE\". Per il resto della partita, durante Tua Fase \"PESCARE\", potrai pescare carte fino ad averne un massimo di 10. Ricordati che durante la Fase \"SCARTARE\" non potrai avere in mano più di 10. Scarta le eccedenti.",
+        "testo_carta": "GIOCABILE ALL'INIZIO DELLA TUA FASE \"PESCARE\". Per il resto della partita, durante Tua Fase \"PESCARE\", potrai pescare carte fino ad averne in mano un massimo di 10. Ricordati che durante la Fase \"SCARTARE\" non potrai averne in mano più di 10. Scarta le eccedenti.",
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 10,
@@ -1576,7 +1576,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": ["Accade dopo che entrambi hanno introdotto tutti i modificatori al combattimento"]
             }
         ],
-        "testo_carta": "GIOCABILE DURANTE IL COMBATTIMENTO. Il combattimento non è simultaneo. Prima risolvi l'attacco del difensore. Se l'attaccante è ferito, il combattimento è finito. Altrimenti, anche l'attaccante potrà risolvere il suo combattimento. Quanto detto, comunque, accade dopo aver introdotto tutti i modificatori al combattimento.",
+        "testo_carta": "GIOCABILE DURANTE IL COMBATTIMENTO. Il combattimento non è simultaneo. Prima si risolve l'attacco del difensore. Se l'attaccante è ferito, il combattimento è finito. Altrimenti, anche l'attaccante potrà risolvere il suo combattimento. Quanto detto, comunque, accade dopo aver introdotto tutti i modificatori al combattimento.",
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 3,
@@ -1873,7 +1873,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": []
             }
         ],
-        "testo_carta": "GIOCABILE DURANTE IL COMBATTIMENTO, SU UN GUERRIERO CHE USA UNA MITRAGLIATRICE, UNA MITRAGLIATRICE LEGGERA O UN MITRAGLIATOIRE PESANTE. Per questo combattimento, il bonus dato dall'Arma è raddoppiato.",
+        "testo_carta": "GIOCABILE DURANTE IL COMBATTIMENTO, SU UN GUERRIERO CHE USA UNA MITRAGLIATRICE, UNA MITRAGLIATRICE LEGGERA O UN MITRAGLIATORE PESANTE. Per questo combattimento, il bonus dato dall'Arma è raddoppiato.",
         "keywords": [],
         "restrizioni": ["Solo con mitragliatrici"],
         "valore_strategico": 8,
@@ -2458,7 +2458,7 @@ DATABASE_SPECIALI = {
         "bersaglio": "Qualsiasi Reliquia",
         "durata": "Istantanea",
         "timing": "In Ogni Momento",
-        "set_espansione": "Base",
+        "set_espansione": "Inquisition",
         "max_copie_per_combattimento": 1,
         "max_copie_per_turno": 1,
         "richiede_azione": False,
@@ -2491,7 +2491,7 @@ DATABASE_SPECIALI = {
         "bersaglio": "Megacorporazione (non la Fratellanza)",
         "durata": "Permanente",
         "timing": "In Ogni Momento",
-        "set_espansione": "Base",
+        "set_espansione": "Inquisition",
         "max_copie_per_combattimento": 1,
         "max_copie_per_turno": 1,
         "richiede_azione": False,
@@ -2524,7 +2524,7 @@ DATABASE_SPECIALI = {
         "bersaglio": "Qualsiasi guerriero ferito",
         "durata": "Istantanea",
         "timing": "In Ogni Momento",
-        "set_espansione": "Base",
+        "set_espansione": "Inquisition",
         "max_copie_per_combattimento": 1,
         "max_copie_per_turno": 1,
         "richiede_azione": False,
@@ -2557,7 +2557,7 @@ DATABASE_SPECIALI = {
         "bersaglio": "Guerriero che abbia un'abilità di immunità",
         "durata":  "Durante questo Combattimento",
         "timing": "In Combattimento",
-        "set_espansione": "Base",
+        "set_espansione": "Inquisition",
         "max_copie_per_combattimento": 1,
         "max_copie_per_turno": 1,
         "richiede_azione": False,
@@ -2590,7 +2590,7 @@ DATABASE_SPECIALI = {
         "bersaglio": "Carta in gioco",
         "durata": "Istantanea",
         "timing": "In Ogni Momento",
-        "set_espansione": "Base",
+        "set_espansione": "Inquisition",
         "max_copie_per_combattimento": 1,
         "max_copie_per_turno": 1,
         "richiede_azione": False,
@@ -2623,7 +2623,7 @@ DATABASE_SPECIALI = {
         "bersaglio": "Due Doomtrooper in gioco",
         "durata": "Permanente",
         "timing": "In Ogni Momento",
-        "set_espansione": "Base",
+        "set_espansione": "Inquisition",
         "max_copie_per_combattimento": 1,
         "max_copie_per_turno": 1,
         "richiede_azione": False,
@@ -2656,7 +2656,7 @@ DATABASE_SPECIALI = {
         "bersaglio": "Guerriero con Valore 4 o meno",
         "durata": "Permanente",
         "timing": "In Ogni Momento",
-        "set_espansione": "Base",
+        "set_espansione": "Inquisition",
         "max_copie_per_combattimento": 1,
         "max_copie_per_turno": 1,
         "richiede_azione": False,
@@ -2689,7 +2689,7 @@ DATABASE_SPECIALI = {
         "bersaglio": "Qualsiasi giocatore",
         "durata": "Fino Fine Turno",
         "timing": "Duranta la Fase Pescare",
-        "set_espansione": "Base",
+        "set_espansione": "Inquisition",
         "max_copie_per_combattimento": 1,
         "max_copie_per_turno": 1,
         "richiede_azione": False,
@@ -2722,7 +2722,7 @@ DATABASE_SPECIALI = {
         "bersaglio": "Giocatore",
         "durata": "Istantanea",
         "timing": "Turno Proprio",
-        "set_espansione": "Base",
+        "set_espansione": "Inquisition",
         "max_copie_per_combattimento": 1,
         "max_copie_per_turno": 1,
         "richiede_azione": True,
@@ -2797,7 +2797,7 @@ DATABASE_SPECIALI = {
         "bersaglio": "Qualsiasi Doomtrooper",
         "durata": "Permanente",
         "timing": "Dopo Uccisione",
-        "set_espansione": "Base",
+        "set_espansione": "Inquisition",
         "max_copie_per_combattimento": 1,
         "max_copie_per_turno": 1,
         "richiede_azione": False,
@@ -2839,7 +2839,7 @@ DATABASE_SPECIALI = {
         "bersaglio": "Qualsiasi guerriero durante il combattimento",
         "durata":  "Durante questo Combattimento",
         "timing": "In Combattimento",
-        "set_espansione": "Base",
+        "set_espansione": "Inquisition",
         "max_copie_per_combattimento": 1,
         "max_copie_per_turno": 1,
         "richiede_azione": False,
@@ -2872,7 +2872,7 @@ DATABASE_SPECIALI = {
         "bersaglio": "Ogni giocatore",
         "durata": "Istantanea",
         "timing": "Turno Proprio",
-        "set_espansione": "Base",
+        "set_espansione": "Inquisition",
         "max_copie_per_combattimento": 1,
         "max_copie_per_turno": 1,
         "richiede_azione": True,
@@ -2905,7 +2905,7 @@ DATABASE_SPECIALI = {
         "bersaglio": "Qualsiasi Doomtrooper",
         "durata": "Permanente",
         "timing": "Dopo Uccisione",
-        "set_espansione": "Base",
+        "set_espansione": "Inquisition",
         "max_copie_per_combattimento": 1,
         "max_copie_per_turno": 1,
         "richiede_azione": False,
@@ -2947,7 +2947,7 @@ DATABASE_SPECIALI = {
         "bersaglio": "Giocatore",
         "durata": "Istantanea",
         "timing": "In Ogni Momento",
-        "set_espansione": "Base",
+        "set_espansione": "Inquisition",
         "max_copie_per_combattimento": 1,
         "max_copie_per_turno": 1,
         "richiede_azione": False,
@@ -3107,12 +3107,12 @@ DATABASE_SPECIALI = {
         "nome": "Essenza Di Rettitudine",
         "valore": 0,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Rare",
         "fazioni_permesse": ["Fratellanza"],
         "bersaglio": "Eretico",
         "durata": "Istantanea",
         "timing": "In Ogni Momento",
-        "set_espansione": "Inquisition",
+        "set_espansione": "Base",
         "max_copie_per_combattimento": 1,
         "max_copie_per_turno": 1,
         "richiede_azione": False,
@@ -3359,7 +3359,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": ["Escluso Oscura Legione", "L'avversario può colpire solo uno del gruppo"]
             }
         ],
-        "testo_carta": "GIOCABILE SU QUALSIASI GUERRIERO DURANTE IL COMBATTIMENTO. Al costo di 2D per ogni punto V del rinforzo, un compagno della Squadra del guerriero può vedere la situazione e si unisce a lui in battaglia. Compagni che non sono nel gruppo dell'Oscura Legione e viceversa. Il gruppo somma i valori di C e S. L'avversario può colpire solo uno del gruppo durante il combattimento.",
+        "testo_carta": "GIOCABILE SU QUALSIASI GUERRIERO DURANTE IL COMBATTIMENTO. Un guerriero può ricevere rinforzi. Devi pagare 2D per ogni punto V dei guerrieri in rinforzo. Puoi sommare tutti i C e S a quelli del guerriero. L'Oscura Legione non può rinforzare i Doomtrooper e viceversa. Il Tuo avversario può scegliere quale guerriero combattere.",
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 7,
@@ -3392,7 +3392,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": []
             }
         ],
-        "testo_carta": "GIOCABILE SU UN TUO GUERRIERO MENTRE STA USANDO UN'ARTE D' EVOCAZIONE. Puoi cercare nel Tuo mazzo di carte Scartate, senza pagare alcun D, per trovare la carta del tipo segnato sulla carta Arte d'Evocazione, o cercare nel Tuo mazzo di carte da Pescare al costo indicato per cercarle nel mazzo Scartate.",
+        "testo_carta": "GIOCABILE SU UN TUO GUERRIERO MENTRE STA USANDO UN'ARTE D' EVOCAZIONE. Puoi cercare nel Tuo mazzo di carte Scartate, senza pagare alcun D, per trovare la carta del tipo segnata sulla carta Arte d'Evocazione, o cercare nel Tuo mazzo di carte da Pescare al costo indicato per cercarle nel mazzo Scartate.",
         "keywords": [],
         "restrizioni": ["Solo Fratellanza"],
         "valore_strategico": 6,
@@ -3405,12 +3405,12 @@ DATABASE_SPECIALI = {
         "nome": "Essenza Di Integrita",
         "valore": 0,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Rare",
         "fazioni_permesse": ["Fratellanza"],
         "bersaglio":  "Guerriero della Fratellanza",
         "durata": "Istantanea",
         "timing": "In Ogni Momento",
-        "set_espansione": "Inquisition",
+        "set_espansione": "Base",
         "max_copie_per_combattimento": 1,
         "max_copie_per_turno": 1,
         "richiede_azione": False,
@@ -3491,7 +3491,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": ["Deve restituire la carta a fine gioco"]
             }
         ],
-        "testo_carta": "GIOCABILE IMMEDIATAMENTE DOPO CHE IL TUO GUERRIERO NE HA UCCISO UN ALTRO IN COMBATTIMENTO. Puoi prendere una carta Equipaggiamento del guerriero ucciso per equipaggiare un Tuo guerriero. Il CORNA DI LEGAME del nuovo possessore è irrilevante. Alla fine del gioco, rendi la carta al suo possessore!",
+        "testo_carta": "GIOCABILE IMMEDIATAMENTE DOPO CHE IL TUO GUERRIERO NE HA UCCISO UN ALTRO IN COMBATTIMENTO. Puoi prendere una carta Equipaggiamento del guerriero ucciso e usarla per equipaggiare un Tuo guerriero. L'ICONA DI LEGAME del nuovo possessore è irrilevante. Alla fine del gioco, rendi la carta al suo possessore!",
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 3,
@@ -3575,7 +3575,7 @@ DATABASE_SPECIALI = {
         "bersaglio": "Tutti i Guerrieri",
         "durata": "Permanente",
         "timing": "In Ogni Momento",
-        "set_espansione": "Inquisition",
+        "set_espansione": "Base",
         "max_copie_per_combattimento": 1,
         "max_copie_per_turno": 1,
         "richiede_azione": False,
@@ -3623,7 +3623,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": ["Può partecipare al combattimento"]
             }
         ],
-        "testo_carta": "GIOCABILE SU QUALSIASI PERSONALITÀ AL COSTO DI DUE AZIONI, SE PUÒ PARTECIPARE AL COMBATTIMENTO. La Personalità è il bersaglio dell'Attacco di Cecchino. Il possessore della Personalità, ogni Turno, deve spendere 4D durante la sua Fase Pescare, prima di pescare ogni carta, oppure viene ucciso. Se la Personalità muore, guadagni i Punti. Più carte Cecchino possono essere giocate contemporaneamente.",
+        "testo_carta": "GIOCABILE SU QUALSIASI PERSONALITÀ, AL COSTO DI DUE AZIONI, SE PUÒ PARTECIPARE AL COMBATTIMENTO. La Personalità è il bersaglio dell'Attacco di un Cecchino. Il possessore della Personalità, ogni Turno, deve spendere 4D durante la sua Fase Pescare, prima di pescare ogni carta, oppure viene ucciso. Se la Personalità muore, guadagni i punti. Più carte Cecchino possono essere giocate contemporaneamente.",
         "keywords": ["Personalita"],
         "restrizioni": ["Solo Personalita"],
         "valore_strategico": 1,
@@ -4094,7 +4094,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": ["Colpisce tutti i guerrieri della fazione scelta"]
             }
         ],
-        "testo_carta": "GIOCABILE IN OGNI MOMENTO. Scegli una Corporazione, la Fratellanza o l'Oscura Legione: tutti i guerrieri di quella fazione devono scartare le loro carte Equipaggiamento.",
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO. Scegli una delle cinque Corporazioni, la Fratellanza o l'Oscura Legione. Tutti i membri di quell'organizzazione devono scartare tutti le loro carte Equipaggiamento.",
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 1,
@@ -4591,7 +4591,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": ["Non ha effetto contro VEICOLO, AERONAVI, CARRO ARMATO"]
             }
         ],
-        "testo_carta": "GIOCABILE SU UN GUERRIERO DURANTE IL COMBATTIMENTO. Il guerriero guadagna un +5 in S durante questo combattimento. Questa carta non ha effetto se il guerriero avversario utilizza un VEICOLO o è considerato AERONAVI, CARRO ARMATO o VEICOLO.",
+        "testo_carta": "GIOCABILE SU UN GUERRIERO DURANTE IL COMBATTIMENTO. Il guerriero guadagna un + 5 in S durante questo combattimento. Questa carta non ha effetto se il guerriero avversario utilizza un VEICOLO o è considerato AERONAVE, CARRO ARMATO o VEICOLO.",
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 10,
@@ -4624,7 +4624,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": ["Carta rimossa dal gioco dopo l'uso", "Non considerata Azione d'Attacco"]
             }
         ],
-        "testo_carta": "GIOCABILE IN OGNI MOMENTO. UNA VOLTA USATA RIMUOVI QUESTA CARTA DAL GIOCO. Al costo di 8D puoi scartare un Doomtrooper qualsiasi in gioco. Questa non è considerata un'Azione d'Attacco.",
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO. UNA VOLTA USATA RIMUOVI QUESTA CARTA DAL GIOCO. Al costo di 8 D puoi scartare un Doomtrooper qualsiasi in gioco. Questa non è considerata un'Azione d'Attacco.",
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 6,
@@ -4756,7 +4756,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": ["Scambi solo una volta", "Deve essere fatto immediatamente", "Dura fino alla fine del combattimento"]
             }
         ],
-        "testo_carta": "GIOCABILE SU UN TUO GUERRIERO DURANTE UN COMBATTIMENTO. Puoi scambiare la caratteristica C con S, C con A e S con A. Questo effetto dura fino alla fine del combattimento. Questa carta ti permette di effettuare gli scambi solo una volta e il cambiamento deve essere effettuato immediatamente dopo che la carta è stata giocata.",
+        "testo_carta": "GIOCABILE SU UN TUO GUERRIERO DURANTE UN COMBATTIMENTO. Puoi scambiare la caratteristica C con S, C con A e S con A. Questo effetto dura fino alla fine del combattimento. Questa carta ti permette di effettuare gli scambi solo una volta e il cambiamento deve essere effettuato immediatamente dopo che la carta è stata giocata. Non è concesso alterare la caratteristica V.",
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 10,
@@ -4787,7 +4787,7 @@ DATABASE_SPECIALI = {
                 "condizioni": ["Doomtrooper"],
                 "limitazioni": []
             }],
-        "testo_carta": "GIOCABILE IN OGNI MOMENTO. Mentre è in gioco, i membri della Fratellanza e della Cybertronic possono attaccarsi liberamente",
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO. QUESTA CARTA RIMANE IN GIOCO. Mentre in gioco, i membri della Fratellanza e della Cybertronic possono attaccarsi liberamente.",
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 5,
@@ -4855,7 +4855,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": []
             }
         ],
-        "testo_carta": "GIOCABILE DURANTE UN COMBATTIMENTO IN CUI L'ATTACCANTE UTILIZZA O È CONSIDERATO UN CARRO ARMATO. Una volta giocata rimuovi questa carta dal gioco. L'attaccante è automaticamente ferito e il Carro armato viene scartato ponendo fine al combattimento. Se l'attaccante è ucciso dalla ferita, i punti vengono guadagnati normalmente.",
+        "testo_carta": "GIOCABILE DURANTE UN COMBATTIMENTO IN CUI L'ATTACCANTE UTILIZZA O È CONSIDERATO UN CARRO ARMATO. UNA VOLTA GIOCATA RIMUOVI QUESTA CARTA DAL GIOCO. L'attaccante è automaticamente ferito e il Carro armato viene scartato ponendo fine al combattimento. Se l'attaccante è ucciso dalla ferita o se è considerato un Carro Armato, i punti vengono guadagnati normalmente.",
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 1,
@@ -4954,7 +4954,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": ["Immune agli effetti dell'Oscura Simmetria", "Non può lanciare Arte"]
             }
         ],
-        "testo_carta": "GIOCABILE AL COSTO DI UN'AZIONE SU QUALSIASI DOOMTROOPER IN GIOCO. Paga il valore V del guerriero in punti D quando introduci in gioco questa carta. Il guerriero diventa membro della Cybertronic e perde ogni legame precedente. Il guerriero diventa automaticamente immune ai doni minori dell'Oscura Simmetria, ma non ai doni degli Apostoli. Non potrà mai lanciare incantesimi dell'Arte.",
+        "testo_carta": "GIOCABILE AL COSTO DI UN'AZIONE SU UN QUALSIASI DOOMTROOPER IN GIOCO. Paga il valore V del guerriero in punti D quando introduci in gioco questa carta. Il guerriero diventa membro della Cybertronic e perde ogni legame precedente. Il guerriero diventa automaticamente immune ai Doni dell'Oscura Simmetria ma non ai doni degli Apostoli. Non potrà mai lanciare incantesimi dell'Arte.",
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 1,
@@ -4987,7 +4987,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": ["Carta rimossa dal gioco dopo l'uso"]
             }
         ],
-        "testo_carta": "GIOCABILE AL COSTO DI TRE AZIONI. UNA VOLTA GIOCATA QUESTA CARTA DEVE ESSERE RIMOSSA DAL GIOCO. Un giocatore avversario deve scartare completamente tutte le carte in mano.",
+        "testo_carta": "GIOCABILE AL COSTO DI TRE AZIONI. UNA VOLTA GIOCATA QUESTA CARTA DEVE ESSERE RIMOSSA DAL GIOCO. Un giocatore avversario è costretto a scartare completamente tutte le carte in mano.",
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 10,
@@ -5053,7 +5053,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": ["Arma scartata dopo il combattimento"]
             }
         ],
-        "testo_carta": "GIOCABILE SU UN GUERRIERO CHE UTILIZZA UN'ARMA DA FUOCO DURANTE UN COMBATTIMENTO. L'arma esplode attaccando chi la utilizza. Risolvete il combattimento come di consueto, ma è il guerriero stesso a subire l'attacco della propria arma difettosa. Dopo il combattimento l'arma viene scartata.",
+        "testo_carta": "GIOCABILE DURANTE UN COMBATTIMENTO SU UN GUERRIERO CHE UTILIZZA UN'ARMA DA FUOCO. L'arma esplode attaccando chi la utilizza. Risolvete il combattimento come di consueto tranne che dovrete sommare il valore dell'arma difettosa al valore del guerriero che ha giocato questa carta (compresi eventuali altri modificatori). Dopo il combattimento l'arma viene scartata.",
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 6,
@@ -5086,7 +5086,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": []
             }
         ],
-        "testo_carta": "GIOCABILE SU UN GUERRIERO DELL'OSCURA LEGIONE CON UN V PARI A 4 O MENO AL COSTO DI DUE AZIONI. QUESTA CARTA RIMANE IN GIOCO. Le caratteristiche C, S, A e V sono raddoppiate. Ogni volta che il guerriero ferisce l'avversario in combattimento, le caratteristiche vengono raddoppiate di nuovo. Se il guerriero viene ucciso, tu guadagni tutti i punti promozione.",
+        "testo_carta": "GIOCABILE SU UN GUERRIERO DELL'OSCURA LEGIONE CON UN V PARI A 4 O MENO AL COSTO DI DUE AZIONI. QUESTA CARTA RIMANE IN GIOCO. Le caratteristiche C, S, A e V sono raddoppiate.",
         "keywords": [],
         "restrizioni": ["Solo Oscura Legione"],
         "valore_strategico": 10,
@@ -5119,7 +5119,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": ["Non considerata Azione d'Attacco", "Carta rimossa dal gioco dopo l'uso"]
             }
         ],
-        "testo_carta": "GIOCABILE IN OGNI MOMENTO. UNA VOLTA USATA RIMUOVI QUESTA CARTA DAL GIOCO. Al costo di 8D puoi scartare un qualsiasi guerriero dell'Oscura Legione in gioco. Questa non è considerata un'Azione d'Attacco.",
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO. UNA VOLTA USATA RIMUOVI QUESTA CARTA DAL GIOCO. Al costo di 8 D puoi scartare un qualsiasi guerriero dell'Oscura Legione in gioco. Questa non è considerata un'Azione d'Attacco.",
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 4,
@@ -5185,7 +5185,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": ["Ferita automatica se interviene", "Solo in combattimento Corpo a Corpo"]
             }
         ],
-        "testo_carta": "GIOCABILE SU UN TUO GUERRIERO AL COSTO DI UN'AZIONE. QUESTA CARTA RIMANE IN GIOCO. Muovi il guerriero dietro alla tua Squadra/Schieramento. Ogni volta che un avversario decide di attaccare i guerrieri sul fronte di Sparando, egli può intervenire prendendo il posto del difensore designato. Se interviene, al termine del combattimento, sarà automaticamente ferito. Se muore a causa di questa ferita l'avversario guadagna normalmente i punti.",
+        "testo_carta": "GIOCABILE SU UN TUO GUERRIERO AL COSTO DI UN'AZIONE. QUESTA CARTA RIMANE IN GIOCO. Muovi il guerriero dietro alla tua Squadra. Ogni volta che un avversario decide di attaccare i guerrieri sul fronte Sparando, egli può intervenire prendendo il posto del difensore designato. Se interviene, al termine del combattimento, sarà automaticamente ferito. Se muore a causa di questa ferita l'avversario guadagna normalmente i punti.",
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 6,
@@ -5251,7 +5251,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": []
             }
         ],
-        "testo_carta": "GIOCABILE SU UN GUERRIERO IMPRIGIONATO AL COSTO DI DUE AZIONi. Il guerriero riesce a fuggire. Riprendi il tuo guerriero in mano.",
+        "testo_carta": "GIOCABILE SU UN TUO GUERRIERO IMPRIGIONATO AL COSTO DI DUE AZIONI. Il guerriero riesce a fuggire. Riprendi il tuo guerriero in mano.",
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 1,
@@ -5317,7 +5317,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": ["Bersaglio alleato", "Non si possono giocare altre carte"]
             }
         ],
-        "testo_carta": "GIOCABILE DURANTE UN COMBATTIMENTO SU UN GUERRIERO CHE UTILIZZA UN'ARMA DA CORPO A CORPO. Il guerriero scivola e colpisce un guerriero alleato nella squadra o nello schieramento del giocatore che utilizzava l'arma. Il giocatore che gioca questa carta sceglie il bersaglio. La vittima non ottiene guadagni punto non si possono giocare altre carte durante il combattimento.",
+        "testo_carta": "GIOCABILE DURANTE UN COMBATTIMENTO SU UN GUERRIERO CHE UTILIZZA UN'ARMA DA CORPO A CORPO. Il guerriero scivola e colpisce un guerriero alleato nella Squadra o nello Schieramento del giocatore che utilizzava l'arma. Il giocatore che gioca questa carta sceglie il bersaglio. La vittima non risponde al fuoco. Guerrieri uccisi in questo modo non fanno guadagnare punti e non si possono giocare altre carte durante il combattimento.",
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 4,
@@ -5350,7 +5350,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": ["Bersaglio alleato", "Non si possono giocare altre carte"]
             }
         ],
-        "testo_carta": "GIOCABILE DURANTE UN COMBATTIMENTO SU UN GUERRIERO CHE UTILIZZA UN'ARMA DA FUOCO O CORPO A CORPO. Il guerriero manca il bersaglio designato e colpisce un guerriero alleato nella squadra o nello schieramento del giocatore che utilizzava l'arma. Il giocatore che gioca questa carta sceglie il bersaglio. La vittima non risponde al fuoco e non ottieni guadagni punto non si possono giocare altre carte durante il combattimento.",
+        "testo_carta": "GIOCABILE DURANTE UN COMBATTIMENTO SU UN GUERRIERO CHE UTILIZZA UN'ARMA DA FUOCO O FUOCO/CORPO A CORPO. Il colpo manca il bersaglio designato e colpisce un guerriero alleato nella Squadra o nello Schieramento del giocatore che utilizzava l'arma. Il giocatore che gioca questa carta sceglie il bersaglio. La vittima non risponde al fuoco. Guerrieri uccisi in questo modo non fanno guadagnare punti e non si possono giocare altre carte durante il combattimento.",
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 10,
@@ -5416,7 +5416,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": ["Solo durante la difesa", "Una WARZONE per combattimento"]
             }
         ],
-        "testo_carta": "GIOCABILE IN OGNI MOMENTO. QUESTA CARTA RIMANE IN GIOCO E NON PUÒ ESSERE SCARTATA. Introducendola in gioco diventi un Grande Stratega e puoi assegnare alla tua Squadra/Schieramento una WARZONE al costo di un'azione. Possono essere introdotte anche WARZONE identiche. Quando tutti i tuoi guerrieri si difendono in un combattimento possono scegliere di difendersi in una delle WARZONE assegnate alla Squadra/Schieramento. Durante il combattimento il guerriero guadagnerà i bonus di C, S, A e V previsti per quella particolare WARZONE. Se il guerriero si difende in una WARZONE nessuno dei due combattenti potrà utilizzare effetti legati a Fortificazioni. Equipaggiamenti e guerrieri considerati Fortificazioni potranno invece essere utilizzati. Il guerriero che attacca non può usare le sue WARZONE. La Squadra potrà utilizzare solo le WARZONE assegnate alla Squadra e lo Schieramento potrà solo utilizzare quelle assegnate allo Schieramento.",
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO. QUESTA CARTA RIMANE IN GIOCO E NON PUÒ ESSERE SCARTATA. Introducendola in gioco diventi un Grande Stratega e puoi assegnare alla tua Squadra/Schieramento una WARZONE al costo di un'azione. Possono essere introdotte anche WARZONE identiche. Quando i tuoi guerrieri si difendono in un combattimento possono scegliere di difendersi in una delle WARZONE assegnate alla Squadra/Schieramento. Durante il combattimento il guerriero guadagnerà i bonus di C, S, A e V previsti per quella particolare WARZONE. Se il guerriero si difende in una WARZONE nessuno dei due combattenti potrà utilizzare effetti legati a Fortificazioni. Equipaggiamenti e guerrieri considerati Fortificazioni potranno invece essere utilizzati. Il guerriero che attacca non può usare le sue WARZONE. La Squadra potrà utilizzare solo le WARZONE assegnate alla Squadra e lo Schieramento potrà solo utilizzare quelle assegnate allo Schieramento.",
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 1,
@@ -5548,7 +5548,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": ["Non può uscire allo scoperto finché ferito", "Non utilizzabile su guerrieri che non possono andare in copertura"]
             }
         ],
-        "testo_carta": "GIOCABILE SU UN GUERRIERO FERITO AL COSTO DI UN'AZIONE. QUESTA CARTA RIMANE IN GIOCO. Metti il guerriero in copertura. Il guerriero non potrà uscire allo scoperto finché non torna sano. Non è consentito giocare questa carta su guerrieri che non possono andare in copertura.",
+        "testo_carta": "GIOCABILE SU UN GUERRIERO FERITO AL COSTO DI UN'AZIONE. QUESTA CARTA RIMANE IN GIOCO. Metti il guerriero in copertura. Il guerriero non potrà uscire allo scoperto finché non tornerà sano. Non è consentito giocare questa carta su guerrieri che non possono andare in copertura.",
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 2,
@@ -5656,7 +5656,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": ["Non può attaccare guerrieri con V inferiore"]
             }
         ],
-        "testo_carta": "GIOCABILE SU OGNI DOOMTROOPER IN OGNI MOMENTO. QUESTA CARTA RIMANE IN GIOCO. Il guerriero diventa un membro della Bauhaus in aggiunta al precedente legame. Il guerriero guadagna un +2 in C e S ma non potrà mai attaccare un guerriero con una V inferiore alla sua.",
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO SU UN DOOMTROOPER. QUESTA CARTA RIMANE IN GIOCO. Il guerriero diventa un membro della Bauhaus in aggiunta al precedente legame. Il guerriero guadagna un + 2 in C e S ma non potrà mai attaccare un guerriero con una V inferiore alla sua.",
         "keywords": [],
         "restrizioni": ["Solo Doomtrooper"],
         "valore_strategico": 6,
@@ -5698,7 +5698,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": ["Non può attaccare guerrieri con V inferiore"]
             }
         ],
-        "testo_carta": "GIOCABILE SU OGNI DOOMTROOPER NON CYBERTRONIC IN OGNI MOMENTO. QUESTA CARTA RIMANE IN GIOCO. Il guerriero diventa un membro del Clan Imperiale in aggiunta al precedente legame. Il guerriero guadagna un +2 in C e S. Il guerriero non è comunque legato (affiliato) alla Corporazione Imperiale",
+        "testo_carta": "GIOCABILE SU OGNI DOOMTROOPER NON CYBERTRONIC IN OGNI MOMENTO. QUESTA CARTA RIMANE IN GIOCO. Il guerriero è considerato un MEMBRO DEL CLAN Imperiale e guadagna un + 2 in C e S. Il guerriero non è comunque legato (affiliato) alla Corporazione Imperiale.",
         "keywords": [],
         "restrizioni": ["Solo Doomtrooper"],
         "valore_strategico": 6,
@@ -5731,7 +5731,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": ["Il CORNA DI LEGAME del nuovo possessore è irrilevante", "Scarta questa carta dopo l'uso"]
             }
         ],
-        "testo_carta": "GIOCABILE SU UN GUERRIERO AL COSTO DI UN'AZIONE. QUESTA CARTA RIMANE IN GIOCO. Questo guerriero può impossessarsi di una carta Equipaggiamento che sta per essere scartata e assegnarla ad un guerriero nella sua Squadra/Schieramento. Il CORNA DI LEGAME del nuovo possessore è irrilevante. Scarta questa carta dopo l'uso.",
+        "testo_carta": "GIOCABILE SU UN GUERRIERO AL COSTO DI UN'AZIONE. Questo guerriero può impossessarsi di una carta Equipaggiamento che sta per essere scartata e assegnarla ad un guerriero nella sua Squadra / Schieramento. Il guerriero che riceve l'equipaggiamento deve poterlo utilizzare. Scarta questa carta dopo l'uso.",
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 10,
@@ -5863,7 +5863,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": ["Colpisce una sola carta Equipaggiamento per volta"]
             }
         ],
-        "testo_carta": "GIOCABILE IN OGNI MOMENTO IMMEDIATAMENTE DOPO CHE UNA CARTA EQUIPAGGIAMENTO È STATA GIOCATA. ELIMINA QUESTA CARTA DAL GIOCO DOPO L'USO. Annulla istantaneamente la carta Equipaggiamento appena giocata dall'avversario, scartandola immediatamente.",
+        "testo_carta": "GIOCABILE IMMEDIATAMENTE DOPO CHE UNA CARTA EQUIPAGGIAMENTO È STATA INTRODOTTA IN GIOCO. La carta appena giocata non ha effetto e viene scartata immediatamente.",
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 10,
@@ -5929,7 +5929,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": []
             }
         ],
-        "testo_carta": "GIOCABILE DURANTE I COMBATTIMENTI. L'attaccante può scegliere se e quale Warzone utilizzare di quelle a disposizione dei difensori.",
+        "testo_carta": "GIOCABILE DURANTE I COMBATTIMENTI. L'attaccante può scegliere se e quale Warzone utilizzare di quelli a disposizione dei difensori.",
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 1,
@@ -5962,7 +5962,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": []
             }
         ],
-        "testo_carta": "GIOCABILE SU UN DOOMTROOPER IMMEDIATAMENTE DOPO CHE HA UCCISO UN GUERRIERO CON UNA CARATTERISTICA V MAGGIORE. QUESTA CARTA RIMANE IN GIOCO ASSOCIATA AL GUERRIERO. Il guerriero guadagna un +1 in C, S e A. Un guerriero può avere più di un Attestato.",
+        "testo_carta": "GIOCABILE SU UN DOOMTROOPER IMMEDIATAMENTE DOPO CHE HA UCCISO UN GUERRIERO CON UN VALORE SUPERIORE AL SUO. QUESTA CARTA RIMANE IN GIOCO ASSOCIATA AL GUERRIERO. Il guerriero guadagna un + 1 in C, S e A. Un guerriero può avere più di un Attestato.",
         "keywords": [],
         "restrizioni": ["Solo Doomtroopers"],
         "valore_strategico": 3,
@@ -6028,7 +6028,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": []
             }
         ],
-        "testo_carta": "GIOCABILE SU UN DOOMTROOPER CON VALORE PARI A 4 O MENO AL COSTO DI 2 AZIONI. QUESTA CARTA RIMANE IN GIOCO. Il guerriero specializzato raddoppia i suoi valori di C, S, A e V. Eventuali bonus o modifiche non vengono raddoppiati",
+        "testo_carta": "GIOCABILE SU OGNI DOOMTROOPER CON VALORE PARI A 4, O MENO, AL COSTO DI DUE AZIONI. QUESTA CARTA RIMANE IN GIOCO. Il guerriero specializzato raddoppia i suoi valori di base C, S, A e V. Eventuali bonus o modifiche non vanno raddoppiate.",
         "keywords": [],
         "restrizioni": ["Solo Doomtroopers"],
         "valore_strategico": 8,
@@ -6358,7 +6358,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": []
             }
         ],
-        "testo_carta": "GIOCABILE SU QUALSIASI ERETICO IN OGNI MOMENTO. Questo guerriero è stato convertito alla forza del Bene e viene ora considerato un Doomtrooper non affiliato. Tutte le carte dell'Oscura Legione assegnate vengono scartate. Questa carta cancella l'effetto di CORROTTO DALL'OSCURITÀ e CORROTTO DAL MALE.",
+        "testo_carta": "GIOCABILE SU QUALSIASI ERETICO IN OGNI MOMENTO. Questo guerriero è stato convertito alla forze del Bene e viene ora considerato un Doomtrooper non affiliato. Tutte le carte dell'Oscura Legione assegnate vengono scartate. Questa carta cancella l'effetto di CORROTTO DALL'OSCURITÀ e CORROTTO DAL MALE",
         "keywords": [],
         "restrizioni": ["Solo Eretici"],
         "valore_strategico": 1,
@@ -7249,7 +7249,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": []
             }
         ],
-        "testo_carta": "GIOCABILE DURANTE IL COMBATTIMENTO SU UN GUERRIERO AL QUALE E' STATA ASSEGNATA UNA CARTA DELL'OSCURA SIMMETRIA. Tutti i modificatori positivi a C, S o A relativi alla carta dell'Oscura Simmetria diventano negativi nel corso di questo combattimento. I valori non possono comunque scendere al di sotto di 0.",
+        "testo_carta": "GIOCABILE DURANTE IL COMBATTIMENTO SU UN GUERRIERO AL QUALE E' STATA ASSEGNATA UNA CARTA DELL'OSCURA SIMMETRIA. Tutti i modificatori positivi alla C, S o A relativi alla carta dell'Oscura Simmetria diventano negativi nel corso di questo combattimento. I valori non possono comunque scendere al di sotto di 0.",
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 1,
@@ -7348,7 +7348,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": []
             }
         ],
-        "testo_carta": "GIOCABILE IMMEDIATAMENTE DOPO LA MORTE DI UN DOOMTROOPER DI UN ALTRO GIOCATORE. Il guerriero dell'altro giocatore viene miracolosamente salvato e ripristinato allo status che aveva prima del combattimento. Assegna questa carta al Doomtrooper: nel periodo in cui questa carta rimane assegnata, il guerriero non potrà attaccare i tuoi Doomtrooper.",
+        "testo_carta": "GIOCABILE IMMEDIATAMENTE DOPO LA MORTE DI UN DOOMTROOPER DI UN ALTRO GIOCATORE. Il guerriero dell'altro giocatore viene miracolosamente salvato e ripristinato allo status che aveva prima del combattimento. Assegna questa carta al Doomtrooper: nel periodo in cui questa carta rimane assegnata, il guerriero non potrà più attaccare i tuoi Doomtroopers.",
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 1,
@@ -7579,7 +7579,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": []
             }
         ],
-        "testo_carta": "GIOCABILE SU UNA TUA WARZONE IN OGNI MOMENTO. I guerrieri non possono più attaccarTI anche se sei senza guerrieri e guadagnare Punti Promozione. Possono ancora attaccarti per guadagnare Punti Destino. Elimina questa carta quando un guerriero viene introdotto nella tua Squadra o Schieramento.",
+        "testo_carta": "GIOCABILE SU UNA TUA WARZONE IN OGNI MOMENTO. I guerrieri non possono più attaccare TE anche se sei senza guerrieri e guadagnare Punti Promozione. Possono ancora attaccarti per guadagnare Punti destino. Elimina questa carta quando un guerriero viene introdotto nella tua Squadra o Schieramento.",
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 1,
@@ -7678,7 +7678,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": []
             }
         ],
-        "testo_carta": "GIOCABILE IN OGNI MOMENTO SU QUALSIASI GIOCATORE. Il giocatore deve sostituire tutte le carte in mano con un identico numero di carte prelevate dal fondo del suo mazzo di carte da pescare (le carte sostituite devono essere messe in fondo al mazzo di carte da pescare).",
+        "testo_carta": "GIOCABILE IN OGNI MOMENTO SU QUALSIASI GIOCATORE. Il giocatore deve sostituire tutte la carte in mano con un identico numero di carte prelevate dal fondo del suo mazzo di carte da pescare (le carte sostituite devono essere messe in fondo al mazzo di carte da pescare)",
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 1,
@@ -7790,7 +7790,7 @@ DATABASE_SPECIALI = {
         "nome": "Qualita Superiore",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Equipaggiamento",
         "durata": "Permanente",
@@ -7810,7 +7810,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": []
             }
         ],
-        "testo_carta": "ASSOCIABILE A UNA CARTA EQUIPAGGIAMENTO AL COSTO DI UN'AZIONE. La carta Equipaggiamento non può venire scartata se prima non viene scartata questa carta.",
+        "testo_carta": "ASSOCIABILE A UNA CARTA EQUIPAGGIAMENTO AL COSTO DI UN'AZIONE. La carta Equipaggiamento non può venire scartata sa prima non viene scartata questa carta.",
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 1,
@@ -7823,7 +7823,7 @@ DATABASE_SPECIALI = {
         "nome": "Corto Circuito",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Tutti i Guerrieri",
         "durata": "Istantanea",
@@ -7856,7 +7856,7 @@ DATABASE_SPECIALI = {
         "nome": "Tecnologia Scadente",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Guerriero Avversario",
         "durata": "Permanente",
@@ -8058,7 +8058,7 @@ DATABASE_SPECIALI = {
         "nome": "Sara Fatto, Eccellenza",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Guerriero della Fratellanza",
         "durata": "Permanente",
@@ -8126,7 +8126,7 @@ DATABASE_SPECIALI = {
         "nome": "Amnesia",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Guerriero Proprio",
         "durata": "Permanente",
@@ -8456,7 +8456,7 @@ DATABASE_SPECIALI = {
         "nome": "Colpo Grosso",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Giocatore Avversario",
         "durata": "Istantanea",
@@ -8489,7 +8489,7 @@ DATABASE_SPECIALI = {
         "nome": "Corruzione",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Guerriero Avversario",
         "durata": "Durante questo Combattimento",
@@ -8522,7 +8522,7 @@ DATABASE_SPECIALI = {
         "nome": "Cosa Abbiamo Qui?",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Guerriero Proprio",
         "durata": "Istantanea",
@@ -8588,7 +8588,7 @@ DATABASE_SPECIALI = {
         "nome": "Eliminato!",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Giocatore Avversario",
         "durata": "Istantanea",
@@ -8654,7 +8654,7 @@ DATABASE_SPECIALI = {
         "nome": "Etichette Scambiate",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Guerriero Proprio",
         "durata": "Istantanea",
@@ -8687,7 +8687,7 @@ DATABASE_SPECIALI = {
         "nome": "Fuga Precipitosa",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Guerriero Proprio",
         "durata": "Istantanea",
@@ -8753,7 +8753,7 @@ DATABASE_SPECIALI = {
         "nome": "Fuoco Di Sbarramento",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Tutti i Guerrieri",
         "durata": "Fino Fine Turno",
@@ -8786,7 +8786,7 @@ DATABASE_SPECIALI = {
         "nome": "Furto",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Reliquia",
         "durata": "Istantanea",
@@ -8819,7 +8819,7 @@ DATABASE_SPECIALI = {
         "nome": "Giochiamo?",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Giocatore",
         "durata": "Istantanea",
@@ -8905,7 +8905,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": []
             }
         ],
-        "testo_carta": "VELENO. ASSEGNABILE A UN MORTIFICATOR. Se il Mortificator sopravvive a un combattimento Corpo a Corpo, subito dopo il combattimento puoi rimuovere questa carta dal gioco per uccidere automaticamente il suo avversario (anche se non era ferito). Guadagni i Punti normalmente.",
+        "testo_carta": "VELENO. ASSEGNABILE A UN MORTIFICATOR. Se il Mortificator sopravvive a un combattimento Corpo a Corpo, subito dopo il combattimento puoi rimuovere questa carta dal gioco per uccidere automaticamente il suo avversario (anche se non era neppure ferito). Guadagni i Punti normalmente.",
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 1,
@@ -9050,7 +9050,7 @@ DATABASE_SPECIALI = {
         "nome": "Joker!",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Carta in gioco",
         "durata": "Permanente",
@@ -9083,7 +9083,7 @@ DATABASE_SPECIALI = {
         "nome": "La Regola Del Quattro",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Giocatore",
         "durata": "Permanente",
@@ -9215,7 +9215,7 @@ DATABASE_SPECIALI = {
         "nome": "Mercato In Ribasso",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Giocatore",
         "durata": "Continua",
@@ -9281,7 +9281,7 @@ DATABASE_SPECIALI = {
         "nome": "Mordi La Polvere",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Guerriero Avversario",
         "durata": "Istantanea",
@@ -9314,7 +9314,7 @@ DATABASE_SPECIALI = {
         "nome": "Non Chiamatemi!",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Guerriero Proprio",
         "durata": "Permanente",
@@ -9347,7 +9347,7 @@ DATABASE_SPECIALI = {
         "nome": "Occasioni Perdute",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Giocatore",
         "durata": "Continua",
@@ -9380,7 +9380,7 @@ DATABASE_SPECIALI = {
         "nome": "Occhio Vigile",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Giocatore",
         "durata": "Permanente",
@@ -9446,7 +9446,7 @@ DATABASE_SPECIALI = {
         "nome": "Pensaci Bene",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Guerriero Avversario",
         "durata": "Durante questo Combattimento",
@@ -9479,7 +9479,7 @@ DATABASE_SPECIALI = {
         "nome": "Prendi Questo!",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Tutti i Guerrieri",
         "durata": "Istantanea",
@@ -9512,7 +9512,7 @@ DATABASE_SPECIALI = {
         "nome": "Provate A Fermarmi!",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Guerriero Proprio",
         "durata": "Permanente",
@@ -9545,7 +9545,7 @@ DATABASE_SPECIALI = {
         "nome": "Riprovaci",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Giocatore",
         "durata": "Istantanea",
@@ -9644,7 +9644,7 @@ DATABASE_SPECIALI = {
         "nome": "Segreto",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Giocatore",
         "durata": "Permanente",
@@ -9677,7 +9677,7 @@ DATABASE_SPECIALI = {
         "nome": "Signore Dei Travestimenti",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Guerriero Proprio",
         "durata": "Istantanea",
@@ -9743,7 +9743,7 @@ DATABASE_SPECIALI = {
         "nome": "Sorpresa...",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Giocatore",
         "durata": "Istantanea",
@@ -9776,7 +9776,7 @@ DATABASE_SPECIALI = {
         "nome": "Spalle Al Muro",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Entrambi i Combattenti",
         "durata": "Durante questo Combattimento",
@@ -9809,7 +9809,7 @@ DATABASE_SPECIALI = {
         "nome": "Sul Filo Del Rasoio",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Giocatore",
         "durata": "Istantanea",
@@ -9842,7 +9842,7 @@ DATABASE_SPECIALI = {
         "nome": "Trappola Esplosiva",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Guerriero Avversario",
         "durata": "Istantanea",
@@ -9974,7 +9974,7 @@ DATABASE_SPECIALI = {
         "nome": "Gung Ho",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [
             "Mishima"
         ],
@@ -10077,7 +10077,7 @@ DATABASE_SPECIALI = {
         "nome": "Comando Imperioso",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Tutti i Guerrieri Avversari",
         "durata": "Istantanea",
@@ -10110,7 +10110,7 @@ DATABASE_SPECIALI = {
         "nome": "Fiducia Nelle Armi",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Tutti i Guerrieri",
         "durata": "Fino Prossimo Turno",
@@ -10178,7 +10178,7 @@ DATABASE_SPECIALI = {
         "nome": "Illuminazione",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Guerriero Proprio",
         "durata": "Permanente",
@@ -10279,7 +10279,7 @@ DATABASE_SPECIALI = {
         "nome": "Pazzia Temporanea",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Guerriero dell'Oscura Legione",
         "durata": "Istantanea",
@@ -10347,7 +10347,7 @@ DATABASE_SPECIALI = {
         "nome": "Carneficina",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Tutti i Giocatori",
         "durata": "Istantanea",
@@ -10380,7 +10380,7 @@ DATABASE_SPECIALI = {
         "nome": "Intoccabile",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Giocatore",
         "durata": "Permanente",
@@ -10413,7 +10413,7 @@ DATABASE_SPECIALI = {
         "nome": "Tracollo Economico",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Tutti i Giocatori",
         "durata": "Continua",
@@ -10446,7 +10446,7 @@ DATABASE_SPECIALI = {
         "nome": "Agente Infiltrato",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Rare",
         "fazioni_permesse": [],
         "bersaglio": "Carta in gioco",
         "durata": "Istantanea",
@@ -10482,7 +10482,7 @@ DATABASE_SPECIALI = {
         "nome": "Maledetto",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Giocatore",
         "durata": "Permanente",
@@ -10517,7 +10517,7 @@ DATABASE_SPECIALI = {
         "nome": "Pentimento",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Rare",
         "fazioni_permesse": [],
         "bersaglio": "Eretico",
         "durata": "Istantanea",
@@ -10550,7 +10550,7 @@ DATABASE_SPECIALI = {
         "nome": "Presagi Di Vittoria",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Giocatore",
         "durata": "Istantanea",
@@ -10585,7 +10585,7 @@ DATABASE_SPECIALI = {
         "nome": "Raccomandazione",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [
             "Capitol"
         ],
@@ -10622,7 +10622,7 @@ DATABASE_SPECIALI = {
         "nome": "Raffica Di Vento",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Rare",
         "fazioni_permesse": [],
         "bersaglio": "Veicolo",
         "durata": "Istantanea",
@@ -10655,7 +10655,7 @@ DATABASE_SPECIALI = {
         "nome": "Reputazione",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Rare",
         "fazioni_permesse": [],
         "bersaglio": "Guerriero Proprio",
         "durata": "Permanente",
@@ -10690,7 +10690,7 @@ DATABASE_SPECIALI = {
         "nome": "Scudo Corruttore",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [
             "Oscura Legione"
         ],
@@ -10725,7 +10725,7 @@ DATABASE_SPECIALI = {
         "nome": "Terremoto",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Rare",
         "fazioni_permesse": [],
         "bersaglio": "Fortificazione",
         "durata": "Istantanea",
@@ -10758,7 +10758,7 @@ DATABASE_SPECIALI = {
         "nome": "Carma Negativo",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Rare",
         "fazioni_permesse": [],
         "bersaglio": "Giocatore",
         "durata": "Istantanea",
@@ -10791,7 +10791,7 @@ DATABASE_SPECIALI = {
         "nome": "Cavalierato",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [
             "Imperiale"
         ],
@@ -10828,7 +10828,7 @@ DATABASE_SPECIALI = {
         "nome": "Corporativo Shenigans",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Rare",
         "fazioni_permesse": [],
         "bersaglio": "Tutti i Giocatori",
         "durata": "Istantanea",
@@ -10870,7 +10870,7 @@ DATABASE_SPECIALI = {
         "nome": "Corrotto Dal Male",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Rare",
         "fazioni_permesse": [
             "Oscura Legione"
         ],
@@ -10905,7 +10905,7 @@ DATABASE_SPECIALI = {
         "nome": "Decisione Disperata",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Rare",
         "fazioni_permesse": [],
         "bersaglio": "Carta in gioco",
         "durata": "Istantanea",
@@ -10938,7 +10938,7 @@ DATABASE_SPECIALI = {
         "nome": "Dono Del Destino",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Giocatore",
         "durata": "Istantanea",
@@ -10973,7 +10973,7 @@ DATABASE_SPECIALI = {
         "nome": "Efficienza Incredibile",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Rare",
         "fazioni_permesse": [],
         "bersaglio": "Giocatore",
         "durata": "Istantanea",
@@ -11008,7 +11008,7 @@ DATABASE_SPECIALI = {
         "nome": "Empatia Elementare",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [
             "Fratellanza"
         ],
@@ -11045,7 +11045,7 @@ DATABASE_SPECIALI = {
         "nome": "Essenza Di Purezza",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Rare",
         "fazioni_permesse": [
             "Fratellanza"
         ],
@@ -11093,7 +11093,7 @@ DATABASE_SPECIALI = {
         "nome": "Essenza Di Virtu",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Rare",
         "fazioni_permesse": [
             "Fratellanza"
         ],
@@ -11141,7 +11141,7 @@ DATABASE_SPECIALI = {
         "nome": "Impantanato",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Rare",
         "fazioni_permesse": [],
         "bersaglio": "Giocatore Avversario",
         "durata": "Istantanea",
@@ -11174,7 +11174,7 @@ DATABASE_SPECIALI = {
         "nome": "Ingranaggio Nella Ruota",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [
             "Bauhaus"
         ],
@@ -11211,7 +11211,7 @@ DATABASE_SPECIALI = {
         "nome": "Ispirazione Divina",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Rare",
         "fazioni_permesse": [],
         "bersaglio": "Giocatore",
         "durata": "Istantanea",
@@ -11247,7 +11247,7 @@ DATABASE_SPECIALI = {
         "nome": "Agente Sovversivo",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [
             "Bauhaus",
             "Mishima",
@@ -11292,7 +11292,7 @@ DATABASE_SPECIALI = {
         "nome": "Riassegnato",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Qualsiasi Guerriero",
         "durata": "Istantanea",
@@ -11325,7 +11325,7 @@ DATABASE_SPECIALI = {
         "nome": "Affare Urgente",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Tutti i Giocatori",
         "durata": "Permanente",
@@ -11362,7 +11362,7 @@ DATABASE_SPECIALI = {
         "nome": "Amnistia",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Tutti i Guerrieri",
         "durata": "Istantanea",
@@ -11395,7 +11395,7 @@ DATABASE_SPECIALI = {
         "nome": "Avamposto Di Marte Turf",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [
             "Capitol"
         ],
@@ -11434,7 +11434,7 @@ DATABASE_SPECIALI = {
         "nome": "Avamposto Di Venere Turf",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [
             "Bauhaus"
         ],
@@ -11473,7 +11473,7 @@ DATABASE_SPECIALI = {
         "nome": "Avamposto Stellare Turf",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [
             "Imperiale"
         ],
@@ -11512,7 +11512,7 @@ DATABASE_SPECIALI = {
         "nome": "Esecuzione Sommaria",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [],
         "bersaglio": "Guerriero Proprio",
         "durata": "Istantanea",
@@ -11547,7 +11547,7 @@ DATABASE_SPECIALI = {
         "nome": "Reclutato",
         "valore": None,
         "tipo": "Speciale",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [
             "Bauhaus",
             "Mishima",

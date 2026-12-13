@@ -79,7 +79,7 @@ DATABASE_RELIQUIE = {
                 "una_volta_per_turno": False
             }
         ],
-        "set_espansione": "Inquisition",
+        "set_espansione": "Warzone",
         "testo_carta": "ASSEGNABILE AD UN GUERRIERO DELL'OSCURA LEGIONE SE SEI UN FAMOSO COLLEZIONISTA. Mentre in gioco tu puoi annullare l'effetto di un incantesimo dell'Arte appena lanciato (o scartare un incantesimo dell'Arte in gioco) scartando un tuo guerriero della Fratellanza.",
         "keywords": [],
         "valore_strategico": 1,
@@ -152,7 +152,7 @@ DATABASE_RELIQUIE = {
             }
         ],
         "set_espansione": "Inquisition",
-        "testo_carta": "ASSEGNABILE A OGNI DOOMTROOPER, SE SEI UN FAMOSO COLLEZIONISTA. ARMATURA. +4 in A. D'ora in poi il guerriero è considerato un MORTIFICATORE. Può Attaccare qualsiasi guerriero in gioco e uccide automaticamente i guerrieri che ferisce. Il guerriero mantiene l'ICONA DI LEGAME, e quando viene Attaccato si applicano le normali restrizioni. Il guerriero Attacca per primo. Se l'avversario sopravvive, può rispondere all'Attacco. Un guerriero può avere una sola ARMATURA.",
+        "testo_carta": "ASSEGNABILE A OGNI DOOMTROOPER, SE SEI UN FAMOSO COLLEZIONISTA. ARMATURA. +4 in A. D'ora in poi il guerriero è considerato un MORTIFICATOR. Può Attaccare qualsiasi guerriero in gioco e uccide automaticamente i guerrieri che ferisce. Il guerriero mantiene l'ICONA DI LEGAME, e quando viene Attaccato si applicano le normali restrizioni. Il guerriero Attacca per primo. Se l'avversario sopravvive, può rispondere all'Attacco. Un guerriero può avere una sola ARMATURA.",
         "keywords": [],
         "valore_strategico": 10,
         "quantita": 5,
@@ -368,7 +368,7 @@ DATABASE_RELIQUIE = {
             }
         ],
         "set_espansione": "Inquisition",
-        "testo_carta": "ASSEGNABILE A QUALSIASI GUERRIERO DELL'OSCURA LEGIONE, SE SEI UN FAMOSO COLLEZIONISTA. Mentre è in gioco, le carte Equipaggiamento giocate sui guerrieri dell'Oscura Legione che vengono uccisi, non sono scartate. Puoi invece mescolarle nel Tuo mazzo di carte da Pescare. Se questo guerriero viene ucciso, il suo equipaggiamento è scartato insieme a questa carta.",
+        "testo_carta": "ASSEGNABILE A QUALSIASI GUERRIERO DELL'OSCURA LEGIONE, SE SEI UN FAMOSO COLLEZIONISTA. Mentre è in gioco, le carte Equipaggiamento giocate sui Tuoi guerrieri dell'Oscura Legione che vengono uccisi, non sono scartate. Puoi invece mescolarle nel Tuo mazzo di carte da Pescare. Se questo guerriero viene ucciso, il suo equipaggiamento è scartato insieme a questa carta.",
         "keywords": [],
         "valore_strategico": 10,
         "quantita": 1,
@@ -651,7 +651,7 @@ DATABASE_RELIQUIE = {
             }
         ],
         "set_espansione": "Inquisition",
-        "testo_carta": "ASSEGNABILE A QUALSIASI GUERRIERO DELL'OSCURA LEGIONE, SE SEI UN FAMOSO COLLEZIONISTA. Al costo di tre Azioni, eliminando questa carta puoi evocare un Apostolo dalla tua Collezione. L'Apostolo è subito inserito gratis nel Tuo Schieramento",
+        "testo_carta": "PUOI ASSEGNARLA A UN GUERRIERO DELL'OSCURA LEGIONE, SE SEI UN FAMOSO COLLEZIONISTA. Puoi eliminare questa carta dal gioco al costo di tre Azioni, per invocare un APOSTOLO dalla Tua Collezione: L'APOSTOLO è subito inserito, gratis, nel Tuo Schieramento.",
         "keywords": [],
         "valore_strategico": 10,
         "quantita": 3,
@@ -695,7 +695,7 @@ DATABASE_RELIQUIE = {
     "Necromacchina": {
         "nome": "Necromacchina",
         "valore": 0,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": ["Oscura Legione"],
             "corporazioni_specifiche": [],
@@ -727,7 +727,7 @@ DATABASE_RELIQUIE = {
     "Il Falcone Dei Pellegrini": {
         "nome": "Il Falcone Dei Pellegrini",
         "valore": 0,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": [
                 "Fratellanza"
@@ -763,7 +763,7 @@ DATABASE_RELIQUIE = {
     "Meccanismo Temporale": {
         "nome": "Meccanismo Temporale",
         "valore": 0,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": [
                 "Bauhaus"

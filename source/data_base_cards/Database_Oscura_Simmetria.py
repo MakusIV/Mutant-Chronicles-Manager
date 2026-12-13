@@ -363,7 +363,7 @@ DATABASE_OSCURA_SIMMETRIA = {
                 "effetti_collaterali": []
             }
         ],	 
-        "testo_carta": "DONO DI SEMAI. Una volta per Turno, al costo di 3 Azioni, puoi ordinare a un Guerriero nemico di attaccare o di non attaccare durante il Suo Turno. Chiaramente il giocatore avversario sarà libera di agire con gli altri guerrieri in Suo possesso.",
+        "testo_carta": "DONO DI SEMAI. Una volta per Turno, al costo di 3 Azioni, puoi ordinare a un guerriero nemico di attaccare o di non attaccare durante il Suo Turno. Chiaramente il giocatore avversario sarà libero di agire con gli altri guerrieri in Suo possesso.",
         "keywords": ["Seguace di Semai"],
         "restrizioni": ["Solo Seguaci di Semai"],
         "corruzione_applicata": {},
@@ -548,7 +548,7 @@ DATABASE_OSCURA_SIMMETRIA = {
                 "effetti_collaterali": ["Tutti i guerrieri in gioco subiscono danno"]
             }
         ],	 
-        "testo_carta": "DONO DI MUAWIJHE. Una volta per Turno, al costo di un'Azione, questo guerriero può invocare il VENTO DELLA PAZZIA. Invocare il Vento non viene considerato un'Azione d'Attacco. Per ogni 5D spesi, è inflitto un Punto Danno su ogni guerriero in gioco, incluso l'Evocatore. Se i Punti Danno eguagliano o superano A, allora il guerriero è ferito.",
+        "testo_carta": "DONO DI MUAWIJHE. Una volta per Turno, al costo di un'Azione, questo guerriero può invocare il VENTO DELLA PAZZIA. Invocare il Vento non viene considerata un'Azione d'Attacco. Per ogni 5D spesi, è inflitto un Punto Danno su ogni guerriero in gioco, incluso l'Evocatore. Se i Punti Danno eguagliano o superano A, allora il guerriero è ferito.",
         "keywords": ["Seguace di Muawijhe"],
         "restrizioni": ["Solo Seguaci di Muawijhe"],
         "corruzione_applicata": {},
@@ -1131,7 +1131,7 @@ DATABASE_OSCURA_SIMMETRIA = {
                 "effetti_collaterali": []
             }
         ],	 
-        "testo_carta": "DONO DELL'OSCURA SIMMETRIA. PUÒ SOLO ESSERE ASSEGNATA AGLI ERETICI. L'Eretico guadagna un +5 in C, S, A e V.",
+        "testo_carta": "DONO DEL'OSCURA SIMMETRIA. PUÒ SOLO ESSERE ASSEGNATA AGLI ERETICI. L'Eretico guadagna un +5 in C, S, A e V.",
         "keywords": ["Eretico"],
         "restrizioni": ["Solo Eretici"],
         "corruzione_applicata": {},
@@ -1295,7 +1295,7 @@ DATABASE_OSCURA_SIMMETRIA = {
         "costo_destino": "3 Azioni",
         "tipo": "Dono degli Apostoli",
         "apostolo_padre": "Demnogonis",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [
             "Oscura Legione"
         ],
@@ -1342,7 +1342,7 @@ DATABASE_OSCURA_SIMMETRIA = {
         "costo_destino": "",
         "tipo": "Dono dell'Oscura Simmetria",
         "apostolo_padre": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [
             "Oscura Legione"
         ],
@@ -1382,7 +1382,7 @@ DATABASE_OSCURA_SIMMETRIA = {
         "costo_destino": "",
         "tipo": "Dono dell'Oscura Simmetria",
         "apostolo_padre": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [
             "Oscura Legione"
         ],
@@ -1445,7 +1445,7 @@ DATABASE_OSCURA_SIMMETRIA = {
                 "effetti_collaterali": []
             }
         ],
-        "testo_carta": "DONO DI ILIAN. Puoi modificare il valore delle caratteristiche di base C, S e A a tuo piacimento a patto che la somma dei tre numeri modificati sia uguale alla somma dei valori originali. Nessun valore può essere negativo.",
+        "testo_carta": "DONO DI ILIAN. Puoi modificare il valore delle caratteristica di base C, S e A a tuo piacimento a patto che la somma dei tre numeri modificati sia eguale alla somma dei valori originali. Nessun valore può essere negativo.",
         "keywords": [
             "Seguace di Ilian"
         ],
@@ -1467,7 +1467,7 @@ DATABASE_OSCURA_SIMMETRIA = {
         "costo_destino": "",
         "tipo": "Dono degli Apostoli",
         "apostolo_padre": "Demnogonis",
-        "rarity": "Common",
+        "rarity": "Rare",
         "fazioni_permesse": [
             "Oscura Legione"
         ],
@@ -1514,7 +1514,7 @@ DATABASE_OSCURA_SIMMETRIA = {
         "costo_destino": "",
         "tipo": "Dono degli Apostoli",
         "apostolo_padre": "Algeroth",
-        "rarity": "Common",
+        "rarity": "Rare",
         "fazioni_permesse": [
             "Oscura Legione"
         ],
@@ -1538,7 +1538,7 @@ DATABASE_OSCURA_SIMMETRIA = {
                 "effetti_collaterali": []
             }
         ],
-        "testo_carta": "DONO DI ALGEROTH. Può solo essere assegnato a un Nefarita di Algeroth. I Doomtroopers uccisi dal Nefarita diventano Legionari Non Morti sotto il Tuo controllo. Scarta il guerriero, esamina la Tua Collezione e metti un Legionario Non Morto direttamente nel Tuo Schieramento. Se non hai nessuna carta per rappresentarlo perdi questa possibilità.",
+        "testo_carta": "DONO DI ALGEROTH. Può solo essere assegnato a un Nefarita di Algeroth. I Doomtroopers uccisi dal Nefarita diventano Legionari Non Morti sotto il Tuo controllo. Scarta il guerriero, esamina la Tua Collezione e metti un Legionario Non Morto direttamente nel Tuo Schieramento. Se non hai nessun carta per rappresentarlo perdi questa possibilità.",
         "keywords": [],
         "restrizioni": [
             "Solo Nefarita",
@@ -1559,7 +1559,7 @@ DATABASE_OSCURA_SIMMETRIA = {
         "costo_destino": "",
         "tipo": "Dono degli Apostoli",
         "apostolo_padre": "Ilian",
-        "rarity": "Common",
+        "rarity": "Rare",
         "fazioni_permesse": [
             "Oscura Legione"
         ],
@@ -1603,7 +1603,7 @@ DATABASE_OSCURA_SIMMETRIA = {
         "costo_destino": "",
         "tipo": "Dono degli Apostoli",
         "apostolo_padre": "Semai",
-        "rarity": "Common",
+        "rarity": "Rare",
         "fazioni_permesse": [
             "Oscura Legione"
         ],
@@ -1647,7 +1647,7 @@ DATABASE_OSCURA_SIMMETRIA = {
         "costo_destino": "",
         "tipo": "Dono degli Apostoli",
         "apostolo_padre": "Semai",
-        "rarity": "Common",
+        "rarity": "Rare",
         "fazioni_permesse": [
             "Oscura Legione"
         ],
@@ -1689,7 +1689,7 @@ DATABASE_OSCURA_SIMMETRIA = {
         "costo_destino": "",
         "tipo": "Dono degli Apostoli",
         "apostolo_padre": "Ilian",
-        "rarity": "Common",
+        "rarity": "Rare",
         "fazioni_permesse": [
             "Oscura Legione"
         ],
@@ -1729,7 +1729,7 @@ DATABASE_OSCURA_SIMMETRIA = {
         "costo_destino": "",
         "tipo": "Dono degli Apostoli",
         "apostolo_padre": "Algeroth",
-        "rarity": "Common",
+        "rarity": "Rare",
         "fazioni_permesse": [
             "Oscura Legione"
         ],
@@ -1773,7 +1773,7 @@ DATABASE_OSCURA_SIMMETRIA = {
         "costo_destino": "",
         "tipo": "Dono degli Apostoli",
         "apostolo_padre": "Demnogonis",
-        "rarity": "Common",
+        "rarity": "Rare",
         "fazioni_permesse": [
             "Oscura Legione"
         ],
@@ -1815,7 +1815,7 @@ DATABASE_OSCURA_SIMMETRIA = {
         "costo_destino": "",
         "tipo": "Dono dell'Oscura Simmetria",
         "apostolo_padre": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "fazioni_permesse": [
             "Oscura Legione"
         ],
@@ -1855,7 +1855,7 @@ DATABASE_OSCURA_SIMMETRIA = {
         "costo_destino": "",
         "tipo": "Dono degli Apostoli",
         "apostolo_padre": "Algeroth",
-        "rarity": "Common",
+        "rarity": "Rare",
         "fazioni_permesse": [
             "Oscura Legione"
         ],

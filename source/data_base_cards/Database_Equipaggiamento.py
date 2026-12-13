@@ -38,7 +38,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Aeronave",
         "tipo_armatura": None,
         "tipo_veicolo": "Aeronave",
-        "rarity": "Common",
+        "rarity": "Rare",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -204,7 +204,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "valore_minimo_richiesto_sparare": 0,
         "meccaniche_armi": {},
         "meccaniche_veicoli": {},
-        "testo_carta": "PUÒ SOLO ESSERE ASSEGNATA A UN GUERRIERO DELL'OSCURA LEGIONE. ARMA DA CORPO A CORPO E DA FUOCO. Scarta quest'Arma dopo averla usata. Con la Granata Batteriologica il guerriero guadagna un +4 in C e S. Se l'avversario non è stato ucciso, subisce un -1 in V ogni Turno, a meno che il giocatore spenda 3D ogni Turno. Se la V del guerriero diventa zero, viene scartata la sua carta.",
+        "testo_carta": "PUÒ SOLO ESSERE ASSEGNATA A UN GUERRIERO DELL'OSCURA LEGIONE. ARMA DA CORPO A CORPO E DA FUOCO. Scarta quest'Arma dopo averla usata. Con la Granata Batteriologica il guerriero guadagna un +4 in C e S. Se l'avversario non è stato ucciso, subisce un -1 in V in ogni Turno, a meno che il giocatore spenda 3D ogni Turno. Se la V del guerriero diventa zero, viene scartata la sua carta.",
         "keywords": [],
         "set_espansione": "Base",
         "compatibilita": {
@@ -461,7 +461,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "valore_minimo_richiesto_sparare": 0,
         "meccaniche_armi": {},
         "meccaniche_veicoli": {},
-        "testo_carta": "PUÒ SOLO ESSERE ASSEGNATA A UN GUERRIERO DELL'OSCURA LEGIONE. ARMA DA FUOCO. Il guerriero guadagna un +1 in S. I guerrieri uccisi con il Shrieketh diventano Eretici sotto il Tuo controllo. Il guerriero morto è scartato. Puoi esaminare la Tua Collezione, prendere un Eretico e metterlo direttamente nel Tuo Schieramento. Se non hai una carta Eretico per rappresentarlo perdi questa possibilità.",
+        "testo_carta": "PUÒ SOLO ESSERE ASSEGNATA A UN GUERRIERO DELL'OSCURA LEGIONE. ARMA DA FUOCO. Il guerriero guadagna un +1 in S. I guerrieri uccisi con il Shrieketh diventano Eretici sotto il Tuo controllo. Il guerriero morto è scartato. Puoi esaminare la Tua Collezione, prelevare un Eretico e metterlo direttamente nel Tuo Schieramento. Se non hai una carta Eretico per rappresentarlo perdi questa possibilità.",
         "keywords": ["Eretico"],
         "set_espansione": "Base",
         "compatibilita": {
@@ -1300,7 +1300,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "valore_minimo_richiesto_sparare": 0,
         "meccaniche_armi": {},
         "meccaniche_veicoli": {},
-        "testo_carta": "ASSEGNABILE A QUALSIASI GUERRIERO DELL'OSCURA LEGIONE. VEICOLO E CARRO ARMATO. Il guerriero guadagna un +5 in C, S, A e V. Gli avversari feriti dall'Hellblaster sono automaticamente uccisi. Spendendo un'Azione, puoi scartare una Fortificazione in gioco. Puoi spendere più di un'azione in questo modo.",
+        "testo_carta": "ASSEGNABILE A QUALSIASI GUERRIERO DELL'OSCURA LEGIONE. VEICOLO E CARRO ARMATO. Un guerriero può avere un solo VEICOLO. Il guerriero guadagna un +5 in C, S, A e V, ma non può usare altre CARTE Equipaggiamento.",
         "keywords": [],
         "set_espansione": "Inquisition",
         "compatibilita": {
@@ -1601,7 +1601,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "valore_minimo_richiesto_sparare": 0,
         "meccaniche_armi": {},
         "meccaniche_veicoli": {},
-        "testo_carta": "ASSEGNABILE A UN TUTORE. Il Tutore guadagna un +8 in C, S, A e V e può scartare il Coordinator per evitare una ferita. Ogni ferita inflitta uccide l'avversario. I guerrieri uccisi in questo modo, sono eliminati dal gioco, non solo scartati.",
+        "testo_carta": "ASSEGNABILE A UN TUTORE. IL TUTORE guadagna un +8 in C, S, A e V. può scartare il Coordinator per evitare una ferita. Ogni ferita inflitta uccide l'avversario. I guerrieri uccisi in questo modo, sono eliminati dal gioco, non solo scartati.",
         "keywords": [],
         "set_espansione": "Inquisition",
         "compatibilita": {
@@ -1620,7 +1620,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Accessorio",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 6,
             "sparare": 0,
@@ -1800,7 +1800,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "valore_minimo_richiesto_sparare": 0,
         "meccaniche_armi": {},
         "meccaniche_veicoli": {},
-        "testo_carta": "ASSEGNABILE A QUALSIASI DOOMTROOPER. È CONSIDERATA UN'ARMA DA FUOCO E DA CORPO A CORPO. Il guerriero guadagna un +2 in C e S.",
+        "testo_carta": "ASSEGNABILE A QUALSIASI DOOMTROOPER. È CONSIDERATO UN'ARMA DA FUOCO E DA CORPO A CORPO. Il guerriero guadagna un +2 in C e S.",
         "keywords": [],
         "set_espansione": "Inquisition",
         "compatibilita": {
@@ -1955,7 +1955,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Strumento",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -2022,7 +2022,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "valore_minimo_richiesto_sparare": 0,
         "meccaniche_armi": {},
         "meccaniche_veicoli": {},
-        "testo_carta": "ASSEGNABILE A QUALSIASI GUERRIERO CYBERTRONIC. ARMA DA FUOCO. MITRAGLIATRICE PESANTE. Il guerriero guadagna un +4 in S. Se il totale S del guerriero che usa l'SSW4200, è più del doppio della A del suo avversario, l'avversario ferito, è automaticamente ucciso.",
+        "testo_carta": "ASSEGNABILE A QUALSIASI GUERRIERO CYBERTRONIC. ARMA DA FUOCO. MITRAGLIATORE PESANTE. Il guerriero guadagna un +4 in S. Se il totale S del guerriero che usa l'SSW4200, è più del doppio della A del suo avversario, l'avversario ferito, è automaticamente ucciso.",
         "keywords": [],
         "set_espansione": "Inquisition",
         "compatibilita": {
@@ -2119,7 +2119,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Accessorio",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -2212,7 +2212,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Fucile di Precisione",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 2,
@@ -2600,7 +2600,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "valore_minimo_richiesto_sparare": 0,
         "meccaniche_armi": {},
         "meccaniche_veicoli": {},
-        "testo_carta": "ASSEGNABILE ALLA TUA SQUADRA AL COSTO DI UN' AZIONE. AERONAVE e VEICOLO. Può trasportare carte equipaggiamento prelevate dalla tua squadra o direttamente dalla tua mano di carte, al costo di un'Azione per carta. Le carte non hanno effetto sul Lancelot ma possono essere assegnate gratuitamente ad un guerriero (o scartate) in ogni momento. Al massimo, il Lancelot può trasportare tre carte Equipaggiamenti. Se il Lancelot viene scartato, tutto quello che trasporta viene scartato con lui.",
+        "testo_carta": "ASSEGNABILE ALLA TUA SQUADRA AL COSTO DI UN' AZIONE. AERONAVE E VEICOLO. Può trasportare carte equipaggiamento prelevate dalla tua squadra o direttamente dalla tua mano di carte, al costo di un'Azione per carta. Le carte non hanno effetto sul Lancelot ma possono essere assegnate gratuitamente a un guerriero (o scartate) in ogni momento. Al massimo, il Lancelot può trasportare tre carte Equipaggiamenti. Se il Lancelot viene scartato, tutto quello che trasporta viene scartato con lui.",
         "keywords": [],
         "set_espansione": "Warzone",
         "compatibilita": {
@@ -3122,7 +3122,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "valore_minimo_richiesto_sparare": 0,
         "meccaniche_armi": {},
         "meccaniche_veicoli": {},
-        "testo_carta": "ASSEGNABILE AD OGNI GUERRIERO CON UN V PARI A 5 O MENO. AERONAVE e VEICOLO. Un guerriero può avere assegnato solo un Veicolo. Guerrieri che utilizzano il Jet Pack non possono utilizzare altre carte equipaggiamento e non usufruscono dei bonus delle fortificazioni. I guerrieri avversari non ricevono i bonus positivi dei WARZONE.",
+        "testo_carta": "ASSEGNABILE AD OGNI GUERRIERO CON UN V PARI A 5 O MENO. AERONAVE e VEICOLO. Un guerriero può avere assegnato solo un Veicolo. Guerrieri che utilizzano il Jet Pack non possono utilizzare altre carte equipaggiamento e non usufruiscono dei bonus delle fortificazioni. I guerrieri avversari non ricevono i bonus positivi dei WARZONE.",
         "keywords": [],
         "set_espansione": "Warzone",
         "compatibilita": {
@@ -3226,7 +3226,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Carro Armato",
         "tipo_armatura": None,
         "tipo_veicolo": "Carro Armato",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -3250,7 +3250,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "valore_minimo_richiesto_sparare": 0,
         "meccaniche_armi": {},
         "meccaniche_veicoli": {},
-        "testo_carta": "ASSEGNABILE AL TUO SCHIERAMENTO AL COSTO DI UN'AZIONE. CARRO ARMATO E VEICOLO. Può trasportare fino a tre guerrieri dell'Oscura Legione. Entrare ed uscire dal REAVER costa un'azione per guerriero. I guerrieri trasportati guadagnano un +5 in A ma non possono utilizzare altre carte equipaggiamento, inoltre possono solo venir feriti da armi da FUOCO e da VEICOLI. Se il Reaver viene scartato tutti i guerrieri trasportati sono uccisi e l'avversario guadagna normalmente i punti.",
+        "testo_carta": "ASSEGNABILE AL TUO SCHIERAMENTO AL COSTO DI UN'AZIONE. CARRO ARMATO E VEICOLO. Può trasportare fino a tre guerrieri dell'Oscura Legione. Entrare ed uscire dal REAVER costa un'azione per guerriero. I guerrieri trasportati guadagnano un + 5 in A ma non possono utilizzare altre carte equipaggiamento, inoltre possono solo venir feriti da armi da FUOCO o da VEICOLI. Se il Reaver viene scartato tutti i guerrieri trasportati sono uccisi e il giocatore avversario guadagna normalmente i punti.",
         "keywords": [],
         "set_espansione": "Warzone",
         "compatibilita": {
@@ -3459,7 +3459,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "valore_minimo_richiesto_sparare": 0,
         "meccaniche_armi": {},
         "meccaniche_veicoli": {},
-        "testo_carta": "ARMATURA. PUÒ ESSERE ASSEGNATA SOLO A UN GUERRIERO DELL'OSCURA LEGIONE. Il valore base C del guerriero viene raddoppiato, il suo valore S diventa 0 e guadagna +5 in A. Il guerriero che indossa l'ARMATURA non può utilizzare altre carte Equipaggiamento.",
+        "testo_carta": "ARMATURA. PUÒ ESSERE ASSEGNATA SOLO A UN GUERRIERO DELL'OSCURA LEGIONE. Un guerriero può avere una sola ARMATURA. Il valore base C del guerriero viene raddoppiato, il suo valore S diventa 0 e guadagna +5 in A. Il guerriero che indossa l'ARMATURA non può utilizzare altre carte Equipaggiamento.",
         "keywords": [],
         "set_espansione": "Golgotha",
         "compatibilita": {
@@ -3508,7 +3508,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "valore_minimo_richiesto_sparare": 0,
         "meccaniche_armi": {},
         "meccaniche_veicoli": {},
-        "testo_carta": "ARMATURA. PUÒ ESSERE ASSEGNATA SOLO AD UN SEGUACE DI ALGEROTH. Se viene assegnata a un PRETORIAN DI BEHEMOTH il bonus in A diventa di +6 e il guerriero può ricevere i DONI DI ALGEROTH.",
+        "testo_carta": "ARMATURA. PUÒ ESSERE ASSEGNATA SOLO AD UN SEGUACE DI ALGEROTH. Un guerriero può avere una sola ARMATURA (+2 in A). Se viene assegnata a un PRETORIAN DI BEHEMOTH il bonus in A diventa di +6 e il guerriero può ricevere i DONI DI ALGEROTH.",
         "keywords": [],
         "set_espansione": "Golgotha",
         "compatibilita": {
@@ -3547,7 +3547,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "valore_minimo_richiesto_sparare": 0,
         "meccaniche_armi": {},
         "meccaniche_veicoli": {},
-        "testo_carta": "ASSEGNABILE AL TUO SCHIERAMENTO AL COSTO DI DUE AZIONI. Mentre lo specchio è in gioco puoi pagare solo la metà del costo V (arrotondato per eccesso) per introdurre i guerrieri dell'Oscura Legione, ad esclusione delle Personalità. Puoi avere un solo Specchio di Golgotha nel tuo mazzo.",
+        "testo_carta": "ASSEGNABILE AL TUO SCHIERAMENTO AL COSTO DI DUE AZIONI. Mentre lo specchio è in gioco puoi pagare solo la metà del costo V (arrotondato per eccesso) per introdurre in gioco i guerrieri dell'Oscura Legione, ad esclusione delle Personalità. Puoi avere un solo Specchio di Golgotha nel tuo mazzo.",
         "keywords": [],
         "set_espansione": "Golgotha",
         "compatibilita": {
@@ -3638,7 +3638,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Aeronave",
         "tipo_armatura": None,
         "tipo_veicolo": "Aeronave",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -3675,7 +3675,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Veleno",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -3786,7 +3786,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Veleno",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -3802,7 +3802,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "valore_minimo_richiesto_sparare": 0,
         "meccaniche_armi": {},
         "meccaniche_veicoli": {},
-        "testo_carta": "VELENO. ASSOCIABILE ALL'ARMA DI UN MORTIFICATOR. Il guerriero colpito da quest'Arma in un combattimento Corpo a Corpo non viene ferito, ma perde tutte le abilità speciali segnate sulla sua carta (non le restrizioni) e tutte le carte Speciali assegnategli che tu desideri vengano scartate.",
+        "testo_carta": "VELENO. ASSOCIABILE ALL'ARMA DI UN MORTIFICATOR. Il guerriero colpito da quest'Arma in un combattimento Corpo a Corpo non viene ferito, ma perde tutte le abilità speciali segnate sulla sua carta (non le restrizioni) e tutte le carte Speciali assegnate che tu desideri vengano scartate.",
         "keywords": [
             "Veleno"
         ],
@@ -3823,7 +3823,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Veleno",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -3860,7 +3860,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Veleno",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -3897,7 +3897,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Accessorio",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -3932,7 +3932,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Veleno",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -4039,7 +4039,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Armatura",
         "tipo_armatura": "Leggera",
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -4074,7 +4074,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Granata",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -4144,7 +4144,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Munizioni",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -4179,7 +4179,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Armatura",
         "tipo_armatura": "Speciale",
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Rare",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -4224,7 +4224,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Accessorio",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Rare",
         "statistiche": {
             "combattimento": 3,
             "sparare": 3,
@@ -4269,7 +4269,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Generico",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Rare",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -4312,7 +4312,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Artiglieria",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Rare",
         "statistiche": {
             "combattimento": 0,
             "sparare": 4,
@@ -4357,7 +4357,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Spada",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 1,
             "sparare": 0,
@@ -4394,7 +4394,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Spada",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 2,
             "sparare": 0,
@@ -4412,7 +4412,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "valore_minimo_richiesto_sparare": 0,
         "meccaniche_armi": {},
         "meccaniche_veicoli": {},
-        "testo_carta": "PUÒ SOLO ESSERE ASSEGNATA A UN DOOMTROOPER BAUHAUS (il testo dice imperiale ma è un errore, vedi faq). ARMA DA CORPO A CORPO. Il guerriero guadagna un +2 in C.",
+        "testo_carta": "PUÒ SOLO ESSERE ASSEGNATA A UN DOOMTROOPER BAUHAUS. ARMA DA CORPO A CORPO. Il guerriero guadagna un +2 in C.",
         "keywords": [],
         "set_espansione": "Base",
         "compatibilita": {
@@ -4431,7 +4431,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Carro Armato",
         "tipo_armatura": None,
         "tipo_veicolo": "Carro Armato",
-        "rarity": "Common",
+        "rarity": "Rare",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -4478,7 +4478,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Artiglieria",
         "tipo_armatura": None,
         "tipo_veicolo": "Artiglieria",
-        "rarity": "Common",
+        "rarity": "Rare",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -4535,7 +4535,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Aeronave",
         "tipo_armatura": None,
         "tipo_veicolo": "Aeronave",
-        "rarity": "Common",
+        "rarity": "Rare",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -4591,7 +4591,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Mitragliatrice Pesante",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Rare",
         "statistiche": {
             "combattimento": 0,
             "sparare": 3,
@@ -4633,7 +4633,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Aeronave",
         "tipo_armatura": None,
         "tipo_veicolo": "Aeronave",
-        "rarity": "Common",
+        "rarity": "Rare",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -4671,7 +4671,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "valore_minimo_richiesto_sparare": 0,
         "meccaniche_armi": {},
         "meccaniche_veicoli": {},
-        "testo_carta": "AERONAVE. Può essere assegnato a ogni Doomtrooper Imperiale. Un guerriero non può essere equipaggiato con più di un'Aeronave. Quando pilota questa Aeronave, S, A e V vengono raddoppiate. Quando usi il Doomlord durante il combattimento, nessun'altra Arma può essere utilizzata.",
+        "testo_carta": "AERONAVE. Può essere assegnato a ogni Doomtrooper Imperiale. Un guerriero non può essere equipaggiato con più di un'Aeronave. Quando pilota questa Aeronave, S, A e V del guerriero vengono raddoppiate. Quando usi il Doomlord durante il combattimento, nessun'altra Arma può essere utilizzata.",
         "keywords": [],
         "set_espansione": "Base",
         "compatibilita": {
@@ -4690,7 +4690,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Arma Speciale",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Rare",
         "statistiche": {
             "combattimento": 4,
             "sparare": 4,
@@ -4745,7 +4745,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Lanciafiamme",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Rare",
         "statistiche": {
             "combattimento": 0,
             "sparare": 6,
@@ -4780,7 +4780,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Mitragliatrice Pesante",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Rare",
         "statistiche": {
             "combattimento": 0,
             "sparare": 5,
@@ -4817,7 +4817,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Lancia Razzi",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Rare",
         "statistiche": {
             "combattimento": 0,
             "sparare": 3,
@@ -4862,7 +4862,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Strumento",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Rare",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -4907,7 +4907,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Spada",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 1,
             "sparare": 0,
@@ -5005,7 +5005,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": None,
         "tipo_armatura": None,
         "tipo_veicolo": "Carro Armato",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 8,
             "sparare": 8,
@@ -5056,7 +5056,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": "Fucile di Precisione",
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 4,
@@ -5101,7 +5101,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": None,
         "tipo_armatura": None,
         "tipo_veicolo": None,
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -5148,7 +5148,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": None,
         "tipo_armatura": None,
         "tipo_veicolo": "Aeronave",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 0,
@@ -5199,7 +5199,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "categoria_arma": None,
         "tipo_armatura": None,
         "tipo_veicolo": "Veicolo",
-        "rarity": "Common",
+        "rarity": "Uncommon",
         "statistiche": {
             "combattimento": 0,
             "sparare": 5,

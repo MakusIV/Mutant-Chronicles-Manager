@@ -1,0 +1,3456 @@
+{
+ "lotto": "1a",
+ "fonte": "wiki/_lavoro/confronto_db/correzioni_db.json (WIKI_LLM_DOOMTROOPER), generato il 2026-12-07; voce W057 scartata perché superata da W145 (stessa carta e campo, decisione dell'utente)",
+ "voci": [
+  {
+   "id": "W000",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Medico Da Campo",
+   "campo": "set_espansione",
+   "attuale": "Base",
+   "proposto": "Warzone",
+   "motivo": "simbolo guardato sul ritaglio dell'immagine il 2026-12-07"
+  },
+  {
+   "id": "W001",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Paparazzo",
+   "campo": "set_espansione",
+   "attuale": "Base",
+   "proposto": "Warzone",
+   "motivo": "simbolo guardato sul ritaglio dell'immagine il 2026-12-07"
+  },
+  {
+   "id": "W002",
+   "origine": "wiki",
+   "modulo": "Database_Reliquia",
+   "chiave": "Pugnale Sacrificale",
+   "campo": "set_espansione",
+   "attuale": "Inquisition",
+   "proposto": "Warzone",
+   "motivo": "simbolo guardato sul ritaglio dell'immagine il 2026-12-07"
+  },
+  {
+   "id": "W003",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Appropriazione",
+   "campo": "set_espansione",
+   "attuale": "Base",
+   "proposto": "Inquisition",
+   "motivo": "simbolo guardato sul ritaglio dell'immagine il 2026-12-07"
+  },
+  {
+   "id": "W004",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Attrazione",
+   "campo": "set_espansione",
+   "attuale": "Base",
+   "proposto": "Inquisition",
+   "motivo": "simbolo guardato sul ritaglio dell'immagine il 2026-12-07"
+  },
+  {
+   "id": "W005",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Corve",
+   "campo": "set_espansione",
+   "attuale": "Base",
+   "proposto": "Inquisition",
+   "motivo": "simbolo guardato sul ritaglio dell'immagine il 2026-12-07"
+  },
+  {
+   "id": "W006",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Dissensi Interni",
+   "campo": "set_espansione",
+   "attuale": "Base",
+   "proposto": "Inquisition",
+   "motivo": "simbolo guardato sul ritaglio dell'immagine il 2026-12-07"
+  },
+  {
+   "id": "W007",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Distratto",
+   "campo": "set_espansione",
+   "attuale": "Base",
+   "proposto": "Inquisition",
+   "motivo": "simbolo guardato sul ritaglio dell'immagine il 2026-12-07"
+  },
+  {
+   "id": "W008",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Empatia Cinetica",
+   "campo": "set_espansione",
+   "attuale": "Inquisition",
+   "proposto": "Base",
+   "motivo": "simbolo guardato sul ritaglio dell'immagine il 2026-12-07"
+  },
+  {
+   "id": "W009",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Essenza Di Integrita",
+   "campo": "set_espansione",
+   "attuale": "Inquisition",
+   "proposto": "Base",
+   "motivo": "simbolo guardato sul ritaglio dell'immagine il 2026-12-07"
+  },
+  {
+   "id": "W010",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Essenza Di Rettitudine",
+   "campo": "set_espansione",
+   "attuale": "Inquisition",
+   "proposto": "Base",
+   "motivo": "simbolo guardato sul ritaglio dell'immagine il 2026-12-07"
+  },
+  {
+   "id": "W011",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Falso",
+   "campo": "set_espansione",
+   "attuale": "Base",
+   "proposto": "Inquisition",
+   "motivo": "simbolo guardato sul ritaglio dell'immagine il 2026-12-07"
+  },
+  {
+   "id": "W012",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Ferita Mortale",
+   "campo": "set_espansione",
+   "attuale": "Base",
+   "proposto": "Inquisition",
+   "motivo": "simbolo guardato sul ritaglio dell'immagine il 2026-12-07"
+  },
+  {
+   "id": "W013",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Ferocia",
+   "campo": "set_espansione",
+   "attuale": "Base",
+   "proposto": "Inquisition",
+   "motivo": "simbolo guardato sul ritaglio dell'immagine il 2026-12-07"
+  },
+  {
+   "id": "W014",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Menzione D'Onore",
+   "campo": "set_espansione",
+   "attuale": "Base",
+   "proposto": "Inquisition",
+   "motivo": "simbolo guardato sul ritaglio dell'immagine il 2026-12-07"
+  },
+  {
+   "id": "W015",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Onorificenza",
+   "campo": "set_espansione",
+   "attuale": "Base",
+   "proposto": "Inquisition",
+   "motivo": "simbolo guardato sul ritaglio dell'immagine il 2026-12-07"
+  },
+  {
+   "id": "W016",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Rifornimenti Interrotti",
+   "campo": "set_espansione",
+   "attuale": "Base",
+   "proposto": "Inquisition",
+   "motivo": "simbolo guardato sul ritaglio dell'immagine il 2026-12-07"
+  },
+  {
+   "id": "W017",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Riserve Segrete",
+   "campo": "set_espansione",
+   "attuale": "Base",
+   "proposto": "Inquisition",
+   "motivo": "simbolo guardato sul ritaglio dell'immagine il 2026-12-07"
+  },
+  {
+   "id": "W018",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Saccheggio E Devastazione",
+   "campo": "set_espansione",
+   "attuale": "Base",
+   "proposto": "Inquisition",
+   "motivo": "simbolo guardato sul ritaglio dell'immagine il 2026-12-07"
+  },
+  {
+   "id": "W019",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Tasse",
+   "campo": "set_espansione",
+   "attuale": "Base",
+   "proposto": "Inquisition",
+   "motivo": "simbolo guardato sul ritaglio dell'immagine il 2026-12-07"
+  },
+  {
+   "id": "W020",
+   "origine": "wiki",
+   "modulo": "Database_Arte",
+   "chiave": "Barriera Elementare",
+   "campo": "testo_carta",
+   "attuale": "ARTE DEGLI ELEMENTI. INCANTESIMO PERSONALE DI COMBATTIMENTO. Per ogni 2D il Maestro guadagna un +2 in A.",
+   "proposto": "ARTE DEGLI ELEMENTI. INCANTESIMO PERSONALE DI COMBATTIMENTO. Per ogni 2D spesi, il Maestro guadagna un +2 in A.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W021",
+   "origine": "wiki",
+   "modulo": "Database_Arte",
+   "chiave": "Colpire",
+   "campo": "testo_carta",
+   "attuale": "ARTE DELLA CINETICA. INCANTESIMO PERSONALE DI COMBATTIMENTO. Per ogni D speso, il Maestro guadagna un +1 in S.",
+   "proposto": "ARTE DELLA CINETICA. INCANTESIMO PERSONALE DI COMBATTIMENTO. Per ogni punto D speso, il Maestro guadagna un +1 sulla caratteristica S.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W022",
+   "origine": "wiki",
+   "modulo": "Database_Arte",
+   "chiave": "Comandare",
+   "campo": "testo_carta",
+   "attuale": "ARTE DEL CAMBIAMENTO. GIOCABILE ALL'INIZIO DELLA TUA AZIONE D'ATTACCO AL COSTO DI 6D. Puoi forzare un guerriero nemico ad attaccare un guerriero a tua scelta. Se l'attaccante è ferito o ucciso, il possessore del guerriero guadagna il doppio di V in Punti Destino. Se il difensore è ferito o ucciso, Tu riceverai un numero di Punti Destino pari al V del guerriero. Il possessore di questo guerriero guadagna tutti i punti promozione.",
+   "proposto": "ARTE DEL CAMBIAMENTO. GIOCABILE ALL'INIZIO DELLA TUA AZIONE D'ATTACCO AL COSTO DI 6D. Puoi forzare un guerriero nemico ad attaccare un guerriero a tua scelta. Se l'attaccante è ferito o ucciso, il possessore di questo guerriero guadagna il doppio di V in Punti Destino. Se il difensore è ferito o ucciso, Tu riceverai un numero di Punti Destino pari al V di questo guerriero.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W023",
+   "origine": "wiki",
+   "modulo": "Database_Arte",
+   "chiave": "Esorcizzare Ferite",
+   "campo": "testo_carta",
+   "attuale": "ARTE DELL'ESORCISMO. INCANTESIMO DI COMBATTIMENTO. Per ogni 2D spesi, il guerriero guadagna un +1 in A o diventa immune agli effetti di un DONO DI ALGEROTH.",
+   "proposto": "ARTE DELL'ESORCISMO. INCANTESIMO DI COMBATTIMENTO. Per ogni 2D spesi, il guerriero guadagna un +1 in A o diviene immune a un DONO DI ALGEROTH.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W024",
+   "origine": "wiki",
+   "modulo": "Database_Arte",
+   "chiave": "Evocare Difesa",
+   "campo": "testo_carta",
+   "attuale": "ARTE D'EVOCAZIONE. GIOCABILE IN OGNI MOMENTO. ELIMINA QUESTA CARTA DAL GIOCO DOPO L'USO. Puoi riprendere una carta Fortificazione dal Tuo mazzo di carte Scartate e giocarla immediatamente.",
+   "proposto": "ARTE D'EVOCAZIONE. GIOCABILE IN OGNI MOMENTO. ELIMINA QUESTA CARTA DAL GIOCO DOPO L'USO. Per 3D, puoi riprendere una carta Fortificazione dal Tuo mazzo di carte Scartate e giocarla immediatamente. Oppure, spendendo 6D, puoi prenderla dal Tuo mazzo di carte da Pescare. Devi pagare il costo in D o in Azioni che è indicato sulla carta Fortificazione.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W025",
+   "origine": "wiki",
+   "modulo": "Database_Arte",
+   "chiave": "Evocare Eroe",
+   "campo": "testo_carta",
+   "attuale": "ARTE D'EVOCAZIONE. GIOCABILE IN OGNI MOMENTO. ELIMINA QUESTA CARTA DAL GIOCO DOPO L'USO. Spendendo 2D, puoi introdurre nella Tua Squadra un Doomtrooper Personalità prelevandolo dal Tuo mazzo di carte Scartate. Paghi il suo V in D. Puoi prelevarlo dal Tuo mazzo di carte da Pescare ma pagando il doppio del suo V in D. Devi pagare i punti D o le Azioni necessarie. Puoi evocare un solo guerriero.",
+   "proposto": "ARTE D'EVOCAZIONE. GIOCABILE IN OGNI MOMENTO. ELIMINA QUESTA CARTA DAL GIOCO DOPO L'USO. Spendendo 2D, puoi aggiungere un Doomtrooper Personalità dal Tuo mazzo di carte Scartate, direttamente nella Tua Squadra, pagando il Valore in D del guerriero. Oppure, prenderla dal Tuo mazzo di carte da Pescare, ma pagando il doppio del suo Valore in D.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W026",
+   "origine": "wiki",
+   "modulo": "Database_Arte",
+   "chiave": "Evocare Guerriero",
+   "campo": "testo_carta",
+   "attuale": "ARTE D'EVOCAZIONE. GIOCABILE IN OGNI MOMENTO. ELIMINA QUESTA CARTA DAL GIOCO DOPO L'USO. Spendendo 2D, puoi introdurre nella Tua Squadra un Doomtrooper non-Personalità prelevandolo dal Tuo mazzo di carte Scartate. Paghi il suo V in D. Puoi prelevarlo dal Tuo mazzo di carte da Pescare ma pagando il doppio del suo V in D. Devi pagare i punti D o le Azioni necessarie. Puoi evocare un solo guerriero.",
+   "proposto": "ARTE D'EVOCAZIONE. GIOCABILE IN OGNI MOMENTO. ELIMINA QUESTA CARTA DAL GIOCO DOPO L'USO. Spendendo 2D, puoi introdurre nella Tua Squadra un Doomtrooper non-Personalità prelevandolo dal Tuo mazzo di carte Scartate. Paga il suo V in D. Puoi prelevarlo dal Tuo mazzo di carte da Pescare, ma devi pagare il doppio del suo costo in D. Puoi evocare un solo guerriero.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W027",
+   "origine": "wiki",
+   "modulo": "Database_Arte",
+   "chiave": "Evocare Incantesimi",
+   "campo": "testo_carta",
+   "attuale": "ARTE D'EVOCAZIONE. GIOCABILE IN OGNI MOMENTO. ELIMINA QUESTA CARTA DAL GIOCO DOPO L'USO. Al costo di 2D, puoi riprendere una carta Arte dal Tuo mazzo di carte scartate, oppure al costo di 4D, prenderla dal Tuo mazzo di carte da Pescare. Devi subito pagando i Punti D o le Azioni necessarie.",
+   "proposto": "ARTE D'EVOCAZIONE. GIOCABILE IN OGNI MOMENTO. ELIMINA QUESTA CARTA DAL GIOCO DOPO L'USO. Al costo di 2D, puoi riprendere una carta Arte dal Tuo mazzo di carte Scartate, oppure, al costo di 4D, prenderla dal mazzo di carte da Pescare. Devi giocarla subito pagando i Punti D o le Azioni necessarie. L'INCANTESIMO DEV'ESSERE CONSENTITO AL MAESTRO.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W028",
+   "origine": "wiki",
+   "modulo": "Database_Arte",
+   "chiave": "Fantasma",
+   "campo": "testo_carta",
+   "attuale": "ARTE DELLA CINETICA. INCANTESIMO DI COMBATTIMENTO PERSONALE. GIOCABILE AL COSTO DI 4D. Il Maestro può assumere le sembianze di un membro della Fratellanza già in gioco per il resto della partita. Per 6D quello di un Doomtrooper, per 10D quelle di un membro dell'Oscura Legione. Il Maestro acquisisce C, S, A e V dell'originale.",
+   "proposto": "ARTE DELLA CINETICA. INCANTESIMO DI COMBATTIMENTO PERSONALE. Al costo di 4D, il Maestro può assumere le sembianze di un membro della Fratellanza già in gioco. Per 6D quelle di un Doomtrooper, per 10D quelle di un membro dell'Oscura Legione. Il Maestro acquisisce C, S, A e V dell'originale.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W029",
+   "origine": "wiki",
+   "modulo": "Database_Arte",
+   "chiave": "Fulmine Elementare",
+   "campo": "testo_carta",
+   "attuale": "ARTE DEGLI ELEMENTI. INCANTESIMO PERSONALE DI COMBATTIMENTO. Per ogni 2D il Maestro guadagna un +2 in C.",
+   "proposto": "ARTE DEGLI ELEMENTI. INCANTESIMO PERSONALE DI COMBATTIMENTO. Per ogni 2D spesi, il Maestro guadagna un +2 in C.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W030",
+   "origine": "wiki",
+   "modulo": "Database_Arte",
+   "chiave": "Invulnerabile",
+   "campo": "testo_carta",
+   "attuale": "ARTE MENTALE. GIOCABILE DURANTE IL COMBATTIMENTO. Il guerriero non può essere ferito o ucciso durante questo combattimento.",
+   "proposto": "ARTE MENTALE. Giocabile in ogni momento. Il Maestro non può essere ferito o ucciso fino all'inizio del Tuo prossimo Turno.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W031",
+   "origine": "wiki",
+   "modulo": "Database_Arte",
+   "chiave": "Ipnosi",
+   "campo": "testo_carta",
+   "attuale": "ARTE DELLA PREMONIZIONE. ASSEGNABILE IN OGNI MOMENTO. Per ogni 10D, puoi esaminare il mazzo di carte dell'avversario che dopo potrà nuovamente mescolare e tagliare il mazzo.",
+   "proposto": "ARTE DELLA PREMONIZIONE. ASSEGNABILE IN OGNI MOMENTO. Per ogni 10D, puoi esaminare il mazzo di gioco dell'avversario che dopo potrà nuovamente mescolare e tagliare il mazzo.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W032",
+   "origine": "wiki",
+   "modulo": "Database_Arte",
+   "chiave": "Levitazione",
+   "campo": "testo_carta",
+   "attuale": "ARTE DELLA CINETICA. INCANTESIMO PERSONALE DI COMBATTIMENTO. Per ogni punto D speso, le caratteristiche del Maestro C, S, A saranno incrementate di un +1.",
+   "proposto": "ARTE CINETICA. Incantesimo personale di combattimento. Per ogni punto D speso, le caratteristiche del Maestro C, S, A saranno incrementate di un +1.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W033",
+   "origine": "wiki",
+   "modulo": "Database_Arte",
+   "chiave": "Messaggio Telepatico",
+   "campo": "testo_carta",
+   "attuale": "ARTE DELLA MANIPOLAZIONE. GIOCABILE IN OGNI MOMENTO. Potrai imporre al Tuo avversario di attaccare uno specifico guerriero nel Suo prossimo Turno. Il Tuo avversario è libero di decidere l'attaccante. Se l'attacco designato, nel Turno dell'avversario, diventa proibito il Tuo avversario potrà fare quello che vuole.",
+   "proposto": "ARTE DELLA MANIPOLAZIONE. Giocabile in ogni momento. Potrai imporre al Tuo avversario di attaccare uno specifico guerriero nel Suo prossimo Turno. Il Tuo avversario è libero di decidere l'attaccante.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W034",
+   "origine": "wiki",
+   "modulo": "Database_Arte",
+   "chiave": "Premonizione Di Attacco",
+   "campo": "testo_carta",
+   "attuale": "ARTE DELLA PREMONIZIONE. INCANTESIMO DI COMBATTIMENTO. Spendi 6D per prevedere un Attacco e sfuggirgli prima che abbia inizio. L'Azione di Attacco è subito annullata. Questa carta ha effetto anche quando viene giocata contro un avversario Immune all'Arte.",
+   "proposto": "ARTE DELLA PREMONIZIONE. INCANTESIMO DI COMBATTIMENTO. Spendi 6D per prevedere un Attacco e sfuggirgli prima che abbia inizio. L'Azione di Attacco è subito annullata come le carte che modificano i combattimenti già giocate. Questa carta ha effetto anche quando viene giocata contro un avversario Immune all'Arte.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W035",
+   "origine": "wiki",
+   "modulo": "Database_Arte",
+   "chiave": "Resistenza Elementare",
+   "campo": "testo_carta",
+   "attuale": "ARTE DEGLI ELEMENTI. INCANTESIMO PERSONALE DI COMBATTIMENTO. Il Maestro guadagnaa automaticamente un +1 in A. Per ogni 2D spesi guadagna un +1 addizionale.",
+   "proposto": "ARTE DEGLI ELEMENTI. INCANTESIMO PERSONALE DI COMBATTIMENTO. Il Maestro guadagna automaticamente un +1 in A. Per ogni 2D spesi guadagna un +1 addizionale.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W036",
+   "origine": "wiki",
+   "modulo": "Database_Arte",
+   "chiave": "Risparmio",
+   "campo": "testo_carta",
+   "attuale": "ARTE MENTALE. GIOCABILE ALL'INIZIO DEL TUO TURNO. Per il resto del turno, tutti gli incantesimi lanciati da questo Maestro costeranno 1D meno di quello previsto, tenendo conto che comunque deve essere sempre speso almento un punto D",
+   "proposto": "ARTE MENTALE. GIOCABILE ALL'INIZIO DEL TUO TURNO. Per il resto del Turno, tutti gli Incantesimi lanciati da questo Maestro, costeranno 1D meno di quello previsto, tenendo conto che, comunque, deve essere sempre speso almeno un Punto D.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W037",
+   "origine": "wiki",
+   "modulo": "Database_Arte",
+   "chiave": "Velocita",
+   "campo": "testo_carta",
+   "attuale": "ARTE MENTALE. GIOCABILE DURANTE IL COMBATTIMENTO. Il Maestro colpisce per primo. Se il Maestro ferisce l'avversario, il combattimento ha termine. Altrimenti, si controlla il risultato anche per l'avversario. Quanto sopra accade solo dopo che entrambi i giocatori hanno giocato tutte le carte di modifica al combattimento.",
+   "proposto": "ARTE MENTALE. Incantesimo Personale di combattimento. Il Maestro colpisce il Suo avversario per primo. Se il Maestro lo ferisce, il combattimento termina. Altrimenti, si controlla il risultato anche per l'avversario. Quanto sopra accade solo dopo che entrambi i giocatori hanno giocato tutte le carte di modifica al combattimento.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W038",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Agente Speciale Wolfe",
+   "campo": "testo_carta",
+   "attuale": "PERSONALITÀ. Immune a tutti i Doni dell'Oscura Simmetria, compresi i Doni degli Apostoli. Non può mai diventare un Eretico. Se Wolfe viene ferito, torna immediatamente sano a meno che la ferita non lo uccida sul colpo, nel qual caso Wolfe muore normalmente.",
+   "proposto": "PERSONALITA. IMMUNE A TUTTI I DONI DELL'OSCURA SIMMETRIA, COMPRESI I DONI DEGLI APOSTOLI. Non può mai diventare un Eretico. Se Wolfe viene ferito, torna immediatamente sano a meno che la ferita uccida sul colpo, nel qual caso Wolfe muore normalmente.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "N038",
+   "origine": "normalizzazione accenti",
+   "modulo": "Database_Guerriero",
+   "chiave": "Agente Speciale Wolfe",
+   "campo": "testo_carta",
+   "attuale": "PERSONALITA. IMMUNE A TUTTI I DONI DELL'OSCURA SIMMETRIA, COMPRESI I DONI DEGLI APOSTOLI. Non può mai diventare un Eretico. Se Wolfe viene ferito, torna immediatamente sano a meno che la ferita uccida sul colpo, nel qual caso Wolfe muore normalmente.",
+   "proposto": "PERSONALITÀ. IMMUNE A TUTTI I DONI DELL'OSCURA SIMMETRIA, COMPRESI I DONI DEGLI APOSTOLI. Non può mai diventare un Eretico. Se Wolfe viene ferito, torna immediatamente sano a meno che la ferita uccida sul colpo, nel qual caso Wolfe muore normalmente.",
+   "motivo": "accento grave al posto di acuto/apostrofo/assenza (PERSONALITÀ, PUÒ, è, potrà) e spazio prima della virgola; decisione dell'utente"
+  },
+  {
+   "id": "W039",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Eva Valmonte",
+   "campo": "testo_carta",
+   "attuale": "PERSONALITÀ. Famosa attrice della Bauhaus assoldата come spia. Per ogni Azione dedicata allo spionaggio, i tuoi Doomtrooper (ma non Eva) guadagnano un +2 in C, S e A fino all'inizio del tuo prossimo turno. Per attaccare Eva l'avversario deve spendere un Punto Promozione.",
+   "proposto": "PERSONALITA. Famosa attrice della Bauhaus assoldata come spia. Per ogni Azione dedicata allo spionaggio, i tuoi Doomtrooper (ma non Eva) guadagnano un + 2 in C, S e A fino all'inizio del tuo prossimo turno. Per attaccare Eva l'avversario deve spendere un Punto Promozione.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "N039",
+   "origine": "normalizzazione accenti",
+   "modulo": "Database_Guerriero",
+   "chiave": "Eva Valmonte",
+   "campo": "testo_carta",
+   "attuale": "PERSONALITA. Famosa attrice della Bauhaus assoldata come spia. Per ogni Azione dedicata allo spionaggio, i tuoi Doomtrooper (ma non Eva) guadagnano un + 2 in C, S e A fino all'inizio del tuo prossimo turno. Per attaccare Eva l'avversario deve spendere un Punto Promozione.",
+   "proposto": "PERSONALITÀ. Famosa attrice della Bauhaus assoldata come spia. Per ogni Azione dedicata allo spionaggio, i tuoi Doomtrooper (ma non Eva) guadagnano un + 2 in C, S e A fino all'inizio del tuo prossimo turno. Per attaccare Eva l'avversario deve spendere un Punto Promozione.",
+   "motivo": "accento grave al posto di acuto/apostrofo/assenza (PERSONALITÀ, PUÒ, è, potrà) e spazio prima della virgola; decisione dell'utente"
+  },
+  {
+   "id": "W040",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Poliziotto Bauhaus",
+   "campo": "testo_carta",
+   "attuale": "Se un Doomtrooper ferisce o uccide un guerriero Bauhaus, il poliziotto può IMPRIGIONARE il Doomtrooper. Quando lo imprigioni puoi scegliere di scartare alcune o tutte le carte assegnate a associare al guerriero imprigionato sono scartate. I prigionieri non possono attaccare e non possono essere attaccati. Se il Poliziotto viene scartato o ucciso tutti i suoi prigionieri tornano nella Squadra di appartenenza.",
+   "proposto": "Se un Doomtrooper ferisce o uccide un guerriero Bauhaus, il poliziotto può IMPRIGIONARE il Doomtrooper. Quando lo imprigioni puoi scegliere di scartare alcune o tutte le carte assegnate o associate al guerriero. I prigionieri non possono attaccare o essere attaccati. Se il Poliziotto viene scartato o ucciso tutti i suoi prigionieri tornano nella Squadra di appartenenza.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W041",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Capo Squadriglia",
+   "campo": "testo_carta",
+   "attuale": "COMANDANTE (CAPITANO). Mentre è in gioco, tutti i guerrieri Capitol nella tua squadra equipaggiati con AERONAVI e tutti i guerrieri Capitol considerati AERONAVI o VEICOLI, guadagnano un +3 in C, S, A e V mentre il Capo Squadriglia non incrementa i propri valori, ma ulteriori Capi Squadriglia introdotti in gioco possono farlo.",
+   "proposto": "COMANDANTE (CAPITANO). Mentre è in gioco, tutti i guerrieri Capitol nella tua squadra equipaggiati con AERONAVI e tutti i guerrieri Capitol considerati AERONAVI o VEICOLI, guadagnano un + 3 in C, S, A e V. Il Capo Squadriglia non incrementa i propri valori, ma ulteriori Capi Squadriglia introdotti in gioco possono farlo.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W042",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Tiratore Scelto",
+   "campo": "testo_carta",
+   "attuale": "Può sparare contro ogni guerriero che sta attaccando un altro guerriero Capitol in gioco. Questo attacco viene risolto prima che venga annunciata la tattica di combattimento. Se il Tiratore Scelto sopravvive al combattimento può continuare. Se più di un Tiratore Scelto spara allo stesso bersaglio, il Difensore può scegliere l'ordine di attacco.",
+   "proposto": "Può sparare contro ogni guerriero che sta attaccando un altro guerriero Capitol in gioco. Questo attacco viene risolto prima che venga annunciata la tattica di combattimento. Se il guerriero sopravvive al Tiratore Scelto il combattimento può continuare. Se più di un Tiratore Scelto spara allo stesso bersaglio, il Difensore può scegliere l'ordine di attacco.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W043",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Il Diciannovesimo Executive",
+   "campo": "testo_carta",
+   "attuale": "PERSONALITÀ. LEADER CORPORATIVO. Non può mai prendere parte al combattimento né andare in copertura. Mentre l'Executive è in gioco tu puoi convertire ogni numero di azioni non di attacco in azioni di attacco, ma queste devono essere compiute da guerrieri Cybertronic.",
+   "proposto": "PERSONALITA. LEADER CORPORATIVO. Non può mai prendere parte al combattimento né andare in copertura. Mentre l'Executive è in gioco tu puoi convertire ogni numero di Azioni non di attacco in Azioni d'attacco, ma queste devono essere compiute da guerrieri Cybertronic.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "N043",
+   "origine": "normalizzazione accenti",
+   "modulo": "Database_Guerriero",
+   "chiave": "Il Diciannovesimo Executive",
+   "campo": "testo_carta",
+   "attuale": "PERSONALITA. LEADER CORPORATIVO. Non può mai prendere parte al combattimento né andare in copertura. Mentre l'Executive è in gioco tu puoi convertire ogni numero di Azioni non di attacco in Azioni d'attacco, ma queste devono essere compiute da guerrieri Cybertronic.",
+   "proposto": "PERSONALITÀ. LEADER CORPORATIVO. Non può mai prendere parte al combattimento né andare in copertura. Mentre l'Executive è in gioco tu puoi convertire ogni numero di Azioni non di attacco in Azioni d'attacco, ma queste devono essere compiute da guerrieri Cybertronic.",
+   "motivo": "accento grave al posto di acuto/apostrofo/assenza (PERSONALITÀ, PUÒ, è, potrà) e spazio prima della virgola; decisione dell'utente"
+  },
+  {
+   "id": "W044",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Armatura Biologica",
+   "campo": "testo_carta",
+   "attuale": "ARMATURA. PUÒ ESSERE ASSEGNATA SOLO A UN GUERRIERO DELL'OSCURA LEGIONE. Il valore base C del guerriero viene raddoppiato, il suo valore S diventa 0 e guadagna +5 in A. Il guerriero che indossa l'ARMATURA non può utilizzare altre carte Equipaggiamento.",
+   "proposto": "ARMATURA. PUO' ESSERE ASSEGNATA SOLO A UN GUERRIERO DELL'OSCURA LEGIONE. Un guerriero può avere una sola ARMATURA. Il valore base C del guerriero viene raddoppiato, il suo valore S diventa 0 e guadagna +5 in A. Il guerriero che indossa l'ARMATURA non può utilizzare altre carte Equipaggiamento.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "N044",
+   "origine": "normalizzazione accenti",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Armatura Biologica",
+   "campo": "testo_carta",
+   "attuale": "ARMATURA. PUO' ESSERE ASSEGNATA SOLO A UN GUERRIERO DELL'OSCURA LEGIONE. Un guerriero può avere una sola ARMATURA. Il valore base C del guerriero viene raddoppiato, il suo valore S diventa 0 e guadagna +5 in A. Il guerriero che indossa l'ARMATURA non può utilizzare altre carte Equipaggiamento.",
+   "proposto": "ARMATURA. PUÒ ESSERE ASSEGNATA SOLO A UN GUERRIERO DELL'OSCURA LEGIONE. Un guerriero può avere una sola ARMATURA. Il valore base C del guerriero viene raddoppiato, il suo valore S diventa 0 e guadagna +5 in A. Il guerriero che indossa l'ARMATURA non può utilizzare altre carte Equipaggiamento.",
+   "motivo": "accento grave al posto di acuto/apostrofo/assenza (PERSONALITÀ, PUÒ, è, potrà) e spazio prima della virgola; decisione dell'utente"
+  },
+  {
+   "id": "W045",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Armatura Di Behemoth",
+   "campo": "testo_carta",
+   "attuale": "ARMATURA. PUÒ ESSERE ASSEGNATA SOLO AD UN SEGUACE DI ALGEROTH. Se viene assegnata a un PRETORIAN DI BEHEMOTH il bonus in A diventa di +6 e il guerriero può ricevere i DONI DI ALGEROTH.",
+   "proposto": "ARMATURA. PUO' ESSERE ASSEGNATA SOLO AD UN SEGUACE DI ALGEROTH. Un guerriero può avere una sola ARMATURA (+2 in A). Se viene assegnata a un PRETORIAN DI BEHEMOTH il bonus in A diventa di +6 e il guerriero può ricevere i DONI DI ALGEROTH.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "N045",
+   "origine": "normalizzazione accenti",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Armatura Di Behemoth",
+   "campo": "testo_carta",
+   "attuale": "ARMATURA. PUO' ESSERE ASSEGNATA SOLO AD UN SEGUACE DI ALGEROTH. Un guerriero può avere una sola ARMATURA (+2 in A). Se viene assegnata a un PRETORIAN DI BEHEMOTH il bonus in A diventa di +6 e il guerriero può ricevere i DONI DI ALGEROTH.",
+   "proposto": "ARMATURA. PUÒ ESSERE ASSEGNATA SOLO AD UN SEGUACE DI ALGEROTH. Un guerriero può avere una sola ARMATURA (+2 in A). Se viene assegnata a un PRETORIAN DI BEHEMOTH il bonus in A diventa di +6 e il guerriero può ricevere i DONI DI ALGEROTH.",
+   "motivo": "accento grave al posto di acuto/apostrofo/assenza (PERSONALITÀ, PUÒ, è, potrà) e spazio prima della virgola; decisione dell'utente"
+  },
+  {
+   "id": "W046",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Combat Coordinator",
+   "campo": "testo_carta",
+   "attuale": "ASSEGNABILE A UN TUTORE. Il Tutore guadagna un +8 in C, S, A e V e può scartare il Coordinator per evitare una ferita. Ogni ferita inflitta uccide l'avversario. I guerrieri uccisi in questo modo, sono eliminati dal gioco, non solo scartati.",
+   "proposto": "ASSEGNABILE A UN TUTORE. IL TUTORE guadagna un +8 in C, S, A e V. può scartare il Coordinator per evitare una ferita. Ogni ferita inflitta uccide l'avversario. I guerrieri uccisi in questo modo, sono eliminati dal gioco, non solo scartati.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W047",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Doomlord Imperiale",
+   "campo": "testo_carta",
+   "attuale": "AERONAVE. Può essere assegnato a ogni Doomtrooper Imperiale. Un guerriero non può essere equipaggiato con più di un'Aeronave. Quando pilota questa Aeronave, S, A e V vengono raddoppiate. Quando usi il Doomlord durante il combattimento, nessun'altra Arma può essere utilizzata.",
+   "proposto": "AERONAVE. Può essere assegnato a ogni Doomtrooper Imperiale. Un guerriero non può essere equipaggiato con più di un'Aeronave. Quando pilota questa Aeronave, S, A e V del guerriero vengono raddoppiate. Quando usi il Doomlord durante il combattimento, nessun'altra Arma può essere utilizzata.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W048",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Granata Batteriologica",
+   "campo": "testo_carta",
+   "attuale": "PUÒ SOLO ESSERE ASSEGNATA A UN GUERRIERO DELL'OSCURA LEGIONE. ARMA DA CORPO A CORPO E DA FUOCO. Scarta quest'Arma dopo averla usata. Con la Granata Batteriologica il guerriero guadagna un +4 in C e S. Se l'avversario non è stato ucciso, subisce un -1 in V ogni Turno, a meno che il giocatore spenda 3D ogni Turno. Se la V del guerriero diventa zero, viene scartata la sua carta.",
+   "proposto": "PUÒ SOLO ESSERE ASSEGNATA A UN GUERRIERO DELL'OSCURA LEGIONE. ARMA DA CORPO A CORPO E DA FUOCO. Scarta quest'Arma dopo averla usata. Con la Granata Batteriologica il guerriero guadagna un +4 in C e S. Se l'avversario non è stato ucciso, subisce un -1 in V in ogni Turno, a meno che il giocatore spenda 3D ogni Turno. Se la V del guerriero diventa zero, viene scartata la sua carta.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W049",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Hellhound",
+   "campo": "testo_carta",
+   "attuale": "ASSEGNABILE A QUALSIASI GUERRIERO DELL'OSCURA LEGIONE. VEICOLO E CARRO ARMATO. Il guerriero guadagna un +5 in C, S, A e V. Gli avversari feriti dall'Hellblaster sono automaticamente uccisi. Spendendo un'Azione, puoi scartare una Fortificazione in gioco. Puoi spendere più di un'azione in questo modo.",
+   "proposto": "ASSEGNABILE A QUALSIASI GUERRIERO DELL'OSCURA LEGIONE. VEICOLO E CARRO ARMATO. Un guerriero può avere un solo VEICOLO. Il guerriero guadagna un +5 in C, S, A e V, ma non può usare altre CARTE Equipaggiamento.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W050",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Incrociatore Leggero Lancelot",
+   "campo": "testo_carta",
+   "attuale": "ASSEGNABILE ALLA TUA SQUADRA AL COSTO DI UN' AZIONE. AERONAVE e VEICOLO. Può trasportare carte equipaggiamento prelevate dalla tua squadra o direttamente dalla tua mano di carte, al costo di un'Azione per carta. Le carte non hanno effetto sul Lancelot ma possono essere assegnate gratuitamente ad un guerriero (o scartate) in ogni momento. Al massimo, il Lancelot può trasportare tre carte Equipaggiamenti. Se il Lancelot viene scartato, tutto quello che trasporta viene scartato con lui.",
+   "proposto": "ASSEGNABILE ALLA TUA SQUADRA AL COSTO DI UN' AZIONE. AERONAVE E VEICOLO. Può trasportare carte equipaggiamento prelevate dalla tua squadra o direttamente dalla tua mano di carte, al costo di un'Azione per carta. Le carte non hanno effetto sul Lancelot ma possono essere assegnate gratuitamente a un guerriero (o scartate) in ogni momento. Al massimo, il Lancelot può trasportare tre carte Equipaggiamenti. Se il Lancelot viene scartato, tutto quello che trasporta viene scartato con lui.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W051",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Jet Pack",
+   "campo": "testo_carta",
+   "attuale": "ASSEGNABILE AD OGNI GUERRIERO CON UN V PARI A 5 O MENO. AERONAVE e VEICOLO. Un guerriero può avere assegnato solo un Veicolo. Guerrieri che utilizzano il Jet Pack non possono utilizzare altre carte equipaggiamento e non usufruscono dei bonus delle fortificazioni. I guerrieri avversari non ricevono i bonus positivi dei WARZONE.",
+   "proposto": "ASSEGNABILE AD OGNI GUERRIERO CON UN V PARI A 5 O MENO. AERONAVE e VEICOLO. Un guerriero può avere assegnato solo un Veicolo. Guerrieri che utilizzano il Jet Pack non possono utilizzare altre carte equipaggiamento e non usufruiscono dei bonus delle fortificazioni. I guerrieri avversari non ricevono i bonus positivi dei WARZONE.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W052",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Mindslayer",
+   "campo": "testo_carta",
+   "attuale": "VELENO. ASSOCIABILE ALL'ARMA DI UN MORTIFICATOR. Il guerriero colpito da quest'Arma in un combattimento Corpo a Corpo non viene ferito, ma perde tutte le abilità speciali segnate sulla sua carta (non le restrizioni) e tutte le carte Speciali assegnategli che tu desideri vengano scartate.",
+   "proposto": "VELENO. ASSOCIABILE ALL'ARMA DI UN MORTIFICATOR. Il guerriero colpito da quest'Arma in un combattimento Corpo a Corpo non viene ferito, ma perde tutte le abilità speciali segnate sulla sua carta (non le restrizioni) e tutte le carte Speciali assegnate che tu desideri vengano scartate.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W053",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Reaver Trasporto Truppe",
+   "campo": "testo_carta",
+   "attuale": "ASSEGNABILE AL TUO SCHIERAMENTO AL COSTO DI UN'AZIONE. CARRO ARMATO E VEICOLO. Può trasportare fino a tre guerrieri dell'Oscura Legione. Entrare ed uscire dal REAVER costa un'azione per guerriero. I guerrieri trasportati guadagnano un +5 in A ma non possono utilizzare altre carte equipaggiamento, inoltre possono solo venir feriti da armi da FUOCO e da VEICOLI. Se il Reaver viene scartato tutti i guerrieri trasportati sono uccisi e l'avversario guadagna normalmente i punti.",
+   "proposto": "ASSEGNABILE AL TUO SCHIERAMENTO AL COSTO DI UN'AZIONE. CARRO ARMATO E VEICOLO. Può trasportare fino a tre guerrieri dell'Oscura Legione. Entrare ed uscire dal REAVER costa un'azione per guerriero. I guerrieri trasportati guadagnano un + 5 in A ma non possono utilizzare altre carte equipaggiamento, inoltre possono solo venir feriti da armi da FUOCO o da VEICOLI. Se il Reaver viene scartato tutti i guerrieri trasportati sono uccisi e il giocatore avversario guadagna normalmente i punti.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W054",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "SSW4200P",
+   "campo": "testo_carta",
+   "attuale": "ASSEGNABILE A QUALSIASI GUERRIERO CYBERTRONIC. ARMA DA FUOCO. MITRAGLIATRICE PESANTE. Il guerriero guadagna un +4 in S. Se il totale S del guerriero che usa l'SSW4200, è più del doppio della A del suo avversario, l'avversario ferito, è automaticamente ucciso.",
+   "proposto": "ASSEGNABILE A QUALSIASI GUERRIERO CYBERTRONIC. ARMA DA FUOCO. MITRAGLIATORE PESANTE. Il guerriero guadagna un +4 in S. Se il totale S del guerriero che usa l'SSW4200, è più del doppio della A del suo avversario , l'avversario ferito, è automaticamente ucciso.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "N054",
+   "origine": "normalizzazione accenti",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "SSW4200P",
+   "campo": "testo_carta",
+   "attuale": "ASSEGNABILE A QUALSIASI GUERRIERO CYBERTRONIC. ARMA DA FUOCO. MITRAGLIATORE PESANTE. Il guerriero guadagna un +4 in S. Se il totale S del guerriero che usa l'SSW4200, è più del doppio della A del suo avversario , l'avversario ferito, è automaticamente ucciso.",
+   "proposto": "ASSEGNABILE A QUALSIASI GUERRIERO CYBERTRONIC. ARMA DA FUOCO. MITRAGLIATORE PESANTE. Il guerriero guadagna un +4 in S. Se il totale S del guerriero che usa l'SSW4200, è più del doppio della A del suo avversario, l'avversario ferito, è automaticamente ucciso.",
+   "motivo": "accento grave al posto di acuto/apostrofo/assenza (PERSONALITÀ, PUÒ, è, potrà) e spazio prima della virgola; decisione dell'utente"
+  },
+  {
+   "id": "W055",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Shrieketh",
+   "campo": "testo_carta",
+   "attuale": "PUÒ SOLO ESSERE ASSEGNATA A UN GUERRIERO DELL'OSCURA LEGIONE. ARMA DA FUOCO. Il guerriero guadagna un +1 in S. I guerrieri uccisi con il Shrieketh diventano Eretici sotto il Tuo controllo. Il guerriero morto è scartato. Puoi esaminare la Tua Collezione, prendere un Eretico e metterlo direttamente nel Tuo Schieramento. Se non hai una carta Eretico per rappresentarlo perdi questa possibilità.",
+   "proposto": "PUÒ SOLO ESSERE ASSEGNATA A UN GUERRIERO DELL'OSCURA LEGIONE. ARMA DA FUOCO. Il guerriero guadagna un +1 in S. I guerrieri uccisi con il Shrieketh diventano Eretici sotto il Tuo controllo. Il guerriero morto è scartato. Puoi esaminare la Tua Collezione, prelevare un Eretico e metterlo direttamente nel Tuo Schieramento. Se non hai una carta Eretico per rappresentarlo perdi questa possibilità.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W056",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Spada E Pistola Punisher",
+   "campo": "testo_carta",
+   "attuale": "ASSEGNABILE A QUALSIASI DOOMTROOPER. È CONSIDERATA UN'ARMA DA FUOCO E DA CORPO A CORPO. Il guerriero guadagna un +2 in C e S.",
+   "proposto": "ASSEGNABILE A QUALSIASI DOOMTROOPER. È CONSIDERATO UN'ARMA DA FUOCO E DA CORPO A CORPO. Il guerriero guadagna un +2 in C e S.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W058",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Specchio Di Golgotha",
+   "campo": "testo_carta",
+   "attuale": "ASSEGNABILE AL TUO SCHIERAMENTO AL COSTO DI DUE AZIONI. Mentre lo specchio è in gioco puoi pagare solo la metà del costo V (arrotondato per eccesso) per introdurre i guerrieri dell'Oscura Legione, ad esclusione delle Personalità. Puoi avere un solo Specchio di Golgotha nel tuo mazzo.",
+   "proposto": "ASSEGNABILE AL TUO SCHIERAMENTO AL COSTO DI DUE AZIONI. Mentre lo specchio è in gioco puoi pagare solo la metà del costo V (arrotondato per eccesso) per introdurre in gioco i guerrieri dell'Oscura Legione, ad esclusione delle Personalità. Puoi avere un solo Specchio di Golgotha nel tuo mazzo.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W059",
+   "origine": "wiki",
+   "modulo": "Database_Fortificazione",
+   "chiave": "Armeria",
+   "campo": "testo_carta",
+   "attuale": "ASSEGNABILE ALLA TUA SQUADRA AL COSTO DI UN'AZIONE. Puoi assegnare all'ARMERIA carte Equipaggiamento in ogni momento senza nessun costo. L'ARMERIA non può contenere più di 5 carte. I guerrieri della tua Squadra possono depositare o prelevare Equipaggiamento dall'ARMERIA al costo di un'azione per ogni carta depositata o prelevata. Il contenuto dell'ARMERIA può essere scartato in ogni momento.",
+   "proposto": "ASSEGNABILE ALLA TUA SQUADRA AL COSTO DI UN'AZIONE. Puoi assegnare all'ARMERIA carte Equipaggiamento in ogni momento senza nessun costo. L'ARMERIA non può contenere più di 5 carte. I guerrieri della tua Squadra possono depositare o prelevare Equipaggiamento dall'ARMERIA al costo di un'azione per ogni carta Equipaggiamento depositata o prelevata. Il contenuto dell'ARMERIA può essere scartato in ogni momento.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W060",
+   "origine": "wiki",
+   "modulo": "Database_Fortificazione",
+   "chiave": "La Cittadella Del Golgotha",
+   "campo": "testo_carta",
+   "attuale": "ASSEGNABILE AL TUO SCHIERAMENTO AL COSTO DI UN'AZIONE. Mentre questa carta è in gioco, tutti i tuoi SEGUACI DI ALGEROTH uccidono automaticamente qualsiasi guerriero feriscano. Puoi avere una sola Cittadella del Golgotha in gioco. Se viene scartata elimina dal gioco.",
+   "proposto": "ASSEGNABILE AL TUO SCHIERAMENTO AL COSTO DI UN'AZIONE. Mentre questa carta è in gioco, tutti i tuoi SEGUACI DI ALGEROTH uccidono automaticamente qualsiasi guerriero feriscano. Puoi avere una sola Cittadella del Golgotha in gioco. Se viene scartata eliminala dal gioco.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W061",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Antiquario",
+   "campo": "testo_carta",
+   "attuale": "L'Antiquario può utilizzare l'Arte Cinetica ed d'Evocazione.",
+   "proposto": "L'Antiquario può utilizzare l'Arte Cinetica e d'Evocazione.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W062",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Cardinale Durand",
+   "campo": "testo_carta",
+   "attuale": "PERSONALITÀ. Mentre è in gioco, tutti i guerrieri della Fratellanza possono usare tutti gli aspetti dell'Arte. Il Cardinale Durand può eliminare in ogni momento qualsiasi immunità all'Arte per il tempo che vuole. Se ucciso o scartato, rimetti il Cardinale nel Tuo mazzo di carte da Pescare.",
+   "proposto": "PERSONALITÀ. Mentre è in gioco, tutti i guerrieri della Fratellanza possono usare tutti gli aspetti dell'Arte. Il Cardinale Durand può eliminare in ogni momento qualsiasi immunità all'Arte per il tempo che vuole. Se ucciso o scartato, rimescola il Cardinale nel Tuo mazzo di carte da Pescare.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W063",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Laura Vestale Benedetta",
+   "campo": "testo_carta",
+   "attuale": "PERSONALITÀ. CONSIDERATA UNA VALKIRIA. Quando Laura è in gioco, tutte le Tue Valkirje possono usare TUTTE le carte ARTE, e sono immuni alle carte dell'Oscura Simmetria.",
+   "proposto": "PERSONALITÁ. CONSIDERATA UNA VALKIRIA. Quando Laura è in gioco, tutte le Tue Valkirie possono usare TUTTE le carte ARTE, e sono immuni alle carte dell'Oscura Simmetria.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "N063",
+   "origine": "normalizzazione accenti",
+   "modulo": "Database_Guerriero",
+   "chiave": "Laura Vestale Benedetta",
+   "campo": "testo_carta",
+   "attuale": "PERSONALITÁ. CONSIDERATA UNA VALKIRIA. Quando Laura è in gioco, tutte le Tue Valkirie possono usare TUTTE le carte ARTE, e sono immuni alle carte dell'Oscura Simmetria.",
+   "proposto": "PERSONALITÀ. CONSIDERATA UNA VALKIRIA. Quando Laura è in gioco, tutte le Tue Valkirie possono usare TUTTE le carte ARTE, e sono immuni alle carte dell'Oscura Simmetria.",
+   "motivo": "accento grave al posto di acuto/apostrofo/assenza (PERSONALITÀ, PUÒ, è, potrà) e spazio prima della virgola; decisione dell'utente"
+  },
+  {
+   "id": "W064",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Valkiria",
+   "campo": "testo_carta",
+   "attuale": "Le Valkirje possono utilizzare l'Arte del Cambiamento e l'Arte della Premonizione.",
+   "proposto": "Le Valkirie possono utilizzare l'Arte del Cambiamento e l'Arte della Premonizione.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W065",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Comandante di Reparto",
+   "campo": "testo_carta",
+   "attuale": "COMANDANTE (SERGENTE). Assegna un guerriero Imperiale non personalità al Comandante.Questo guerriero e le sue eventuali copie incrementa le caratteristiche di Combattimento, Sparare, Armatura e valore di +4",
+   "proposto": "COMANDANTE (SERGENTE). Assegna un guerriero Imperiale non personalità al Comandante. Questo guerriero ed eventuali copie di questo presenti nella tua squadra guadagnano un + 4 in C, S, A e V mentre il Comandante è vivo e nella Squadra.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W066",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Comandante in Capo",
+   "campo": "testo_carta",
+   "attuale": "COMANDANTE (CAPITANO). Mentre questo guerriero è in gioco, tutti i guerrieri imperiali della tua squadra con V<=8 uccidono automaticamente i guerrieri che feriscono.",
+   "proposto": "COMANDANTE (CAPITANO). Mentre è in gioco, tutti i guerrieri Imperiali nella tua Squadra con V uguale a 8 o meno, uccidono automaticamente i guerrieri che feriscono.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W067",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Guardia Inesperta",
+   "campo": "testo_carta",
+   "attuale": "Le Guardie inesperte non possono mai andare in Copertura e non possono mai utilizzare fortificationi.",
+   "proposto": "Le Guardie Inesperte non Andranno mai in Copertura e non utilizzeranno i bonus delle Fortificazioni.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W068",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Membro del Clan",
+   "campo": "testo_carta",
+   "attuale": "Quest'uomo guadagna un +1 in C e A per ogni altro membro del Clan che è assegnato alla sua stessa sezione. Se ci sono cinque guerrieri assegnati, il Membro del Clan guadagna un +4 in C e A.",
+   "proposto": "Quest'uomo guadagna un +1 nella caratteristica C quando attacca i guerrieri dell'Oscura Legione. Se si difende, la sua caratteristica C rimane invariata.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W069",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Sean Gallagher",
+   "campo": "testo_carta",
+   "attuale": "PERSONALITÀ. CONSIDERATO UN MEMBRO DEL CLAN. Deve attaccare preferibilmente un membro dell'Oscura Legione, se non ve ne sono sei libero di fare quello che vuoi. Quando Callagher è in gioco tutti i tuoi Membri del Clan sono Immuni agli effetti delle caarte dell'Oscura Simmetria",
+   "proposto": "PERSONALITÁ. CONSIDERATO UN MEMBRO DEL CLAN. Se attacchi con Gallagher, devi attaccare preferibilmente un guerriero dell'Oscura Legione. Se non ve ne sono sei libero di fare ciò che vuoi. Quando Gallagher è in gioco, tutti i Tuoi membri del Clan sono immuni agli effetti delle carte dell'Oscura Simmetria.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "N069",
+   "origine": "normalizzazione accenti",
+   "modulo": "Database_Guerriero",
+   "chiave": "Sean Gallagher",
+   "campo": "testo_carta",
+   "attuale": "PERSONALITÁ. CONSIDERATO UN MEMBRO DEL CLAN. Se attacchi con Gallagher, devi attaccare preferibilmente un guerriero dell'Oscura Legione. Se non ve ne sono sei libero di fare ciò che vuoi. Quando Gallagher è in gioco, tutti i Tuoi membri del Clan sono immuni agli effetti delle carte dell'Oscura Simmetria.",
+   "proposto": "PERSONALITÀ. CONSIDERATO UN MEMBRO DEL CLAN. Se attacchi con Gallagher, devi attaccare preferibilmente un guerriero dell'Oscura Legione. Se non ve ne sono sei libero di fare ciò che vuoi. Quando Gallagher è in gioco, tutti i Tuoi membri del Clan sono immuni agli effetti delle carte dell'Oscura Simmetria.",
+   "motivo": "accento grave al posto di acuto/apostrofo/assenza (PERSONALITÀ, PUÒ, è, potrà) e spazio prima della virgola; decisione dell'utente"
+  },
+  {
+   "id": "W070",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Sgt McBride",
+   "campo": "testo_carta",
+   "attuale": "PERSONALITÀ CONSIDERATO UN BLOOD BERET. Quando è in gioco tutti i Blood Beret (ma non lui stesso) guadagnano +1 in C e S",
+   "proposto": "PERSONALITÁ. CONSIDERATO UN BLOOD BERET. Quando McBride è in gioco, tutti i Blood Beret, (ma non McBride stesso), guadagnano un +1 in C e S.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "N070",
+   "origine": "normalizzazione accenti",
+   "modulo": "Database_Guerriero",
+   "chiave": "Sgt McBride",
+   "campo": "testo_carta",
+   "attuale": "PERSONALITÁ. CONSIDERATO UN BLOOD BERET. Quando McBride è in gioco, tutti i Blood Beret, (ma non McBride stesso), guadagnano un +1 in C e S.",
+   "proposto": "PERSONALITÀ. CONSIDERATO UN BLOOD BERET. Quando McBride è in gioco, tutti i Blood Beret, (ma non McBride stesso), guadagnano un +1 in C e S.",
+   "motivo": "accento grave al posto di acuto/apostrofo/assenza (PERSONALITÀ, PUÒ, è, potrà) e spazio prima della virgola; decisione dell'utente"
+  },
+  {
+   "id": "W071",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Yojimbo",
+   "campo": "testo_carta",
+   "attuale": "PERSONALITÀ. CONSIDERATO UN HATAMOTO. Mentre Yojimbo è in gioco, tutti i Tuoi Hatamoto sono immuni agli effetti delle carte dell'Oscura Simmetria.",
+   "proposto": "PERSONALITÁ. CONSIDERATO UN HATAMOTO. Mentre Yojimbo è in gioco, tutti i Tuoi Hatamoto sono immuni agli effetti dell'Oscura Simmetria.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "N071",
+   "origine": "normalizzazione accenti",
+   "modulo": "Database_Guerriero",
+   "chiave": "Yojimbo",
+   "campo": "testo_carta",
+   "attuale": "PERSONALITÁ. CONSIDERATO UN HATAMOTO. Mentre Yojimbo è in gioco, tutti i Tuoi Hatamoto sono immuni agli effetti dell'Oscura Simmetria.",
+   "proposto": "PERSONALITÀ. CONSIDERATO UN HATAMOTO. Mentre Yojimbo è in gioco, tutti i Tuoi Hatamoto sono immuni agli effetti dell'Oscura Simmetria.",
+   "motivo": "accento grave al posto di acuto/apostrofo/assenza (PERSONALITÀ, PUÒ, è, potrà) e spazio prima della virgola; decisione dell'utente"
+  },
+  {
+   "id": "W072",
+   "origine": "wiki",
+   "modulo": "Database_Missione",
+   "chiave": "Assedio Alla Cittadella",
+   "campo": "testo_carta",
+   "attuale": "ASSEGNABILE AD OGNI GIOCATORE. Devi distruggere una Cittadella degli Apostoli Oscuri in gioco per completare la missione e ricevere 3 punti promozione",
+   "proposto": "ASSEGNABILE A OGNI GIOCATORE. Devi distruggere una Cittadella degli Apostoli Oscuri in gioco per completare la Missione e ricevere 3 Punti Promozione.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W073",
+   "origine": "wiki",
+   "modulo": "Database_Missione",
+   "chiave": "Cospirazione Eretica",
+   "campo": "testo_carta",
+   "attuale": "ASSEGNABILE AD UN DOOMTROOPER O AD UN ERETICO. Per completare questa missione devi uccidere una personalita della fratellanza. Una volta completata la missione, tutti i tuoi guerrieri nella squadra (se la missione era assegnata ad un Doomtrooper) oppure del tuo schieramento (se era assegnata ad un Eretico) saranno immuni a tutti gli effetti delle arti.",
+   "proposto": "ASSEGNABILE A UN DOOMTROOPER O A UN ERETICO. Per completare questa missione devi uccidere una personalità della Fratellanza. Una volta completata tutti i tuoi guerrieri nella squadra (se era assegnata ad un Doomtrooper) o nello schieramento (se era assegnata ad un eretico) saranno immuni a tutti gli effetti delle Arti.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W074",
+   "origine": "wiki",
+   "modulo": "Database_Missione",
+   "chiave": "Dimostra Il Tuo Valore",
+   "campo": "testo_carta",
+   "attuale": "Assegna questa missione a un tuo guerriero. Scegli un guerriero avversario con una V almeno due volte più grande di questo guerriero. Il tuo guerriero deve uccidere il suo avversario e sopravvivere al combattimento per completare la missione. Se riesce guadagna tre volte la V del guerriero ucciso",
+   "proposto": "ASSEGNABILE A OGNI GUERRIERO. Scegli un guerriero avversario con una V almeno due volte più grande di questo guerriero. Il Tuo guerriero deve uccidere il Suo avversario e sopravvivere al combattimento per completare la Missione. Se ci riesce guadagna tre volte la V del guerriero ucciso.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W075",
+   "origine": "wiki",
+   "modulo": "Database_Missione",
+   "chiave": "Distruggi Uno Schieramento",
+   "campo": "testo_carta",
+   "attuale": "ASSEGNABILE A QUALSIASI GIOCATORE. Uno dei Tuoi Doomtroopers deve uccidere l'ultimo membro di uno Schieramento per completare la Missione e guadagnare 5 Punti Promozione. Membri supplementari dello Schieramento possono entrare nel gioco dopo.",
+   "proposto": "ASSEGNABILE A QUALSIASI GIOCATORE. Uno dei Tuoi Doomtroopers deve uccidere l'ultimo membro di uno Schieramento per completare la Missione e guadagnare 5 Punti aggiuntivi. Membri supplementari dello Schieramento possono entrare in gioco dopo.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W076",
+   "origine": "wiki",
+   "modulo": "Database_Missione",
+   "chiave": "Lotta Fraticida",
+   "campo": "testo_carta",
+   "attuale": "Assegnabile ad un qualsiasi Doomtrooper Imperiale. Il guerriero deve uccidere un Doomtrooper Imperiale per completare la missione e per guadagniare due volte il valore V del guerriero ucciso. Il guerriero attaccante non può essere identico al guerriero difensore",
+   "proposto": "ASSEGNABILE A QUALSIASI DOOMTROOPER IMPERIALE. Il guerriero deve uccidere un Doomtrooper Imperiale per completare la propria Missione e per guadagnare un numero di Punti eguali a due volte la caratteristica V del guerriero ucciso. Il guerriero attaccante non può essere identico al difensore.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W077",
+   "origine": "wiki",
+   "modulo": "Database_Missione",
+   "chiave": "Offesa Al Cardinale",
+   "campo": "testo_carta",
+   "attuale": "Assegnabile ad ogni giocatore. Dovrai convertire un membro della fratellanza in un Eretico per completare la missione e guadagnare 5 punti promozione",
+   "proposto": "ASSEGNABILE A OGNI GIOCATORE. Dovrai convertire un membro della Fratellanza in un Eretico per completare questa Missione e guadagnare 5 Punti Promozione.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W078",
+   "origine": "wiki",
+   "modulo": "Database_Missione",
+   "chiave": "Portale Del Grande Conquistatore",
+   "campo": "testo_carta",
+   "attuale": "ASSEGNABILE AD UN NEFARITA DI ALGEROTH SOLO SE UNA CITTADELLA DI ALGEROTH E' NEL TUO SCHIERAMENTO. Questo Nefarita deve uccidere un guerriero della Fratellanza con un Valore di 3 o più come sacrificio. Non guadagni punti del guerriero ucciso ma tutti i guerrieri in gioco della Fratellanza perdono la capacità di usare le arti per tutta la partita",
+   "proposto": "ASSEGNABILE A UN NEFARITA DI ALGEROTH solo se una CITTADELLA DI ALGEROTH è nel Tuo Schieramento. Questo Nefarita deve uccidere un guerriero della Fratellanza del Valore di 3 o più come sacrificio. Non puoi guadagnare i Punti del guerriero sacrificato, ma la Missione è completata, e tutti i guerrieri della Fratellanza in gioco perdono la capacità di usare l'ARTE per il resto della partita.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W079",
+   "origine": "wiki",
+   "modulo": "Database_Missione",
+   "chiave": "Quindici Minuti Di Fama",
+   "campo": "testo_carta",
+   "attuale": "Assegna questa missione a un tuo guerriero non personalita. Il guerriero deve uccidere un guerriero personalita nemico. Se ci riesce, guadagni 4 Punti in più rispetto al normale V",
+   "proposto": "ASSEGNABILE A UN GUERRIERO (NON A UNA PERSONALITÁ). Il guerriero deve uccidere una Personalità per completare la Missione. Guadagna 4 Punti in più rispetto al normale V.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "N079",
+   "origine": "normalizzazione accenti",
+   "modulo": "Database_Missione",
+   "chiave": "Quindici Minuti Di Fama",
+   "campo": "testo_carta",
+   "attuale": "ASSEGNABILE A UN GUERRIERO (NON A UNA PERSONALITÁ). Il guerriero deve uccidere una Personalità per completare la Missione. Guadagna 4 Punti in più rispetto al normale V.",
+   "proposto": "ASSEGNABILE A UN GUERRIERO (NON A UNA PERSONALITÀ). Il guerriero deve uccidere una Personalità per completare la Missione. Guadagna 4 Punti in più rispetto al normale V.",
+   "motivo": "accento grave al posto di acuto/apostrofo/assenza (PERSONALITÀ, PUÒ, è, potrà) e spazio prima della virgola; decisione dell'utente"
+  },
+  {
+   "id": "W080",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Billy",
+   "campo": "testo_carta",
+   "attuale": "PERSONALITA. Billy è considerato un Eretico. Egli può ricever DONI DELL'OSCURA SIMMETRIA e spendendo 5D può ricevere un DONO DEGLI APOSTOLI",
+   "proposto": "PERSONALITÁ. Billy è considerato un Eretico. Egli può ricevere DONI DELL'OSCURA SIMMETRIA e, spendendo 5D, può ricevere un DONO DEGLI APOSTOLI.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "N080",
+   "origine": "normalizzazione accenti",
+   "modulo": "Database_Guerriero",
+   "chiave": "Billy",
+   "campo": "testo_carta",
+   "attuale": "PERSONALITÁ. Billy è considerato un Eretico. Egli può ricevere DONI DELL'OSCURA SIMMETRIA e, spendendo 5D, può ricevere un DONO DEGLI APOSTOLI.",
+   "proposto": "PERSONALITÀ. Billy è considerato un Eretico. Egli può ricevere DONI DELL'OSCURA SIMMETRIA e, spendendo 5D, può ricevere un DONO DEGLI APOSTOLI.",
+   "motivo": "accento grave al posto di acuto/apostrofo/assenza (PERSONALITÀ, PUÒ, è, potrà) e spazio prima della virgola; decisione dell'utente"
+  },
+  {
+   "id": "W081",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Erwin Stahler",
+   "campo": "testo_carta",
+   "attuale": "PERSONALITÀ. Puoi aggiungere Stahler alla Tua Squadra o al Tuo Schieramento. E' considerato sia un Doomtrooper che un Eretico dell'Oscura Legione. Può ricevere i DONI DELL'OSCURA SIMMETRIA e i DONI DI ALGEROTH. Spendendo un'Azione puoi farlo entrare o uscire dalla Tua Squadra o Schieramento.",
+   "proposto": "PERSONALITA'. Puoi aggiungere Stahler alla Tua Squadra o al Tuo Schieramento. E' considerato sia un Doomtrooper che un Eretico dell'Oscura Simmetria. Può ricevere i DONI DELL'OSCURA SIMMETRIA e i DONI DI ALGEROTH. Spendendo un'Azione puoi farlo entrare o uscire dalla Tua Squadra o Schieramento.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "N081",
+   "origine": "normalizzazione accenti",
+   "modulo": "Database_Guerriero",
+   "chiave": "Erwin Stahler",
+   "campo": "testo_carta",
+   "attuale": "PERSONALITA'. Puoi aggiungere Stahler alla Tua Squadra o al Tuo Schieramento. E' considerato sia un Doomtrooper che un Eretico dell'Oscura Simmetria. Può ricevere i DONI DELL'OSCURA SIMMETRIA e i DONI DI ALGEROTH. Spendendo un'Azione puoi farlo entrare o uscire dalla Tua Squadra o Schieramento.",
+   "proposto": "PERSONALITÀ. Puoi aggiungere Stahler alla Tua Squadra o al Tuo Schieramento. E' considerato sia un Doomtrooper che un Eretico dell'Oscura Simmetria. Può ricevere i DONI DELL'OSCURA SIMMETRIA e i DONI DI ALGEROTH. Spendendo un'Azione puoi farlo entrare o uscire dalla Tua Squadra o Schieramento.",
+   "motivo": "accento grave al posto di acuto/apostrofo/assenza (PERSONALITÀ, PUÒ, è, potrà) e spazio prima della virgola; decisione dell'utente"
+  },
+  {
+   "id": "W082",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Golgotha-Signora Della Simmetria",
+   "campo": "testo_carta",
+   "attuale": "SEGUACE E NEFARITA DI ALGEROTH. PERSONALITÀ. Non partecipa ai combattimenti e non può mai andare in copertura. Può assegnare qualsiasi carta dell'Oscura Simmetria ai tuoi guerrieri dell'Oscura Legione, in qualunque momento e senza nessun costo sia in D che in azioni. Può utilizzare ogni incantesimo dell'Arte su qualsiasi guerriero.",
+   "proposto": "SEGUACE E NEFARITA DI ALGEROTH. PERSONALITÀ. Non partecipa ai combattimenti e non può mai andare in copertura. Può assegnare qualsiasi carta dell'Oscura Simmetria a qualsiasi guerriero dell'Oscura Legione, in ogni momento senza nessun costo. Può utilizzare ogni incantesimo dell'Arte su qualsiasi guerriero.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W083",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Intruso Callistoniano",
+   "campo": "testo_carta",
+   "attuale": "SEGUACE DI SEMAI. Se Ferito, l'Intruso Callistoniano può guarire se stesso spendendo, in ogni momento, 6D",
+   "proposto": "SEGUACE DI SEMAI. Se ferito, l'Intruso Callistoniano può guarirsi, in ogni momento, spendendo 6D.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W084",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Legionario Urlante",
+   "campo": "testo_carta",
+   "attuale": "Una volta a partita, al costo di 3 Azioni, puoi invocare il Vento della Pazzia. Ogni Urlatore causa un Punto Danno, se sommandoli il totale è >= A, tutti i guerrieri in gioco sono Feriti. Le carte dell'Oscura Simmetria non possono essere assegnate ai Legionari Urlanti",
+   "proposto": "SEGUACE DI MUAWIJHE. Una volta per partita, al costo di 3 Azioni, puoi invocare il VENTO DELLA PAZZIA. Ogni Urlatore causa 1 Punto Danno; se sommandoli il totale è uguale o maggiore ad A, tutti i guerrieri in gioco sono feriti. Le carte dell'Oscura Simmetria non possono essere assegnate ai Legionari Urlanti.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W085",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Legionario Non Morto",
+   "campo": "testo_carta",
+   "attuale": "Le carte dell'Oscura Simmetria non possono essere assegnate ai Legionari non Morti",
+   "proposto": "SEGUACE DI ALGEROTH. Le carte dell'Oscura Simmetria non possono essere assegnate ai Legionari non Morti.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W086",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Mietitori di Anime",
+   "campo": "testo_carta",
+   "attuale": "SEGUACE DI ALGEROTH. CONSIDERATO UN ERETICO. Guerrieri feriti da Mietitori in combattimento Corpo a Corpo (C) sono automaticamente uccisi.",
+   "proposto": "SEGUACE DI ALGEROTH. CONSIDERATO UN ERETICO. Guerrieri feriti dai Mietitori in combattimento Corpo a Corpo (C) sono automaticamente uccisi.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W087",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Necromagus Supremo",
+   "campo": "testo_carta",
+   "attuale": "SEGUACE DI ALGEROTH CONSIDERATO UN ERETICO. Mentre è in gioco, tutti i tuoi Eretici guadagnano un +3 in C, S e A (non il Necromagus)",
+   "proposto": "SEGUACE DI ALGEROTH. CONSIDERATO UN ERETICO. Mentre in gioco tutti i tuoi Eretici (non il Necromagus) guadagnano un + 3 in C, S e A.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W088",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Nefarita di Demnogonis",
+   "campo": "testo_carta",
+   "attuale": "Immune agli effetti dell'Arte. Se delle carte dell'Oscura Simmetria sono assegnate al Nefarita di Demnogonis, per ogni Punto D speso su un effetto dell'Oscura Simmetria il Valore raddoppia per quell'effetto. Se Ferito, il Nefarita può guarire se stesso spendendo 7D",
+   "proposto": "SEGUACE DI DEMNOGONIS. IMMUNE AGLI EFFETTI DELL'ARTE. Se delle carte dell'Oscura Simmetria sono assegnate al Nefarita di Demnogonis, per ogni Punto D speso su un effetto d'Oscura Simmetria il Valore raddoppia per quell'effetto. Se ferito, il Nefarita può guarire se stesso spendendo 7D.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W089",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Nefarita di Semai",
+   "campo": "testo_carta",
+   "attuale": "SEGUACE DI SEMAI. Immune agli effetti dell'Arte. I Doomtrooper uccisi da lui diventano Legionari di Semai sotto il tuo controllo. Scarta il morto, esamina la tua Collezione e introduci un Legionario di Semai nel tuo Schieramento. Se non hai una carta per rappresentarlo, perdi questa possibilità",
+   "proposto": "SEGUACE DI SEMAI. IMMUNE AGLI EFFETTI DELLE ARTI. I Doomtroopers uccisi da lui diventano Legionari di Semai sotto il Tuo controllo. Scarta il morto, esamina la Tua Collezione e introduci un Legionario di Semai nel Tuo Schieramento. Se non hai una carta per rappresentarlo, perdi questa possibilità.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W090",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Pretorian Stalker",
+   "campo": "testo_carta",
+   "attuale": "SEGUACE DI ALGEROTH. Le carte dell'Oscura Simmetria non possono essere assegnate ad un Pretorian Stalker. Se hai due Pretorian Stalkers nel tuo Schieramento i loro C ed S aumentano di +2",
+   "proposto": "SEGUACE DI ALGEROTH. Le carte dell'Oscura Simmetria non possono essere assegnate a un Pretorian Stalker. Se hai due Pretorian Stalkers nel Tuo Schieramento, i loro C e S aumentano di un +2.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W091",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Valpurgius",
+   "campo": "testo_carta",
+   "attuale": "PERSONALITA. SEGUACE E NEFARIA DI ALGEROTH. Valpurgius è l'Arcimago di Alakhai, può equipaggiare qualsiasi SEGUACE DI ALGEROTH con qualsiasi carta dell'Oscura Simmetria in ogni momento, senza spendere Azioni. Può manipolare l'Arte e lanciare qualsiasi incantesimo dell'Arte.",
+   "proposto": "PERSONALITA. SEGUACE E NEFARITA DI ALGEROTH. Valpurgius è l'Arcimago di Alakhai, può equipaggiare qualsiasi SEGUACE DI ALGEROTH con qualsiasi carta dell'Oscura Simmetria in ogni momento, senza spendere Azioni. Può manipolare l'Arte e lanciare qualsiasi incantesimo dell'Arte.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "N091",
+   "origine": "normalizzazione accenti",
+   "modulo": "Database_Guerriero",
+   "chiave": "Valpurgius",
+   "campo": "testo_carta",
+   "attuale": "PERSONALITA. SEGUACE E NEFARITA DI ALGEROTH. Valpurgius è l'Arcimago di Alakhai, può equipaggiare qualsiasi SEGUACE DI ALGEROTH con qualsiasi carta dell'Oscura Simmetria in ogni momento, senza spendere Azioni. Può manipolare l'Arte e lanciare qualsiasi incantesimo dell'Arte.",
+   "proposto": "PERSONALITÀ. SEGUACE E NEFARITA DI ALGEROTH. Valpurgius è l'Arcimago di Alakhai, può equipaggiare qualsiasi SEGUACE DI ALGEROTH con qualsiasi carta dell'Oscura Simmetria in ogni momento, senza spendere Azioni. Può manipolare l'Arte e lanciare qualsiasi incantesimo dell'Arte.",
+   "motivo": "accento grave al posto di acuto/apostrofo/assenza (PERSONALITÀ, PUÒ, è, potrà) e spazio prima della virgola; decisione dell'utente"
+  },
+  {
+   "id": "W092",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Zenithiano Assassino dell'Anima",
+   "campo": "testo_carta",
+   "attuale": "Alti oltre 3 metri, questi guerrieri enormi incitano le orde senza fine di Legionari Urlanti",
+   "proposto": "SEGUACE DI MUAWIJHE. Alti oltre tre metri, questi guerrieri enormi incitano le orde senza fine di Legionari Urlanti.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W093",
+   "origine": "wiki",
+   "modulo": "Database_Oscura_Simmetria",
+   "chiave": "Controllo Della Mente",
+   "campo": "testo_carta",
+   "attuale": "DONO DI SEMAI. Una volta per Turno, al costo di 3 Azioni, puoi ordinare a un Guerriero nemico di attaccare o di non attaccare durante il Suo Turno. Chiaramente il giocatore avversario sarà libera di agire con gli altri guerrieri in Suo possesso.",
+   "proposto": "DONO DI SEMAI. Una volta per Turno, al costo di 3 Azioni, puoi ordinare a un guerriero nemico di attaccare o di non attaccare durante il Suo Turno. Chiaramente il giocatore avversario sarà libero di agire con gli altri guerrieri in Suo possesso.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W094",
+   "origine": "wiki",
+   "modulo": "Database_Oscura_Simmetria",
+   "chiave": "Forza Malvagia",
+   "campo": "testo_carta",
+   "attuale": "DONO DELL'OSCURA SIMMETRIA. PUÒ SOLO ESSERE ASSEGNATA AGLI ERETICI. L'Eretico guadagna un +5 in C, S, A e V.",
+   "proposto": "DONO DEL'OSCURA SIMMETRIA. PUÓ SOLO ESSERE ASSEGNATA AGLI ERETICI. L'Eretico guadagna un +5 in C, S, A e V.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "N094",
+   "origine": "normalizzazione accenti",
+   "modulo": "Database_Oscura_Simmetria",
+   "chiave": "Forza Malvagia",
+   "campo": "testo_carta",
+   "attuale": "DONO DEL'OSCURA SIMMETRIA. PUÓ SOLO ESSERE ASSEGNATA AGLI ERETICI. L'Eretico guadagna un +5 in C, S, A e V.",
+   "proposto": "DONO DEL'OSCURA SIMMETRIA. PUÒ SOLO ESSERE ASSEGNATA AGLI ERETICI. L'Eretico guadagna un +5 in C, S, A e V.",
+   "motivo": "accento grave al posto di acuto/apostrofo/assenza (PERSONALITÀ, PUÒ, è, potrà) e spazio prima della virgola; decisione dell'utente"
+  },
+  {
+   "id": "W095",
+   "origine": "wiki",
+   "modulo": "Database_Oscura_Simmetria",
+   "chiave": "Portale Dei Non Morti",
+   "campo": "testo_carta",
+   "attuale": "DONO DI ALGEROTH. Può solo essere assegnato a un Nefarita di Algeroth. I Doomtroopers uccisi dal Nefarita diventano Legionari Non Morti sotto il Tuo controllo. Scarta il guerriero, esamina la Tua Collezione e metti un Legionario Non Morto direttamente nel Tuo Schieramento. Se non hai nessuna carta per rappresentarlo perdi questa possibilità.",
+   "proposto": "DONO DI ALGEROTH. Può solo essere assegnato a un Nefarita di Algeroth. I Doomtroopers uccisi dal Nefarita diventano Legionari Non Morti sotto il Tuo controllo. Scarta il guerriero, esamina la Tua Collezione e metti un Legionario Non Morto direttamente nel Tuo Schieramento. Se non hai nessun carta per rappresentarlo perdi questa possibilità.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W096",
+   "origine": "wiki",
+   "modulo": "Database_Oscura_Simmetria",
+   "chiave": "Potere Del Cambiamento",
+   "campo": "testo_carta",
+   "attuale": "DONO DI ILIAN. Puoi modificare il valore delle caratteristiche di base C, S e A a tuo piacimento a patto che la somma dei tre numeri modificati sia uguale alla somma dei valori originali. Nessun valore può essere negativo.",
+   "proposto": "DONO DI ILIAN. Puoi modificare il valore delle caratteristica di base C, S e A a tuo piacimento a patto che la somma dei tre numeri modificati sia eguale alla somma dei valori originali. Nessun valore può essere negativo.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W097",
+   "origine": "wiki",
+   "modulo": "Database_Oscura_Simmetria",
+   "chiave": "Vento Della Pazzia",
+   "campo": "testo_carta",
+   "attuale": "DONO DI MUAWIJHE. Una volta per Turno, al costo di un'Azione, questo guerriero può invocare il VENTO DELLA PAZZIA. Invocare il Vento non viene considerato un'Azione d'Attacco. Per ogni 5D spesi, è inflitto un Punto Danno su ogni guerriero in gioco, incluso l'Evocatore. Se i Punti Danno eguagliano o superano A, allora il guerriero è ferito.",
+   "proposto": "DONO DI MUAWIJHE. Una volta per Turno, al costo di un'Azione, questo guerriero può invocare il VENTO DELLA PAZZIA. Invocare il Vento non viene considerata un'Azione d'Attacco. Per ogni 5D spesi, è inflitto un Punto Danno su ogni guerriero in gioco, incluso l'Evocatore. Se i Punti Danno eguagliano o superano A, allora il guerriero è ferito.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W098",
+   "origine": "wiki",
+   "modulo": "Database_Reliquia",
+   "chiave": "Armatura Del Vero Assassino",
+   "campo": "testo_carta",
+   "attuale": "ASSEGNABILE A OGNI DOOMTROOPER, SE SEI UN FAMOSO COLLEZIONISTA. ARMATURA. +4 in A. D'ora in poi il guerriero è considerato un MORTIFICATORE. Può Attaccare qualsiasi guerriero in gioco e uccide automaticamente i guerrieri che ferisce. Il guerriero mantiene l'ICONA DI LEGAME, e quando viene Attaccato si applicano le normali restrizioni. Il guerriero Attacca per primo. Se l'avversario sopravvive, può rispondere all'Attacco. Un guerriero può avere una sola ARMATURA.",
+   "proposto": "ASSEGNABILE A OGNI DOOMTROOPER, SE SEI UN FAMOSO COLLEZIONISTA. ARMATURA. +4 in A. D'ora in poi il guerriero è considerato un MORTIFICATOR. Può Attaccare qualsiasi guerriero in gioco e uccide automaticamente i guerrieri che ferisce. Il guerriero mantiene l'ICONA DI LEGAME, e quando viene Attaccato si applicano le normali restrizioni. Il guerriero Attacca per primo. Se l'avversario sopravvive, può rispondere all'Attacco. Un guerriero può avere una sola ARMATURA.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W099",
+   "origine": "wiki",
+   "modulo": "Database_Reliquia",
+   "chiave": "Arsenale Infame",
+   "campo": "testo_carta",
+   "attuale": "ASSEGNABILE A QUALSIASI GUERRIERO DELL'OSCURA LEGIONE, SE SEI UN FAMOSO COLLEZIONISTA. Mentre è in gioco, le carte Equipaggiamento giocate sui guerrieri dell'Oscura Legione che vengono uccisi, non sono scartate. Puoi invece mescolarle nel Tuo mazzo di carte da Pescare. Se questo guerriero viene ucciso, il suo equipaggiamento è scartato insieme a questa carta.",
+   "proposto": "ASSEGNABILE A QUALSIASI GUERRIERO DELL'OSCURA LEGIONE, SE SEI UN FAMOSO COLLEZIONISTA. Mentre è in gioco, le carte Equipaggiamento giocate sui Tuoi guerrieri dell'Oscura Legione che vengono uccisi, non sono scartate. Puoi invece mescolarle nel Tuo mazzo di carte da Pescare. Se questo guerriero viene ucciso, il suo equipaggiamento è scartato insieme a questa carta.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W100",
+   "origine": "wiki",
+   "modulo": "Database_Reliquia",
+   "chiave": "Pergamena D'Invocazione Sacrilega",
+   "campo": "testo_carta",
+   "attuale": "ASSEGNABILE A QUALSIASI GUERRIERO DELL'OSCURA LEGIONE, SE SEI UN FAMOSO COLLEZIONISTA. Al costo di tre Azioni, eliminando questa carta puoi evocare un Apostolo dalla tua Collezione. L'Apostolo è subito inserito gratis nel Tuo Schieramento",
+   "proposto": "PUOI ASSEGNARLA A UN GUERRIERO DELL'OSCURA LEGIONE, SE SEI UN FAMOSO COLLEZIONISTA. Puoi eliminare questa carta dal gioco al costo di tre Azioni, per invocare un APOSTOLO dalla Tua Collezione: L'APOSTOLO è subito inserito, gratis, nel Tuo Schieramento.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W101",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Andare Al Coperto",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE SU UN TUO GUERRIERO IN COMBATTIMENTO, MA SOLO SE È IL DIFENSORE. Il guerriero trova un riparo di fortuna. Gira la carta del guerriero, ma per questo primo Turno considera un +3 in V. Se il guerriero sopravvive (anche ferito), allora valgono le regole normali di ANDARE AL COPERTO.",
+   "proposto": "GIOCABILE SU UN TUO GUERRIERO IN COMBATTIMENTO, MA SOLO SE È IL DIFENSORE. Il guerriero trova un riparo di fortuna. Gira la carta del guerriero, ma per questo primo Turno considera solo un +3 in A. Se il guerriero sopravvive (anche ferito), allora valgono le regole normali di ANDARE AL COPERTO.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W102",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Arma Difettosa",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE SU UN GUERRIERO CHE UTILIZZA UN'ARMA DA FUOCO DURANTE UN COMBATTIMENTO. L'arma esplode attaccando chi la utilizza. Risolvete il combattimento come di consueto, ma è il guerriero stesso a subire l'attacco della propria arma difettosa. Dopo il combattimento l'arma viene scartata.",
+   "proposto": "GIOCABILE DURANTE UN COMBATTIMENTO SU UN GUERRIERO CHE UTILIZZA UN'ARMA DA FUOCO. L'arma esplode attaccando chi la utilizza. Risolvete il combattimento come di consueto tranne che dovrete sommare il valore dell'arma difettosa al valore del guerriero che ha giocato questa carta (compresi eventuali altri modificatori). Dopo il combattimento l'arma viene scartata.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W103",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Artiglieria Di Supporto",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE SU UN GUERRIERO DURANTE IL COMBATTIMENTO. Il guerriero guadagna un +5 in S durante questo combattimento. Questa carta non ha effetto se il guerriero avversario utilizza un VEICOLO o è considerato AERONAVI, CARRO ARMATO o VEICOLO.",
+   "proposto": "GIOCABILE SU UN GUERRIERO DURANTE IL COMBATTIMENTO. Il guerriero guadagna un + 5 in S durante questo combattimento. Questa carta non ha effetto se il guerriero avversario utilizza un VEICOLO o è considerato AERONAVE, CARRO ARMATO o VEICOLO.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W104",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Attestato D'Onore",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE SU UN DOOMTROOPER IMMEDIATAMENTE DOPO CHE HA UCCISO UN GUERRIERO CON UNA CARATTERISTICA V MAGGIORE. QUESTA CARTA RIMANE IN GIOCO ASSOCIATA AL GUERRIERO. Il guerriero guadagna un +1 in C, S e A. Un guerriero può avere più di un Attestato.",
+   "proposto": "GIOCABILE SU UN DOOMTROOPER IMMEDIATAMENTE DOPO CHE HA UCCISO UN GUERRIERO CON UN VALORE SUPERIORE AL SUO. QUESTA CARTA RIMANE IN GIOCO ASSOCIATA AL GUERRIERO. Il guerriero guadagna un + 1 in C, S e A. Un guerriero può avere più di un Attestato.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W105",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Bersaglio Errato",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE DURANTE UN COMBATTIMENTO SU UN GUERRIERO CHE UTILIZZA UN'ARMA DA FUOCO O CORPO A CORPO. Il guerriero manca il bersaglio designato e colpisce un guerriero alleato nella squadra o nello schieramento del giocatore che utilizzava l'arma. Il giocatore che gioca questa carta sceglie il bersaglio. La vittima non risponde al fuoco e non ottieni guadagni punto non si possono giocare altre carte durante il combattimento.",
+   "proposto": "GIOCABILE DURANTE UN COMBATTIMENTO SU UN GUERRIERO CHE UTILIZZA UN'ARMA DA FUOCO O FUOCO/CORPO A CORPO. Il colpo manca il bersaglio designato e colpisce un guerriero alleato nella Squadra o nello Schieramento del giocatore che utilizzava l'arma. Il giocatore che gioca questa carta sceglie il bersaglio. La vittima non risponde al fuoco. Guerrieri uccisi in questo modo non fanno guadagnare punti e non si possono giocare altre carte durante il combattimento.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W106",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Bottino Di Guerra",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE SU UN GUERRIERO AL COSTO DI UN'AZIONE. QUESTA CARTA RIMANE IN GIOCO. Questo guerriero può impossessarsi di una carta Equipaggiamento che sta per essere scartata e assegnarla ad un guerriero nella sua Squadra/Schieramento. Il CORNA DI LEGAME del nuovo possessore è irrilevante. Scarta questa carta dopo l'uso.",
+   "proposto": "GIOCABILE SU UN GUERRIERO AL COSTO DI UN'AZIONE. Questo guerriero può impossessarsi di una carta Equipaggiamento che sta per essere scartata e assegnarla ad un guerriero nella sua Squadra / Schieramento. Il guerriero che riceve l'equipaggiamento deve poterlo utilizzare. Scarta questa carta dopo l'uso.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W107",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Campo Minato Anticarro",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE DURANTE UN COMBATTIMENTO IN CUI L'ATTACCANTE UTILIZZA O È CONSIDERATO UN CARRO ARMATO. Una volta giocata rimuovi questa carta dal gioco. L'attaccante è automaticamente ferito e il Carro armato viene scartato ponendo fine al combattimento. Se l'attaccante è ucciso dalla ferita, i punti vengono guadagnati normalmente.",
+   "proposto": "GIOCABILE DURANTE UN COMBATTIMENTO IN CUI L'ATTACCANTE UTILIZZA O È CONSIDERATO UN CARRO ARMATO. UNA VOLTA GIOCATA RIMUOVI QUESTA CARTA DAL GIOCO. L'attaccante è automaticamente ferito e il Carro armato viene scartato ponendo fine al combattimento. Se l'attaccante è ucciso dalla ferita o se è considerato un Carro Armato, i punti vengono guadagnati normalmente.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W108",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Cecchino",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE SU QUALSIASI PERSONALITÀ AL COSTO DI DUE AZIONI, SE PUÒ PARTECIPARE AL COMBATTIMENTO. La Personalità è il bersaglio dell'Attacco di Cecchino. Il possessore della Personalità, ogni Turno, deve spendere 4D durante la sua Fase Pescare, prima di pescare ogni carta, oppure viene ucciso. Se la Personalità muore, guadagni i Punti. Più carte Cecchino possono essere giocate contemporaneamente.",
+   "proposto": "GIOCABILE SU QUALSIASI PERSONALITÁ, AL COSTO DI DUE AZIONI, SE PUÓ PARTECIPARE AL COMBATTIMENTO. La Personalità è il bersaglio dell'Attacco di un Cecchino. Il possessore della Personalità, ogni Turno, deve spendere 4D durante la sua Fase Pescare, prima di pescare ogni carta, oppure viene ucciso. Se la Personalità muore, guadagni i punti. Più carte Cecchino possono essere giocate contemporaneamente.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "N108",
+   "origine": "normalizzazione accenti",
+   "modulo": "Database_Speciale",
+   "chiave": "Cecchino",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE SU QUALSIASI PERSONALITÁ, AL COSTO DI DUE AZIONI, SE PUÓ PARTECIPARE AL COMBATTIMENTO. La Personalità è il bersaglio dell'Attacco di un Cecchino. Il possessore della Personalità, ogni Turno, deve spendere 4D durante la sua Fase Pescare, prima di pescare ogni carta, oppure viene ucciso. Se la Personalità muore, guadagni i punti. Più carte Cecchino possono essere giocate contemporaneamente.",
+   "proposto": "GIOCABILE SU QUALSIASI PERSONALITÀ, AL COSTO DI DUE AZIONI, SE PUÒ PARTECIPARE AL COMBATTIMENTO. La Personalità è il bersaglio dell'Attacco di un Cecchino. Il possessore della Personalità, ogni Turno, deve spendere 4D durante la sua Fase Pescare, prima di pescare ogni carta, oppure viene ucciso. Se la Personalità muore, guadagni i punti. Più carte Cecchino possono essere giocate contemporaneamente.",
+   "motivo": "accento grave al posto di acuto/apostrofo/assenza (PERSONALITÀ, PUÒ, è, potrà) e spazio prima della virgola; decisione dell'utente"
+  },
+  {
+   "id": "W109",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Codice D'Onore",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE SU OGNI DOOMTROOPER IN OGNI MOMENTO. QUESTA CARTA RIMANE IN GIOCO. Il guerriero diventa un membro della Bauhaus in aggiunta al precedente legame. Il guerriero guadagna un +2 in C e S ma non potrà mai attaccare un guerriero con una V inferiore alla sua.",
+   "proposto": "GIOCABILE IN OGNI MOMENTO SU UN DOOMTROOPER. QUESTA CARTA RIMANE IN GIOCO. Il guerriero diventa un membro della Bauhaus in aggiunta al precedente legame. Il guerriero guadagna un + 2 in C e S ma non potrà mai attaccare un guerriero con una V inferiore alla sua.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W110",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Depredato",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE IMMEDIATAMENTE DOPO CHE IL TUO GUERRIERO NE HA UCCISO UN ALTRO IN COMBATTIMENTO. Puoi prendere una carta Equipaggiamento del guerriero ucciso per equipaggiare un Tuo guerriero. Il CORNA DI LEGAME del nuovo possessore è irrilevante. Alla fine del gioco, rendi la carta al suo possessore!",
+   "proposto": "GIOCABILE IMMEDIATAMENTE DOPO CHE IL TUO GUERRIERO NE HA UCCISO UN ALTRO IN COMBATTIMENTO. Puoi prendere una carta Equipaggiamento del guerriero ucciso e usarla per equipaggiare un Tuo guerriero. L'ICONA DI LEGAME del nuovo possessore è irrilevante. Alla fine del gioco, rendi la carta al suo possessore!",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W111",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Empatia Mentale",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE SU OGNI DOOMTROOPER IN OGNI MOMENTO. Il guerriero potrà, d'ora in poi, lanciare gli Incantesimi ARTE MENTALI.",
+   "proposto": "GIOCABILE SU OGNI DOOMTROOPER IN OGNI MOMENTO. Il guerriero potrà, d'ora in poi, lanciare gli Incantesimi ARTE MENTALE.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W112",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Evaso",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE SU UN GUERRIERO IMPRIGIONATO AL COSTO DI DUE AZIONi. Il guerriero riesce a fuggire. Riprendi il tuo guerriero in mano.",
+   "proposto": "GIOCABILE SU UN TUO GUERRIERO IMPRIGIONATO AL COSTO DI DUE AZIONI. Il guerriero riesce a fuggire. Riprendi il tuo guerriero in mano.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W113",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Evocazione Essenziale",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE SU UN TUO GUERRIERO MENTRE STA USANDO UN'ARTE D' EVOCAZIONE. Puoi cercare nel Tuo mazzo di carte Scartate, senza pagare alcun D, per trovare la carta del tipo segnato sulla carta Arte d'Evocazione, o cercare nel Tuo mazzo di carte da Pescare al costo indicato per cercarle nel mazzo Scartate.",
+   "proposto": "GIOCABILE SU UN TUO GUERRIERO MENTRE STA USANDO UN'ARTE D' EVOCAZIONE. Puoi cercare nel Tuo mazzo di carte Scartate, senza pagare alcun D, per trovare la carta del tipo segnata sulla carta Arte d'Evocazione, o cercare nel Tuo mazzo di carte da Pescare al costo indicato per cercarle nel mazzo Scartate.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W114",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "False Credenze",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE IN OGNI MOMENTO. Mentre è in gioco, i membri della Fratellanza e della Cybertronic possono attaccarsi liberamente",
+   "proposto": "GIOCABILE IN OGNI MOMENTO. QUESTA CARTA RIMANE IN GIOCO. Mentre in gioco, i membri della Fratellanza e della Cybertronic possono attaccarsi liberamente.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W115",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Feroce Assassino",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE SU UN GUERRIERO DELL'OSCURA LEGIONE CON UN V PARI A 4 O MENO AL COSTO DI DUE AZIONI. QUESTA CARTA RIMANE IN GIOCO. Le caratteristiche C, S, A e V sono raddoppiate. Ogni volta che il guerriero ferisce l'avversario in combattimento, le caratteristiche vengono raddoppiate di nuovo. Se il guerriero viene ucciso, tu guadagni tutti i punti promozione.",
+   "proposto": "GIOCABILE SU UN GUERRIERO DELL'OSCURA LEGIONE CON UN V PARI A 4 O MENO AL COSTO DI DUE AZIONI. QUESTA CARTA RIMANE IN GIOCO. Le caratteristiche C, S, A e V sono raddoppiate.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W116",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Fiamme Purificatrici",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE IN OGNI MOMENTO. UNA VOLTA USATA RIMUOVI QUESTA CARTA DAL GIOCO. Al costo di 8D puoi scartare un qualsiasi guerriero dell'Oscura Legione in gioco. Questa non è considerata un'Azione d'Attacco.",
+   "proposto": "GIOCABILE IN OGNI MOMENTO. UNA VOLTA USATA RIMUOVI QUESTA CARTA DAL GIOCO. Al costo di 8 D puoi scartare un qualsiasi guerriero dell'Oscura Legione in gioco. Questa non è considerata un'Azione d'Attacco.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W117",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Fuoco Automatico",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE DURANTE IL COMBATTIMENTO, SU UN GUERRIERO CHE USA UNA MITRAGLIATRICE, UNA MITRAGLIATRICE LEGGERA O UN MITRAGLIATOIRE PESANTE. Per questo combattimento, il bonus dato dall'Arma è raddoppiato.",
+   "proposto": "GIOCABILE DURANTE IL COMBATTIMENTO, SU UN GUERRIERO CHE USA UNA MITRAGLIATRICE, UNA MITRAGLIATRICE LEGGERA O UN MITRAGLIATORE PESANTE. Per questo combattimento, il bonus dato dall'Arma è raddoppiato.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W118",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Gettale Via!",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE IN OGNI MOMENTO SU QUALSIASI GIOCATORE. Il giocatore deve sostituire tutte le carte in mano con un identico numero di carte prelevate dal fondo del suo mazzo di carte da pescare (le carte sostituite devono essere messe in fondo al mazzo di carte da pescare).",
+   "proposto": "GIOCABILE IN OGNI MOMENTO SU QUALSIASI GIOCATORE. Il giocatore deve sostituire tutte la carte in mano con un identico numero di carte prelevate dal fondo del suo mazzo di carte da pescare (le carte sostituite devono essere messe in fondo al mazzo di carte da pescare)",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W119",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Goffaggine",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE DURANTE UN COMBATTIMENTO SU UN GUERRIERO CHE UTILIZZA UN'ARMA DA CORPO A CORPO. Il guerriero scivola e colpisce un guerriero alleato nella squadra o nello schieramento del giocatore che utilizzava l'arma. Il giocatore che gioca questa carta sceglie il bersaglio. La vittima non ottiene guadagni punto non si possono giocare altre carte durante il combattimento.",
+   "proposto": "GIOCABILE DURANTE UN COMBATTIMENTO SU UN GUERRIERO CHE UTILIZZA UN'ARMA DA CORPO A CORPO. Il guerriero scivola e colpisce un guerriero alleato nella Squadra o nello Schieramento del giocatore che utilizzava l'arma. Il giocatore che gioca questa carta sceglie il bersaglio. La vittima non risponde al fuoco. Guerrieri uccisi in questo modo non fanno guadagnare punti e non si possono giocare altre carte durante il combattimento.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W120",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Grande Stratega",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE IN OGNI MOMENTO. QUESTA CARTA RIMANE IN GIOCO E NON PUÒ ESSERE SCARTATA. Introducendola in gioco diventi un Grande Stratega e puoi assegnare alla tua Squadra/Schieramento una WARZONE al costo di un'azione. Possono essere introdotte anche WARZONE identiche. Quando tutti i tuoi guerrieri si difendono in un combattimento possono scegliere di difendersi in una delle WARZONE assegnate alla Squadra/Schieramento. Durante il combattimento il guerriero guadagnerà i bonus di C, S, A e V previsti per quella particolare WARZONE. Se il guerriero si difende in una WARZONE nessuno dei due combattenti potrà utilizzare effetti legati a Fortificazioni. Equipaggiamenti e guerrieri considerati Fortificazioni potranno invece essere utilizzati. Il guerriero che attacca non può usare le sue WARZONE. La Squadra potrà utilizzare solo le WARZONE assegnate alla Squadra e lo Schieramento potrà solo utilizzare quelle assegnate allo Schieramento.",
+   "proposto": "GIOCABILE IN OGNI MOMENTO. QUESTA CARTA RIMANE IN GIOCO E NON PUÒ ESSERE SCARTATA. Introducendola in gioco diventi un Grande Stratega e puoi assegnare alla tua Squadra/Schieramento una WARZONE al costo di un'azione. Possono essere introdotte anche WARZONE identiche. Quando i tuoi guerrieri si difendono in un combattimento possono scegliere di difendersi in una delle WARZONE assegnate alla Squadra/Schieramento. Durante il combattimento il guerriero guadagnerà i bonus di C, S, A e V previsti per quella particolare WARZONE. Se il guerriero si difende in una WARZONE nessuno dei due combattenti potrà utilizzare effetti legati a Fortificazioni. Equipaggiamenti e guerrieri considerati Fortificazioni potranno invece essere utilizzati. Il guerriero che attacca non può usare le sue WARZONE. La Squadra potrà utilizzare solo le WARZONE assegnate alla Squadra e lo Schieramento potrà solo utilizzare quelle assegnate allo Schieramento.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W121",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Grave Trauma",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE SU UN GUERRIERO FERITO AL COSTO DI UN'AZIONE. QUESTA CARTA RIMANE IN GIOCO. Metti il guerriero in copertura. Il guerriero non potrà uscire allo scoperto finché non torna sano. Non è consentito giocare questa carta su guerrieri che non possono andare in copertura.",
+   "proposto": "GIOCABILE SU UN GUERRIERO FERITO AL COSTO DI UN'AZIONE. QUESTA CARTA RIMANE IN GIOCO. Metti il guerriero in copertura. Il guerriero non potrà uscire allo scoperto finché non tornerà sano. Non é consentito giocare questa carta su guerrieri che non possono andare in copertura.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "N121",
+   "origine": "normalizzazione accenti",
+   "modulo": "Database_Speciale",
+   "chiave": "Grave Trauma",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE SU UN GUERRIERO FERITO AL COSTO DI UN'AZIONE. QUESTA CARTA RIMANE IN GIOCO. Metti il guerriero in copertura. Il guerriero non potrà uscire allo scoperto finché non tornerà sano. Non é consentito giocare questa carta su guerrieri che non possono andare in copertura.",
+   "proposto": "GIOCABILE SU UN GUERRIERO FERITO AL COSTO DI UN'AZIONE. QUESTA CARTA RIMANE IN GIOCO. Metti il guerriero in copertura. Il guerriero non potrà uscire allo scoperto finché non tornerà sano. Non è consentito giocare questa carta su guerrieri che non possono andare in copertura.",
+   "motivo": "accento grave al posto di acuto/apostrofo/assenza (PERSONALITÀ, PUÒ, è, potrà) e spazio prima della virgola; decisione dell'utente"
+  },
+  {
+   "id": "W122",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Il Labirinto Della Morte",
+   "campo": "testo_carta",
+   "attuale": "VELENO. ASSEGNABILE A UN MORTIFICATOR. Se il Mortificator sopravvive a un combattimento Corpo a Corpo, subito dopo il combattimento puoi rimuovere questa carta dal gioco per uccidere automaticamente il suo avversario (anche se non era ferito). Guadagni i Punti normalmente.",
+   "proposto": "VELENO. ASSEGNABILE A UN MORTIFICATOR. Se il Mortificator sopravvive a un combattimento Corpo a Corpo, subito dopo il combattimento puoi rimuovere questa carta dal gioco per uccidere automaticamente il suo avversario (anche se non era neppure ferito). Guadagni i Punti normalmente.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W123",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Illuminato",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE SU QUALSIASI ERETICO IN OGNI MOMENTO. Questo guerriero è stato convertito alla forza del Bene e viene ora considerato un Doomtrooper non affiliato. Tutte le carte dell'Oscura Legione assegnate vengono scartate. Questa carta cancella l'effetto di CORROTTO DALL'OSCURITÀ e CORROTTO DAL MALE.",
+   "proposto": "GIOCABILE SU QUALSIASI ERETICO IN OGNI MOMENTO. Questo guerriero è stato convertito alla forze del Bene e viene ora considerato un Doomtrooper non affiliato. Tutte le carte dell'Oscura Legione assegnate vengono scartate. Questa carta cancella l'effetto di CORROTTO DALL'OSCURITÀ e CORROTTO DAL MALE",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W124",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Imboscata",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE DURANTE IL COMBATTIMENTO. Il combattimento non è simultaneo. Prima risolvi l'attacco del difensore. Se l'attaccante è ferito, il combattimento è finito. Altrimenti, anche l'attaccante potrà risolvere il suo combattimento. Quanto detto, comunque, accade dopo aver introdotto tutti i modificatori al combattimento.",
+   "proposto": "GIOCABILE DURANTE IL COMBATTIMENTO. Il combattimento non è simultaneo. Prima si risolve l'attacco del difensore. Se l'attaccante è ferito, il combattimento è finito. Altrimenti, anche l'attaccante potrà risolvere il suo combattimento. Quanto detto, comunque, accade dopo aver introdotto tutti i modificatori al combattimento.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W125",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Mancato Rifornimento",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE IN OGNI MOMENTO IMMEDIATAMENTE DOPO CHE UNA CARTA EQUIPAGGIAMENTO È STATA GIOCATA. ELIMINA QUESTA CARTA DAL GIOCO DOPO L'USO. Annulla istantaneamente la carta Equipaggiamento appena giocata dall'avversario, scartandola immediatamente.",
+   "proposto": "GIOCABILE IMMEDIATAMENTE DOPO CHE UNA CARTA EQUIPAGGIAMENTO È STATA INTRODOTTA IN GIOCO. La carta appena giocata non ha effetto e viene scartata immediatamente.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W126",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Manifestazione Del Destino",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE ALL'INIZIO DELLA TUA FASE \"PESCARE\". Per il resto della partita, durante Tua Fase \"PESCARE\", potrai pescare carte fino ad averne un massimo di 10. Ricordati che durante la Fase \"SCARTARE\" non potrai avere in mano più di 10. Scarta le eccedenti.",
+   "proposto": "GIOCABILE ALL'INIZIO DELLA TUA FASE \"PESCARE\". Per il resto della partita, durante Tua Fase \"PESCARE\", potrai pescare carte fino ad averne in mano un massimo di 10. Ricordati che durante la Fase \"SCARTARE\" non potrai averne in mano più di 10. Scarta le eccedenti.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W127",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Programmato",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE AL COSTO DI UN'AZIONE SU QUALSIASI DOOMTROOPER IN GIOCO. Paga il valore V del guerriero in punti D quando introduci in gioco questa carta. Il guerriero diventa membro della Cybertronic e perde ogni legame precedente. Il guerriero diventa automaticamente immune ai doni minori dell'Oscura Simmetria, ma non ai doni degli Apostoli. Non potrà mai lanciare incantesimi dell'Arte.",
+   "proposto": "GIOCABILE AL COSTO DI UN'AZIONE SU UN QUALSIASI DOOMTROOPER IN GIOCO. Paga il valore V del guerriero in punti D quando introduci in gioco questa carta. Il guerriero diventa membro della Cybertronic e perde ogni legame precedente. Il guerriero diventa automaticamente immune ai Doni dell'Oscura Simmetria ma non ai doni degli Apostoli. Non potra mai lanciare incantesimi dell'Arte.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "N127",
+   "origine": "normalizzazione accenti",
+   "modulo": "Database_Speciale",
+   "chiave": "Programmato",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE AL COSTO DI UN'AZIONE SU UN QUALSIASI DOOMTROOPER IN GIOCO. Paga il valore V del guerriero in punti D quando introduci in gioco questa carta. Il guerriero diventa membro della Cybertronic e perde ogni legame precedente. Il guerriero diventa automaticamente immune ai Doni dell'Oscura Simmetria ma non ai doni degli Apostoli. Non potra mai lanciare incantesimi dell'Arte.",
+   "proposto": "GIOCABILE AL COSTO DI UN'AZIONE SU UN QUALSIASI DOOMTROOPER IN GIOCO. Paga il valore V del guerriero in punti D quando introduci in gioco questa carta. Il guerriero diventa membro della Cybertronic e perde ogni legame precedente. Il guerriero diventa automaticamente immune ai Doni dell'Oscura Simmetria ma non ai doni degli Apostoli. Non potrà mai lanciare incantesimi dell'Arte.",
+   "motivo": "accento grave al posto di acuto/apostrofo/assenza (PERSONALITÀ, PUÒ, è, potrà) e spazio prima della virgola; decisione dell'utente"
+  },
+  {
+   "id": "W128",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Qualita Superiore",
+   "campo": "testo_carta",
+   "attuale": "ASSOCIABILE A UNA CARTA EQUIPAGGIAMENTO AL COSTO DI UN'AZIONE. La carta Equipaggiamento non può venire scartata se prima non viene scartata questa carta.",
+   "proposto": "ASSOCIABILE A UNA CARTA EQUIPAGGIAMENTO AL COSTO DI UN'AZIONE. La carta Equipaggiamento non può venire scartata sa prima non viene scartata questa carta.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W129",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Retroguardia",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE SU UN TUO GUERRIERO AL COSTO DI UN'AZIONE. QUESTA CARTA RIMANE IN GIOCO. Muovi il guerriero dietro alla tua Squadra/Schieramento. Ogni volta che un avversario decide di attaccare i guerrieri sul fronte di Sparando, egli può intervenire prendendo il posto del difensore designato. Se interviene, al termine del combattimento, sarà automaticamente ferito. Se muore a causa di questa ferita l'avversario guadagna normalmente i punti.",
+   "proposto": "GIOCABILE SU UN TUO GUERRIERO AL COSTO DI UN'AZIONE. QUESTA CARTA RIMANE IN GIOCO. Muovi il guerriero dietro alla tua Squadra. Ogni volta che un avversario decide di attaccare i guerrieri sul fronte Sparando, egli può intervenire prendendo il posto del difensore designato. Se interviene, al termine del combattimento, sarà automaticamente ferito. Se muore a causa di questa ferita l'avversario guadagna normalmente i punti.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W130",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Ritorsione",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE DURANTE IL COMBATTIMENTO SU UN GUERRIERO AL QUALE E' STATA ASSEGNATA UNA CARTA DELL'OSCURA SIMMETRIA. Tutti i modificatori positivi a C, S o A relativi alla carta dell'Oscura Simmetria diventano negativi nel corso di questo combattimento. I valori non possono comunque scendere al di sotto di 0.",
+   "proposto": "GIOCABILE DURANTE IL COMBATTIMENTO SU UN GUERRIERO AL QUALE E' STATA ASSEGNATA UNA CARTA DELL'OSCURA SIMMETRIA. Tutti i modificatori positivi alla C, S o A relativi alla carta dell'Oscura Simmetria diventano negativi nel corso di questo combattimento. I valori non possono comunque scendere al di sotto di 0.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W131",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Sabotaggio",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE IN OGNI MOMENTO. Scegli una Corporazione, la Fratellanza o l'Oscura Legione: tutti i guerrieri di quella fazione devono scartare le loro carte Equipaggiamento.",
+   "proposto": "GIOCABILE IN OGNI MOMENTO. Scegli una delle cinque Corporazioni, la Fratellanza o l'Oscura Legione. Tutti i membri di quell'organizzazione devono scartare tutti le loro carte Equipaggiamento.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W132",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Sicario Assoldato",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE IN OGNI MOMENTO. UNA VOLTA USATA RIMUOVI QUESTA CARTA DAL GIOCO. Al costo di 8D puoi scartare un Doomtrooper qualsiasi in gioco. Questa non è considerata un'Azione d'Attacco.",
+   "proposto": "GIOCABILE IN OGNI MOMENTO. UNA VOLTA USATA RIMUOVI QUESTA CARTA DAL GIOCO. Al costo di 8 D puoi scartare un Doomtrooper qualsiasi in gioco. Questa non è considerata un'Azione d'Attacco.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W133",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Soccorso Estremo",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE IMMEDIATAMENTE DOPO LA MORTE DI UN DOOMTROOPER DI UN ALTRO GIOCATORE. Il guerriero dell'altro giocatore viene miracolosamente salvato e ripristinato allo status che aveva prima del combattimento. Assegna questa carta al Doomtrooper: nel periodo in cui questa carta rimane assegnata, il guerriero non potrà attaccare i tuoi Doomtrooper.",
+   "proposto": "GIOCABILE IMMEDIATAMENTE DOPO LA MORTE DI UN DOOMTROOPER DI UN ALTRO GIOCATORE. Il guerriero dell'altro giocatore viene miracolosamente salvato e ripristinato allo status che aveva prima del combattimento. Assegna questa carta al Doomtrooper: nel periodo in cui questa carta rimane assegnata, il guerriero non potrà più attaccare i tuoi Doomtroopers.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W134",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Sotterfugio",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE AL COSTO DI TRE AZIONI. UNA VOLTA GIOCATA QUESTA CARTA DEVE ESSERE RIMOSSA DAL GIOCO. Un giocatore avversario deve scartare completamente tutte le carte in mano.",
+   "proposto": "GIOCABILE AL COSTO DI TRE AZIONI. UNA VOLTA GIOCATA QUESTA CARTA DEVE ESSERE RIMOSSA DAL GIOCO. Un giocatore avversario è costretto a scartare completamente tutte le carte in mano.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W135",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Supporto Tattico",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE SU QUALSIASI GUERRIERO DURANTE IL COMBATTIMENTO. Al costo di 2D per ogni punto V del rinforzo, un compagno della Squadra del guerriero può vedere la situazione e si unisce a lui in battaglia. Compagni che non sono nel gruppo dell'Oscura Legione e viceversa. Il gruppo somma i valori di C e S. L'avversario può colpire solo uno del gruppo durante il combattimento.",
+   "proposto": "GIOCABILE SU QUALSIASI GUERRIERO DURANTE IL COMBATTIMENTO. Un guerriero può ricevere rinforzi. Devi pagare 2D per ogni punto V dei guerrieri in rinforzo. Puoi sommare tutti i C e S a quelli del guerriero. L'Oscura Legione non può rinforzare i Doomtrooper e viceversa. Il Tuo avversario può scegliere quale guerriero combattere.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W136",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Svolta Negli Eventi",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE SU UN TUO GUERRIERO DURANTE UN COMBATTIMENTO. Puoi scambiare la caratteristica C con S, C con A e S con A. Questo effetto dura fino alla fine del combattimento. Questa carta ti permette di effettuare gli scambi solo una volta e il cambiamento deve essere effettuato immediatamente dopo che la carta è stata giocata.",
+   "proposto": "GIOCABILE SU UN TUO GUERRIERO DURANTE UN COMBATTIMENTO. Puoi scambiare la caratteristica C con S, C con A e S con A. Questo effetto dura fino alla fine del combattimento. Questa carta ti permette di effettuare gli scambi solo una volta e il cambiamento deve essere effettuato immediatamente dopo che la carta è stata giocata. Non è concesso alterare la caratteristica V.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W137",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Tessera Del Clan",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE SU OGNI DOOMTROOPER NON CYBERTRONIC IN OGNI MOMENTO. QUESTA CARTA RIMANE IN GIOCO. Il guerriero diventa un membro del Clan Imperiale in aggiunta al precedente legame. Il guerriero guadagna un +2 in C e S. Il guerriero non è comunque legato (affiliato) alla Corporazione Imperiale",
+   "proposto": "GIOCABILE SU OGNI DOOMTROOPER NON CYBERTRONIC IN OGNI MOMENTO. QUESTA CARTA RIMANE IN GIOCO. Il guerriero è considerato un MEMBRO DEL CLAN Imperiale e guadagna un + 2 in C e S. Il guerriero non è comunque legato (affiliato) alla Corporazione Imperiale.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W138",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Trasferimento Truppe",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE DURANTE I COMBATTIMENTI. L'attaccante può scegliere se e quale Warzone utilizzare di quelle a disposizione dei difensori.",
+   "proposto": "GIOCABILE DURANTE I COMBATTIMENTI. L'attaccante può scegliere se e quale Warzone utilizzare di quelli a disposizione dei difensori.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W139",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Truppe Speciali",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE SU UN DOOMTROOPER CON VALORE PARI A 4 O MENO AL COSTO DI 2 AZIONI. QUESTA CARTA RIMANE IN GIOCO. Il guerriero specializzato raddoppia i suoi valori di C, S, A e V. Eventuali bonus o modifiche non vengono raddoppiati",
+   "proposto": "GIOCABILE SU OGNI DOOMTROOPER CON VALORE PARI A 4, O MENO, AL COSTO DI DUE AZIONI. QUESTA CARTA RIMANE IN GIOCO. Il guerriero specializzato raddoppia i suoi valori di base C, S, A e V. Eventuali bonus o modifiche non vanno raddoppiate.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W140",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Warzone Fortificata",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE SU UNA TUA WARZONE IN OGNI MOMENTO. I guerrieri non possono più attaccarTI anche se sei senza guerrieri e guadagnare Punti Promozione. Possono ancora attaccarti per guadagnare Punti Destino. Elimina questa carta quando un guerriero viene introdotto nella tua Squadra o Schieramento.",
+   "proposto": "GIOCABILE SU UNA TUA WARZONE IN OGNI MOMENTO. I guerrieri non possono più attaccare TE anche se sei senza guerrieri e guadagnare Punti Promozione. Possono ancora attaccarti per guadagnare Punti destino. Elimina questa carta quando un guerriero viene introdotto nella tua Squadra o Schieramento.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W141",
+   "origine": "wiki",
+   "modulo": "Database_Warzone",
+   "chiave": "Asteroide Infestato",
+   "campo": "testo_carta",
+   "attuale": "WARZONE: FASCIA DI ASTEROIDI. ASSEGNABILE AL TUO SCHIERAMENTO SE SEI UN GRANDE STRATEGA. Guerrieri che si difendono in questa WARZONE contro attaccanti Imperiale, guadagnano un ulteriore + 5 in C, S e A.",
+   "proposto": "WARZONE: FASCIA DI ASTEROIDI. ASSEGNABILE AL TUO SCHIERAMENTO SE SEI UN GRANDE STRATEGA. Guerrieri che si difendono in questa WARZONE contro attaccanti Imperiali, guadagnano un ulteriore + 5 in C, S e A.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W142",
+   "origine": "wiki",
+   "modulo": "Database_Warzone",
+   "chiave": "Cyberopolis",
+   "campo": "testo_carta",
+   "attuale": "WARZONE: MARTE. ASSEGNABILE ALLA TUA SQUADRA SE SEI UN GRANDE STRATEGA. I guerrieri Cybertronic che si difendono in questa WARZONE guadagnano un + 3 in C, S, A e V. Se l'Avamposto Turf di Marte è giocato su questa WARZONE, solo i guerrieri Cybertronic (non quelli Capitol) potranno ignorare i modificatori negativi e uccidere automaticamente tutti i guerrieri avversari feriti in combattimento.",
+   "proposto": "WARZONE: MARTE. ASSEGNABILE ALLA TUA SQUADRA SE SEI UN GRANDE STRATEGA. I guerrieri Cybertronic che si difendono in questa WARZONE guadagnano un + 3 in C, S, A e V. Se l'Avamposto Turf di Marte é giocato su questa WARZONE, solo i guerrieri Cybertronic (non quelli Capitol) potranno ignorare i modificatori negativi e uccideranno automaticamente tutti i guerrieri avversari feriti in combattimento.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "N142",
+   "origine": "normalizzazione accenti",
+   "modulo": "Database_Warzone",
+   "chiave": "Cyberopolis",
+   "campo": "testo_carta",
+   "attuale": "WARZONE: MARTE. ASSEGNABILE ALLA TUA SQUADRA SE SEI UN GRANDE STRATEGA. I guerrieri Cybertronic che si difendono in questa WARZONE guadagnano un + 3 in C, S, A e V. Se l'Avamposto Turf di Marte é giocato su questa WARZONE, solo i guerrieri Cybertronic (non quelli Capitol) potranno ignorare i modificatori negativi e uccideranno automaticamente tutti i guerrieri avversari feriti in combattimento.",
+   "proposto": "WARZONE: MARTE. ASSEGNABILE ALLA TUA SQUADRA SE SEI UN GRANDE STRATEGA. I guerrieri Cybertronic che si difendono in questa WARZONE guadagnano un + 3 in C, S, A e V. Se l'Avamposto Turf di Marte è giocato su questa WARZONE, solo i guerrieri Cybertronic (non quelli Capitol) potranno ignorare i modificatori negativi e uccideranno automaticamente tutti i guerrieri avversari feriti in combattimento.",
+   "motivo": "accento grave al posto di acuto/apostrofo/assenza (PERSONALITÀ, PUÒ, è, potrà) e spazio prima della virgola; decisione dell'utente"
+  },
+  {
+   "id": "W143",
+   "origine": "wiki",
+   "modulo": "Database_Warzone",
+   "chiave": "Phobos & Deimos",
+   "campo": "testo_carta",
+   "attuale": "WARZONE: MARTE. ASSEGNABILE AL TUO SCHIERAMENTO SE SEI UN GRANDE STRATEGA. SEGUACI DI SEMAI e MUAWIJHE che si difendono in questa WARZONE dall'attacco di Doomtrooper, guadagnano un ulteriore + 5 in C, S e A.",
+   "proposto": "WARZONE: MARTE. ASSEGNABILE AL TUO SCHIERAMENTO SE SEI UN GRANDE STRATEGA. SEGUACI DI SEMAI e MUAWIJHE che si difendono in questo WARZONE dall'attacco di Doomtrooper, guadagnano un ulteriore + 5 in C, S e A.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W144",
+   "origine": "wiki",
+   "modulo": "Database_Warzone",
+   "chiave": "Victoria",
+   "campo": "testo_carta",
+   "attuale": "WARZONE: FASCIA DI ASTEROIDI. ASSEGNABILE ALLA TUA SQUADRA SE SEI UN GRANDE STRATEGA. Guerrieri Imperiale che si difendono in questa WARZONE guadagnano un + 3 in C, S e A.",
+   "proposto": "WARZONE: FASCIA DI ASTEROIDI. ASSEGNABILE ALLA TUA SQUADRA SE SEI UN GRANDE STRATEGA. Guerrieri Imperiali che si difendono in questa WARZONE guadagnano un + 3 in C, S e A.",
+   "motivo": "testo stampato con i refusi di stampa corretti"
+  },
+  {
+   "id": "W145",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Spada Violator",
+   "campo": "testo_carta",
+   "attuale": "PUÒ SOLO ESSERE ASSEGNATA A UN DOOMTROOPER BAUHAUS (il testo dice imperiale ma è un errore, vedi faq). ARMA DA CORPO A CORPO. Il guerriero guadagna un +2 in C.",
+   "proposto": "PUÒ SOLO ESSERE ASSEGNATA A UN DOOMTROOPER BAUHAUS. ARMA DA CORPO A CORPO. Il guerriero guadagna un +2 in C.",
+   "motivo": "«IMPERIALE» stampato è un errore di stampa, trattato come i refusi: testo corretto, senza la nota redazionale; fazioni_permesse [\"Bauhaus\"] è già giusto"
+  },
+  {
+   "id": "W146",
+   "origine": "wiki",
+   "modulo": "Database_Arte",
+   "chiave": "Esplosione",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_04.jpg:3,2"
+  },
+  {
+   "id": "W147",
+   "origine": "wiki",
+   "modulo": "Database_Arte",
+   "chiave": "Ripudio",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-04.jpg:3,3 | web: https://doomtrooperdb.com/en/cards/repudiate (U2)"
+  },
+  {
+   "id": "W148",
+   "origine": "wiki",
+   "modulo": "Database_Arte",
+   "chiave": "Suggestione",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Set base/carte_dt_nc_13.jpg:1,1"
+  },
+  {
+   "id": "W149",
+   "origine": "wiki",
+   "modulo": "Database_Arte",
+   "chiave": "Telepatia Maggiore",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_13.jpg:3,2"
+  },
+  {
+   "id": "W151",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Carro Armato Grizzly",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Inquisition/carte_inquisition_non-com_02.jpg:3,1"
+  },
+  {
+   "id": "W152",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Generale Costance Romanov",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Warzone/carte_warzone_non-com_04.jpg:3,2"
+  },
+  {
+   "id": "W153",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Wolfe",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-01.jpg:1,2 | web: https://doomtrooperdb.com/en/cards/wolfe (U2)"
+  },
+  {
+   "id": "W154",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Big Bob Watts",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_02.jpg:1,2"
+  },
+  {
+   "id": "W155",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Charles W. Colding",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Warzone/carte_warzone_non-com_03.jpg:1,2"
+  },
+  {
+   "id": "W156",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Jake Kramer",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-01.jpg:1,3 | web: https://doomtrooperdb.com/en/cards/jake-kramer (U2)"
+  },
+  {
+   "id": "W157",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Lane Chung",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Set base/carte_dt_nc_08.jpg:3,2"
+  },
+  {
+   "id": "W158",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Pam Afton",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Set base/carte_dt_nc_10.jpg:1,3"
+  },
+  {
+   "id": "W159",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "AH_UH-19 Mitraglia Guardiano",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_01.jpg:2,1"
+  },
+  {
+   "id": "W160",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Armatura Benedetta",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_01.jpg:2,3"
+  },
+  {
+   "id": "W161",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Baionetta a Catena",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Inquisition/carte_inquisition_non-com_02.jpg:1,3"
+  },
+  {
+   "id": "W162",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Bauhaus Bully",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Inquisition/carte_inquisition_non-com_02.jpg:2,1"
+  },
+  {
+   "id": "W163",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Bauhaus Great Infurior",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_02.jpg:1,1"
+  },
+  {
+   "id": "W164",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "CAP 7000P",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_02.jpg:3,1"
+  },
+  {
+   "id": "W165",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Death-Lockdrum",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_03.jpg:2,3"
+  },
+  {
+   "id": "W166",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Doomlord Imperiale",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_04.jpg:1,3"
+  },
+  {
+   "id": "W167",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Falce Di Semai",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_05.jpg:3,1"
+  },
+  {
+   "id": "W168",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Fiore Di Loto",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-02.jpg:2,1 | web: https://doomtrooperdb.com/en/cards/lotus-blossom (U2)"
+  },
+  {
+   "id": "W169",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Fucile di Precisione Archer",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Inquisition/carte_inquisition_non-com_04.jpg:2,3"
+  },
+  {
+   "id": "W170",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Gehenna Puker",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_06.jpg:1,2"
+  },
+  {
+   "id": "W171",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Giubbotto Antiproiettile",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-03.jpg:2,2 | web: https://doomtrooperdb.com/en/cards/lifeguard-armor (U2)"
+  },
+  {
+   "id": "W172",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Granata Paralizzante",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-03.jpg:2,3 | web: https://doomtrooperdb.com/en/cards/stun-grenade (U2)"
+  },
+  {
+   "id": "W173",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Great Grey",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Warzone/carte_warzone_non-com_05.jpg:1,2"
+  },
+  {
+   "id": "W174",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "HMG MK.XIXB Charger",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_06.jpg:2,1"
+  },
+  {
+   "id": "W175",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Il Cannone Automatico Nimrod",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_06.jpg:2,2"
+  },
+  {
+   "id": "W176",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Kit Di Demolizione",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_08.jpg:1,2"
+  },
+  {
+   "id": "W177",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "La Spada Del Clan",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Set base/carte_dt_nc_08.jpg:2,3"
+  },
+  {
+   "id": "W178",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Libro della Legge",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Inquisition/carte_inquisition_non-com_07.jpg:3,2"
+  },
+  {
+   "id": "W179",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Mindslayer",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-02.jpg:3,1 | web: https://doomtrooperdb.com/en/cards/mindslayer (U2)"
+  },
+  {
+   "id": "W180",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Nave Scout",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-03.jpg:3,3 | web: https://doomtrooperdb.com/en/cards/surveillance-ship (U2)"
+  },
+  {
+   "id": "W181",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Proiettili di Tenebra",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Inquisition/carte_inquisition_non-com_09.jpg:3,1"
+  },
+  {
+   "id": "W182",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Proiettili Perforanti",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-03.jpg:3,2 | web: https://doomtrooperdb.com/en/cards/armor-piercing-ammo (U2)"
+  },
+  {
+   "id": "W183",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Rattlesnake",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Warzone/carte_warzone_non-com_07.jpg:1,3"
+  },
+  {
+   "id": "W184",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Reaver Trasporto Truppe",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Warzone/carte_warzone_non-com_07.jpg:2,1"
+  },
+  {
+   "id": "W185",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Reliquiario",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Inquisition/carte_inquisition_non-com_09.jpg:3,3"
+  },
+  {
+   "id": "W186",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Retine Cibernetiche",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_11.jpg:2,3"
+  },
+  {
+   "id": "W187",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "SR MX XII Assailant",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Inquisition/carte_inquisition_non-com_10.jpg:3,2"
+  },
+  {
+   "id": "W188",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Scudo Portatile Potenziato",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_12.jpg:1,3"
+  },
+  {
+   "id": "W189",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Sogno Di Platino",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-02.jpg:3,2 | web: https://doomtrooperdb.com/en/cards/platinum-dream (U2)"
+  },
+  {
+   "id": "W190",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Southpaw Imperiale",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_12.jpg:3,2"
+  },
+  {
+   "id": "W191",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Spada Dell'Onore Capitol",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Set base/carte_dt_nc_12.jpg:3,1"
+  },
+  {
+   "id": "W192",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Spada Violator",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Set base/carte_dt_nc_12.jpg:3,3"
+  },
+  {
+   "id": "W193",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Spirale Di Morte",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-02.jpg:3,3 | web: https://doomtrooperdb.com/en/cards/spiraling-death (U2)"
+  },
+  {
+   "id": "W194",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "T-32 Wolfclaw",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_13.jpg:2,2"
+  },
+  {
+   "id": "W195",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Talismano Della Preveggenza",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-03.jpg:1,1 | web: https://doomtrooperdb.com/en/cards/foreseeing-talisman (U2)"
+  },
+  {
+   "id": "W196",
+   "origine": "wiki",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Veleno Nero",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-03.jpg:1,2 | web: https://doomtrooperdb.com/en/cards/black-venom (U2)"
+  },
+  {
+   "id": "W197",
+   "origine": "wiki",
+   "modulo": "Database_Fortificazione",
+   "chiave": "Cittadella Di Demnogonis",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Set base/carte_dt_nc_02.jpg:3,3"
+  },
+  {
+   "id": "W198",
+   "origine": "wiki",
+   "modulo": "Database_Fortificazione",
+   "chiave": "Cittadella Di Ilian",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Set base/carte_dt_nc_03.jpg:1,1"
+  },
+  {
+   "id": "W199",
+   "origine": "wiki",
+   "modulo": "Database_Fortificazione",
+   "chiave": "Installazione Militare",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_07.jpg:2,1"
+  },
+  {
+   "id": "W200",
+   "origine": "wiki",
+   "modulo": "Database_Fortificazione",
+   "chiave": "La Cittadella Del Golgotha",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-04.jpg:3,1 | web: https://doomtrooperdb.com/en/cards/golgothas-citadel (U2)"
+  },
+  {
+   "id": "W201",
+   "origine": "wiki",
+   "modulo": "Database_Fortificazione",
+   "chiave": "Laboratorio Per La Replicazione",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-04.jpg:2,3 | web: https://doomtrooperdb.com/en/cards/replicant-lab (U2)"
+  },
+  {
+   "id": "W202",
+   "origine": "wiki",
+   "modulo": "Database_Fortificazione",
+   "chiave": "Palazzo Stahler",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-04.jpg:3,2 | web: https://doomtrooperdb.com/en/cards/the-stahler-palace (U2)"
+  },
+  {
+   "id": "W203",
+   "origine": "wiki",
+   "modulo": "Database_Fortificazione",
+   "chiave": "Palloni Di Sbarramento",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Warzone/carte_warzone_non-com_06.jpg:3,3"
+  },
+  {
+   "id": "W204",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Crenshaw Il Mortificator",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_03.jpg:2,1"
+  },
+  {
+   "id": "W205",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Crenshaw Il Redentore",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-01.jpg:2,1 | web: https://doomtrooperdb.com/en/cards/crenshaw-the-redeemer (U2)"
+  },
+  {
+   "id": "W206",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Spirito Di Nathaniel",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-01.jpg:2,2 | web: https://doomtrooperdb.com/en/cards/spirit-of-nathaniel (U2)"
+  },
+  {
+   "id": "W207",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Maresciallo di Campo Johnstone",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Warzone/carte_warzone_non-com_06.jpg:1,3"
+  },
+  {
+   "id": "W208",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Mercenario",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-01.jpg:2,3 | web: https://doomtrooperdb.com/en/cards/mercenary (U2)"
+  },
+  {
+   "id": "W209",
+   "origine": "wiki",
+   "modulo": "Database_Missione",
+   "chiave": "Assassinio",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_01.jpg:3,2"
+  },
+  {
+   "id": "W210",
+   "origine": "wiki",
+   "modulo": "Database_Missione",
+   "chiave": "Caccia Al Nefarita",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_02.jpg:2,1"
+  },
+  {
+   "id": "W211",
+   "origine": "wiki",
+   "modulo": "Database_Missione",
+   "chiave": "Distruggi Una Squadra",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_03.jpg:3,3"
+  },
+  {
+   "id": "W212",
+   "origine": "wiki",
+   "modulo": "Database_Missione",
+   "chiave": "Distruggi Uno Schieramento",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_04.jpg:1,1"
+  },
+  {
+   "id": "W213",
+   "origine": "wiki",
+   "modulo": "Database_Missione",
+   "chiave": "Infiltrazione",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_07.jpg:1,3"
+  },
+  {
+   "id": "W214",
+   "origine": "wiki",
+   "modulo": "Database_Missione",
+   "chiave": "La Furia Del Clan",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_08.jpg:2,3"
+  },
+  {
+   "id": "W215",
+   "origine": "wiki",
+   "modulo": "Database_Missione",
+   "chiave": "Missione Suicida",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_09.jpg:2,2"
+  },
+  {
+   "id": "W216",
+   "origine": "wiki",
+   "modulo": "Database_Missione",
+   "chiave": "Richiamato",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_11.jpg:3,1"
+  },
+  {
+   "id": "W217",
+   "origine": "wiki",
+   "modulo": "Database_Missione",
+   "chiave": "Ronin Rinnegato",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_11.jpg:3,2"
+  },
+  {
+   "id": "W218",
+   "origine": "wiki",
+   "modulo": "Database_Missione",
+   "chiave": "Scandalo Negli Affari Interni",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_12.jpg:1,1"
+  },
+  {
+   "id": "W219",
+   "origine": "wiki",
+   "modulo": "Database_Missione",
+   "chiave": "Schieramento Oscuro",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_12.jpg:1,2"
+  },
+  {
+   "id": "W220",
+   "origine": "wiki",
+   "modulo": "Database_Missione",
+   "chiave": "Smascherare Il Codardo",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_12.jpg:3,1"
+  },
+  {
+   "id": "W221",
+   "origine": "wiki",
+   "modulo": "Database_Missione",
+   "chiave": "Solidarieta",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-05.jpg:2,2 | web: https://doomtrooperdb.com/en/cards/solidarity (U2)"
+  },
+  {
+   "id": "W222",
+   "origine": "wiki",
+   "modulo": "Database_Missione",
+   "chiave": "Squadra Ben Addestrata",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_13.jpg:1,1"
+  },
+  {
+   "id": "W223",
+   "origine": "wiki",
+   "modulo": "Database_Missione",
+   "chiave": "Stabilire Un Perimetro Difensivo",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_13.jpg:1,2"
+  },
+  {
+   "id": "W224",
+   "origine": "wiki",
+   "modulo": "Database_Missione",
+   "chiave": "Sussurri Di Eresia",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_13.jpg:2,1"
+  },
+  {
+   "id": "W225",
+   "origine": "wiki",
+   "modulo": "Database_Missione",
+   "chiave": "Traditore Scoperto",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_14.jpg:1,2"
+  },
+  {
+   "id": "W226",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Cairath",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_02.jpg:2,2"
+  },
+  {
+   "id": "W227",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Demnogonis il Corruttore",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Inquisition/carte_inquisition_non-com_03.jpg:2,2"
+  },
+  {
+   "id": "W228",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Ezoghoul",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_05.jpg:2,3"
+  },
+  {
+   "id": "W229",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Furia Immacolata",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_06.jpg:1,1"
+  },
+  {
+   "id": "W230",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Golem dell'Oscurita",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Inquisition/carte_inquisition_non-com_04.jpg:3,3"
+  },
+  {
+   "id": "W232",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Golgotha Scatenato",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-01.jpg:3,3 | web: https://doomtrooperdb.com/en/cards/golgotha-unleashed (U2)"
+  },
+  {
+   "id": "W233",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Ilian-Signora del Vuoto",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Inquisition/carte_inquisition_non-com_06.jpg:1,2"
+  },
+  {
+   "id": "W234",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "L'Innominabile",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Inquisition/carte_inquisition_non-com_06.jpg:2,3"
+  },
+  {
+   "id": "W235",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Mietitori di Anime",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Warzone/carte_warzone_non-com_06.jpg:2,3"
+  },
+  {
+   "id": "W236",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Muawijhe-Signore dei Sogni",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Inquisition/carte_inquisition_non-com_08.jpg:2,3"
+  },
+  {
+   "id": "W237",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Orrore Vesticolare",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-02.jpg:1,1 | web: https://doomtrooperdb.com/en/cards/metropolitan-prophet (U2)"
+  },
+  {
+   "id": "W238",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Rampollo di Ilian",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Inquisition/carte_inquisition_non-com_09.jpg:3,2"
+  },
+  {
+   "id": "W239",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Razide",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_11.jpg:2,1"
+  },
+  {
+   "id": "W240",
+   "origine": "wiki",
+   "modulo": "Database_Guerriero",
+   "chiave": "Techno-Mancer",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Warzone/carte_warzone_non-com_08.jpg:2,2"
+  },
+  {
+   "id": "W241",
+   "origine": "wiki",
+   "modulo": "Database_Oscura_Simmetria",
+   "chiave": "Decadenza Morale",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-05.jpg:1,1 | web: https://doomtrooperdb.com/en/cards/moral-decay (U2)"
+  },
+  {
+   "id": "W242",
+   "origine": "wiki",
+   "modulo": "Database_Oscura_Simmetria",
+   "chiave": "Flusso Della Simmetria",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-05.jpg:1,2 | web: https://doomtrooperdb.com/en/cards/symmetry-flow (U2)"
+  },
+  {
+   "id": "W243",
+   "origine": "wiki",
+   "modulo": "Database_Oscura_Simmetria",
+   "chiave": "Getto Di Acido",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_06.jpg:1,3"
+  },
+  {
+   "id": "W244",
+   "origine": "wiki",
+   "modulo": "Database_Oscura_Simmetria",
+   "chiave": "Invecchiare",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_07.jpg:2,2"
+  },
+  {
+   "id": "W245",
+   "origine": "wiki",
+   "modulo": "Database_Oscura_Simmetria",
+   "chiave": "Invocare Dolore",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Set base/carte_dt_nc_08.jpg:1,2"
+  },
+  {
+   "id": "W246",
+   "origine": "wiki",
+   "modulo": "Database_Oscura_Simmetria",
+   "chiave": "Invocare Pazzia",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_07.jpg:2,3"
+  },
+  {
+   "id": "W247",
+   "origine": "wiki",
+   "modulo": "Database_Oscura_Simmetria",
+   "chiave": "Metti Giu",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-15.jpg:2,2 | web: https://doomtrooperdb.com/en/cards/pound-of-flesh (U1)"
+  },
+  {
+   "id": "W248",
+   "origine": "wiki",
+   "modulo": "Database_Oscura_Simmetria",
+   "chiave": "Morti Animati",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_09.jpg:3,1"
+  },
+  {
+   "id": "W249",
+   "origine": "wiki",
+   "modulo": "Database_Oscura_Simmetria",
+   "chiave": "Portale Dei Non Morti",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_10.jpg:1,2"
+  },
+  {
+   "id": "W250",
+   "origine": "wiki",
+   "modulo": "Database_Oscura_Simmetria",
+   "chiave": "Portale Della Verita",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_10.jpg:2,2"
+  },
+  {
+   "id": "W251",
+   "origine": "wiki",
+   "modulo": "Database_Oscura_Simmetria",
+   "chiave": "Possesso",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_10.jpg:2,3"
+  },
+  {
+   "id": "W252",
+   "origine": "wiki",
+   "modulo": "Database_Oscura_Simmetria",
+   "chiave": "Shroud",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_12.jpg:2,3"
+  },
+  {
+   "id": "W253",
+   "origine": "wiki",
+   "modulo": "Database_Oscura_Simmetria",
+   "chiave": "Tempo Morto",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_13.jpg:3,3"
+  },
+  {
+   "id": "W254",
+   "origine": "wiki",
+   "modulo": "Database_Reliquia",
+   "chiave": "Il Falcone Dei Pellegrini",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Inquisition/carte_inquisition_non-com_05.jpg:2,2"
+  },
+  {
+   "id": "W255",
+   "origine": "wiki",
+   "modulo": "Database_Reliquia",
+   "chiave": "Meccanismo Temporale",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Inquisition/carte_inquisition_non-com_08.jpg:2,1"
+  },
+  {
+   "id": "W256",
+   "origine": "wiki",
+   "modulo": "Database_Reliquia",
+   "chiave": "Necromacchina",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Inquisition/carte_inquisition_non-com_08.jpg:3,2"
+  },
+  {
+   "id": "W257",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Affare Urgente",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Warzone/carte_warzone_non-com_01.jpg:1,2"
+  },
+  {
+   "id": "W258",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Agente Infiltrato",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_01.jpg:1,3"
+  },
+  {
+   "id": "W259",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Agente Sovversivo",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Inquisition/carte_inquisition_non-com_01.jpg:1,3"
+  },
+  {
+   "id": "W260",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Amnesia",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-06.jpg:3,2, Mortificator/Image-07.jpg:1,2 | web: https://doomtrooperdb.com/en/cards/amnesia (U2)"
+  },
+  {
+   "id": "W261",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Amnistia",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Warzone/carte_warzone_non-com_01.jpg:2,1"
+  },
+  {
+   "id": "W262",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Avamposto Di Marte Turf",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Warzone/carte_warzone_non-com_01.jpg:3,3"
+  },
+  {
+   "id": "W263",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Avamposto Di Venere Turf",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Warzone/carte_warzone_non-com_02.jpg:1,2"
+  },
+  {
+   "id": "W264",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Avamposto Stellare Turf",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Warzone/carte_warzone_non-com_02.jpg:1,3"
+  },
+  {
+   "id": "W265",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Carma Negativo",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_02.jpg:3,3"
+  },
+  {
+   "id": "W266",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Carneficina",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-15.jpg:1,2 | web: https://doomtrooperdb.com/en/cards/carnage (U1)"
+  },
+  {
+   "id": "W267",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Cavalierato",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Set base/carte_dt_nc_02.jpg:1,3"
+  },
+  {
+   "id": "W268",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Colpo Grosso",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-08.jpg:1,2 | web: https://doomtrooperdb.com/en/cards/robbed-blind (U2)"
+  },
+  {
+   "id": "W269",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Comando Imperioso",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-13.jpg:3,2 | web: https://doomtrooperdb.com/en/cards/powerful-command (U2)"
+  },
+  {
+   "id": "W270",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Corporativo Shenigans",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_03.jpg:1,2"
+  },
+  {
+   "id": "W271",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Corrotto Dal Male",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_03.jpg:1,3"
+  },
+  {
+   "id": "W272",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Corruzione",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-08.jpg:1,3 | web: https://doomtrooperdb.com/en/cards/bribery (U2)"
+  },
+  {
+   "id": "W273",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Corto Circuito",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-05.jpg:3,2 | web: https://doomtrooperdb.com/en/cards/ghost-in-the-machine (U2)"
+  },
+  {
+   "id": "W274",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Cosa Abbiamo Qui?",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-08.jpg:2,1 | web: https://doomtrooperdb.com/en/cards/what-have-we-here (U2)"
+  },
+  {
+   "id": "W275",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Decisione Disperata",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_03.jpg:3,1"
+  },
+  {
+   "id": "W276",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Dono Del Destino",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Set base/carte_dt_nc_04.jpg:3,2"
+  },
+  {
+   "id": "W277",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Efficienza Incredibile",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_04.jpg:2,3"
+  },
+  {
+   "id": "W278",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Eliminato!",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-08.jpg:2,3 | web: https://doomtrooperdb.com/en/cards/and-stay-dead (U1)"
+  },
+  {
+   "id": "W279",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Empatia Elementare",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Set base/carte_dt_nc_05.jpg:2,1"
+  },
+  {
+   "id": "W280",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Esecuzione Sommaria",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Warzone/carte_warzone_non-com_04.jpg:1,2"
+  },
+  {
+   "id": "W281",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Essenza Di Integrita",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_05.jpg:1,1"
+  },
+  {
+   "id": "W282",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Essenza Di Purezza",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_05.jpg:1,3"
+  },
+  {
+   "id": "W283",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Essenza Di Rettitudine",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_05.jpg:2,1"
+  },
+  {
+   "id": "W284",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Essenza Di Virtu",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_05.jpg:2,2"
+  },
+  {
+   "id": "W285",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Etichette Scambiate",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-08.jpg:3,2 | web: https://doomtrooperdb.com/en/cards/switched-labels (U2)"
+  },
+  {
+   "id": "W286",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Fiducia Nelle Armi",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-13.jpg:3,3 | web: https://doomtrooperdb.com/en/cards/trust-in-the-arms (U2)"
+  },
+  {
+   "id": "W287",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Fuga Precipitosa",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-08.jpg:3,3 | web: https://doomtrooperdb.com/en/cards/hasty-getaway (U1)"
+  },
+  {
+   "id": "W288",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Fuoco Di Sbarramento",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-09.jpg:1,2 | web: https://doomtrooperdb.com/en/cards/suppressing-fire (U2)"
+  },
+  {
+   "id": "W289",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Furto",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-09.jpg:1,3 | web: https://doomtrooperdb.com/en/cards/burglary (U2)"
+  },
+  {
+   "id": "W290",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Giochiamo?",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-09.jpg:2,1 | web: https://doomtrooperdb.com/en/cards/wanna-play (U1)"
+  },
+  {
+   "id": "W291",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Gung Ho",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-13.jpg:2,2 | web: https://doomtrooperdb.com/en/cards/gung-ho (U2)"
+  },
+  {
+   "id": "W292",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Illuminazione",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-14.jpg:1,2 | web: https://doomtrooperdb.com/en/cards/illumination (U2)"
+  },
+  {
+   "id": "W293",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Impantanato",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_07.jpg:1,2"
+  },
+  {
+   "id": "W294",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Ingranaggio Nella Ruota",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Set base/carte_dt_nc_07.jpg:3,1"
+  },
+  {
+   "id": "W295",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Intoccabile",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-15.jpg:1,3 | web: https://doomtrooperdb.com/en/cards/untouchable (U2)"
+  },
+  {
+   "id": "W296",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Ispirazione Divina",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_08.jpg:1,1"
+  },
+  {
+   "id": "W297",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Joker!",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-10.jpg:1,3, Mortificator/Image-16.jpg:1,1 | web: https://doomtrooperdb.com/en/cards/joker (U1)"
+  },
+  {
+   "id": "W298",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "La Regola Del Quattro",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-10.jpg:2,1 | web: https://doomtrooperdb.com/en/cards/deal-with-it (U1)"
+  },
+  {
+   "id": "W299",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Maledetto",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Set base/carte_dt_nc_09.jpg:1,3"
+  },
+  {
+   "id": "W300",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Mercato In Ribasso",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-10.jpg:3,2 | web: https://doomtrooperdb.com/en/cards/falling-market (U2)"
+  },
+  {
+   "id": "W301",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Mordi La Polvere",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-11.jpg:1,1 | web: https://doomtrooperdb.com/en/cards/bite-the-dust (U2)"
+  },
+  {
+   "id": "W302",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Non Chiamatemi!",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-11.jpg:1,2 | web: https://doomtrooperdb.com/en/cards/dont-call-again (U2)"
+  },
+  {
+   "id": "W303",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Occasioni Perdute",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-11.jpg:1,3 | web: https://doomtrooperdb.com/en/cards/throwing-it-all-away (U2)"
+  },
+  {
+   "id": "W304",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Occhio Vigile",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-11.jpg:2,1 | web: https://doomtrooperdb.com/en/cards/watchful-eye (U2)"
+  },
+  {
+   "id": "W305",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Pazzia Temporanea",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-14.jpg:2,2 | web: https://doomtrooperdb.com/en/cards/temporary-insanity (U2)"
+  },
+  {
+   "id": "W306",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Pensaci Bene",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-11.jpg:2,3 | web: https://doomtrooperdb.com/en/cards/think-again (U2)"
+  },
+  {
+   "id": "W307",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Pentimento",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_10.jpg:1,1"
+  },
+  {
+   "id": "W308",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Prendi Questo!",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-11.jpg:3,1 | web: https://doomtrooperdb.com/en/cards/eat-this (U2)"
+  },
+  {
+   "id": "W309",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Presagi Di Vittoria",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Set base/carte_dt_nc_10.jpg:3,1"
+  },
+  {
+   "id": "W310",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Provate A Fermarmi!",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-11.jpg:3,2 | web: https://doomtrooperdb.com/en/cards/try-and-stop-me (U2)"
+  },
+  {
+   "id": "W311",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Qualita Superiore",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-05.jpg:3,1 | web: https://doomtrooperdb.com/en/cards/superior-quality (U2)"
+  },
+  {
+   "id": "W312",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Raccomandazione",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Set base/carte_dt_nc_10.jpg:3,3"
+  },
+  {
+   "id": "W313",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Raffica Di Vento",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_11.jpg:1,3"
+  },
+  {
+   "id": "W314",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Reclutato",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Warzone/carte_warzone_non-com_07.jpg:2,2"
+  },
+  {
+   "id": "W315",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Reputazione",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_11.jpg:2,2"
+  },
+  {
+   "id": "W316",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Riassegnato",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Inquisition/carte_inquisition_non-com_10.jpg:1,1"
+  },
+  {
+   "id": "W317",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Riprovaci",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-11.jpg:3,3 | web: https://doomtrooperdb.com/en/cards/play-it-again (U2)"
+  },
+  {
+   "id": "W318",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Sara Fatto, Eccellenza",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-06.jpg:2,3 | web: https://doomtrooperdb.com/en/cards/it-shall-be-done%2C-excellency (U2)"
+  },
+  {
+   "id": "W319",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Scudo Corruttore",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Set base/carte_dt_nc_11.jpg:3,3"
+  },
+  {
+   "id": "W320",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Segreto",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-12.jpg:1,3 | web: https://doomtrooperdb.com/en/cards/secret (U2)"
+  },
+  {
+   "id": "W321",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Signore Dei Travestimenti",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-12.jpg:2,1 | web: https://doomtrooperdb.com/en/cards/master-of-disguise (U2)"
+  },
+  {
+   "id": "W322",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Sorpresa...",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-12.jpg:2,3 | web: https://doomtrooperdb.com/en/cards/oh-yeah (U2)"
+  },
+  {
+   "id": "W323",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Spalle Al Muro",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-12.jpg:3,1 | web: https://doomtrooperdb.com/en/cards/cornered (U2)"
+  },
+  {
+   "id": "W324",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Sul Filo Del Rasoio",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-12.jpg:3,2 | web: https://doomtrooperdb.com/en/cards/living-on-the-edge (U2)"
+  },
+  {
+   "id": "W325",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Tecnologia Scadente",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-05.jpg:3,3 | web: https://doomtrooperdb.com/en/cards/inferior-technology (U2)"
+  },
+  {
+   "id": "W326",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Terremoto",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Rare",
+   "motivo": "foglio di set: Set base/carte_dt_rare_14.jpg:1,1"
+  },
+  {
+   "id": "W327",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Tracollo Economico",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-12.jpg:3,3 | web: https://doomtrooperdb.com/en/cards/economic-breakdown (U2)"
+  },
+  {
+   "id": "W328",
+   "origine": "wiki",
+   "modulo": "Database_Speciale",
+   "chiave": "Trappola Esplosiva",
+   "campo": "rarity",
+   "attuale": "Common",
+   "proposto": "Uncommon",
+   "motivo": "foglio di set: Mortificator/Image-13.jpg:1,1 | web: https://doomtrooperdb.com/en/cards/booby-trap (U2)"
+  }
+ ]
+}
