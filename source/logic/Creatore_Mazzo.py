@@ -1444,6 +1444,8 @@ class CreatoreMazzo:
         # il vantaggio e' reale ma vale su un solo guerriero, non su tutta la squadra.
         BONUS_SINERGIA = 2
 
+        orientamento_doomtrooper_valori = [getattr(o, 'value', o) for o in (orientamento_doomtrooper or [])]
+
         # Calcola potenza per ogni carta
         carte_con_punteggio = []
         
@@ -1510,7 +1512,11 @@ class CreatoreMazzo:
             # doomtrooper_dedicata`) non veniva mai eseguito. Il caso della carta marcata
             # "Doomtrooper" è già gestito più sotto, nel ramo BONUS_SPECIALIZZAZIONE.
             doomtrooper_dedicata = any(f in fazioni for f in FAZIONI_DOOMTROOPER)
-            orientamento_doomtrooper_dedicata = any(f in orientamento_doomtrooper for f in fazioni) if (orientamento_doomtrooper and len(orientamento_doomtrooper) > 0) else False
+            # `fazioni` contiene enum `Fazione`, `orientamento_doomtrooper` stringhe (la GUI e
+            # `determina_orientamento_collezione` passano i `.value`): confrontarli senza
+            # `.value` non era mai vero e l'orientamento Doomtrooper non pesava nulla sulle
+            # carte di supporto (5.1.18). Un orientamento passato come enum vale come la stringa.
+            orientamento_doomtrooper_dedicata = any(getattr(f, 'value', f) in orientamento_doomtrooper_valori for f in fazioni) if orientamento_doomtrooper_valori else False
             fratellanza_dedicata = any(f in fazioni for f in FAZIONI_FRATELLANZA)
             oscura_legione_dedicata = any(f in fazioni for f in FAZIONI_OSCURA_LEGIONE)
 
