@@ -1,0 +1,617 @@
+# Piano di sviluppo a lotti — aggiornamento di Mutant-Chronicles-Manager
+
+Fonte: `/home/marco/Sviluppo/WIKI_LLM_DOOMTROOPER/INDICAZIONI_PER_AGGIORNAMENTO_PROGETTO_MUTANT.md`, letta per intero (sezioni 1-8, K1-K150, 5.1.1-5.1.25). Nessun file è stato scritto, né nel progetto né nel wiki. Non ho eseguito la suite di test: ho solo contato i test con `--collect-only`.
+
+## 0. Stato verificato del progetto
+
+- **Commit**: `HEAD` è `2a4bfbc` su `main`, quindi i riferimenti `file:riga` del documento valgono sul codice attuale. Ho controllato a campione questi punti e tornano tutti:
+  - `Creatore_Mazzo.py`: `:138`, `:302`, `:456-459`, `:1000-1028`, `:1062`, `:1265`, `:1269-1278`, `:1435-1443`, `:1473`, `:1499`, `:1535-1568`, `:1739`, `:1808-1809`, `:1823-1844`, `:1883`, `:1935`, `:2005-2006`, `:5148`, `:5587`;
+  - `cards/Guerriero.py`: `:12-19`, `:115-121`, `:334-366`;
+  - `cards/Equipaggiamento.py:192`, `cards/Oscura_Simmetria.py:174-176` e `:202-210`, `cards/Arte.py:188-200`, `cards/regole_associazione.py:156-163`, `cards/Reliquia.py:556-560`;
+  - `gui/creatore_gui.py:415-491` e `:515`.
+- **Una imprecisione del documento**: `applica_bonus_abilita` è in `vocabolario_potenza.py:34-50`. Le righe `52-82` citate sono la tabella `VOCABOLARIO_GUERRIERO`.
+- **Modifiche non committate**, come descritte nel Lotto 0 del documento:
+  - 5 immagini cancellate o spostate; 2 immagini non tracciate (`image/Equipaggiamento/Il_Vaso_Di_Pandora.jpg`, `image/Missioni/Yahoo!.jpg`);
+  - `Database_Speciale.py` con una riga cambiata (*Riconoscimento* → Inquisition);
+  - `.claude/` non tracciata: contiene `settings.local.json` e non va committata.
+- **`correzioni_db.json`**: confronto a secco in sola lettura. Tutte le 329 voci hanno `attuale` uguale al valore oggi nel database (0 da saltare al momento). I conteggi per campo e per modulo coincidono con la sezione 4.1.
+- **Database**: letterali Python. Variabili: `GUERRIERI_DATABASE`, `CARTE_ARTE_DATABASE`, `DATABASE_EQUIPAGGIAMENTO`, `DATABASE_FORTIFICAZIONI`, `DATABASE_MISSIONI`, `DATABASE_OSCURA_SIMMETRIA`, `DATABASE_RELIQUIE`, `DATABASE_SPECIALI`, `DATABASE_WARZONE`.
+- **Scrittura chirurgica già presente**: `source/gui/editor_carte_gui.py` ha uno strato dati basato su `ast` (`_trova_nodo_database`, `_trova_valore`, `_sostituisci_span`, `scrivi_campo_carta`, righe 109-198). Sostituisce solo lo span del valore, ricontrolla la sintassi e si importa senza PySide6 (l'import di Qt è dentro `avvia_interfaccia`). Oggi è limitato a `CAMPI_MODIFICABILI`. È la base naturale per lo script di applicazione.
+- **Test**: 1192 raccolti in 13 file. Si eseguono con `.venv/bin/python -m pytest` (vedi `test/README.md`); il marcatore `lento` copre i test che costruiscono mazzi interi.
+- **Immagini**: il percorso è derivato dai dati, cioè `image/<fazione>/` per i guerrieri e `nome.replace(' ', '_')` per il file. I punti sono `Creatore_Mazzo.py:4382-4461`, `editor_carte_gui.py:204-236` e gli omologhi in `Creatore_Collezione.py:3688-3766`. Cambiare `fazione` o `nome` nel database senza spostare o rinominare il file fa sparire l'immagine da GUI, esportazioni e PDF.
+- **Sul campo `normalizzati`**: nel progetto non esiste un campo con questo nome (`grep` vuoto su `source/`, `test/`, `strumenti/`). Il principio vale per i campi a vocabolario controllato elencati al §6.3: prima di toccarli lo sviluppatore cerca il consumatore con `grep`.
+
+## 1. Regole comuni a tutti i lotti
+
+**Fase A (sola lettura).** Lo sviluppatore:
+1. rilegge le righe del catalogo del lotto e, nei dubbi, `wiki/carte/<nome>.md` o l'analisi `wiki/analyses/*-tre-livelli.md`;
+2. verifica nel codice e nel database attuali che ogni difetto esista ancora;
+3. produce la proposta per l'orchestratore:
+   - elenco delle voci dati nel formato `{id, modulo, chiave, campo (percorso a punti), attuale, proposto, motivo}`;
+   - elenco delle funzioni da modificare, con il diff previsto a parole;
+   - punti di progetto da approvare (campi nuovi, valori nuovi di vocabolario o enum);
+   - voci che non tornano;
+   - test esistenti che la modifica farà cambiare.
+
+**Fase B (dopo l'approvazione).**
+1. Misura «prima» (§6.2).
+2. Applicazione:
+   - **dati**: script che applica una voce solo se `attuale` coincide e stampa le saltate con il motivo. Non forza mai.
+   - **codice**: modifiche alle sole funzioni approvate.
+3. Controlli: `strumenti/misure/validate.py`, poi `pytest`.
+4. Misura «dopo» e confronto con i valori di verifica del documento.
+5. Rigenerazione di `test/dati_test/potenze_golden.json` solo se il cambio di potenza è voluto (`python3 test/test_potenza_carte.py`, senza ridirigere lo stdout). Il diff va riletto: devono cambiare solo le carte attese.
+6. Un commit per lotto o sotto-lotto. Nessun push.
+
+**Script di applicazione dei dati** (da proporre all'utente nel Lotto 1, perché aggiunge file al repo).
+- Posizione proposta: `strumenti/correzioni/applica_voci.py`, con un file di voci per lotto (`strumenti/correzioni/lotto_NN.json`) committato insieme al lotto come traccia. L'alternativa è tenere script e voci fuori dal repo: decide l'utente.
+- Riusa `_trova_nodo_database`, `_trova_valore`, `_sostituisci_span` di `editor_carte_gui.py`, estesi a:
+  - percorsi annidati (`stats.valore`, `abilita[2].nome`, `restrizioni.fazioni_permesse`);
+  - sostituzione dell'intero letterale di un campo lista (`keywords`, `abilita`);
+  - eliminazione o inserimento di una voce intera.
+- Garanzie: confronta `attuale` sul valore valutato; riesegue `ast.parse` prima di scrivere; ha una modalità `--a-secco`; stampa applicate, saltate e motivi.
+- Lo spostamento di una voce fra due database (K88, K112) non è meccanico: gli schemi sono diversi, quindi la nuova voce va scritta per intero e mostrata all'utente.
+
+**Voce che non torna** (valore attuale diverso, la carta dice altro, la correzione rompe un test): si segnala e si salta. Un test che cambia esito non si corregge alla cieca: si mostra all'utente l'atteso vecchio e quello nuovo.
+
+**Messaggio di commit** (in coda le righe di attribuzione previste dalla sessione che committa):
+```
+Lotto <N>[<lettera>]: <titolo breve>
+
+Voci: <ID del catalogo coperti, es. K1-K6, K11-K13, F1; 5.1.10>
+Applicate: <n> — Saltate: <m> (<ID>: <motivo>; ...)
+Verifica: <valori di verifica ottenuti, es. «Hellhound 24 -> 16»>
+Test: pytest <passati>/<totali>; falliti preesistenti: <elenco o «nessuno»>
+Golden: potenze_golden.json rigenerato (<n> voci) | invariato
+Decisioni dell'utente: <riferimenti, es. 7.4 = ...>
+```
+
+## 2. Tabella riassuntiva
+
+| Ordine | Lotto | Titolo | Natura | Dipende da | Decisioni §7 | Sotto-lotti | Impegno | Rinviabile |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 0 | Preparazione e misure di partenza | controllo | — | — | — | S | no |
+| 2 | 1 | Correzioni meccaniche (329 voci) | dati | 0 | 7.4 solo per 1b | 1a (327), 1b (2 Extra-collection + enum) | M | 1b sì, 1a no |
+| 3 | 2 | Guerrieri: dati | dati | 1a | 7.5 per le immagini di F1 e K70; conferma 4.4 per K62 | 2a identità, 2b keyword, 2c abilità e restrizioni, 2d nomi e doppioni | M | no |
+| 4 | 3 | Nomi delle abilità e vocabolario | dati + codice piccolo | 2 | — | — | S | no |
+| 5 | 4 | Difetti locali della logica | codice | 2 | — (K60 provvisorio non aspetta 7.1) | 4a enum e ordine, 4b Mortificator + K60, 4c espansioni incrementali, 4d proposta 5.1.19 | M | 4d sì |
+| 6 | 5 | Carte di supporto: compatibilità | dati + vocabolario | 2, 3 | — | 5a, 5b, 5c | L | no |
+| 7 | 8 | Immunità minore e completa | vocabolario + dati | 3 | — | — | M | sì |
+| 8 | 6 | Statistiche, effetti, costi, condizioni | dati + campi nuovi | 5 | 7.1 solo per la forma definitiva di K147 | 6a dati con vocabolario esistente, 6b campi nuovi, 6c Missioni e Warzone | L | parzialmente |
+| 9 | 7 | Vincoli di composizione e destinatari | codice + campi | 5 | — | 7a restrizioni dei guerrieri, 7b bersaglio, 7c destinatari e requisiti, 7d copie e unicità, 7e Arte senza Fratellanza e Riserva | L | 7e sì |
+| 10 | 9 | Affiliazioni e permessi | modello | 7, 8 | **7.2** | 9a doppia icona (ferma), 9b Mercenari e Area separata, 9c permessi, 9d Arte ai compagni, 9e contrasto e conversioni | L | sì |
+| 11 | 10 | Abilità di gruppo e sinergie | modello | 9 | FR7 condizionata (7.6) | 10a bersagli e dati, 10b potenza degli effetti sui compagni, 10c combinazioni | L | sì |
+| 12 | 11 | Statistiche non intere | modello | — | **7.1** | — | M | sì |
+| 13 | 12 | Effetti di gioco non modellati | facoltativo | scelta dell'utente | — | — | non stimabile | sì |
+| trasversale | C | Collezioni (`Creatore_Collezione.py`) | codice piccolo | 1a, 1b | 7.4 per C1 | C1 dentro 1b, C2 misura, C3 facoltativo | S | C3 sì |
+
+Note sull'ordine:
+- Il Lotto 8 dipende solo dal 3 e può andare prima o dopo 5-7. L'ho messo dopo il 5 perché K33 e K34 toccano gli stessi guerrieri del Lotto 2 e il confronto normalizzato del Lotto 3 gli serve.
+- I lotti 4, 5 e 8 non dipendono tra loro. Vanno comunque uno alla volta, perché le misure prima/dopo si sovrappongono.
+
+## 3. Decisioni aperte della sezione 7
+
+Nessuna è decisa qui. Per ognuna: la domanda pronta, chi si ferma, chi procede.
+
+**7.1 — Formato di C/S/A/V non interi («?», «×2», «+N», «—»).**
+- Domanda: «Come vuoi rappresentare nel database le statistiche non intere?»
+  - (a) Resta l'intero e si aggiunge un campo parallelo con simbolo stampato e significato.
+  - (b) Il campo della statistica accetta anche una stringa («?», «x2», «+2», «—») e la classe `Statistiche` la interpreta.
+  - (c) Oggetto strutturato `{simbolo, valore, significato}`.
+- Seconda domanda: come le tratta la logica?
+  - «?» del *Mercenario*: escluso dalla formula, V stimato, o altro;
+  - «—» dei Non-Combattenti: potenza dagli effetti, o esclusione dalla graduatoria per potenza;
+  - «×2» e «+N» delle Warzone.
+- Si ferma: Lotto 11 per intero. Restano provvisorie le voci K60 (Lotto 4b), K147 (Lotto 6), «—» di K68 e di *Colding*/*Romanov* (4.5).
+- Procedono: tutti gli altri lotti.
+
+**7.2 — Icone doppie (*Erwin Stahler*; di riflesso *Nick Michaels*).**
+- Domanda: «Come rappresentare un guerriero con più affiliazioni?»
+  - (a) `fazione` diventa una lista.
+  - (b) `fazione` resta singola e si aggiunge un campo di affiliazioni aggiuntive.
+  - (c) Si usano keyword o abilità («considerato …») lette da `valuta_restrizioni`.
+- Seconda domanda: chi sceglie l'area d'ingresso (Squadra o Schieramento) e con quale criterio.
+- Si ferma: Lotto 9a (F2, K61, 5.1.5).
+- Dipendono probabilmente dallo stesso modello: Mercenari Ex- come guerrieri della Corporazione (C4), *Tecnico VAC* (CY3b), *Armatura del Vero Assassino* (R1b).
+- A mio giudizio possono procedere 9c (Doni di ogni Apostolo), 9d (Arte ai compagni), 9e (contrasto), l'Area separata di 9b e l'attributo «Mercenario» di K123. Il documento però lega tutto il Lotto 9 alla 7.2: l'orchestratore chieda conferma all'utente.
+- Lotto 10: aspetta il 9, secondo il documento.
+- Procedono: lotti 0-8, 11, 12.
+
+**7.3 — Le 20 voci non trovate sui fogli di set (4 Arti e 16 Speciali).**
+- Domanda: «Le elimino o le tengo?»
+  - (a) Eliminarle.
+  - (b) Tenerle come sono, fuori da collezioni e mazzi finché hanno un set non valido.
+  - (c) Tenerle marcate come «non verificate».
+- *Tregua* è un caso a parte: esiste, ma con testo diverso e senza foto. Resta rinviata.
+- Non ferma nessun lotto. Se la risposta è (a) nasce un sotto-lotto di pulizia da agganciare al 5b.
+- Elenchi sentinella da aggiornare in quel caso: `VINCOLI_NON_IMPOSTI` e `test_le_carte_fuori_espansione_restano_note` in `test/test_testo_contro_vincoli.py` (citano *Intimidazione* e *Promozione Sul Campo*).
+- K62 (seconda voce *Medico Da Campo* in `Database_Speciale`) chiede una conferma a parte, nel Lotto 2d.
+
+**7.4 — Nome del membro «Extra-collection» nell'enum `Rarity`.**
+- Domanda: «Che nome do al nuovo membro di `Rarity` (`source/cards/Guerriero.py:115-121`) e che stringa di valore?»
+  - (a) `EXTRA_COLLECTION = "Extra-collection"`, la stringa già usata in `correzioni_db.json`.
+  - (b) Un altro nome o valore: lo script tradurrà il `proposto` delle 2 voci.
+- Seconda domanda: «Dove lo colloco nella graduatoria `rarità_priorità` di `Creatore_Collezione.py:540` (statistica "carta più rara")? Oggi non conosce nemmeno Promo.»
+- Si ferma: solo 1b (2 voci: *Golgotha*, *Agente Speciale Wolfe*) e C1.
+- Procedono: 1a e tutti gli altri lotti.
+
+**7.5 — Spostamento delle immagini e nomi dei file (4.6).**
+- Domanda 1: «Sposto `image/Cybertronic/Valerie_Duval.jpg` in `image/Bauhaus/` nello stesso commit che corregge la fazione (F1)?» Il codice cerca l'immagine nella cartella della fazione: senza lo spostamento non la trova più.
+- Domanda 2: «Rinomino i file con il nome stampato?» I casi:
+  - *Pistola Coaugulante*, *Reaver Trasporta Truppe*, *Lotta Fratricida*;
+  - `Nefarita_di_Demnogonis.jpg` e `Nefarita_di_Semai.jpg` → `Il_Nefarita_Di_…`, legati al cambio di nome K70.
+- Si fermano: solo le parti «immagine» di F1 e K70 nel Lotto 2. Le opzioni sono:
+  - dato e file nello stesso commit;
+  - solo il dato, accettando l'immagine mancante;
+  - rinviare F1 e K70.
+- Procede: il resto del Lotto 2 e tutti gli altri.
+
+**7.6 — Quesiti di regole.** Non ferma nessun lotto. La sola voce condizionata è FR7 (*Cardinale Dominic*, Lotto 10), che è descrittiva e senza moltiplicatore. Domanda di cortesia: «Hai verificato sul regolamento cartaceo se la Squadra può attaccare il proprio Schieramento?»
+
+**7.7 — Regole della casa nel codice.** È già decisa dall'utente il 12/12/2026. Ripartizione:
+- Lotto 2: CY1.
+- Lotto 5: E7a, F1a/R4c.
+- Lotto 6: E7a, E2b, O5b, F3b, F3d, R2c.
+- Lotto 7: S2, G3a, I1b, OL10a, E3b, E5b, E6b, M4, S1, OL6d.
+- Lotto 8: B2.
+- Lotto 9: C4, B1a, R1b, CY3b, FR2, FR5c, OL5c, O3b.
+- Lotto 10: E7a, CY1, OL9, MI4b, R3a, R3b, G3c, I2b, FR7.
+- Al tavolo, eventualmente Lotto 12: E4b, O2b, C8, B3, MI5a.
+
+### Altre scelte da sottoporre all'utente (fuori dalla sezione 7)
+
+- **Lotto 0**: committare ora le modifiche pendenti? E come trattare `.claude/` (per esempio aggiungerla a `.gitignore`)?
+- **Lotto 1**: dove vivono script e file di voci (nel repo, in `strumenti/correzioni/`, o fuori).
+- **Lotto 2**: regola unica K5; conferma K62.
+- **Lotto 3**: cercare il nome in tutti i tipi di attivazione, oppure correggere il `tipo` nel database (5.1.15).
+- **Lotto 4**:
+  - forma provvisoria di K60 (escludere V 0 dalla formula o V stimato);
+  - 5.1.19, da proporre e non da correggere;
+  - GUI delle espansioni: scelta multipla che mostra le effettive, oppure scelta singola della più alta;
+  - requisito d'espansione di *Golgotha* come dato della carta (campo nuovo) o come regola nel codice.
+- **Lotto 5**: valori nuovi di vocabolario (elenco nel lotto); come escludere *Grande Stratega* e *Famoso Collezionista* (K111).
+- **Lotto 6**: campo «costo»; campo «condizione»; estensione del prefisso «ristretto:».
+- **Lotto 7**:
+  - campo bersaglio proprio/avversario; campo limite di copie; campo requisiti di partita; destinatario non guerriero;
+  - Riserva di 25 carte (5.1.11);
+  - legami fra carte;
+  - Arte senza Fratellanza: è in conflitto con una scelta esplicita documentata nel codice (vedi Lotto 7e).
+- **Lotto 8**: nomi dei due valori di vocabolario e i due moltiplicatori.
+- **Lotto 9**: attributo «Mercenario»; attributo «Area separata»; forma dei permessi concessi.
+- **Lotto 10**: modello degli effetti sui compagni.
+- **Lotto C3**: la generazione delle collezioni deve rispettare la rarità?
+
+## 4. Lotti in dettaglio
+
+### Lotto 0 — Preparazione (S)
+
+1. **Obiettivo**: stato pulito e misure di partenza. Voci: Lotto 0 del documento, 4.6.
+2. **Prerequisiti**: nessuno.
+3. **Interventi**:
+   - **Fase A**: `git status`, elenco delle modifiche pendenti. Verifica dell'effetto degli spostamenti delle immagini:
+     - `image/Missioni/Yahoo!.jpg` con la voce ancora in `DATABASE_SPECIALI` → il codice cerca in `image/Speciali/` e non la trova;
+     - `Il_Vaso_Di_Pandora.jpg` con la voce ancora in `DATABASE_FORTIFICAZIONI` → stessa cosa.
+   - **Domanda all'utente**:
+     - (a) committare tutto ora, accettando le due immagini non trovate fino al Lotto 5;
+     - (b) committare ora cancellazioni e *Riconoscimento*, e tenere i due spostamenti per il commit di K88/K112;
+     - (c) anticipare K88 e K112 subito dopo il Lotto 1.
+   - **Test di partenza**: `.venv/bin/python -m pytest` (con `QT_QPA_PLATFORM=offscreen` se serve). Annotare totali ed eventuali fallimenti preesistenti.
+   - **Misure di partenza fuori dal repo**: in una cartella concordata (per esempio `~/Sviluppo/_misure_mutant/partenza/`; `out/` è ignorata da git ma è dentro l'albero). Contenuto:
+     - potenza di ogni carta dei 9 tipi;
+     - compatibilità carta × tutti i 187 guerrieri (conteggio ed elenco);
+     - misure aggregate dei mazzi (`fascia1.py`, `redistrib.py`, `punteggi.py`, `compat.py`).
+   - Il seme (`random.seed`) si fissa nello script di confronto, mai in `Creatore_Mazzo.py`.
+   - Gli strumenti presenti non coprono tutto: `potenze.py` copre 4 tipi, `punteggi.py` 3, `compat.py` un campione di guerrieri. Serve uno script di istantanea completa: da proporre se aggiungerlo a `strumenti/misure/` (va committato) o tenerlo fuori dal repo.
+4. **Verifica**: file di partenza presenti; elenco dei test falliti preesistenti consegnato all'orchestratore.
+5. **Rischi**: `strumenti/misure/README.md` avverte che dopo una correzione il flusso casuale diverge anche a parità di seme. I confronti sui mazzi vanno fatti su proprietà aggregate, non carta per carta.
+6. **Commit**: `Lotto 0: preparazione (immagini doppie rimosse, Riconoscimento -> Inquisition)`, solo per ciò che l'utente approva.
+
+### Lotto 1 — Correzioni meccaniche del database (M)
+
+1. **Obiettivo**: applicare le 329 voci di `wiki/_lavoro/confronto_db/correzioni_db.json` (183 `rarity`, 126 `testo_carta`, 20 `set_espansione`). Comprende i testi di K19, K27, K90, K99, K110, K119.
+2. **Prerequisiti**: Lotto 0.
+   - **1a**: 327 voci, nessuna decisione.
+   - **1b**: 2 voci Extra-collection + membro dell'enum. Aspetta la 7.4.
+3. **Interventi**:
+   - **Script** (vedi §1): legge il JSON del wiki in sola lettura, per percorso assoluto.
+   - **1b, codice**:
+     - nuovo membro in `Rarity` (`source/cards/Guerriero.py:115-121`);
+     - `grep -rn "Rarity\|rarity"` su `source/` per ogni lettore: i `from_dict` delle 9 classi fanno `Rarity(data["rarity"])` (es. `cards/Reliquia.py:554`); le funzioni `get_*_per_rarity` dei `Database_*.py`; `StatisticheCollezione.per_rarity` (`Creatore_Collezione.py:169-259`, generico sulla stringa); `rarità_priorità` (`:540`); le due GUI (`visualizzatore_collezione.py:532`, `visualizzatore_mazzo.py:576`, sola visualizzazione); `editor_carte_gui.py`.
+     - Regola dell'utente: la rarità non entra in `filtra_carte_per_espansioni` né in altri filtri. La Fase A controlla che nessun punto del mazzo filtri per rarità.
+4. **Verifica**:
+   - 329 applicate, oppure elenco delle saltate con motivo;
+   - `strumenti/misure/validate.py` senza fallimenti;
+   - `test_integrita_database.py` e `test_testo_contro_vincoli.py` verdi;
+   - statistiche per rarità prima/dopo (misura C2);
+   - **test nuovo per 1b**: *Golgotha* e *Agente Speciale Wolfe* restano fra le carte disponibili di un mazzo con il Set base, identiche prima e dopo il cambio di rarità. Va scritto sul filtro, perché dal Lotto 4c *Golgotha* richiederà Inquisition e l'aspettativa andrà aggiornata lì.
+5. **Rischi**:
+   - Un `testo_carta` cambiato può far emergere scostamenti in `test_nessuno_scostamento_nuovo_fra_testo_e_vincoli` (testi che cambiano la regola: *Membro del Clan*, *Supporto Tattico*, *Comandante di Reparto*, *Hellhound*, *Invulnerabile*). Vanno segnalati uno per uno; spesso il vincolo arriva nei lotti 2 e 5-7. Non allungare `VINCOLI_NON_IMPOSTI` senza approvazione.
+   - Le 20 voci `set_espansione` cambiano le carte disponibili per espansione in collezioni e mazzi.
+   - Il valore di stringa «Extra-collection» deve coincidere fra enum e database, altrimenti `from_dict` fallisce e la carta sparisce in silenzio (lo intercetta `validate.py`).
+6. **Commit**: `Lotto 1a: correzioni meccaniche del database (327 voci: rarity, testo_carta, set_espansione)`; `Lotto 1b: rarità Extra-collection (enum Rarity, Golgotha, Agente Speciale Wolfe)`.
+
+### Lotto 2 — Guerrieri: dati (M)
+
+1. **Obiettivo**: correggere fazione, tipo, keyword, restrizioni, abilità sbagliate o doppie, nomi e doppioni. Voci per sotto-lotto:
+   - **2a identità**: F1; K45, K46.
+   - **2b keyword**: K1-K6, K11-K13, K15, K24, K25, K29, K37, K50, K58, K77; la parte keyword di K14, K21, K26, K27, K28, K35, K36, K39, K47, K49, K52, K64, K68, K71, K80, K124.
+   - **2c restrizioni e abilità**: K33, K34 («Carte delle Arti non Assegnabili»); K17, K22, K32, K69, K71, K90; immunità non dovuta a *Furia Immacolata* e *Cairath* (K66, K124).
+   - **2d nomi e doppioni**: K70, K62.
+2. **Prerequisiti**: Lotto 1a (i testi corretti sono la base). Decisione 7.5 per le immagini di F1 e K70. Conferma dell'utente per K62 (4.4).
+3. **File**: `source/data_base_cards/Database_Guerriero.py`; `Database_Speciale.py` (K62); `Database_Equipaggiamento.py` (K90, *Hellhound*). Solo dati, tramite lo script.
+   - Prima di aggiungere una keyword, `grep` di chi la legge:
+     - `cards/regole_associazione.py`: «Eretico», «Mercenario», «Comandante», «Nefarita», «Necromutante», «Personalita», «Seguace di …»;
+     - `cards/Oscura_Simmetria.py:202-210`;
+     - `Creatore_Mazzo.py:1550`, `:1564-1568`, e `estrai_apostolo_da_keywords` (`:3556`);
+     - `vale_come_doomtrooper` in `cards/Guerriero.py`.
+   - Attenzioni:
+     - «Comandante» ad *Aiuto di Campo* (K6) attiva subito gli Equipaggiamenti «Solo Comandanti»: effetto voluto, da misurare.
+     - «Apostolo» al posto di «Seguace di <sé stesso>» (K68) toglie ai cinque Apostoli i Doni del proprio Apostolo: da mostrare nella proposta.
+     - K46 (tipo «Personalita» ai due *Crenshaw*) lascia morto il ramo `TipoGuerriero.MORTIFICATOR` di `Guerriero.puo_attaccare` fino al Lotto 4b. È innocuo: il mazzo non lo chiama.
+4. **Verifica** (valori del documento):
+   - *Valerie Duval* compatibile con le 15 carte Bauhaus di F1 e non con le 7 Cybertronic;
+   - *L'Inquisitore Massimo* compatibile con *Quindici Minuti di Fama*, *Addestramento Speciale*, *Formazione Serrata*, *Saccheggio e Devastazione*;
+   - *Il Nefarita di Semai* 5,39 (golden attuale: 7,007); *Hellhound* 16 (golden: 24,0);
+   - *Shugo* senza ×1,95; *Capitano Cybertronic* senza ×2,73.
+   - **Test nuovo** (per esempio `test/test_keyword_di_gruppo.py`): per ogni gruppo di K1-K150 una tabella gruppo → carte attese, con la keyword presente su tutte. *Cacciatore Oscuro* non deve avere «Cacciatore» (CY1).
+   - Golden rigenerato; il diff deve toccare solo i guerrieri di K17, K22, K32, K66, K69, K71 e l'*Hellhound*.
+5. **Rischi**:
+   - **K70** cambia la chiave e il nome di due voci. Riferimenti per nome da aggiornare: `test/test_vincoli_per_carta.py:546-547`, `strumenti/misure/compat.py:18`, eventuali `guerrieri_avvantaggiati` (cercare con `grep`), le chiavi del golden, i file immagine (7.5).
+   - **F1**: immagine (7.5).
+   - **K5**: proporre all'utente la regola unica (titolo e «considerato» danno entrambi la keyword) prima di applicarla a *Free Marine*, *Sea Lion*, *Fanteria*, *Ranger Venusiano*, *Etoiles Mortant*.
+   - **K21**: togliere «Seguace di Bauhaus» può toccare `test_le_keyword_composte_del_database_hanno_sempre_il_complemento` in `test_selezione.py`.
+   - **K62**: controllare che nessun test o strumento usi la Speciale *Medico Da Campo*.
+   - Le nuove keyword restano senza effetto finché le restrizioni non le leggono (lotti 5, 7, 10): dichiararlo nel rapporto.
+6. **Commit**: `Lotto 2a: guerrieri, fazione e tipo (F1, K45, K46)`; `Lotto 2b: guerrieri, keyword di gruppo e di ruolo (K1-K6, ...)`; `Lotto 2c: ...`; `Lotto 2d: ...`. In alternativa un solo `Lotto 2: guerrieri, dati` se l'utente preferisce.
+
+### Lotto 3 — Nomi delle abilità e vocabolario (S)
+
+1. **Obiettivo**: i nomi delle abilità coincidono con il vocabolario e il confronto è robusto. Voci: K7, K8, K9, K16, K31, K43, K44, K49, K54, K62 («Guarisce guerriero ferito»), nomi «Immunita» di K51-K53; codice 5.1.10 e 5.1.15.
+2. **Prerequisiti**: Lotto 2.
+3. **File**:
+   - `source/logic/vocabolario_potenza.py`: `applica_bonus_abilita` (`:34-50`) con una normalizzazione unica (minuscole, spazi multipli, «di attacco»/«d'attacco»), applicata sia alla tabella sia al nome in ingresso.
+   - Chiamanti in `Creatore_Mazzo.py`: `calcola_potenza_guerriero` (`:463-466`), `calcola_potenza_equipaggiamento` (`:586`), `_fortificazione` (`:650`), `_reliquia` (`:739`), `_warzone` (`:784`).
+   - Dati: `Database_Guerriero.py`; per 5.1.15 `Database_Equipaggiamento.py` (23 abilità con tipo sbagliato) e `Database_Reliquia.py` (*Il Falcone dei Pellegrini*, K144).
+   - **Da proporre**: per 5.1.15 scegliere fra correggere il `tipo` nel database (puntuale e verificabile) e cercare il nome in tutti i tipi (più largo, può attivare moltiplicatori non previsti: misurare con il diff del golden).
+4. **Verifica**:
+   - *Mortificator* ×1,2 (era ×1,0);
+   - *Jito* e *Aiuto di Campo* con lo stesso moltiplicatore (oggi ×1,69 e ×1,3);
+   - *Colding*, *Romanov*, *Il Diciannovesimo Executive* con il moltiplicatore di «converte azioni in azioni d'attacco»;
+   - `test_vocabolario_abilita.py` esteso a `VOCABOLARIO_GUERRIERO` su tutti i guerrieri (oggi copre solo Equipaggiamento e Reliquia), con un elenco «senza punteggio» motivato, come `ABILITA_SENZA_PUNTEGGIO`;
+   - `test_nessuna_stringa_del_vocabolario_porta_maiuscole` resta verde.
+5. **Rischi**:
+   - L'estensione del test farà emergere molte abilità dei guerrieri fuori vocabolario (K14, K30, K40, K42, …), che sono dei lotti 8-10. Vanno messe nell'elenco sentinella con la causa «Lotto N», senza inventare moltiplicatori.
+   - I nomi «Immunita» di K51-K53 cambiano solo forma: il contenuto è del Lotto 8.
+6. **Commit**: `Lotto 3: nomi delle abilità e confronto normalizzato del vocabolario (K7-K9, K16, K31, K43, K44, K49, K54; 5.1.10, 5.1.15)`.
+
+### Lotto 4 — Difetti locali della logica (M)
+
+1. **Obiettivo e voci**:
+   - **4a**: 5.1.1, 5.1.18, 5.1.14, commento di `DISTRIBUZIONE_BASE` (5.1.22).
+   - **4b**: 5.1.13, K60 provvisorio.
+   - **4c**: 5.1.25 (espansioni incrementali e carta *Golgotha*).
+   - **4d**: 5.1.19, solo proposta.
+2. **Prerequisiti**: Lotto 2 (tipo e keyword «Mortificator», K45, K46).
+3. **File e funzioni**:
+   - **5.1.1** — `Creatore_Mazzo.py:1265` (`seleziona_guerrieri`) e `:1473` (`seleziona_carte_supporto`): confrontare con `TipoGuerriero.PERSONALITA`. «Nefarita» non è un valore dell'enum: proporre il confronto sulla keyword «Nefarita», come fa `valuta_restrizioni`.
+   - **5.1.18** — `Creatore_Mazzo.py:1499`: confrontare `f.value`, oppure convertire `orientamento_doomtrooper` in enum all'ingresso (la GUI passa stringhe, `creatore_gui.py:515`).
+   - **5.1.14** — `cards/Equipaggiamento.py:192-199`, `modifica_principale_effettuata`: controllare prima l'Armatura e il caso C = S = 0. In Fase A cercare con `grep` i chiamanti e il metodo analogo delle Speciali.
+   - **5.1.22** — `Creatore_Mazzo.py:138`: solo il commento.
+   - **5.1.13** — `cards/Guerriero.py:334-366`, `puo_attaccare`: riordinare i rami e usare la keyword «Mortificator» (`ha_keyword`).
+   - **K60** — `Creatore_Mazzo.py:456-459`: proporre la forma provvisoria. In Fase A elencare tutti i guerrieri con V 0.
+   - **5.1.25**:
+     - una sola funzione che dall'espansione più alta ricava l'elenco effettivo nell'ordine dell'enum `Set_Espansione` (`cards/Guerriero.py:12-19`);
+     - chiamata all'ingresso di `crea_mazzo_da_gioco` (`:1883`), così la ricevono `calcola_distribuzione_carte` (`:1831-1844`), `tipi_ammessi` (`:2005-2006`) e i due filtri (`:1072`, `:1409`);
+     - controllare le altre vie: `Manager_Gioco.py:272`, i menu `:5148` e `:5587`, i test e `strumenti/misure/*` che chiamano `seleziona_guerrieri` e `seleziona_carte_supporto` direttamente. Proporre se normalizzare anche dentro `filtra_carte_per_espansioni` (idempotente);
+     - da precisare con l'utente: lista vuota (oggi «tutte le carte»); carte con set fuori enum; *Apocalypse* dopo Golgotha;
+     - *Golgotha*: requisito d'espansione come dato della carta. È un campo nuovo, da proporre: tocca `Guerriero.to_dict`/`from_dict` (`:556-660`) ed eventualmente l'editor;
+     - GUI `source/gui/creatore_gui.py:415-491`: scelta multipla che mostra le effettive, o scelta singola (PySide6). La GUI delle collezioni (`:282-322`) non cambia.
+   - **5.1.19**: solo una relazione dei rami che non leggono `valore_strategico` e `fondamentale` (`:1447-1451`, `:1484`, `:1535-1566`, ramo Fratellanza ×400). Non si scrive finché l'utente non conferma che è un difetto.
+4. **Verifica**:
+   - *Avamposto di Marte* con orientamento Capitol ×14, punteggio 61,99 (oggi ×5,6 e 24,8);
+   - il +50% «Solo Personalita» scatta; l'euristica delle copie distingue le Personalità;
+   - un *Golden Lion* non può attaccare *Crenshaw il Mortificator*, un Mortificator può attaccare un *Golden Lion*;
+   - il *Mercenario* non ha più potenza 67,5;
+   - `["Warzone"]` → carte di Base, Inquisition e Warzone, con posti per Reliquie e Warzone;
+   - `["Mortificator"]` → mancano solo le carte di Golgotha;
+   - `["Base"]` → la carta *Golgotha* non entra; `["Inquisition"]` → sì.
+   - **Test nuovi**: funzione delle espansioni effettive (tabella della sezione 2); `puo_attaccare`; confronto con l'enum; estensione di `test_creatore_gui.py` se cambia la GUI. Aggiornare l'aspettativa del test 1b su *Golgotha*.
+5. **Rischi**:
+   - 5.1.18 è il cambio di maggiore impatto sui mazzi: ×10 al posto di ×4 per tutte le carte della fazione orientata, e *Foresta di Shinrikyo* a ×1000. Va misurato con `fascia1.py`, `redistrib.py`, `punteggi.py` e mostrato all'utente. Possono cambiare esito i test di graduatoria in `test_selezione.py` (`test_la_sinergia_fa_salire_la_carta_in_classifica`).
+   - 5.1.1 cambia il consumo del generatore casuale: confronti solo aggregati.
+   - 5.1.25 cambia il significato del parametro per `strumenti/misure/fascia1.py`, che misura il «rispetto dell'espansione» con `['Base']`: resta valido per Base, da rivedere per le altre.
+6. **Commit**: `Lotto 4a: confronti con gli enum e categoria armatura (5.1.1, 5.1.18, 5.1.14, 5.1.22)`; `Lotto 4b: regola d'attacco dei Mortificator e Mercenario provvisorio (5.1.13, K60)`; `Lotto 4c: espansioni incrementali e requisito di Golgotha (5.1.25)`.
+
+### Lotto 5 — Carte di supporto: compatibilità (L)
+
+Principio (5.1.7): `fazioni_permesse` riguarda solo il proprio guerriero; l'icona di una carta non guerriero non limita chi la usa. Le soglie di V si leggono sul V stampato (E7a, già coerente con `regole_associazione.py:156-163`, che legge `guerriero.stats.valore`).
+
+1. **Voci**:
+   - **5a Equipaggiamenti e Reliquie**: K59, K80-K88, K92, K140, K141, K142.
+   - **5b Speciali, Arti, Oscura Simmetria**: K94-K101, K111, K112, K113, K114, K115, K120, K125, K126, K130.
+   - **5c Fortificazioni, Missioni, Warzone**: K132-K138, K145, K149, K150; Cittadelle degli Apostoli nello Schieramento (F1a/R4c).
+2. **Prerequisiti**: Lotti 2 (keyword «Mortificator», «Tutore», «Arcangelo», «Membro del Clan») e 3.
+3. **File**:
+   - **Dati**: `Database_Equipaggiamento.py`, `Database_Reliquia.py`, `Database_Fortificazione.py`, `Database_Speciale.py`, `Database_Arte.py`, `Database_Oscura_Simmetria.py`, `Database_Missione.py`, `Database_Warzone.py`.
+   - **Codice / vocabolario — valori nuovi da proporre prima di scrivere**:
+     - `cards/regole_associazione.py`, `valuta_restrizioni`:
+       - «Solo Tutori», restrizione per i Mortificator, «Solo Arcangeli» (*Icarus*), restrizione sui Membri del Clan (K137). Proporre una forma generica «Solo <keyword>» invece di un ramo per gruppo;
+       - «Assegnabile a guerrieri con V >= N» (K140);
+       - «Non utilizzabile su membri <fazione>» (K96);
+       - restrizione per nome sul *Cardinale Dominic* (K137).
+     - `cards/Oscura_Simmetria.py`, `puo_essere_associata_a_guerriero`: «Non può essere concesso a un Eretico» (K125).
+     - `cards/Arte.py:188-200`: disciplina «Qualsiasi» (nuovo valore di `DisciplinaArte`, K115).
+     - `cards/Reliquia.py:556-560`: accettare «Solo Doomtrooper» senza l'errore stampato (K141).
+     - K111: come escludere *Grande Stratega* e *Famoso Collezionista* dalla costruzione (campo sulla carta o elenco nel codice).
+   - **Spostamenti di voci**: K88 (*Il Vaso di Pandora* → `DATABASE_EQUIPAGGIAMENTO`) e K112 (*Yahoo!* → `DATABASE_MISSIONI`). Voce nuova scritta per intero e mostrata all'utente, insieme agli spostamenti delle immagini del Lotto 0. K92: togliere il doppione *Pistola Coagulante*.
+4. **Verifica**:
+   - **5a**:
+     - i 9 Equipaggiamenti dei Mortificator con i soli 4 Mortificator (oggi 187);
+     - *Combat Coordinator* 1 (oggi 66); *Lanciafiamme Tormentor* 24 (oggi 66);
+     - *Armatura Benedetta* e i cinque di K84 126 (oggi 21 e 120);
+     - *Liber Ereticus* con gli 11 della Fratellanza con V ≥ 6;
+     - *Armatura del Vero Assassino* 126.
+   - **5b**:
+     - le 18 Speciali di K94 e *Corrotto dal Male* con 126;
+     - *Maestro Corrotto* entra in un mazzo dell'Oscura Legione con Eretici;
+     - *Nicholai* lancia *Fantasma*;
+     - *Ripudio* lanciabile da chiunque lanci l'Arte;
+     - *Flusso della Simmetria* e *Metti Giù* non compatibili con i 13 Eretici.
+   - **5c**:
+     - *Assedio alla Cittadella* e *Offesa al Cardinale* nel mazzo dell'Oscura Legione;
+     - *Portale del Grande Conquistatore* ×14 con orientamento Algeroth;
+     - *Phobos & Deimos* con orientamento Semai 699,93 (oggi 49,99);
+     - *Linea Difensiva McCraig* per tutte le fazioni dei Doomtrooper.
+   - **Test**: per ogni valore nuovo il caso positivo e quello negativo in `test_restrizioni_associazione.py` (principio di `test/README.md`); aggiornare `RESTRIZIONI_IGNORATE`, `NOTE_DESCRITTIVE`, `RIDONDANTI` in `test_vocabolario_restrizioni.py` (i test sentinella falliscono apposta quando un difetto è corretto); test per carta in `test_vincoli_per_carta.py`.
+5. **Rischi**:
+   - Test esistenti che fissano il comportamento attuale (mostrare all'utente atteso vecchio e nuovo):
+     - `test_nato_fortunato_esclude_la_fratellanza` (K94: entrano i Cultisti);
+     - `test_le_missioni_di_corporazione_ammettono_solo_quella_fazione` (K136, se le due Missioni sono nei parametri);
+     - `test_portale_del_grande_conquistatore_vuole_un_nefarita_seguace_di_algeroth` (K138);
+     - `FALSI_SCOSTAMENTI` cita `("Speciale", "Yahoo!", …)` (K112);
+     - `test_requisiti_speciali_delle_reliquie_resta_vuoto` (K142);
+     - `test_ogni_carta_ha_almeno_un_destinatario`.
+   - **K101** (*Maestro Corrotto*): togliere «Abilita l'Arte» o introdurre un'eccezione in `:1435-1443` è una scelta legata alla 5.1.21 (Lotto 7e). Proporre, non decidere.
+   - **K59** dipende dalla keyword «Mortificator» su tutti e 4 i Mortificator: se il conteggio non è 4, segnalare.
+   - **K149**: una sola forma per i Seguaci («Seguace di Semai»), con `grep` dei consumatori (`:1550`).
+   - **K150**: le «otto fazioni» per *Arcipelago Graveton* dipendono dall'Area separata del *Thug* (Lotto 9b). Qui solo ciò che è esprimibile oggi.
+   - Le Cittadelle nello Schieramento (F1a/R4c): verificare in Fase A dove il codice decide l'area delle Fortificazioni.
+6. **Commit**: `Lotto 5a: equipaggiamenti e reliquie, compatibilità (K59, K80-K88, K92, K140-K142)`; `Lotto 5b: ...`; `Lotto 5c: ...`.
+
+### Lotto 8 — Immunità minore e completa (M)
+
+1. **Voci**: 5.1.9; K10, K18, K26, K33, K34, K21, K51, K52, K53, K72; regola della casa B2.
+2. **Prerequisiti**: Lotto 3. Nessuna decisione della sezione 7. **Da proporre**: i due nomi di vocabolario e i due moltiplicatori. Oggi c'è una sola riga a ×1,4 che contiene sia «immune agli effetti dell'oscura simmetria» sia «immune ai doni degli apostoli», ripetuta nei 5 vocabolari.
+3. **File**:
+   - `source/logic/vocabolario_potenza.py`: tabelle `VOCABOLARIO_*`, chiave «immunita».
+   - `Database_Guerriero.py`: le immunità passano da keyword ad abilità (K18, K33, K34, K72); bersagli (K21); *Durand* (K51: toglie, non dà).
+   - Dati non guerrieri con immunità «agli effetti dell'Oscura Simmetria» (*Mentalmente Forte*, *Ispirare le Masse*, *Disturbo*, K123).
+   - In Fase A: `grep -rni "immun"` su `source/cards` e `source/logic` per trovare altri lettori (`_calcola_potenza_carta_azioni` tratta `tipo_effetto == "immunita"` a ×1,4 fisso).
+4. **Verifica**: la tabella carta ↔ database di `wiki/analyses/guerrieri-cybertronic-tre-livelli.md` coincide con il database; test parametrico minore/completa; golden rigenerato (cambiano solo i guerrieri con immunità).
+5. **Rischi**: togliere «Immune all'Oscura Simmetria» dalle keyword. Verificare che nessuno la legga come keyword (test `test_selezione.py` sulle keyword composte).
+6. **Commit**: `Lotto 8: immunità minore e completa (5.1.9; K10, K18, K21, K26, K33, K34, K51-K53, K72; B2)`.
+
+### Lotto 6 — Statistiche, effetti, costi e bonus condizionati (L)
+
+1. **Voci**: K89, K91, K103-K107, K116-K119 (durata e tempo di *Invulnerabile*), K121, K127-K129, K131, K139, K143, K144, K146-K148; 5.1.22 (potenza delle Missioni dalla ricompensa); 5.1.24 (V della Warzone come costo, effetti simmetrici, bonus di gruppo); costi in D pari al V stampato (K124, E7a). Regole della casa: E2b, O5b, F3b, F3d, R2c.
+2. **Prerequisiti**: Lotto 5. Sotto-lotti:
+   - **6a**: correzioni esprimibili con il vocabolario esistente (statistiche, tipi d'effetto, durate, bersagli: K103, K104, K107, K116, K117, K119, K121, K127-K129, K131, K139, K144, K146).
+   - **6b**: campi nuovi «costo» e «condizione» (K89, K105, K106, K118, K143, K148, *Fay & Klaus*).
+   - **6c**: potenza delle Missioni e delle Warzone (5.1.22, 5.1.24, K147).
+3. **File**:
+   - **Dati**: tutti i database non guerrieri.
+   - **Codice** in `Creatore_Mazzo.py`:
+     - `numero_statistiche_combattimento` (`:224`), `SINONIMI_STATISTICHE_EFFETTI` e `STATISTICHE_TARGET_TUTTE` (`:151-162`): K127;
+     - `_calcola_potenza_carta_stats` (`:878`) e `_calcola_potenza_carta_azioni` (`:919-978`): K128, tipo d'effetto «uccide»;
+     - `modificatore_utilizzabile` (`:392`) e `_bonus_condizionato_attivabile` (`:519`): condizione e «ristretto:»;
+     - `calcola_potenza_warzone` (`:784-859`): V come costo, effetti simmetrici, `STATISTICHE_MODIFICATORI` (`:270`);
+     - potenza delle Missioni (`:1654-1655`; `cards/Missione.py`).
+   - **Campi nuovi, da proporre con schema ed esempi prima di scrivere**:
+     - (i) un costo separato dal bonus («per ogni N D spesi»);
+     - (ii) una condizione letta dalla potenza, unica per Speciali, Equipaggiamenti, Reliquie e Warzone. Valutare se estendere il prefisso «ristretto:» già usato dalle Reliquie e dal `target` delle Warzone.
+     - Ogni campo nuovo passa da `to_dict`/`from_dict` delle classi in `source/cards/` e dall'editor.
+4. **Verifica**:
+   - *Rinforzi* senza il +7 in C (oggi 6,55);
+   - *Ira* non più prima per potenza (oggi 12,4);
+   - *Rifugio Sacro* 38,65 (golden attuale: 28,756);
+   - *Terra di Nessuno* 8 o meno (oggi 16);
+   - *Esplosione* sotto 8,5;
+   - *Citadella Sanctum* senza il +2 in V;
+   - *Globo dei Servi Minori* senza il ×3 se mancano i cinque Legionari.
+   - Misura dei valori distinti con `strumenti/misure/punteggi.py`; golden rigenerato.
+5. **Rischi**:
+   - `test_i_modificatori_delle_reliquie_usano_le_sigle`, `test_il_campo_accompagna_sempre_una_condizione_ristretta`, `test_i_guerrieri_avvantaggiati_esistono_nel_database` vincolano la forma dei modificatori.
+   - K146: «combattimento dell'avversario» va scritto per esteso; «C dell'avversario» non è riconosciuto.
+   - K147: «V 0» è provvisorio in attesa della 7.1.
+   - K91 (`guerrieri_avvantaggiati` da gruppo) si chiude nel Lotto 10 (5.1.17): qui solo i nomi mancanti, se l'utente vuole.
+   - K139 «Lotta Fraticida»: il cambio di nome tocca il file immagine (7.5).
+6. **Commit**: `Lotto 6a: ...`, `Lotto 6b: campi costo e condizione (...)`, `Lotto 6c: potenza di Missioni e Warzone (5.1.22, 5.1.24, K147)`.
+
+### Lotto 7 — Vincoli di composizione e destinatari (L)
+
+1. **Voci**: 5.1.2, 5.1.6, 5.1.7, 5.1.16, 5.1.20, 5.1.21, 5.1.23, 5.1.24 (copie e Aree); K28, K39, K62, K63, K75, K66, K76, K93, K102, K108, K109, K122 (*Trincea*), K124 (*Pipistrelli*, *Pretorian di Behemoth*); 5.2 (Doni «AGLI ERETICI» e «a un Nefarita»). Regole della casa: E3b, E5b, E6b, M4, S1, OL6d, S2, G3a, I1b, OL10a.
+2. **Prerequisiti**: Lotto 5. Sotto-lotti:
+   - **7a restrizioni dei guerrieri**: lette nella scelta e nella compatibilità. Comprende «Nessuna carta dell'Oscura Simmetria» (K66), *Farabutto* (I1b), *Grizzly* (Dragoni; costo d'ingresso diverso da V, 5.1.6), Non-Combattenti.
+   - **7b bersaglio proprio/avversario**: campo nuovo; K102.
+   - **7c destinatari non guerrieri e requisiti**: Equipaggiamenti d'Area, perfezionamenti, i 27 vincoli nei `requisiti`, requisiti di partita, carte delle partite a squadre.
+   - **7d copie e unicità**: K93, K108, K109, Alleanze, Reliquie, Warzone, *Trincea*, *Guardia del Corpo*, *Brass Apocalypt*.
+   - **7e**: Arte senza Fratellanza (5.1.21), Riserva (5.1.11), legami fra carte. Solo su decisione dell'utente.
+3. **File**:
+   - `Creatore_Mazzo.py`:
+     - `seleziona_guerrieri` (`:1030-1363`): incompatibilità fra guerrieri, requisiti come i Dragoni;
+     - `_carta_compatibile_con_guerrieri` (`:1739-1787`): leggere `guerriero.restrizioni`; destinatari non guerrieri;
+     - `seleziona_carte_supporto` (`:1364-1738`, copie `:1684-1712`): limite di copie per carta, unicità;
+     - `calcola_distribuzione_carte` (`:1788`) e `crea_mazzo_da_gioco` (`:1935`, `:2003`): posti per l'Arte;
+     - `calcola_potenza_guerriero` (`:437`): costo d'ingresso del *Grizzly*.
+   - `source/cards/`:
+     - `Oscura_Simmetria.py:165-215`: nuova restrizione del guerriero;
+     - `Reliquia.py:174-243`: vincoli bloccanti solo dopo K142; `livello_minimo` legge `guerriero.livello`, che non esiste;
+     - `Warzone.py`: `solo_una_per_area`, `aree_utilizzabili`;
+     - `Fortificazione.py`: `unica_per_giocatore` (esiste già, `:117`);
+     - `Equipaggiamento.py`, `Speciale.py`.
+   - **Campi nuovi da proporre**: bersaglio (su chi si gioca la carta), limite di copie nel mazzo, requisiti di partita, tipo di destinatario (guerriero, Area, Fortificazione, altra carta), «solo partite a squadre». Per le restrizioni dei guerrieri, proporre un vocabolario letto da una funzione unica, simmetrica a `valuta_restrizioni`.
+4. **Verifica**:
+   - *Carro Armato Grizzly*, *Droide Eradicator*, *Medico da Campo*, *Paparazzo*, *Cavalleria Aerea* senza Equipaggiamenti (oggi 57-59);
+   - nessun mazzo con *Farabutto* e altri Imperiali in Squadra;
+   - nessun Dono agli 11 guerrieri di K66;
+   - un solo *Specchio di Golgotha*;
+   - al massimo una *Foresta di Shinrikyo* giocabile;
+   - i Doni «AGLI ERETICI» e «a un Nefarita» chiedono Eretici e Nefariti nel mazzo;
+   - se l'utente approva 7e: un mazzo dell'Oscura Legione con *Valpurgius* riceve Arti.
+   - **Test**: estendere `test_limite_copie_mazzo.py` (limiti per carta), `test_selezione.py` (incompatibilità, requisiti), `test_vincoli_per_carta.py`. Misura con `redistrib.py`: mazzi sotto 60 carte e copie massime.
+5. **Rischi e punti da sottoporre**:
+   - **5.1.21 è in conflitto con una scelta documentata.** Il commento a `Creatore_Mazzo.py:1434-1441` motiva la rinuncia all'Arte senza Fratellanza («È una scommessa che, non riuscendo, satura la mano»). La proteggono in `test_selezione.py`: `test_senza_fratellanza_niente_carte_che_abilitano_l_arte`, `test_senza_lanciatori_il_mazzo_non_prende_arti`, `test_nessuna_arte_senza_chi_la_lanci`, `test_valpurgius_non_dipende_dall_arte`. La proposta del wiki va presentata come cambio di una scelta del gestore, non come correzione.
+   - `test_cecchino_e_giocabile_su_qualsiasi_personalita` fissa *Cecchino* sulle proprie Personalità: K102 e 5.1.7 lo cambiano.
+   - `test_chi_riceve_solo_doni_di_apostoli_e_escluso_dai_generici` e `test_un_seguace_riceve_i_doni_del_proprio_apostolo_e_i_generici` toccano gli otto guerrieri di K66.
+   - Rendere bloccanti i vincoli riduce le carte disponibili: rischio di mazzi sotto il minimo. La ridistribuzione degli slot va misurata prima e dopo.
+   - Riserva di 25 carte (5.1.11) e legami (*Esperto in Trincee* → *Trincea*, *Contorsionista* → *Ticker*, legami dell'Oscura Legione di 5.3): solo domanda all'utente, nessuna implementazione senza risposta.
+6. **Commit**: `Lotto 7a: restrizioni dei guerrieri lette nella composizione (5.1.2, 5.1.6; K28, K39, K62, K63, K66, K75)` e simili per 7b-7e.
+
+### Lotto 9 — Affiliazioni e permessi (L, rinviabile)
+
+1. **Voci**: F2, K61, K123, K41, K65, K67, K73, K79, K122, K124, K51, K52, K56, K57, K72; 5.1.4, 5.1.5, 5.1.20 (permessi). Regole della casa: B1a, C4, CY3b, R1b, FR2, FR5c, OL5c, O3b.
+2. **Prerequisiti**: Lotti 7 e 8; decisione 7.2. Sotto-lotti:
+   - **9a** doppia icona (*Stahler*, *Nick Michaels*): fermo sulla 7.2.
+   - **9b** Mercenari (attributo «Mercenario» per la carta *Mercenario* e i cinque Ex-; costo 3 D; C4) e Area separata (K65).
+   - **9c** permessi concessi: Doni di ogni Apostolo, eccezioni di *Kramer* e *Jackson*, Alleanza *Cybertronic*, Speciali che danno affiliazioni.
+   - **9d** Arte data ai compagni (*Durand*, *Laura*, *Nathaniel*, *Famoso Evocatore*, *Furia - Guardia di Elite*).
+   - **9e** relazione `contrasta` (*Saladino*/*Alakhai*) e conversioni (*Possesso*).
+3. **File**:
+   - `cards/Guerriero.py`: modello di fazione e affiliazioni; `vale_come_doomtrooper`; `to_dict`/`from_dict`.
+   - `cards/regole_associazione.py`: rami «Solo Mercenari» e «Solo Mercenari o Eretici». Oggi leggono `fazione == MERCENARIO` oppure la keyword: K123 chiede che le carte «per Mercenari» non leggano il campo `fazione`.
+   - `cards/Oscura_Simmetria.py:202-210`: esiste già l'abilità di tipo «Dono degli Apostoli» usata da *Billy*, riusabile per K67 e K73.
+   - `Creatore_Mazzo.py`: `_guerriero_riceve_doni_di_ogni_apostolo` (`:471`), `_dono_utilizzabile_dai_guerrieri` (`:490`), area d'ingresso (`:1300-1310`).
+   - `cards/Arte.py:176-200`: discipline lette anche dai compagni.
+   - `cards/Equipaggiamento.py`: eccezioni.
+   - Tutti gli attributi nuovi vanno proposti prima di scrivere.
+4. **Verifica**:
+   - *Erwin Stahler* riceve le carte Bauhaus e i 9 Doni di Algeroth;
+   - *Nick Michaels* i 26 Equipaggiamenti corporativi;
+   - *Jake Kramer* i 39 Equipaggiamenti non dell'Oscura Legione che oggi gli mancano;
+   - *Orrore Vesticolare* i Doni di tutti gli Apostoli;
+   - con *Durand* o *Nathaniel* il mazzo sceglie più Arti.
+   - **Test**: `test_i_cultisti_vanno_sempre_in_squadra` deve restare verde (i Cultisti restano in Squadra, *Stahler* sceglie); `test_reintegrato_solo_ai_mercenari` e `test_furga_750_va_ai_mercenari_oppure_agli_eretici` cambiano atteso con K123.
+5. **Rischi**: cambiare il tipo di `fazione` tocca ogni confronto `guerriero.fazione == …` nel progetto (cards, logic, gui, esportazione delle immagini). La Fase A deve dare l'elenco completo dei punti (`grep -n "\.fazione"`) per ogni opzione della 7.2. 9d interagisce con la scelta di 7e.
+6. **Commit**: `Lotto 9b: attributo Mercenario e Area separata (K123, K65; C4)` e simili.
+
+### Lotto 10 — Abilità di gruppo ed effetti sui compagni (L, rinviabile)
+
+1. **Voci**: 5.1.3, 5.1.8, 5.1.12, 5.1.17, 5.1.24 (guerrieri dedicati per keyword); K14, K20, K21, K23, K30, K35, K36, K38, K40, K42, K47, K48, K55, K56, K63, K64, K67, K68, K78, K91, K122. Regole della casa: CY1, OL9, MI4b, R3a, R3b, G3c, I2b, FR7.
+2. **Prerequisiti**: Lotto 9. Sotto-lotti:
+   - **10a**: dati (abilità mancanti, bersagli corretti, cinque Sergenti uniformi).
+   - **10b**: potenza (gli effetti sui compagni non moltiplicano chi li porta).
+   - **10c**: scelta per combinazioni; `guerrieri_avvantaggiati` e guerrieri dedicati delle Warzone letti dalle keyword di gruppo.
+3. **File**:
+   - `vocabolario_potenza.py` (`applica_bonus_abilita`, `VOCABOLARIO_GUERRIERO`) e `calcola_potenza_guerriero` (`:437-469`): leggere `abilita.target`.
+   - `seleziona_guerrieri` (`:1030-1363`): valutazione delle combinazioni.
+   - `_bonus_condizionato_attivabile` (`:519-545`): gruppo oltre al nome.
+   - Ramo dei guerrieri dedicati delle Warzone (`:1583-1611`): keyword, e il `break` che moltiplica una volta per modificatore.
+   - `Database_Guerriero.py`.
+   - **Modello da proporre**: come esprimere «effetto sui compagni» (bersaglio normalizzato) e come pesa nella scelta.
+4. **Verifica**: *Capitano Capitol*, *Capitano Bauhaus*, *Max Steiner* non più moltiplicati per un bonus che non ricevono; *Kell* preferito in un mazzo con altri Capitol, *Big Bob Watts* con i Free Marines. Golden rigenerato; `test_selezione.py` (`CARTE_CON_SINERGIA`) esteso ai gruppi.
+5. **Rischi**: la scelta per combinazioni cambia la struttura di `seleziona_guerrieri` (334 righe, con casualità): proporla come progetto a sé, con misure aggregate. FR7 resta descrittiva e condizionata alla verifica della 7.6.
+6. **Commit**: `Lotto 10a: ...`, `Lotto 10b: ...`, `Lotto 10c: ...`.
+
+### Lotto 11 — Statistiche non intere (M, fermo sulla 7.1)
+
+1. **Voci**: 7.1; 4.5; K60 definitivo; K68 («—»); K147 («×2»); «+N» delle Warzone; *Colding* e *Romanov*. Anche le 2 voci `da_decidere` di `correzioni_db.json` (*Mercenario* `stats.valore`, *Citadella Sanctum* `stats.valore`).
+2. **Prerequisiti**: decisione 7.1. Sessione dedicata. Sostituisce i provvisori dei lotti 4b e 6.
+3. **File**: `cards/Guerriero.py` (`Statistiche`, `:153`), `cards/Warzone.py`, `from_dict`/`to_dict`; ogni lettore di `stats.*` (potenza `:437-469`, `:784-859`; soglie di V in `regole_associazione.py:156-163`; GUI ed esportazioni JSON/PDF); i database.
+4. **Verifica**: test di integrità su tutti i database; golden; casi dedicati per «?», «×2», «+N», «—».
+5. **Rischi**: i JSON di mazzi e collezioni già salvati in `out/` potrebbero non ricaricarsi: verificare `ricostruisci_mazzo_da_json` (`:4741`) e `ricostruisci_collezione_da_json`.
+6. **Commit**: `Lotto 11: formato delle statistiche non intere (7.1; K60, K68, K147)`.
+
+### Lotto 12 — Effetti di gioco non modellati (facoltativo)
+
+Solo se l'utente lo chiede: 5.3; K48, K53, K54, K55, K21, K74; 5.1.13 in una simulazione; regole «al tavolo» (E4b, O2b, C8, B3, MI5a). Prima di tutto una proposta di perimetro. Non stimabile ora.
+
+### Lotto C — Collezioni (`source/logic/Creatore_Collezione.py`) (S)
+
+Il documento dice che il wiki non ha analizzato il modulo (sezione 6): le voci certe sono poche.
+
+- **C1 (dentro 1b)**: il nuovo valore di `Rarity` nelle statistiche.
+  - `per_rarity` (`:169-259`, `:380`, `:2061-2109`) è generico e lo accoglie da sé.
+  - `rarità_priorità` (`:540`) non lo conosce (vedi domanda 7.4).
+  - **Attenzione**: nel file più funzioni sono definite due volte e vale l'ultima: `crea_inventario_dettagliato_json` a `:1873` e `:2693`; `salva_collezioni_json_migliorato` a `:2123` e `:3267`; `carica_collezioni_json_migliorato` a `:2189` e `:3345`; `stampa_statistiche_da_json` a `:2222` e `:3235`. Toccando la rarità si interviene sulla definizione attiva.
+- **C2 (misura, nei lotti 1, 2d, 5)**: le 20 correzioni di `set_espansione` e gli spostamenti o le eliminazioni di voci (K62, K88, K92, K112) cambiano le carte disponibili per tipo in `seleziona_carte_casuali_per_tipo` (`:709`), `distribuisci_missioni_round_robin` (`:891`), `calcola_numero_carte_assegnabili` (`:953`). Verifica con `test_bilanciamento_collezioni.py` e con le statistiche per rarità ed espansione prima/dopo.
+- **C3 (facoltativo, domanda all'utente)**: «La generazione delle collezioni deve rispettare la rarità?» Oggi non c'è distribuzione per rarità. Se sì, la fonte è `wiki/_lavoro/rarita/rarita_carte.tsv`, e il wiki può prima analizzare il modulo su richiesta dell'utente.
+- Il criterio incrementale delle espansioni non riguarda le collezioni (5.1.25). `determina_orientamento_collezione` (`:1244`) filtra per espansione ma oggi ha un solo chiamante, commentato (`Creatore_Mazzo.py:5969`).
+- **Commit**: C1 nel commit `Lotto 1b`; C3 eventuale `Lotto C3: ...`.
+
+## 5. Dove una voce potrebbe non tornare (riepilogo)
+
+- Conteggi di verifica («126», «187», «4 Mortificator», «11 con V ≥ 6»): dipendono dai lotti precedenti e dal numero di guerrieri nel database. Se il Lotto 2 ha saltato una keyword, il conteggio a valle non torna: segnalare, non aggiustare il dato per far tornare il numero.
+- Potenze attese (5,39; 16; 38,65; 61,99; 699,93): sono state calcolate dal wiki a `2a4bfbc`, una voce alla volta. Dopo più lotti il valore può differire per l'effetto combinato: riportare all'utente il valore ottenuto e la causa.
+- Testi (Lotto 1): il wiki conserva i refusi, il database li corregge. Una differenza di sola punteggiatura non è un errore.
+- Voci spostate fra database (K88, K112): la voce nuova è scritta a mano, quindi va riletta contro `RAW/carte_MD/<Categoria>/<Nome>.md` del wiki (sola lettura).
+
+## 6. Come evitare regressioni
+
+### 6.1 Rete esistente (dopo ogni lotto)
+
+Eseguire sempre `.venv/bin/python -m pytest`. I file che contano di più:
+
+| File | Cosa protegge | Lotti che lo toccano |
+|---|---|---|
+| `test/test_integrita_database.py` (733) | `from_dict` e factory su tutte le carte, chiavi duplicate, validatori | tutti i lotti dati; 1b; 11 |
+| `test/test_testo_contro_vincoli.py` | testo ↔ vincoli; `VINCOLI_NON_IMPOSTI`, `FALSI_SCOSTAMENTI`, `ESPANSIONI_NOTE` | 1, 5, 7 |
+| `test/test_vocabolario_abilita.py` | nomi delle abilità ↔ vocabolario; `ABILITA_SENZA_PUNTEGGIO` | 3 (estensione ai guerrieri), 6, 8, 10 |
+| `test/test_vocabolario_restrizioni.py` (93) | ogni stringa di restrizione classificata; `RESTRIZIONI_IGNORATE`, `NOTE_DESCRITTIVE`, `RIDONDANTI`, `DEROGHE` | 2c, 5, 7 |
+| `test/test_restrizioni_associazione.py` (115) | caso positivo e negativo per ogni restrizione e classe (`SPEC_CARTE` in `conftest.py`) | 5, 7, 9 |
+| `test/test_vincoli_per_carta.py` | vincoli di carte reali | 2d, 5, 7, 9 |
+| `test/test_selezione.py` (43, in parte `lento`) | orientamenti, quote, sinergie, Arte senza Fratellanza | 4, 7, 9, 10 |
+| `test/test_potenza_carte.py` + `test/dati_test/potenze_golden.json` | potenza di ogni Guerriero, Equipaggiamento, Fortificazione, Reliquia, Warzone | 2, 3, 4b, 6, 8, 10, 11 |
+| `test/test_limite_copie_mazzo.py` | tetto di 5 copie | 7d |
+| `test/test_bilanciamento_collezioni.py` | distribuzione delle collezioni | 1, C |
+| `test/test_arte.py` (116) | discipline | 5b, 9d |
+| `test/test_creatore_gui.py`, `test_visualizzatore_mazzo.py` | GUI PySide6 | 4c, 1b |
+
+Regole per gli elenchi sentinella: non si allungano per far passare un test. Si svuotano quando il difetto è corretto, perché il test sentinella fallisce apposta. Ogni voce aggiunta porta la causa e il lotto che la chiuderà, con approvazione dell'utente.
+
+### 6.2 Strumenti di misura (`strumenti/misure/`, prima e dopo ogni lotto)
+
+- `validate.py`: sempre, dopo ogni modifica ai `Database_*.py`. Intercetta i valori fuori enum, che farebbero sparire la carta in silenzio.
+- `potenze.py` e `punteggi.py`: potenze e numero di valori distinti (lotti 3, 6, 8, 10).
+- `compat.py`: matrice carta × guerriero su un campione, per i lotti 2, 5, 7, 9. Il campione cita «Nefarita di Semai»: va aggiornato con K70.
+- `fascia1.py`, `redistrib.py`: quote, rispetto di espansione e orientamento, dimensione dei mazzi, copie massime, mazzi sotto 60 (lotti 4, 7).
+- `diffmap.py`: associa ogni blocco del `git diff` dei database alla carta. Serve alla rilettura prima del commit dei lotti dati.
+- **Prima/dopo**: uscite salvate fuori dal repo, una cartella per lotto (`…/lotto_NN/prima`, `…/dopo`). Il `random.seed` sta nello script di confronto. Per i mazzi si confrontano proprietà aggregate su più semi, non le singole carte.
+- Il wiki ha `tools/livello3/guerrieri.py` e `supporto.py`, che estraggono un commit in `~/.cache/wiki-doomtrooper/` senza toccare il progetto. Usarli è compito del wiki nel «Ritorno al wiki», non di questa sessione.
+
+### 6.3 Campi a vocabolario controllato: cercare il consumatore prima di toccarli
+
+I punti contrassegnati «da confermare in Fase A» non li ho letti riga per riga.
+
+- **Abilità dei guerrieri**
+  - `abilita[].nome` e `tipo` → `applica_bonus_abilita` e `VOCABOLARIO_*` (`vocabolario_potenza.py`).
+  - `abilita.tipo == "Arte"` e `abilita.target` → `cards/Arte.py:176-200`.
+  - `abilita.tipo == "Dono degli Apostoli"` → `cards/Oscura_Simmetria.py:206`.
+- **Guerrieri: `keywords` e `restrizioni`**
+  - `keywords` → `cards/regole_associazione.py` (tutta la catena), `cards/Oscura_Simmetria.py:203` e `:213`, `Creatore_Mazzo.py:1550`, `:1564`, `:1568`, `:3556`.
+  - `restrizioni` → oggi solo `cards/Oscura_Simmetria.py:174` e `:199` («Solo doni degli Apostoli», «Solo doni dell'Oscura Simmetria»).
+- **Carte: `restrizioni` e `keywords`**
+  - `restrizioni` → `valuta_restrizioni`; «Dono di qualsiasi Apostolo» e «Solo Eretici» in `Oscura_Simmetria.py`; «Solo Nefarita» e «Solo Personalita» in `Creatore_Mazzo.py:1468-1469`.
+  - `keywords` → «Abilita l'Arte» (`Creatore_Mazzo.py:127`, `:1442`), «Eretico», «Cultista…», «Seguace di …», «Ulteriore incremento…» (ramo Warzone, da confermare in Fase A).
+- **Effetti**
+  - `effetti[].tipo_effetto`, `descrizione_effetto`, `valore`, `statistica_target` → `_calcola_potenza_carta_azioni` (`:919-978`), `_calcola_potenza_carta_stats` (`:878`, da confermare in Fase A), `numero_statistiche_combattimento` (`:224`), `SINONIMI_STATISTICHE_EFFETTI` (`:151`).
+  - `bersaglio` → `bersaglio_e_avversario` (`:165`).
+- **Modificatori**
+  - `statistica`, `valore`, `condizione`, `guerrieri_avvantaggiati` → `statistica_penalizza_avversario` (`:184`), `statistica_di_combattimento` (`:305`), `livello_bonus_modificatore` (`:355`), `modificatore_utilizzabile` (`:392`: «Uso ristretto:», «incrementa con costo:»), `_bonus_condizionato_attivabile` (`:519`), `STATISTICHE_MODIFICATORI` (`:270`), `VALORI_SPECIALI_MODIFICATORI` (`:273`).
+- **Warzone**: `effetti_combattimento[].target` con prefisso «ristretto:» → `:851`.
+- **Enum letti dai `from_dict`**: `Rarity`, `Set_Espansione`, `Fazione`, `TipoGuerriero`, `DisciplinaArte`, `CorporazioneSpecifica`, tipi di carta.
+
+### Critical Files for Implementation
+- /home/marco/Sviluppo/Mutant-Chronicles-Manager/source/logic/Creatore_Mazzo.py
+- /home/marco/Sviluppo/Mutant-Chronicles-Manager/source/logic/vocabolario_potenza.py
+- /home/marco/Sviluppo/Mutant-Chronicles-Manager/source/cards/regole_associazione.py
+- /home/marco/Sviluppo/Mutant-Chronicles-Manager/source/cards/Guerriero.py
+- /home/marco/Sviluppo/Mutant-Chronicles-Manager/source/gui/editor_carte_gui.py (strato dati `ast` da riusare per lo script di applicazione; i dati stanno in /home/marco/Sviluppo/Mutant-Chronicles-Manager/source/data_base_cards/Database_*.py)
+
+Altri percorsi rilevanti:
+- /home/marco/Sviluppo/Mutant-Chronicles-Manager/source/logic/Creatore_Collezione.py
+- /home/marco/Sviluppo/Mutant-Chronicles-Manager/source/gui/creatore_gui.py
+- /home/marco/Sviluppo/Mutant-Chronicles-Manager/test/test_potenza_carte.py
+- /home/marco/Sviluppo/Mutant-Chronicles-Manager/test/dati_test/potenze_golden.json
+- /home/marco/Sviluppo/Mutant-Chronicles-Manager/strumenti/misure/README.md
+- /home/marco/Sviluppo/WIKI_LLM_DOOMTROOPER/wiki/_lavoro/confronto_db/correzioni_db.json (sola lettura)
+- /home/marco/Sviluppo/WIKI_LLM_DOOMTROOPER/INDICAZIONI_PER_AGGIORNAMENTO_PROGETTO_MUTANT.md (sola lettura)
