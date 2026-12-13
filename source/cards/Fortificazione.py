@@ -14,7 +14,7 @@ from typing import List, Optional, Dict, Any, Union
 from dataclasses import dataclass
 import json
 from source.cards.Guerriero import Fazione, Rarity, Set_Espansione, ApostoloPadre, CorporazioneSpecifica, DOOMTROOPER  # Import dalle classi esistenti
-from source.cards.regole_associazione import valuta_restrizioni
+from source.cards.regole_associazione import valuta_restrizioni, e_seguace_di
 
 
 class TipoFortificazione(Enum):
@@ -175,7 +175,7 @@ class Fortificazione:
 
             elif "Seguaci di " == self.corporazione_specifica[:len("Seguaci di ")]:
                 apostolo_richiesto = self.corporazione_specifica.split("Seguaci di ")[1].strip()
-                if (guerriero.keywords is None or guerriero.keywords == [] or "Seguace di " + apostolo_richiesto not in guerriero.keywords):                       
+                if not e_seguace_di(guerriero, apostolo_richiesto):                       
                     risultato["puo_assegnare"] = False
                     risultato["errori"].append(f"Solo Seguaci di {apostolo_richiesto}")
             

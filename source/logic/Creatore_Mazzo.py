@@ -41,7 +41,7 @@ from source.cards.Guerriero import (
     vale_come_doomtrooper
 )
 from source.cards.Equipaggiamento import Equipaggiamento
-from source.cards.regole_associazione import e_personalita, e_nefarita
+from source.cards.regole_associazione import e_personalita, e_nefarita, e_seguace_di, APOSTOLI
 from source.cards.Speciale import Speciale
 from source.cards.Fortificazione import Fortificazione
 from source.cards.Missione import Missione
@@ -548,9 +548,7 @@ class CreatoreMazzo:
         if not nome_apostolo:   # Dono generico: nessun vincolo di Apostolo
             return True
 
-        seguace_richiesto = f"Seguace di {nome_apostolo}"
-
-        return any(seguace_richiesto in (getattr(g, 'keywords', []) or [])
+        return any(e_seguace_di(g, nome_apostolo)
                    or self._guerriero_riceve_doni_di_ogni_apostolo(g)
                    for g in guerrieri)
 
@@ -1230,7 +1228,7 @@ class CreatoreMazzo:
                     
                 elif orientamento_apostolo and len(orientamento_apostolo) > 0 :                    
                     for apostolo in orientamento_apostolo:
-                        if f"Seguace di {apostolo}" in guerriero.keywords:
+                        if e_seguace_di(guerriero, apostolo):
                             bonus_moltiplicatore *= BONUS_ORIENTAMENTO
                             ammesso = True
                                                 
@@ -3590,12 +3588,14 @@ def esempio_salvataggio_mazzi_con_conteggio(mazzi: List[Dict[str, Any]]) -> None
 # FUNZIONI AGGIORNATE - Gestione Sottocartelle Apostoli Oscura Legione
 # ================================================================================
 
-def estrai_apostolo_da_keywords(keywords: List[str]) -> str:
+def estrai_apostolo_da_keywords(keywords: List[str], nome: str = "") -> str:
     """
     Estrae il nome dell'apostolo dalle keywords di un guerriero Oscura Legione.
     
     Args:
         keywords: Lista di keywords del guerriero
+        nome: nome del guerriero: serve a riconoscere gli Apostoli (keyword «Apostolo»), che
+            non hanno piu' «Seguace di <se stessi>» (K68)
         
     Returns:
         Nome dell'apostolo o "Oscura Legione" se non è un seguace
@@ -3618,6 +3618,12 @@ def estrai_apostolo_da_keywords(keywords: List[str]) -> str:
         "Cultista di Algeroth": "Algeroth"
     }
     
+    # Gli Apostoli (keyword «Apostolo») si riconoscono dal nome della carta
+    if "Apostolo" in keywords:
+        for apostolo in APOSTOLI:
+            if nome.startswith(apostolo):
+                return apostolo
+
     # Cerca nelle keywords del guerriero
     for keyword in keywords:
         if keyword in mapping_apostoli:
@@ -3682,7 +3688,7 @@ def processa_guerrieri_per_fazioni_con_apostoli(guerrieri: List[Any]) -> Dict[st
                 # Per l'Oscura Legione, determina l'apostolo
                 if fazione == 'Oscura Legione':
                     keywords = ottieni_attributo_sicuro(guerriero, 'keywords', [])
-                    apostolo = estrai_apostolo_da_keywords(keywords)
+                    apostolo = estrai_apostolo_da_keywords(keywords, nome)
                     dettagli_guerrieri[nome]['apostolo_seguace'] = apostolo
                 
                 # Gestione statistiche in modo sicuro
@@ -4036,7 +4042,7 @@ def calcola_statistiche_aggregate_con_apostoli(mazzi: List[Dict[str, Any]]) -> D
             # Se è Oscura Legione, controlla l'apostolo
             if fazione == 'Oscura Legione':
                 keywords = getattr(guerriero, 'keywords', [])
-                apostolo = estrai_apostolo_da_keywords(keywords)
+                apostolo = estrai_apostolo_da_keywords(keywords, getattr(guerriero, 'nome', ''))
                 if apostolo != 'Oscura Legione':  # È un seguace specifico
                     stats['distribuzione_apostoli'][apostolo] += 1
                     if apostolo not in apostoli_mazzo:

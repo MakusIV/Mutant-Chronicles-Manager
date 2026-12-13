@@ -9,6 +9,7 @@ from typing import List, Optional, Dict, Any, Union
 from dataclasses import dataclass
 import json
 from source.cards.Guerriero import Fazione, Rarity, Set_Espansione, ApostoloOscuraSimmetria, TipoOscuraSimmetria , TipoGuerriero # Corretto percorso import
+from source.cards.regole_associazione import e_seguace_di
 
 
 
@@ -200,12 +201,11 @@ class Oscura_Simmetria:
             risultato["errori"].append(f"Il guerriero {guerriero.nome} può ricevere solo i Doni generici dell'Oscura Simmetria")
 
         if self.tipo == TipoOscuraSimmetria.DONO_APOSTOLO and self.apostolo_padre != ApostoloOscuraSimmetria.NESSUNO and not dono_aperto_a_tutti:
-            seguace_richiesto = f"Seguace di {self.apostolo_padre.value}"
             # Eccezione: alcuni guerrieri (es. Billy) ricevono i Doni di qualsiasi Apostolo
             # pur non essendo Seguaci; lo dichiarano con un'abilità di tipo "Dono degli Apostoli".
             riceve_ogni_dono = any(str(abilita.tipo) == "Dono degli Apostoli"
                                    for abilita in getattr(guerriero, 'abilita', []) or [])
-            if seguace_richiesto not in guerriero.keywords and not riceve_ogni_dono:
+            if not e_seguace_di(guerriero, self.apostolo_padre.value) and not riceve_ogni_dono:
                 risultato["puo_lanciare"] = False
                 risultato["errori"].append(f"Solo seguaci di {self.apostolo_padre.value} possono ricevere questo dono")
 

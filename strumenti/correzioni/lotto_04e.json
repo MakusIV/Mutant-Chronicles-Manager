@@ -1,0 +1,74 @@
+{
+ "voci": [
+  {
+   "id": "L4E-01",
+   "origine": "K68 (decisione dell'utente, Lotto 4)",
+   "modulo": "Database_Guerriero",
+   "chiave": "Algeroth-Apostolo della Guerra",
+   "campo": "keywords",
+   "attuale": [
+    "Seguace di Algeroth"
+   ],
+   "proposto": [
+    "Apostolo"
+   ],
+   "motivo": "Algeroth-Apostolo della Guerra (Oscura Legione, set Inquisition): l'immagine dice «PERSONALITÀ. APOSTOLO.» e non ha alcuna riga «Seguace di»; è l'Apostolo, non un seguace. Il codice lo riconosce dal nome (`apostolo_di`, `regole_associazione.py`) e continua a contarlo come seguace di se stesso."
+  },
+  {
+   "id": "L4E-02",
+   "origine": "K68 (decisione dell'utente, Lotto 4)",
+   "modulo": "Database_Guerriero",
+   "chiave": "Muawijhe-Signore dei Sogni",
+   "campo": "keywords",
+   "attuale": [
+    "Seguace di Muawijhe"
+   ],
+   "proposto": [
+    "Apostolo"
+   ],
+   "motivo": "Muawijhe-Signore dei Sogni (Oscura Legione, set Inquisition): l'immagine dice «PERSONALITÀ. APOSTOLO.» e non ha alcuna riga «Seguace di»; è l'Apostolo, non un seguace. Il codice lo riconosce dal nome (`apostolo_di`, `regole_associazione.py`) e continua a contarlo come seguace di se stesso."
+  },
+  {
+   "id": "L4E-03",
+   "origine": "K68 (decisione dell'utente, Lotto 4)",
+   "modulo": "Database_Guerriero",
+   "chiave": "Demnogonis il Corruttore",
+   "campo": "keywords",
+   "attuale": [
+    "Seguace di Demnogonis"
+   ],
+   "proposto": [
+    "Apostolo"
+   ],
+   "motivo": "Demnogonis il Corruttore (Oscura Legione, set Inquisition): l'immagine dice «PERSONALITÀ. APOSTOLO.» e non ha alcuna riga «Seguace di»; è l'Apostolo, non un seguace. Il codice lo riconosce dal nome (`apostolo_di`, `regole_associazione.py`) e continua a contarlo come seguace di se stesso."
+  },
+  {
+   "id": "L4E-04",
+   "origine": "K68 (decisione dell'utente, Lotto 4)",
+   "modulo": "Database_Guerriero",
+   "chiave": "Ilian-Signora del Vuoto",
+   "campo": "keywords",
+   "attuale": [
+    "Seguace di Ilian"
+   ],
+   "proposto": [
+    "Apostolo"
+   ],
+   "motivo": "Ilian-Signora del Vuoto (Oscura Legione, set Inquisition): l'immagine dice «PERSONALITÀ. APOSTOLO.» e non ha alcuna riga «Seguace di»; è l'Apostolo, non un seguace. Il codice lo riconosce dal nome (`apostolo_di`, `regole_associazione.py`) e continua a contarlo come seguace di se stesso."
+  },
+  {
+   "id": "L4E-05",
+   "origine": "K68 (decisione dell'utente, Lotto 4)",
+   "modulo": "Database_Guerriero",
+   "chiave": "Semai-Signore dell'Odio",
+   "campo": "keywords",
+   "attuale": [
+    "Seguace di Semai"
+   ],
+   "proposto": [
+    "Apostolo"
+   ],
+   "motivo": "Semai-Signore dell'Odio (Oscura Legione, set Inquisition): l'immagine dice «PERSONALITÀ. APOSTOLO.» e non ha alcuna riga «Seguace di»; è l'Apostolo, non un seguace. Il codice lo riconosce dal nome (`apostolo_di`, `regole_associazione.py`) e continua a contarlo come seguace di se stesso."
+  }
+ ]
+}

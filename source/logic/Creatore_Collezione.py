@@ -36,6 +36,7 @@ from source.cards.Guerriero import (
     Guerriero, Fazione, Set_Espansione, Rarity, TipoGuerriero
 )
 from source.cards.Equipaggiamento import Equipaggiamento
+from source.cards.regole_associazione import e_seguace_di, apostolo_di
 from source.cards.Speciale import Speciale
 from source.cards.Fortificazione import Fortificazione
 from source.cards.Missione import Missione
@@ -1297,7 +1298,7 @@ def determina_orientamento_collezione(collezione: CollezioneGiocatore, espansion
                 if f'Cultista di {apostolo}' in guerriero.keywords:
                     guerrieri_cultisti[apostolo] += guerriero.quantita * guerriero.stats.valore
 
-                if apostolo != None and f"Seguace di {apostolo}" in guerriero.keywords:
+                if apostolo != None and e_seguace_di(guerriero, apostolo):
                     guerrieri_oscura_legione[apostolo]+=guerriero.quantita * guerriero.stats.valore
                     break
                 
@@ -2793,11 +2794,8 @@ def crea_inventario_dettagliato_json(collezione) -> Dict[str, Any]:
                         )
                     
                     # Aggiunge informazione seguace per Oscura Legione
-                    if hasattr(carta_esempio, 'keywords') and carta_esempio.keywords:
-                        for keyword in carta_esempio.keywords:
-                            if isinstance(keyword, str) and "Seguace di" in keyword:
-                                dettaglio_carta['seguace_di'] = keyword
-                                break
+                    if apostolo_di(carta_esempio):
+                        dettaglio_carta['seguace_di'] = f"Seguace di {apostolo_di(carta_esempio)}"
                     
                     # Statistiche combattimento per guerrieri
                     if hasattr(carta_esempio, 'stats') and carta_esempio.stats is not None:
@@ -3074,10 +3072,8 @@ def _get_fazione_sort_key(carta) -> str:
 def _get_seguace_sort_key(carta) -> str:
     """Ottiene la chiave di ordinamento per seguace di un guerriero Oscura Legione."""
     try:
-        if hasattr(carta, 'keywords') and carta.keywords:
-            for keyword in carta.keywords:
-                if isinstance(keyword, str) and "Seguace di" in keyword:
-                    return keyword
+        if apostolo_di(carta):
+            return f"Seguace di {apostolo_di(carta)}"
         return "ZZZ_Nessun_Seguace"
     except Exception as e:
         print(f"⚠️ Errore nel get_seguace_sort_key per {getattr(carta, 'nome', 'carta sconosciuta')}: {e}")
@@ -3493,11 +3489,8 @@ def _get_dettagli_carta_aggiornati(carta, tipo_carta: str) -> List[str]:
             dettagli.append(f"🏛️ Fazione: {fazione_str}")
         
         # NUOVA PROPRIETÀ: Seguace di (per Oscura Legione)
-        if hasattr(carta, 'keywords') and carta.keywords:
-            for keyword in carta.keywords:
-                if "Seguace di" in keyword:
-                    dettagli.append(f"👹 {keyword}")
-                    break
+        if apostolo_di(carta):
+            dettagli.append(f"👹 Seguace di {apostolo_di(carta)}")
         
         # Statistiche
         if hasattr(carta, 'stats'):
@@ -3633,7 +3626,7 @@ def valida_aggiornamenti_collezione(collezione) -> Dict[str, Any]:
             if tipo_carta == 'guerriero':
                 # Verifica fazione e seguace
                 ha_fazione = hasattr(carta_campione, 'fazione')
-                ha_seguace = any("Seguace di" in kw for kw in carta_campione.keywords if hasattr(carta_campione, 'keywords') and carta_campione.keywords)
+                ha_seguace = bool(apostolo_di(carta_campione))
                 tipo_risultati['dettagli'].append(f"Fazione presente: {ha_fazione}")
                 if ha_seguace:
                     tipo_risultati['dettagli'].append("Seguace trovato per Oscura Legione")

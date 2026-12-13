@@ -10,7 +10,7 @@ from typing import Dict, List, Optional, Any, Union
 from enum import Enum
 import json
 from source.cards.Guerriero import Guerriero, Fazione, Rarity, Set_Espansione, TipoGuerriero, DOOMTROOPER, vale_come_doomtrooper  # Import dalle classi esistenti
-from source.cards.regole_associazione import valuta_restrizioni
+from source.cards.regole_associazione import valuta_restrizioni, e_seguace_di
 
 
 
@@ -160,7 +160,7 @@ class Missione:
 
                     elif corporazione.startswith("Seguace di"):
                         apostolo_richiesto = corporazione.split("Seguace di ")[1].strip()
-                        if (bersaglio.keywords is None or bersaglio.keywords == [] or "Seguace di " + apostolo_richiesto not in bersaglio.keywords):
+                        if not e_seguace_di(bersaglio, apostolo_richiesto):
                             risultato["puo_assegnare"] = False
                             risultato["errori"].append(f"Solo Seguaci di {apostolo_richiesto}")
 

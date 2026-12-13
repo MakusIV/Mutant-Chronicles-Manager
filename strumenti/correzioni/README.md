@@ -26,7 +26,8 @@ python3 strumenti/correzioni/applica_voci.py strumenti/correzioni/lotto_01.json 
     strumenti/correzioni/lotto_02a.json strumenti/correzioni/lotto_02b.json \
     strumenti/correzioni/lotto_02d.json strumenti/correzioni/lotto_02c.json \
     strumenti/correzioni/lotto_02f.json strumenti/correzioni/lotto_03.json \
-    strumenti/correzioni/lotto_03_tipi.json strumenti/correzioni/lotto_03d.json   # esce 0
+    strumenti/correzioni/lotto_03_tipi.json strumenti/correzioni/lotto_03d.json \
+    strumenti/correzioni/lotto_04e.json   # esce 0
 ```
 
 L'ordine del Lotto 2 è a, b, d, c: la `d` rinomina i due Nefariti e la `c` usa i nomi nuovi. Le voci
@@ -98,6 +99,7 @@ Limiti noti:
 | `lotto_03.json` | Lotto 3b: 25 voci, nomi e forme delle abilità dei guerrieri: K7 (*Aiuto Di Campo*), K8 (*Grizzly*), K9 (*Capitano Capitol* e, per lo stesso difetto, *Capitano Bauhaus*: nome, descrizione e bersaglio come il *Capitano Cybertronic*), K15/K16/K44 (i cinque Leader Corporativi: nome «Converte azioni in azioni d'attacco», tipo «Azioni», bersaglio per fazione; *Lord Nozaki* con l'abilità inserita da `inserisci_elemento`), K43, K49, K62. Non contiene K31 (*Wolfbane*) né i nomi «Immunita» di K51-K53 (debiti di pesatura, vedi `test_vocabolario_abilita.py`). |
 | `lotto_03_tipi.json` | Lotto 3b: 24 voci, 5.1.15: `tipo_attivazione` di 23 abilità degli Equipaggiamenti e `tipo_potere` del *Falcone dei Pellegrini* (K144) portati al tipo sotto cui il vocabolario le conosce. |
 | `lotto_03d.json` | Lotto 3d: 9 voci, rilievo M1: abilità di sei Equipaggiamenti. *Icarus* (nome «Scarta Carta», costo 3, tipo «Carte»), *Jet Pack* (nome «Annulla Bonus Warzone», debito di pesatura), *Furga 750* («Attacca Sempre Per Primo»), *AG-17 Panzer_Knacker* e *Il Cannone Automatico Nimrod* («Attacca Due Avversari»), *Rattlesnake* (tipo «Azione» → «Azioni»). |
+| `lotto_04e.json` | Lotto 4e: 5 voci, K68: gli Apostoli (*Algeroth-Apostolo della Guerra*, *Muawijhe-Signore dei Sogni*, *Demnogonis il Corruttore*, *Ilian-Signora del Vuoto*, *Semai-Signore dell'Odio*, tutti set Inquisition) passano da «Seguace di <se stesso>» alla keyword «Apostolo». Va insieme al codice `apostolo_di` / `e_seguace_di` (`regole_associazione.py`): da solo il dato toglie gli Apostoli dai mazzi con orientamento e 41 compatibilità. |
 
 Le voci `W<nnn>` portano l'indice nel `correzioni_db.json` del wiki (generato il 2026-12-07,
 sola lettura). La `W057` (*Spada Violator*, «IMPERIALE») è scartata: superata dalla `W145`

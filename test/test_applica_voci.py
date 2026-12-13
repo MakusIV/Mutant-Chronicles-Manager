@@ -1381,7 +1381,7 @@ def test_inserisci_una_voce_successiva_su_un_altra_carta_o_lista_non_conta(inser
 
 ORDINE_LOTTI = ["lotto_01.json", "lotto_01b.json", "lotto_01c.json", "lotto_02a.json", "lotto_02b.json",
                 "lotto_02d.json", "lotto_02c.json", "lotto_02f.json", "lotto_03.json", "lotto_03_tipi.json",
-                "lotto_03d.json"]
+                "lotto_03d.json", "lotto_04e.json"]
 CARTELLA_CORREZIONI = PERCORSO_SCRIPT.parent
 CARTELLA_DATABASE_REALE = PERCORSO_SCRIPT.parents[2] / "source" / "data_base_cards"
 

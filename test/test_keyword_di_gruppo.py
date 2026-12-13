@@ -131,17 +131,22 @@ APOSTOLI = ["Algeroth-Apostolo della Guerra", "Muawijhe-Signore dei Sogni", "Dem
             "Ilian-Signora del Vuoto", "Semai-Signore dell'Odio"]
 
 
-def test_gli_apostoli_restano_seguaci_di_se_stessi():
-    """K68 è RINVIATO al Lotto 4: il codice che sceglie l'Apostolo per l'orientamento e che
-    assegna i Doni legge «Seguace di <Apostolo>». Cambiare solo il dato lascerebbe 0 Apostoli
-    nei mazzi con orientamento verso un Apostolo (misurato: 40 mazzi su 80 -> 0)."""
-    for carta in APOSTOLI:
-        keywords = GUERRIERI_DATABASE[carta]["keywords"]
-        assert len(keywords) == 1 and keywords[0].startswith("Seguace di "), carta
-
-
-@pytest.mark.xfail(strict=True, reason="Lotto 4: K68, gli Apostoli prendono la keyword «Apostolo» insieme "
-                                       "all'adattamento del codice che legge «Seguace di <Apostolo>»")
 def test_gli_apostoli_hanno_la_keyword_apostolo():
+    """K68 (Lotto 4e): la keyword degli Apostoli e' «Apostolo», non piu' «Seguace di <se stessi>»."""
     for carta in APOSTOLI:
         assert GUERRIERI_DATABASE[carta]["keywords"] == ["Apostolo"], carta
+
+
+def test_gli_apostoli_restano_seguaci_di_se_stessi():
+    """
+    Prima questo test fissava il dato («Seguace di <se stesso>» come unica keyword) perche' il
+    codice legge «Seguace di <Apostolo>». Ora il dato e' «Apostolo» e il codice riconosce l'Apostolo dal
+    nome della carta: un Apostolo conta ancora come seguace di se stesso (riceve i propri Doni,
+    soddisfa «Solo Seguaci di X», pesa nell'orientamento), e non degli altri quattro.
+    """
+    from source.cards.regole_associazione import APOSTOLI as NOMI, e_seguace_di
+    from source.data_base_cards.Database_Guerriero import crea_guerriero_da_nome
+    for carta, apostolo in zip(APOSTOLI, ["Algeroth", "Muawijhe", "Demnogonis", "Ilian", "Semai"]):
+        guerriero = crea_guerriero_da_nome(carta)
+        assert e_seguace_di(guerriero, apostolo), carta
+        assert [a for a in NOMI if e_seguace_di(guerriero, a)] == [apostolo], carta

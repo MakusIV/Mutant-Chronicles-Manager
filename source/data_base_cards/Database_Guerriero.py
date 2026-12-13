@@ -3286,7 +3286,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
                 "timing": "Turno"
                 },],
         "testo_carta": "PERSONALITA. APOSTOLO. Non può mai prendere parte a un combattimento o andare in Copertura. Mentre è in gioco, tutti i Tuoi guerrieri dell'Oscura Legione possono essere equipaggiati in ogni momento e senza spendere Azioni, con qualsiasi carta Equipaggiamento, senza limiti di Legame. Algeroth può scartare una qualsiasi carta Equipaggiamento in gioco, al costo di tre Azioni.",
-        "keywords": ["Seguace di Algeroth"],
+        "keywords": ["Apostolo"],
         "restrizioni": ["Non può prendere parte al combattimento", "Non può andare in copertura"],
         "stato_gioco": {
             "pronto": True
@@ -3492,7 +3492,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             },
         ],
         "testo_carta": "PERSONALITA. APOSTOLO. Non può mai prendere parte a un combattimento o andare in Copertura. Mentre è in gioco, tutti i guerrieri dell'Oscura Legione possono Attaccare per primi i loro avversari in combattimento. Se l'avversario sopravvive, può rispondere ai colpi.",
-        "keywords": ["Seguace di Muawijhe"],
+        "keywords": ["Apostolo"],
         "restrizioni": ["Non può prendere parte al combattimento", "Non può andare in copertura"],
         "stato_gioco": {
             "pronto": True
@@ -3649,7 +3649,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             },
         ],
         "testo_carta": "PERSONALITA. APOSTOLO. Non può mai prendere parte al combattimento, né andare in Copertura. Mentre è in gioco, al costo di tre Azioni, può scartare un qualsiasi Doomtrooper in gioco, pagando il suo V in D. Non guadagni Punti eliminando i guerrieri in questo modo.",
-        "keywords": ["Seguace di Demnogonis"],
+        "keywords": ["Apostolo"],
         "restrizioni": ["Non può prendere parte al combattimento", "Non può andare in copertura"],
         "stato_gioco": {
             "pronto": True
@@ -4028,7 +4028,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             },
         ],
         "testo_carta": "PERSONALITA. APOSTOLO. Non può mai prendere parte a un combattimento o andare in Copertura. Mentre è in gioco, i Tuoi guerrieri dell'Oscura Legione possono ricevere in ogni momento qualsiasi Dono dell'Oscura Simmetria o degli Apostoli senza spendere Azioni. Ilian può annullare in ogni momento qualsiasi immunità all'Oscura Simmetria per tutto il tempo che desidera.",
-        "keywords": ["Seguace di Ilian"],
+        "keywords": ["Apostolo"],
         "restrizioni": ["Non può prendere parte al combattimento", "Non può andare in copertura"],
         "stato_gioco": {
             "pronto": True
@@ -4064,7 +4064,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             }
         ],
         "testo_carta": "PERSONALITA. APOSTOLO. Non può mai prendere parte a un combattimento o andare in Copertura. Mentre è in gioco, i Doomtrooper possono attaccare qualsiasi altro Doomtrooper in gioco (non nella stessa Squadra), ma devono pagare 4D, per poter Attaccare guerrieri dell'Oscura Legione.",
-        "keywords": ["Seguace di Semai"],
+        "keywords": ["Apostolo"],
         "restrizioni": ["Non può prendere parte al combattimento", "Non può andare in copertura"],
         "stato_gioco": {
             "pronto": True

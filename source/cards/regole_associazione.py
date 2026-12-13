@@ -23,9 +23,38 @@ strutturalmente diversa (disciplina/abilità per Arte, controlli diretti per
 membership per Oscura Simmetria), non una catena elif su stringhe di restrizione.
 """
 
-from typing import Any, Dict, List
+from typing import Any, Dict, List, Optional
 
-from source.cards.Guerriero import Fazione, TipoGuerriero, DOOMTROOPER, vale_come_doomtrooper
+from source.cards.Guerriero import (
+    Fazione, TipoGuerriero, DOOMTROOPER, vale_come_doomtrooper, ApostoloOscuraSimmetria)
+
+APOSTOLI = tuple(a.value for a in ApostoloOscuraSimmetria if a.value)
+
+
+def apostolo_di(guerriero: Any) -> Optional[str]:
+    """
+    L'Apostolo a cui appartiene il guerriero (es. "Algeroth"), o None.
+
+    Due vie: la keyword «Seguace di X» (i seguaci) oppure, per un Apostolo (keyword «Apostolo»,
+    che non ha piu' «Seguace di <se stesso>»), l'Apostolo che e' lui stesso, riconosciuto dal
+    NOME della carta, che comincia con quello dell'Apostolo («Algeroth-Apostolo della Guerra»,
+    «Demnogonis il Corruttore», ...). Un Apostolo conta come seguace di se stesso (K68).
+    """
+    keywords = getattr(guerriero, "keywords", None) or []
+    for apostolo in APOSTOLI:
+        if f"Seguace di {apostolo}" in keywords:
+            return apostolo
+    if "Apostolo" in keywords:
+        nome = getattr(guerriero, "nome", "") or ""
+        for apostolo in APOSTOLI:
+            if nome.startswith(apostolo):
+                return apostolo
+    return None
+
+
+def e_seguace_di(guerriero: Any, apostolo: str) -> bool:
+    """Vero se il guerriero e' un seguace dell'Apostolo indicato o l'Apostolo stesso."""
+    return apostolo_di(guerriero) == apostolo
 
 
 def e_personalita(guerriero: Any) -> bool:
@@ -107,8 +136,7 @@ def valuta_restrizioni(restrizioni: List[str], guerriero: Any) -> Dict[str, Any]
 
         elif "Solo Seguaci di" in restrizione:
             apostolo_richiesto = restrizione.split("Solo Seguaci di ")[1].strip()
-            if (not guerriero.keywords
-                    or "Seguace di " + apostolo_richiesto not in guerriero.keywords):
+            if not e_seguace_di(guerriero, apostolo_richiesto):
                 risultato["puo_assegnare"] = False
                 risultato["errori"].append(f"Solo Seguaci di {apostolo_richiesto}")
 
