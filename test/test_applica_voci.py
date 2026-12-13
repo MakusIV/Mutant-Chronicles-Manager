@@ -976,6 +976,18 @@ GUERRIERI_DATABASE = {
         "nome": "Nidi",
         "abilita": [{"nome": "A", "tags": ["x"]}, {"nome": "B", "tags": []}],
     },
+
+    "Commento": {
+        "nome": "Commento",
+        "tags": [
+            "s1",
+            "s2",  # commento sull'ultimo
+        ],
+        "altre": [
+            "t1",
+            "t2"  # senza virgola finale
+        ],
+    },
 }
 '''
 NUOVA_ABILITA = {"nome": "Nuova", "descrizione": "Più è meglio: così", "tipo": "Azioni", "costo_destino": 0,
@@ -1242,3 +1254,169 @@ def test_inserisci_in_una_lista_annidata_e_controlla_anche_il_resto_del_campo(in
                         .replace('"nome": "B"', '"nome": "C"'))
     _, _, saltate = applica_voci.applica_voci([voce_], inserimenti)
     assert len(saltate) == 1 and "fuori dal punto indicato" in saltate[0][1]
+
+
+# --- accodare dopo un commento (Lotto 3c) ------------------------------------------------------
+
+def test_accodando_il_commento_finale_resta_all_ultimo_elemento(inserimenti):
+    applicate, _, saltate = applica_voci.applica_voci([vi("Commento", "tags[2]", ["s1", "s2"], "s3")], inserimenti)
+    assert len(applicate) == 1 and saltate == []
+    assert '''            "s2",  # commento sull'ultimo
+            "s3",
+        ],''' in leggi_g(inserimenti)
+    assert db_inserimenti(inserimenti)["Commento"]["tags"] == ["s1", "s2", "s3"]
+
+
+def test_accodando_senza_virgola_finale_la_virgola_va_all_ultimo_prima_del_commento(inserimenti):
+    applica_voci.applica_voci([vi("Commento", "altre[2]", ["t1", "t2"], "t3")], inserimenti)
+    assert '''            "t2",  # senza virgola finale
+            "t3"
+        ],''' in leggi_g(inserimenti)
+    assert db_inserimenti(inserimenti)["Commento"]["altre"] == ["t1", "t2", "t3"]
+
+
+def test_accodando_dopo_un_commento_con_crlf_conserva_i_fine_riga(tmp_path):
+    (tmp_path / "Database_Guerriero.py").write_bytes(DATABASE_INSERIMENTI.replace("\n", "\r\n").encode("utf-8"))
+    applicate, _, _ = applica_voci.applica_voci([vi("Commento", "tags[2]", ["s1", "s2"], "s3")], tmp_path)
+    assert len(applicate) == 1
+    grezzo = (tmp_path / "Database_Guerriero.py").read_bytes()
+    assert grezzo.count(b"\n") == grezzo.count(b"\r\n")
+    assert b'"s2",  # commento sull\'ultimo\r\n            "s3",\r\n' in grezzo
+
+
+def test_inserendo_prima_di_un_elemento_con_il_commento_sulla_riga_precedente_il_commento_non_si_sposta(inserimenti):
+    applica_voci.applica_voci([vi("Commento", "tags[1]", ["s1", "s2"], "mezzo")], inserimenti)
+    assert '''            "s1",
+            "mezzo",
+            "s2",  # commento sull'ultimo''' in leggi_g(inserimenti)
+
+
+# --- «già applicata» anche dopo voci successive sulla stessa lista (Lotto 3c) ------------------------------
+
+def vs(chiave, campo, attuale, proposto, **resto):
+    return {"id": "S", "modulo": "Database_Guerriero", "chiave": chiave, "campo": campo,
+            "attuale": attuale, "proposto": proposto, **resto}
+
+
+def _rieseguite(cartella, voci):
+    """Applica le voci e le riesegue: (esito della prima volta, esito della seconda)."""
+    return (applica_voci.applica_voci(voci, cartella), applica_voci.applica_voci(voci, cartella))
+
+
+def test_inserisci_e_gia_applicata_se_una_voce_successiva_ha_cambiato_l_elemento(inserimenti):
+    voci = [vi("Vuoto", "abilita[0]", [], NUOVA_ABILITA),
+            vs("Vuoto", "abilita[0].target", "Guerrieri Mishima", "Guerrieri Capitol")]
+    (a1, g1, s1), (a2, g2, s2) = _rieseguite(inserimenti, voci)
+    assert (len(a1), g1, s1) == (2, [], [])
+    assert (a2, len(g2), s2) == ([], 2, [])
+    assert db_inserimenti(inserimenti)["Vuoto"]["abilita"][0]["target"] == "Guerrieri Capitol"
+
+
+def test_inserisci_e_gia_applicata_con_due_inserimenti_sulla_stessa_lista(inserimenti):
+    voci = [vi("Pieno", "abilita[2]", [PRIMA, SECONDA], {"nome": "Terza", "tipo": "X"}),
+            vi("Pieno", "abilita[3]", [PRIMA, SECONDA, {"nome": "Terza", "tipo": "X"}], {"nome": "Quarta", "tipo": "Y"})]
+    (a1, _, s1), (a2, g2, s2) = _rieseguite(inserimenti, voci)
+    assert (len(a1), s1) == (2, [])
+    assert (a2, len(g2), s2) == ([], 2, [])
+
+
+def test_inserisci_e_gia_applicata_se_una_voce_successiva_toglie_un_elemento(inserimenti):
+    nuova, extra = {"nome": "Seconda", "tipo": "Z"}, {"nome": "Extra", "tipo": "W"}
+    voci = [vi("Vuoto", "abilita[0]", [], NUOVA_ABILITA),
+            vi("Vuoto", "abilita[1]", [NUOVA_ABILITA], extra),
+            vs("Vuoto", "abilita[0]", NUOVA_ABILITA, [extra], operazione="rimuovi_elemento")]
+    (a1, _, s1), (a2, g2, s2) = _rieseguite(inserimenti, voci)
+    assert (len(a1), s1) == (3, [])
+    assert (a2, len(g2), s2) == ([], 3, [])
+    assert db_inserimenti(inserimenti)["Vuoto"]["abilita"] == [extra]
+
+
+def test_inserisci_e_gia_applicata_se_una_voce_successiva_riscrive_tutta_la_lista(inserimenti):
+    riscritta = [{"nome": "Riscritta", "tipo": "Z"}]
+    voci = [vi("Vuoto", "abilita[0]", [], NUOVA_ABILITA), vs("Vuoto", "abilita", [NUOVA_ABILITA], riscritta)]
+    (a1, _, s1), (a2, g2, s2) = _rieseguite(inserimenti, voci)
+    assert (len(a1), s1) == (2, [])
+    assert (a2, len(g2), s2) == ([], 2, [])
+
+
+def test_inserisci_non_e_gia_applicata_se_la_lista_e_stata_cambiata_fuori_dall_elenco(inserimenti):
+    voci = [vi("Vuoto", "abilita[0]", [], NUOVA_ABILITA)]
+    applica_voci.applica_voci(voci, inserimenti)
+    applica_voci.applica_voci([vs("Vuoto", "abilita[0].target", "Guerrieri Mishima", "Altro")], inserimenti)
+    a, g, s = applica_voci.applica_voci(voci, inserimenti)
+    assert (a, g) == ([], []) and len(s) == 1
+
+
+def test_inserisci_e_gia_applicata_anche_se_le_voci_sono_state_applicate_solo_in_parte(inserimenti):
+    voci = [vi("Vuoto", "abilita[0]", [], NUOVA_ABILITA),
+            vs("Vuoto", "abilita[0].target", "Guerrieri Mishima", "Guerrieri Capitol"),
+            vs("Vuoto", "abilita[0].target", "Guerrieri Capitol", "Guerrieri Bauhaus")]
+    applica_voci.applica_voci(voci[:2], inserimenti)             # lista a uno stato intermedio
+    applicate, gia, saltate = applica_voci.applica_voci(voci, inserimenti)
+    assert [v["target"] if False else v["proposto"] for v in applicate] == ["Guerrieri Bauhaus"]
+    assert len(gia) == 2 and saltate == []
+
+
+def test_inserisci_una_voce_su_un_altro_campo_non_rende_gia_applicata_la_lista(inserimenti):
+    voci = [vi("Vuoto", "abilita[0]", [], NUOVA_ABILITA)]
+    applica_voci.applica_voci(voci, inserimenti)
+    altra = [{"nome": "Altra", "tipo": "Q"}]
+    applica_voci.applica_voci([vs("Vuoto", "abilita", [NUOVA_ABILITA], altra)], inserimenti)
+    # una voce successiva su un campo diverso con `proposto` uguale alla lista di oggi non conta
+    a, g, s = applica_voci.applica_voci(voci + [vs("Vuoto", "keywords", ["Uno", "Due"], altra)], inserimenti)
+    assert g == [] and len(s) >= 1
+
+
+def test_inserisci_una_voce_successiva_su_un_altra_carta_o_lista_non_conta(inserimenti):
+    voci = [vi("Vuoto", "abilita[0]", [], NUOVA_ABILITA)]
+    applica_voci.applica_voci(voci, inserimenti)
+    applica_voci.applica_voci([vs("Vuoto", "abilita[0].target", "Guerrieri Mishima", "Altro")], inserimenti)
+    # voci successive che non riguardano questa lista (altro campo, altra carta) non rendono «già applicata»
+    a, g, s = applica_voci.applica_voci(
+        voci + [vs("Vuoto", "quantita", 1, 2), vs("Pieno", "abilita[0].tipo", "Azioni", "Arte")], inserimenti)
+    assert g == [] and len(s) >= 1
+
+
+# --- tutti i lotti, in ordine, sul database di oggi (Lotto 3c) ---------------------------------------------
+
+ORDINE_LOTTI = ["lotto_01.json", "lotto_01b.json", "lotto_01c.json", "lotto_02a.json", "lotto_02b.json",
+                "lotto_02d.json", "lotto_02c.json", "lotto_02f.json", "lotto_03.json", "lotto_03_tipi.json"]
+CARTELLA_CORREZIONI = PERCORSO_SCRIPT.parent
+CARTELLA_DATABASE_REALE = PERCORSO_SCRIPT.parents[2] / "source" / "data_base_cards"
+
+
+def _voci_di_tutti_i_lotti():
+    return applica_voci.carica_voci([CARTELLA_CORREZIONI / nome for nome in ORDINE_LOTTI])
+
+
+def test_ogni_file_di_voci_e_nell_elenco_dei_lotti():
+    """Un file lotto_*.json nuovo va aggiunto a ORDINE_LOTTI (nell'ordine in cui si applica)."""
+    presenti = sorted(p.name for p in CARTELLA_CORREZIONI.glob("lotto_*.json"))
+    assert presenti == sorted(ORDINE_LOTTI)
+
+
+@pytest.mark.lento
+def test_riesecuzione_a_secco_di_tutti_i_lotti_non_applica_ne_salta_nulla():
+    """
+    Il database di oggi è già corretto: tutte le voci, nell'ordine dei commit, devono risultare
+    «già applicate». Una voce applicata o saltata vuol dire che una correzione è stata persa, o
+    che una voce posteriore ne ha cambiato il risultato senza che le voci lo sappiano.
+    """
+    applicate, gia, saltate = applica_voci.applica_voci(_voci_di_tutti_i_lotti(), CARTELLA_DATABASE_REALE, a_secco=True)
+    assert [(v["id"], m) for v, m in saltate] == []
+    assert [v["id"] for v in applicate] == []
+    assert len(gia) == len(_voci_di_tutti_i_lotti())
+
+
+def test_una_voce_dopo_i_lotti_che_cambia_un_inserimento_non_rompe_la_riesecuzione(tmp_path):
+    """Lo scenario del Lord Nozaki: una voce posteriore cambia il `target` dell'abilità inserita dal Lotto 3."""
+    import shutil
+    copia = tmp_path / "db"
+    shutil.copytree(CARTELLA_DATABASE_REALE, copia, ignore=shutil.ignore_patterns("__pycache__"))
+    successiva = {"id": "L99", "modulo": "Database_Guerriero", "chiave": "Lord Nozaki",
+                  "campo": "abilita[0].target", "attuale": "Guerrieri Mishima", "proposto": "Guerrieri Mishima e Capitol"}
+    voci = applica_voci.carica_voci([CARTELLA_CORREZIONI / "lotto_03.json"]) + [successiva]
+    applicate, _, saltate = applica_voci.applica_voci(voci, copia)
+    assert [v["id"] for v in applicate] == ["L99"] and saltate == []
+    applicate, gia, saltate = applica_voci.applica_voci(voci, copia)
+    assert applicate == [] and saltate == [] and len(gia) == len(voci)

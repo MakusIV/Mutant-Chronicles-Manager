@@ -317,6 +317,8 @@ def _inserisci_elemento(testo: str, lista: ast.List, indice: int, elemento: Any)
     Inserisce `elemento` in posizione `indice` (`len` = in fondo). Una lista vuota, o con ogni elemento
     su una riga sua (col rientro del primo), si scrive su più righe con l'indentazione del file (4 spazi o una tabulazione per
     livello); una lista su una riga sola resta su una riga.
+    Se la riga dell'ultimo elemento termina con un commento, accodando il nuovo elemento va sulla riga dopo
+    e il commento resta all'ultimo.
     """
     pos = _Posizioni(testo)
     a_capo = "\r\n" if "\r\n" in testo else "\n"
@@ -337,6 +339,17 @@ def _inserisci_elemento(testo: str, lista: ast.List, indice: int, elemento: Any)
             punto = pos.inizio(elementi[indice])
             return testo[:punto] + scritto + "," + a_capo + rientro + testo[punto:]
         punto = pos.fine(elementi[-1])
+        fine_riga = testo.find("\n", punto)
+        fine_riga = len(testo) if fine_riga < 0 else fine_riga
+        if testo[fine_riga - 1:fine_riga] == "\r":
+            fine_riga -= 1
+        if re.match(r"[ \t]*,?[ \t]*#", testo[punto:fine_riga]):
+            # Un commento chiude la riga dell'ultimo elemento: resta con quell'elemento. Il nuovo va
+            # sulla riga dopo (con la virgola finale se l'ultimo ce l'aveva, altrimenti si aggiunge
+            # all'ultimo).
+            con_virgola = testo[punto:fine_riga].lstrip(" \t").startswith(",")
+            return (testo[:punto] + ("" if con_virgola else ",") + testo[punto:fine_riga] + a_capo + rientro
+                    + scritto + ("," if con_virgola else "") + testo[fine_riga:])
         return testo[:punto] + "," + a_capo + rientro + scritto + testo[punto:]
     scritto = _render(elemento)
     if indice < len(elementi):
@@ -344,6 +357,52 @@ def _inserisci_elemento(testo: str, lista: ast.List, indice: int, elemento: Any)
         return testo[:punto] + scritto + ", " + testo[punto:]
     punto = pos.fine(elementi[-1])
     return testo[:punto] + ", " + scritto + testo[punto:]
+
+
+def _stati_con_voci_successive(lista_attesa: List[Any], percorso_lista: List[Tuple[str, Any]],
+                               voce: Dict[str, Any], successive: List[Dict[str, Any]]) -> List[List[Any]]:
+    """
+    Le liste che si ottengono applicando a `lista_attesa`, una dopo l'altra, le voci successive sulla
+    stessa carta che toccano quella lista o qualcosa al suo interno (`sostituisci`, `inserisci_elemento`,
+    `rimuovi_elemento`). Una lista già così è «già applicata»: l'inserimento è stato fatto e una voce
+    dopo ha cambiato la lista (come per `sostituisci`, che accetta il `proposto` di una voce successiva).
+    Si ferma alla prima voce che non si riesce a simulare.
+    """
+    stati: List[List[Any]] = []
+    stato = copy.deepcopy(lista_attesa)
+    for v in successive:
+        if v.get("modulo") != voce["modulo"] or v.get("chiave") != voce["chiave"]:
+            continue
+        operazione = v.get("operazione", "sostituisci")
+        if operazione not in ("sostituisci", "inserisci_elemento", "rimuovi_elemento"):
+            continue
+        try:
+            percorso = _percorso(v["campo"])
+        except (ValueError, KeyError):
+            continue
+        if percorso[:len(percorso_lista)] != percorso_lista:
+            continue
+        resto = percorso[len(percorso_lista):]
+        try:
+            if not resto:                       # `sostituisci` dell'intero campo lista
+                if not isinstance(v["proposto"], list):
+                    break
+                stato = copy.deepcopy(v["proposto"])
+            else:
+                contenitore = stato
+                for _, parte in resto[:-1]:
+                    contenitore = contenitore[parte]
+                ultimo = resto[-1][1]
+                if operazione == "sostituisci":
+                    contenitore[ultimo] = copy.deepcopy(v["proposto"])
+                elif operazione == "inserisci_elemento":
+                    contenitore.insert(ultimo, copy.deepcopy(v["proposto"]))
+                else:
+                    del contenitore[ultimo]
+        except (KeyError, IndexError, TypeError):
+            break
+        stati.append(copy.deepcopy(stato))
+    return stati
 
 
 def _togli_carta(testo: str, nodo_database: ast.Dict, indice: int) -> Optional[str]:
@@ -565,8 +624,12 @@ def _elabora(testo: str, voce: Dict[str, Any], variabile: str, successive: List[
                 if _uguali(elementi, atteso_dopo):
                     return "gia", None              # la lista è già quella attesa dopo l'inserimento
                 if not _uguali(elementi, voce["attuale"]):
+                    # già applicata anche se una voce successiva ha poi cambiato la lista (o un suo elemento)
+                    if any(_uguali(elementi, stato) for stato in
+                           _stati_con_voci_successive(atteso_dopo, percorso[:-1], voce, successive)):
+                        return "gia", None
                     return "saltata", ("`attuale` non coincide con la lista e la lista non è "
-                                       "quella attesa dopo l'inserimento")
+                                       "quella attesa dopo l'inserimento (né dopo le voci successive)")
                 nuovo = _inserisci_elemento(testo, lista, indice, voce["proposto"])
             else:  # rimuovi_elemento
                 try:
