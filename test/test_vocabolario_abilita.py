@@ -23,6 +23,7 @@ import functools
 
 import pytest
 
+from source.cards.Equipaggiamento import Equipaggiamento
 from source.data_base_cards.Database_Equipaggiamento import DATABASE_EQUIPAGGIAMENTO
 from source.data_base_cards.Database_Guerriero import GUERRIERI_DATABASE, crea_guerriero_da_nome
 from source.data_base_cards.Database_Reliquia import DATABASE_RELIQUIE
@@ -53,8 +54,9 @@ def _vocabolario_del_blocco(vocabolario):
 
 # Nomi presenti nel database che il punteggio non riconosce: l'abilità non aggiunge
 # nulla alla potenza della carta. Sono 5 voci, e come quelle dei guerrieri (più sotto)
-# sono DEBITI DI PESATURA, non abilità ignorate per scelta: anche *Rattlesnake* («Attacca
-# due avversari») e *Great Grey* («Bombardare») vanno pesati nella selezione, al pari di C, S, A.
+# sono DEBITI DI PESATURA, non abilità ignorate per scelta: anche *Great Grey* («Bombardare») e
+# *Jet Pack* («Annulla Bonus Warzone») vanno pesati nella selezione, al pari di C, S, A.
+# («Attacca Due Avversari» pesa dal Lotto 3d: ×1.5, provvisorio.)
 # `test_ogni_abilita_speciale_e_classificata` tiene l'elenco chiuso: un nome nuovo che nessun
 # ramo riconosce fa fallire quel test, e va corretto invece che aggiunto qui.
 ABILITA_SENZA_PUNTEGGIO: dict[str, str] = {
@@ -78,9 +80,11 @@ ABILITA_SENZA_PUNTEGGIO: dict[str, str] = {
         "uccide se il bersaglio era già in copertura); non corrisponde a 'uccide "
         "automaticamente' perché l'uccisione non è incondizionata."
     ),
-    "attacca due avversari": (
-        "Rattlesnake (Warzone): permette un secondo combattimento nella stessa Azione "
-        "d'Attacco; nessun bucket esistente copre un raddoppio del numero di combattimenti."
+    "annulla bonus warzone": (
+        "Jet Pack (Warzone): gli avversari non ricevono i bonus positivi delle WARZONE. Debito di "
+        "pesatura (Lotto 3d, decisione dell'utente su M1): il peso dipende dalla presenza delle "
+        "Warzone nel gioco, da valutare nei Lotti 5 e 9. Le limitazioni (nessun altro equipaggiamento, "
+        "nessun bonus delle fortificazioni) restano come limitazioni."
     ),
 }
 
@@ -409,6 +413,66 @@ def test_ogni_potere_delle_reliquie_pesa_con_il_proprio_tipo():
             if nome not in POTERI_SENZA_PUNTEGGIO and not _pesa(VOCABOLARIO_RELIQUIA, p.get("tipo_potere", ""), nome):
                 fuori.append(f"{carta} [{i}] tipo {p.get('tipo_potere')!r} nome {p.get('nome')!r}")
     assert not fuori, "poteri che non pesano con il proprio tipo:\n  " + "\n  ".join(fuori)
+
+
+# --------------------------------------------------------------------------
+# Le sei carte del Lotto 3d (rilievo M1): moltiplicatore atteso sulla potenza VERA
+# --------------------------------------------------------------------------
+
+def _potenza_equipaggiamento(carta, con_abilita=True):
+    dati = copy.deepcopy(DATABASE_EQUIPAGGIAMENTO[carta])
+    if not con_abilita:
+        dati["abilita_speciali"] = []
+    creatore = CreatoreMazzo.__new__(CreatoreMazzo)
+    creatore.potenze_calcolate = {"Equipaggiamento": {}}
+    return creatore.calcola_potenza_equipaggiamento(Equipaggiamento.from_dict(dati))
+
+
+# carta -> (nome canonico, tipo, moltiplicatore atteso). Il 1.5 di «Attacca Due Avversari» è
+# PROVVISORIO (valore del coordinatore, non fissato dall'utente).
+LOTTO_3D = {
+    "Icarus": ("Scarta Carta", "Carte", 1.3),
+    "Furga 750": ("Attacca Sempre Per Primo", "Azioni", 1.3),
+    "AG-17 Panzer_Knacker": ("Attacca Due Avversari", "Azioni", 1.5),
+    "Rattlesnake": ("Attacca Due Avversari", "Azioni", 1.5),
+    "Il Cannone Automatico Nimrod": ("Attacca Due Avversari", "Azioni", 1.5),
+    "Jet Pack": ("Annulla Bonus Warzone", "Azioni", 1.0),
+}
+
+
+@pytest.mark.parametrize("carta", sorted(LOTTO_3D))
+def test_le_sei_carte_del_lotto_3d_pesano_come_deciso(carta):
+    nome, tipo, moltiplicatore = LOTTO_3D[carta]
+    abilita = DATABASE_EQUIPAGGIAMENTO[carta]["abilita_speciali"]
+    assert len(abilita) == 1
+    assert (abilita[0]["nome"], abilita[0]["tipo_attivazione"]) == (nome, tipo)
+    senza = _potenza_equipaggiamento(carta, con_abilita=False)
+    assert senza > 0
+    assert _potenza_equipaggiamento(carta) == pytest.approx(senza * moltiplicatore)
+
+
+def test_nimrod_mk_i_non_e_il_cannone_automatico_nimrod():
+    """Due carte diverse (la tabella dell'utente le fondeva): l'MK I ha un bonus incrementale in S, non
+    «Attacca Due Avversari». Non si tocca: candidata del Lotto 6 (bonus condizionati/incrementali)."""
+    mk1 = DATABASE_EQUIPAGGIAMENTO["Nimrod MK I"]
+    assert mk1["abilita_speciali"] == []
+    assert "incrementa con costo" in mk1["modificatori_speciali"][0]["condizione"]
+    assert mk1["set_espansione"] != DATABASE_EQUIPAGGIAMENTO["Il Cannone Automatico Nimrod"]["set_espansione"]
+
+
+def test_icarus_scarta_a_costo_tre_e_mantiene_il_divieto_di_altre_armi():
+    a = DATABASE_EQUIPAGGIAMENTO["Icarus"]["abilita_speciali"][0]
+    assert a["costo_attivazione"] == 3
+    assert "scartare" in a["descrizione"] and "Fortificazione o VEICOLO" in a["descrizione"]
+    assert "Non si possono usare altre Armi" in a["limitazioni"]
+    assert "Quando utilizzi l'Icarus non si possono usare altre Armi" in DATABASE_EQUIPAGGIAMENTO["Icarus"]["requisiti"]
+
+
+def test_attacca_due_avversari_e_nel_vocabolario_degli_equipaggiamenti():
+    assert "attacca due avversari" in _vocabolario_del_blocco(VOCABOLARIO_EQUIPAGGIAMENTO)
+    assert applica_bonus_abilita(1.0, "Azioni", "Attacca Due Avversari", VOCABOLARIO_EQUIPAGGIAMENTO) == 1.5
+    # il tipo e' quello della carta: sotto «Azione» (singolare) non pesa
+    assert applica_bonus_abilita(1.0, "Azione", "Attacca Due Avversari", VOCABOLARIO_EQUIPAGGIAMENTO) == 1.0
 
 
 # --------------------------------------------------------------------------

@@ -1442,7 +1442,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "modificatori_speciali": [],
         "abilita_speciali": [
             {
-                "nome": "Modifica Azione",
+                "nome": "Attacca Due Avversari",
                 "descrizione": "Può Attaccare due avversari diversi nella stessa Azione. Gli Attacchi sono condotti separatamente. Annuncia entrambi gli attacchi, prima di risolvere il primo. Qualsiasi modificatore giocato per il primo combattimento, vale anche per il secondo. Altri modificatori possono essere aggiunti nel secondo combattimento.",
                 "costo_attivazione": 0,
                 "tipo_attivazione": "Azioni",
@@ -2171,10 +2171,10 @@ DATABASE_EQUIPAGGIAMENTO = {
         ],
         "abilita_speciali": [
             {
-                "nome": "Modifica Azione",
-                "descrizione": "Quando utilizzi l'Icarus non si possono usare altre Armi.",
-                "costo_attivazione": 0,
-                "tipo_attivazione": "Azioni",
+                "nome": "Scarta Carta",
+                "descrizione": "Al costo di tre Azioni il guerriero può scartare una qualsiasi Fortificazione o VEICOLO in gioco.",
+                "costo_attivazione": 3,
+                "tipo_attivazione": "Carte",
                 "limitazioni": ["Non si possono usare altre Armi"]
             }
         ],
@@ -2621,7 +2621,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "modificatori_speciali": [],
         "abilita_speciali": [
             {
-                "nome": "Modifica Azione",
+                "nome": "Attacca Sempre Per Primo",
                 "descrizione": "Il guerriero non può utilizzare altre carte Equipaggiamento mentre utilizza il Furga ma attacca sempre per primo nelle sparatorie (S). Se l'avversario sopravvive potrà rispondere al fuoco.",
                 "costo_attivazione": 0,
                 "tipo_attivazione": "Azioni",
@@ -3100,7 +3100,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "modificatori_speciali": [],
         "abilita_speciali": [
             {
-                "nome": "Modifica Azione",
+                "nome": "Annulla Bonus Warzone",
                 "descrizione": "Guerrieri che utilizzano il Jet Pack non possono utilizzare altre carte equipaggiamento e non usufruscono dei bonus delle fortificazioni. I guerrieri avversari non ricevono i bonus positivi dei WARZONE.",
                 "costo_attivazione": 0,
                 "tipo_attivazione": "Azioni",
@@ -4819,7 +4819,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "modificatori_speciali": [],
         "abilita_speciali": [
             {
-                "nome": "Modifica Azione",
+                "nome": "Attacca Due Avversari",
                 "descrizione": "Il guerriero può attaccare due avversari in un'azione; il Maestro deve scegliere due bersagli prima che il combattimento inizi, e lo stesso guerriero può essere attaccato due volte. Guadagna un +3 in S per ogni Attacco, trattato individualmente",
                 "costo_attivazione": 0,
                 "tipo_attivazione": "Azioni",
@@ -5204,7 +5204,7 @@ DATABASE_EQUIPAGGIAMENTO = {
                 "nome": "Attacca Due Avversari",
                 "descrizione": "Il guerriero può attaccare due avversari al costo di un'azione d'Attacco. Scegli i due avversari prima di cominciare il combattimento. È consentito attaccare due volte lo stesso guerriero. Conduci i due combattimenti in modo separato",
                 "costo_attivazione": 0,
-                "tipo_attivazione": "Azione",
+                "tipo_attivazione": "Azioni",
                 "limitazioni": [
                     "Un'unica Azione d'Attacco per entrambi i combattimenti",
                     "I due combattimenti si conducono separatamente"

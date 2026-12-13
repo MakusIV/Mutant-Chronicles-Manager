@@ -1256,7 +1256,7 @@ def test_inserisci_in_una_lista_annidata_e_controlla_anche_il_resto_del_campo(in
     assert len(saltate) == 1 and "fuori dal punto indicato" in saltate[0][1]
 
 
-# --- accodare dopo un commento (Lotto 3c) ------------------------------------------------------
+# --- accodare dopo un commento (Lotto 3d) ------------------------------------------------------
 
 def test_accodando_il_commento_finale_resta_all_ultimo_elemento(inserimenti):
     applicate, _, saltate = applica_voci.applica_voci([vi("Commento", "tags[2]", ["s1", "s2"], "s3")], inserimenti)
@@ -1380,7 +1380,8 @@ def test_inserisci_una_voce_successiva_su_un_altra_carta_o_lista_non_conta(inser
 # --- tutti i lotti, in ordine, sul database di oggi (Lotto 3c) ---------------------------------------------
 
 ORDINE_LOTTI = ["lotto_01.json", "lotto_01b.json", "lotto_01c.json", "lotto_02a.json", "lotto_02b.json",
-                "lotto_02d.json", "lotto_02c.json", "lotto_02f.json", "lotto_03.json", "lotto_03_tipi.json"]
+                "lotto_02d.json", "lotto_02c.json", "lotto_02f.json", "lotto_03.json", "lotto_03_tipi.json",
+                "lotto_03d.json"]
 CARTELLA_CORREZIONI = PERCORSO_SCRIPT.parent
 CARTELLA_DATABASE_REALE = PERCORSO_SCRIPT.parents[2] / "source" / "data_base_cards"
 

@@ -139,6 +139,8 @@ VOCABOLARIO_EQUIPAGGIAMENTO: Vocabolario = {
     "azioni": [
         (("converte azioni in azioni d'attacco", "incrementa azioni", "attacca sempre per primo",
           "attacca sempre per primo se sceglie di sparare"), 1.3, "esatto"),
+        # PROVVISORIO: il valore 1.5 e' del coordinatore (Lotto 3d), non fissato dall'utente
+        (("attacca due avversari",), 1.5, "esatto"),
         (("modifica azione", "modifica stato"), 1.1, "esatto"),
     ],
 }

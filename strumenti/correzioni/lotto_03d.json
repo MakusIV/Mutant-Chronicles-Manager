@@ -1,0 +1,94 @@
+{
+ "voci": [
+  {
+   "id": "L3D-01",
+   "origine": "utente M1",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Icarus",
+   "campo": "abilita_speciali[0].nome",
+   "attuale": "Modifica Azione",
+   "proposto": "Scarta Carta",
+   "motivo": "l'abilità è lo scarto di una Fortificazione o di un VEICOLO al costo di tre Azioni, come per l'Unholy Carronade; «Modifica Azione» non è pertinente"
+  },
+  {
+   "id": "L3D-02",
+   "origine": "utente M1",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Icarus",
+   "campo": "abilita_speciali[0].descrizione",
+   "attuale": "Quando utilizzi l'Icarus non si possono usare altre Armi.",
+   "proposto": "Al costo di tre Azioni il guerriero può scartare una qualsiasi Fortificazione o VEICOLO in gioco.",
+   "motivo": "la descrizione riporta l'effetto dell'abilità (lo scarto); il divieto di usare altre Armi resta in limitazioni e requisiti"
+  },
+  {
+   "id": "L3D-03",
+   "origine": "utente M1",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Icarus",
+   "campo": "abilita_speciali[0].costo_attivazione",
+   "attuale": 0,
+   "proposto": 3,
+   "motivo": "lo scarto costa tre Azioni, come per l'Unholy Carronade"
+  },
+  {
+   "id": "L3D-04",
+   "origine": "utente M1",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Icarus",
+   "campo": "abilita_speciali[0].tipo_attivazione",
+   "attuale": "Azioni",
+   "proposto": "Carte",
+   "motivo": "«Scarta Carta» è nel vocabolario sotto «carte»"
+  },
+  {
+   "id": "L3D-05",
+   "origine": "utente M1",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Jet Pack",
+   "campo": "abilita_speciali[0].nome",
+   "attuale": "Modifica Azione",
+   "proposto": "Annulla Bonus Warzone",
+   "motivo": "l'abilità è l'annullamento dei bonus positivi delle WARZONE per gli avversari; «Modifica Azione» non è pertinente. Debito di pesatura: il peso dipende dalla presenza delle Warzone nel gioco (Lotti 5 e 9)"
+  },
+  {
+   "id": "L3D-06",
+   "origine": "utente M1",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Furga 750",
+   "campo": "abilita_speciali[0].nome",
+   "attuale": "Modifica Azione",
+   "proposto": "Attacca Sempre Per Primo",
+   "motivo": "il Furga attacca sempre per primo nelle sparatorie, come il Fuoristrada GT B52 e il Dragonfish"
+  },
+  {
+   "id": "L3D-07",
+   "origine": "utente M1",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "AG-17 Panzer_Knacker",
+   "campo": "abilita_speciali[0].nome",
+   "attuale": "Modifica Azione",
+   "proposto": "Attacca Due Avversari",
+   "motivo": "l'abilità è attaccare due avversari diversi nella stessa Azione, come il Rattlesnake"
+  },
+  {
+   "id": "L3D-08",
+   "origine": "utente M1",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Rattlesnake",
+   "campo": "abilita_speciali[0].tipo_attivazione",
+   "attuale": "Azione",
+   "proposto": "Azioni",
+   "motivo": "«Attacca Due Avversari» sta sotto «azioni» nel vocabolario"
+  },
+  {
+   "id": "L3D-09",
+   "origine": "utente M1",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Il Cannone Automatico Nimrod",
+   "campo": "abilita_speciali[0].nome",
+   "attuale": "Modifica Azione",
+   "proposto": "Attacca Due Avversari",
+   "motivo": "l'abilità è attaccare due avversari in un'azione, come il Rattlesnake"
+  }
+ ]
+}
