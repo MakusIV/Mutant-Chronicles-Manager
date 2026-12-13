@@ -615,3 +615,11 @@ Altri percorsi rilevanti:
 - /home/marco/Sviluppo/Mutant-Chronicles-Manager/strumenti/misure/README.md
 - /home/marco/Sviluppo/WIKI_LLM_DOOMTROOPER/wiki/_lavoro/confronto_db/correzioni_db.json (sola lettura)
 - /home/marco/Sviluppo/WIKI_LLM_DOOMTROOPER/INDICAZIONI_PER_AGGIORNAMENTO_PROGETTO_MUTANT.md (sola lettura)
+
+## Aggiornamenti in corso d'opera (orchestratore)
+
+- **13/12/2026, richiesta dell'utente (Lotto 3, punto 7):** le caratteristiche delle carte che non sono C, S, A (permessi sulle carte, effetti di gruppo, abilità non registrate) devono essere considerate e pesate nella selezione al pari della potenza. L'elenco `ABILITA_GUERRIERI_SENZA_PUNTEGGIO` è quindi un elenco di **debiti di pesatura**, non di abilità ignorate. I Lotti 9 e 10 includono come punto esplicito della Fase A una proposta di pesatura per le voci dell'elenco (Valpurgius, Alakhai, Billy, Durand, Cacciatore Oscuro, Semai, Wolfbane, ...).
+- **K68 (Apostoli -> «Apostolo")** rinviata dal Lotto 2 al Lotto 4, insieme all'adattamento di `estrai_apostolo_da_keywords` e delle letture di «Seguace di <Apostolo>».
+- **Lotto E (nuovo, dopo il Lotto 3):** correzione di `editor_carte_gui._sostituisci_span` (offset in byte usati come indici di carattere; `splitlines`), decisa dall'utente.
+- **Carte omonime non toccate dalla regola K5 (da segnalare al wiki):** Mercenario, L'Arcinquisitore Nikodemus.
+- **Wiki:** la pagina e l'analisi dei Cybertronic mettono Valerie Duval fra i Cybertronic; il progetto la ha Bauhaus dal Lotto 2a (segnalato dall'utente).
