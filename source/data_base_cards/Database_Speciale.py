@@ -4268,39 +4268,6 @@ DATABASE_SPECIALI = {
         "fondamentale": False
     },
 
-    "Medico Da Campo": {
-        "nome": "Medico Da Campo",
-        "valore": 0,
-        "tipo": "Speciale",
-        "rarity": "Common",
-        "fazioni_permesse": ["Generica"],
-        "bersaglio": "Tutti i Guerrieri",
-        "durata": "Istantanea",
-        "timing": "In Ogni Momento",
-        "set_espansione": "Sconosciuta",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
-        "effetti": [
-            {
-                "nome_effetto": "Guarisce Guerriero",
-                "tipo_effetto": "Guarigione",
-                "valore": 0,
-                "statistica_target": "",
-                "descrizione_effetto": "Un guerriero ferito guarisce",
-                "condizioni": ["Guerriero ferito"],
-                "limitazioni": []
-            }
-        ],
-        "testo_carta": "GIOCABILE IN OGNI MOMENTO. Un guerriero ferito guarisce.",
-        "keywords": [],
-        "restrizioni": [],
-        "valore_strategico": 1,
-        "quantita": 4,
-        "quantita_minima_consigliata": 1,
-        "fondamentale": False
-    },
-
     "Colpo Sporco": {
         "nome": "Colpo Sporco",
         "valore": 0,

@@ -15,7 +15,7 @@ SPEC = [
 ]
 
 # campione rappresentativo di guerrieri, uno per profilo rilevante
-CAMPIONE = ["Blood Beret","Sergente","Billy","Eretico","Necromutante","Nefarita di Semai",
+CAMPIONE = ["Blood Beret","Sergente","Billy","Eretico","Necromutante","Il Nefarita Di Semai",
             "Legionario di Semai","Karnofago","Mercenario Ex-Bauhaus","Nicholai","Mortificator","Laura Vestale Benedetta",
             "Comandante di Reparto","Osservatore Tattico"]
 

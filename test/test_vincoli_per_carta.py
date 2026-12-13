@@ -543,8 +543,8 @@ def test_gli_altri_doni_restano_vincolati_al_proprio_apostolo():
             continue
 
         carta = modulo.crea_carta_da_database(nome_carta)
-        estraneo = crea_guerriero_da_nome("Nefarita di Semai" if apostolo != "Semai"
-                                          else "Nefarita di Demnogonis")
+        estraneo = crea_guerriero_da_nome("Il Nefarita Di Semai" if apostolo != "Semai"
+                                          else "Il Nefarita Di Demnogonis")
         assert not carta.puo_essere_associata_a_guerriero(estraneo).get("puo_lanciare"), (
             f"{nome_carta} è un Dono di {apostolo} ma lo riceve {estraneo.nome}"
         )

@@ -3705,8 +3705,8 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "fondamentale": False
     },
     
-    "Nefarita di Demnogonis": {
-        "nome": "Nefarita di Demnogonis",
+    "Il Nefarita Di Demnogonis": {
+        "nome": "Il Nefarita Di Demnogonis",
         "fazione": "Oscura Legione",
         "tipo": "Seguace",
         "rarity": "Rare",
@@ -4198,8 +4198,8 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "fondamentale": False # utilizzata per la creazione del mazzo: indica se la carta è importante per la preparazione del mazzo (es. personaggi unici, carte speciali fondamentali)        
     },
 
-    "Nefarita di Semai": {
-        "nome": "Nefarita di Semai",
+    "Il Nefarita Di Semai": {
+        "nome": "Il Nefarita Di Semai",
         "fazione": "Oscura Legione",
         "tipo": "Seguace",
         "rarity": "Rare",

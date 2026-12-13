@@ -1,0 +1,51 @@
+{
+ "voci": [
+  {
+   "id": "L2d-01",
+   "origine": "wiki K70",
+   "modulo": "Database_Guerriero",
+   "chiave": "Nefarita di Demnogonis",
+   "operazione": "rinomina_chiave",
+   "proposto": "Il Nefarita Di Demnogonis",
+   "motivo": "come gli altri tre Nefariti (chiave del database)"
+  },
+  {
+   "id": "L2d-02",
+   "origine": "wiki K70",
+   "modulo": "Database_Guerriero",
+   "chiave": "Il Nefarita Di Demnogonis",
+   "campo": "nome",
+   "attuale": "Nefarita di Demnogonis",
+   "proposto": "Il Nefarita Di Demnogonis",
+   "motivo": "come gli altri tre Nefariti (campo nome)"
+  },
+  {
+   "id": "L2d-03",
+   "origine": "wiki K70",
+   "modulo": "Database_Guerriero",
+   "chiave": "Nefarita di Semai",
+   "operazione": "rinomina_chiave",
+   "proposto": "Il Nefarita Di Semai",
+   "motivo": "come gli altri tre Nefariti (chiave del database)"
+  },
+  {
+   "id": "L2d-04",
+   "origine": "wiki K70",
+   "modulo": "Database_Guerriero",
+   "chiave": "Il Nefarita Di Semai",
+   "campo": "nome",
+   "attuale": "Nefarita di Semai",
+   "proposto": "Il Nefarita Di Semai",
+   "motivo": "come gli altri tre Nefariti (campo nome)"
+  },
+  {
+   "id": "L2d-05",
+   "origine": "wiki K62",
+   "modulo": "Database_Speciale",
+   "chiave": "Medico Da Campo",
+   "operazione": "rimuovi_carta",
+   "attuale": "Medico Da Campo",
+   "motivo": "voce doppia: la carta vera è il guerriero Mercenario Medico Da Campo (set «Sconosciuta»)"
+  }
+ ]
+}
