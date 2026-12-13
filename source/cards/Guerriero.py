@@ -18,6 +18,12 @@ class Set_Espansione(Enum):
     GOLGOTHA = "Golgotha"
     APOCALYPSE = "Apocalypse"
 
+# Mortificator che, per il testo della carta, non attaccano la Fratellanza (Crenshaw Il Redentore,
+# set Mortificator: «Il Redentore non Attaccherà mai un guerriero della Fratellanza»). Non va confuso
+# con «Crenshaw Il Mortificator» (set Base), che «può attaccare ogni guerriero in gioco».
+MORTIFICATOR_CHE_NON_ATTACCANO_LA_FRATELLANZA = ("Crenshaw Il Redentore",)
+
+
 class Fazione(Enum):
     """Fazioni disponibili nel gioco"""
     IMPERIALE = "Imperiale"
@@ -338,34 +344,42 @@ class Guerriero:
         """
         risultato = {"puo_attaccare": True, "motivo": ""}
         
-        # Regole di affiliazione dal regolamento
-        if self.fazione == Fazione.FRATELLANZA:
-            # Fratellanza può attaccare solo Oscura Legione (eccetto Mortificator)
+        # Regole di affiliazione dal regolamento (REGOLAMENTO_UNIFICATO.md, «Chi può attaccare chi»).
+        # Il Mortificator si riconosce dalla keyword «Mortificator» (e non da «Assassino»,
+        # che spetta anche ai Ninja/Shadow Walker). Il tipo `TipoGuerriero.MORTIFICATOR` non è
+        # più assegnato a nessuna carta: confrontarlo rendeva morto il ramo (5.1.13).
+        if self.ha_keyword("Mortificator"):
+            # I Mortificator possono attaccare chiunque, salvo l'eccezione scritta sulla carta
+            if self.nome in MORTIFICATOR_CHE_NON_ATTACCANO_LA_FRATELLANZA and bersaglio.fazione == Fazione.FRATELLANZA:
+                risultato["puo_attaccare"] = False
+                risultato["motivo"] = f"{self.nome} non attacca mai un guerriero della Fratellanza"
+
+        elif self.fazione == Fazione.FRATELLANZA:
+            # Fratellanza può attaccare solo Oscura Legione (i Mortificator sono esclusi dal ramo sopra)
             if bersaglio.fazione != Fazione.OSCURA_LEGIONE:
                 risultato["puo_attaccare"] = False
                 risultato["motivo"] = "Fratellanza può attaccare solo Oscura Legione"
-            elif bersaglio.tipo == TipoGuerriero.MORTIFICATOR:
+            elif bersaglio.ha_keyword("Mortificator"):
                 risultato["puo_attaccare"] = False
                 risultato["motivo"] = "Fratellanza non può attaccare Mortificator"
-        
-        elif self.tipo == TipoGuerriero.MORTIFICATOR:
-            # Mortificator possono attaccare chiunque
-            pass
-        
+
         elif self.fazione == Fazione.OSCURA_LEGIONE:
             # Oscura Legione può attaccare chiunque
             pass
-        
-        elif self.fazione in [Fazione.IMPERIALE, Fazione.BAUHAUS, Fazione.MISHIMA, 
+
+        elif self.fazione in [Fazione.IMPERIALE, Fazione.BAUHAUS, Fazione.MISHIMA,
                               Fazione.CAPITOL, Fazione.CYBERTRONIC]:
-            # Doomtrooper non possono attaccare stessa corporazione o Fratellanza
+            # Doomtrooper non possono attaccare stessa corporazione, Fratellanza o Mortificator
             if bersaglio.fazione == self.fazione:
                 risultato["puo_attaccare"] = False
                 risultato["motivo"] = "Non può attaccare la stessa corporazione"
-            elif bersaglio.fazione == Fazione.FRATELLANZA and bersaglio.tipo != TipoGuerriero.MORTIFICATOR:
+            elif bersaglio.ha_keyword("Mortificator"):
+                risultato["puo_attaccare"] = False
+                risultato["motivo"] = "I Doomtrooper non possono attaccare un Mortificator"
+            elif bersaglio.fazione == Fazione.FRATELLANZA:
                 risultato["puo_attaccare"] = False
                 risultato["motivo"] = "Doomtrooper non può attaccare Fratellanza"
-        
+
         # Verifica stato del guerriero
         if self.stato != StatoGuerriero.SANO and self.stato != StatoGuerriero.FERITO:
             risultato["puo_attaccare"] = False

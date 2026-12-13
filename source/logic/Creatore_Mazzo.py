@@ -127,6 +127,10 @@ RAPPORTO_SQUADRA_SCHIERAMENTO = 1
 # che restano utili contro l'Arte avversaria anche in un mazzo che vi rinuncia.
 ABILITA_ARTE = "Abilita l'Arte"
 
+# V stimato per un guerriero con V = 0 (il Mercenario, che ha «?» e lo fissa l'asta); provvisorio (K60).
+# Con C = S = A = 15 da' potenza 4,5, cioe' la mediana dei guerrieri.
+VALORE_STIMATO_SENZA_V = 15
+
 DISTRIBUZIONE_BASE = {
     'guerriero': (0.19, 0.24),          # 19-24%
     'equipaggiamento': (0.11, 0.16),    # 11-16%
@@ -485,7 +489,10 @@ class CreatoreMazzo:
         valore = guerriero.stats.valore
         
         if valore == 0:
-            valore = 1  # Evita divisione per zero
+            # V = 0 e' il «?» stampato sul Mercenario (il suo V e' il prezzo di un'asta). Si
+            # stima VALORE_STIMATO_SENZA_V (provvisorio, K60): con 1 la sua potenza era 67,5,
+            # quindici volte la mediana dei guerrieri.
+            valore = VALORE_STIMATO_SENZA_V
             
         potenza = ((combattimento + sparo + armatura) * 1.5) / valore
         
