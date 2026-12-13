@@ -298,8 +298,23 @@ def guerrieri(tmp_path):
     return tmp_path
 
 
+def _lista_dopo_la_rimozione(chiave, campo):
+    """La lista (del database finto originale) senza l'elemento indicato dal percorso `campo`."""
+    try:
+        radice, _, resto = campo.partition("[")
+        indice = int(resto.rstrip("]"))
+        lista = list(copia_db()[chiave][radice])
+        if indice < len(lista):
+            del lista[indice]
+        return lista
+    except (KeyError, ValueError):
+        return []
+
+
 def vg(chiave, campo=None, attuale=None, proposto=None, operazione=None, id=None, **resto):
     v = {"id": id or "G", "modulo": "Database_Guerriero", "chiave": chiave}
+    if operazione == "rimuovi_elemento" and proposto is None:
+        proposto = _lista_dopo_la_rimozione(chiave, campo)       # la lista attesa dopo la rimozione
     for nome, valore in (("campo", campo), ("attuale", attuale), ("proposto", proposto), ("operazione", operazione)):
         if valore is not None or nome in ("attuale", "proposto") and campo is not None:
             v[nome] = valore
@@ -356,7 +371,7 @@ def test_percorso_inesistente_o_indice_fuori_lista_e_saltato(guerrieri):
         [vg("Alfa", "abilita[7].nome", "x", "y"),
          vg("Alfa", "stats.inventato", 1, 2),
          vg("Alfa", "nome.sotto", "a", "b"),
-         vg("Alfa", "keywords[5]", "Uno", operazione="rimuovi_elemento")], guerrieri)
+         vg("Alfa", "keywords[5]", "Uno", ["Due"], operazione="rimuovi_elemento")], guerrieri)
     assert len(saltate) == 4
     assert leggi_g(guerrieri) == DATABASE_GUERRIERI
 
@@ -423,9 +438,9 @@ def test_rimuovi_l_unico_elemento_lascia_la_lista_vuota(guerrieri):
 
 def test_rimuovi_elementi_di_una_lista_su_una_riga(guerrieri):
     applicate, _, saltate = applica_voci.applica_voci(
-        [vg("Gamma", "tags[1]", "b", operazione="rimuovi_elemento"),
-         vg("Gamma", "tags[1]", "c", operazione="rimuovi_elemento"),
-         vg("Gamma", "tags[0]", "a", operazione="rimuovi_elemento")], guerrieri)
+        [vg("Gamma", "tags[1]", "b", ["a", "c"], operazione="rimuovi_elemento"),
+         vg("Gamma", "tags[1]", "c", ["a"], operazione="rimuovi_elemento"),
+         vg("Gamma", "tags[0]", "a", [], operazione="rimuovi_elemento")], guerrieri)
     assert len(applicate) == 3 and saltate == []
     atteso = copia_db(); atteso["Gamma"]["tags"] = []
     solo_cambia(guerrieri, atteso)
@@ -450,7 +465,7 @@ def test_rimuovi_elemento_non_porta_via_un_commento(tmp_path):
         'GUERRIERI_DATABASE = {\n    "X": {\n        "tags": [\n            "a",  # nota\n            "b",\n        ],\n    },\n}\n',
         encoding="utf-8")
     _, _, saltate = applica_voci.applica_voci(
-        [vg("X", "tags[0]", "a", operazione="rimuovi_elemento")], tmp_path)
+        [vg("X", "tags[0]", "a", ["b"], operazione="rimuovi_elemento")], tmp_path)
     assert "commento" in saltate[0][1]
     assert "# nota" in (tmp_path / "Database_Guerriero.py").read_text(encoding="utf-8")
 
@@ -599,7 +614,7 @@ def test_riga_di_comando_con_le_nuove_operazioni(guerrieri, tmp_path):
 def test_rimozione_di_elementi_di_lista_su_una_riga_testo_esatto(guerrieri):
     applica_voci.applica_voci([vg("Gamma", "tags[2]", "c", operazione="rimuovi_elemento")], guerrieri)
     assert leggi_g(guerrieri) == DATABASE_GUERRIERI.replace('"tags": ["a", "b", "c"],', '"tags": ["a", "b"],')
-    applica_voci.applica_voci([vg("Gamma", "tags[0]", "a", operazione="rimuovi_elemento")], guerrieri)
+    applica_voci.applica_voci([vg("Gamma", "tags[0]", "a", ["b"], operazione="rimuovi_elemento")], guerrieri)
     assert leggi_g(guerrieri) == DATABASE_GUERRIERI.replace('"tags": ["a", "b", "c"],', '"tags": ["b"],')
 
 
@@ -672,3 +687,250 @@ def test_carta_rinominata_ma_voce_non_applicata_e_una_discordanza(guerrieri):
 def test_carta_assente_senza_rinomina_resta_una_discordanza(guerrieri):
     _, gia, saltate = applica_voci.applica_voci([vg("Delta", "keywords", [], ["X"])], guerrieri)
     assert gia == [] and "non trovata" in saltate[0][1]
+
+
+# =====================================================================================
+# Lotto 2e: rilievi della revisione
+# =====================================================================================
+
+# --- la riga di comando con voci saltate, e cosa si scrive ----------------------------------
+
+@pytest.mark.parametrize("voce_saltata", [
+    vg("Beta", attuale="Altro nome", operazione="rimuovi_carta"),
+    vg("Delta", proposto="Il Delta", operazione="rinomina_chiave"),
+    vg("Alfa", "keywords", ["Nessuna"], ["X"]),
+])
+def test_riga_di_comando_riporta_ogni_tipo_di_voce_saltata(guerrieri, tmp_path, capsys, voce_saltata):
+    """Prima la stampa leggeva voce['campo'] e dava KeyError per rimuovi_carta e rinomina_chiave,
+    DOPO che i file erano già stati scritti: niente motivo, traceback."""
+    file_voci = tmp_path / "voci.json"
+    file_voci.write_text(json.dumps({"voci": [voce_saltata]}), encoding="utf-8")
+    assert applica_voci.main([str(file_voci), "--cartella-database", str(guerrieri)]) == 1
+    uscita = capsys.readouterr().out
+    assert "saltate: 1" in uscita and "SALTATA" in uscita
+    assert "non trovata" in uscita or "non coincide" in uscita          # il motivo non si perde
+    if "campo" not in voce_saltata:
+        assert voce_saltata["operazione"] in uscita
+
+
+def test_voci_saltate_non_impediscono_di_scrivere_le_applicate_e_non_scrivono_altro(guerrieri, tmp_path):
+    """Contratto reale (dal Lotto 1): una voce saltata si segnala e si prosegue; il file si scrive
+    se almeno una voce è applicata, e contiene SOLO le applicate. Con tutte saltate il file non si tocca."""
+    file_voci = tmp_path / "voci.json"
+    file_voci.write_text(json.dumps({"voci": [
+        vg("Delta", attuale="Delta", operazione="rimuovi_carta"),                  # già applicata (non c'è)
+        vg("Alfa", "quantita", 99, 5),                                           # saltata: attuale sbagliato
+        vg("Gamma", "keywords", ["Solo"], ["Altro"])]}), encoding="utf-8")        # applicata
+    assert applica_voci.main([str(file_voci), "--cartella-database", str(guerrieri)]) == 1
+    atteso = copia_db(); atteso["Gamma"]["keywords"] = ["Altro"]
+    assert db_guerrieri(guerrieri) == atteso
+    # solo voci saltate: il file resta identico byte per byte
+    prima = (guerrieri / "Database_Guerriero.py").read_bytes()
+    file_voci.write_text(json.dumps({"voci": [vg("Alfa", "quantita", 99, 5)]}), encoding="utf-8")
+    assert applica_voci.main([str(file_voci), "--cartella-database", str(guerrieri)]) == 1
+    assert (guerrieri / "Database_Guerriero.py").read_bytes() == prima
+
+
+# --- «già applicata» solo se lo stato lo dimostra -----------------------------------------------
+
+def test_rimuovi_carta_con_chiave_scritta_male_non_e_gia_applicata(guerrieri):
+    """Scenario «Medico da Campo» (minuscola) mentre la carta «Medico Da Campo» c'è ancora."""
+    _, gia, saltate = applica_voci.applica_voci(
+        [vg("beta", attuale="Beta", operazione="rimuovi_carta")], guerrieri)
+    assert gia == [] and len(saltate) == 1 and "sotto un'altra chiave" in saltate[0][1]
+    assert db_guerrieri(guerrieri) == copia_db()
+
+
+def test_rimuovi_carta_gia_tolta_davvero_resta_gia_applicata(guerrieri):
+    voce_carta = vg("Beta", attuale="Beta", operazione="rimuovi_carta")
+    applica_voci.applica_voci([voce_carta], guerrieri)
+    _, gia, saltate = applica_voci.applica_voci([voce_carta], guerrieri)
+    assert len(gia) == 1 and saltate == []
+
+
+def test_voce_su_una_carta_tolta_da_rimuovi_carta_e_gia_applicata_solo_con_quella_voce(guerrieri):
+    sulla_carta = vg("Gamma", "keywords", ["Solo"], ["Prima di sparire"])
+    toglie = vg("Gamma", attuale="Gamma", operazione="rimuovi_carta")
+    applicate, _, saltate = applica_voci.applica_voci([sulla_carta, toglie], guerrieri)
+    assert (len(applicate), saltate) == (2, [])
+    applicate, gia, saltate = applica_voci.applica_voci([sulla_carta, toglie], guerrieri)
+    assert (len(applicate), len(gia), len(saltate)) == (0, 2, 0)
+    # senza la voce che la toglie, l'assenza della carta è una discordanza
+    _, gia, saltate = applica_voci.applica_voci([sulla_carta], guerrieri)
+    assert gia == [] and "non trovata" in saltate[0][1]
+
+
+def test_rimuovi_elemento_con_refuso_in_attuale_non_e_gia_applicata(guerrieri):
+    """Scenario «refuso in attuale su Shugo»: l'elemento da togliere non c'è con quel testo e la
+    lista NON è ancora quella attesa: prima risultava «già applicata» (niente era stato tolto)."""
+    abilita = copia_db()["Alfa"]["abilita"]
+    con_refuso = dict(abilita[0], nome="Prima ")                      # refuso
+    voce_refuso = vg("Alfa", "abilita[0]", con_refuso, abilita[1:], operazione="rimuovi_elemento")
+    applicate, gia, saltate = applica_voci.applica_voci([voce_refuso], guerrieri)
+    assert (applicate, gia) == ([], []) and len(saltate) == 1 and "non coincide" in saltate[0][1]
+    assert db_guerrieri(guerrieri) == copia_db()
+
+
+def test_rimuovi_elemento_e_gia_applicata_quando_la_lista_e_quella_attesa(guerrieri):
+    abilita = copia_db()["Alfa"]["abilita"]
+    voce_giusta = vg("Alfa", "abilita[0]", abilita[0], abilita[1:], operazione="rimuovi_elemento")
+    applica_voci.applica_voci([voce_giusta], guerrieri)
+    applicate, gia, saltate = applica_voci.applica_voci([voce_giusta], guerrieri)
+    assert (len(applicate), len(gia), len(saltate)) == (0, 1, 0)
+
+
+def test_rimuovi_elemento_con_proposto_sbagliato_non_si_applica(guerrieri):
+    """Togliendo l'elemento la lista non diventerebbe quella dichiarata: niente da fare."""
+    abilita = copia_db()["Alfa"]["abilita"]
+    voce_sbagliata = vg("Alfa", "abilita[0]", abilita[0], [abilita[2]], operazione="rimuovi_elemento")
+    _, _, saltate = applica_voci.applica_voci([voce_sbagliata], guerrieri)
+    assert "non diventerebbe" in saltate[0][1]
+    assert db_guerrieri(guerrieri) == copia_db()
+
+
+def test_rimuovi_elemento_senza_proposto_e_malformata(guerrieri):
+    voce_senza = {"id": "S", "modulo": "Database_Guerriero", "chiave": "Gamma", "campo": "tags[0]",
+                  "operazione": "rimuovi_elemento", "attuale": "a"}
+    with pytest.raises(ValueError, match="proposto"):
+        applica_voci.applica_voci([voce_senza], guerrieri)
+
+
+def test_il_confronto_di_tipo_vale_anche_dentro_le_liste(guerrieri):
+    """[1] e [True] sono liste diverse (come 1 e True): la lista dopo la rimozione si confronta col tipo."""
+    assert applica_voci._uguali([1, {"a": 1}], [1, {"a": 1}])
+    assert not applica_voci._uguali([1], [True])
+    assert not applica_voci._uguali({"a": 1}, {"a": True})
+    assert not applica_voci._uguali({"a": 1, "b": 2}, {"b": 2, "a": 1})        # anche l'ordine dei campi
+
+
+# --- catene di rinomine A -> B -> C ------------------------------------------------------------
+
+def test_catena_di_rinomine_a_lavoro_fatto_e_gia_applicata(guerrieri):
+    voci = [vg("Beta", "keywords", [], ["X"], id="V"),
+            vg("Beta", proposto="Beta2", operazione="rinomina_chiave", id="R1"),
+            vg("Beta2", proposto="Beta3", operazione="rinomina_chiave", id="R2")]
+    applicate, gia, saltate = applica_voci.applica_voci(voci, guerrieri)
+    assert (len(applicate), len(gia), len(saltate)) == (3, 0, 0)
+    assert list(db_guerrieri(guerrieri)) == ["Alfa", "Beta3", "Gamma"]
+    applicate, gia, saltate = applica_voci.applica_voci(voci, guerrieri)
+    assert (len(applicate), len(gia), len(saltate)) == (0, 3, 0)          # anche la voce sul nome più vecchio
+
+
+def test_catena_di_rinomine_voce_non_applicata_sul_nome_finale_e_una_discordanza(guerrieri):
+    rinomine = [vg("Beta", proposto="Beta2", operazione="rinomina_chiave"),
+                vg("Beta2", proposto="Beta3", operazione="rinomina_chiave")]
+    applica_voci.applica_voci(rinomine, guerrieri)
+    _, gia, saltate = applica_voci.applica_voci([vg("Beta", "keywords", ["Altro"], ["X"])] + rinomine, guerrieri)
+    assert len(gia) == 2 and len(saltate) == 1 and "rinominata in 'Beta3'" in saltate[0][1]
+
+
+def test_catena_circolare_e_malformata(guerrieri):
+    with pytest.raises(ValueError, match="circolare"):
+        applica_voci.applica_voci([vg("Beta", proposto="Gamma2", operazione="rinomina_chiave"),
+                                   vg("Gamma2", proposto="Beta", operazione="rinomina_chiave")], guerrieri)
+    assert leggi_g(guerrieri) == DATABASE_GUERRIERI
+
+
+def test_rinomina_gia_applicata_se_la_chiave_nuova_e_a_sua_volta_rinominata(guerrieri):
+    rinomine = [vg("Beta", proposto="Beta2", operazione="rinomina_chiave"),
+                vg("Beta2", proposto="Beta3", operazione="rinomina_chiave")]
+    applica_voci.applica_voci(rinomine, guerrieri)
+    _, gia, saltate = applica_voci.applica_voci(rinomine, guerrieri)
+    assert len(gia) == 2 and saltate == []
+    # una rinomina di una carta che non c'è, il cui nome nuovo non esiste da nessuna parte
+    _, gia, saltate = applica_voci.applica_voci([vg("Zeta", proposto="Zeta9", operazione="rinomina_chiave")], guerrieri)
+    assert gia == [] and "non trovata" in saltate[0][1]
+
+
+# --- buchi di mutazione R1, R3, R5, R6, R7 e il confronto sul campo toccato ------------------------
+
+def test_r1_se_cambia_l_ordine_dei_campi_della_carta_toccata_la_voce_e_saltata(guerrieri, monkeypatch):
+    originale = applica_voci._togli_elemento
+
+    def scambia(testo, lista, indice):
+        return originale(testo, lista, indice).replace(
+            '"nome": "Alfa",\n        "stats": {"valore": 3, "armatura": 4},',
+            '"stats": {"valore": 3, "armatura": 4},\n        "nome": "Alfa",')
+
+    monkeypatch.setattr(applica_voci, "_togli_elemento", scambia)
+    _, _, saltate = applica_voci.applica_voci(
+        [vg("Alfa", "abilita[0]", copia_db()["Alfa"]["abilita"][0], operazione="rimuovi_elemento")], guerrieri)
+    assert "altri campi della carta" in saltate[0][1]
+    assert leggi_g(guerrieri) == DATABASE_GUERRIERI
+
+
+def test_il_campo_toccato_cambia_solo_nel_punto_indicato(tmp_path, monkeypatch):
+    """Limite di _resto_invariato (esclude il campo toccato): un elemento ESTRANEO dello stesso
+    campo di primo livello che cambiasse di nascosto passerebbe, perché la lista toccata resta
+    giusta. Ora il campo si confronta anche come valore, e la voce è saltata."""
+    database = ('GUERRIERI_DATABASE = {\n    "X": {\n        "nome": "X",\n'
+                '        "abilita": [\n            {"nome": "a", "lista": ["p", "q"]},\n'
+                '            {"nome": "b", "lista": []},\n        ],\n    },\n}\n')
+    (tmp_path / "Database_Guerriero.py").write_text(database, encoding="utf-8")
+    originale = applica_voci._togli_elemento
+
+    def tocca_un_altro_elemento(testo, lista, indice):
+        return originale(testo, lista, indice).replace('{"nome": "b"', '{"nome": "B"')
+
+    monkeypatch.setattr(applica_voci, "_togli_elemento", tocca_un_altro_elemento)
+    _, _, saltate = applica_voci.applica_voci(
+        [vg("X", "abilita[0].lista[0]", "p", ["q"], operazione="rimuovi_elemento")], tmp_path)
+    assert len(saltate) == 1 and "anche fuori dal punto indicato" in saltate[0][1]
+    assert (tmp_path / "Database_Guerriero.py").read_text(encoding="utf-8") == database
+
+
+def test_sostituisci_annidato_senza_manomissioni_si_applica(tmp_path):
+    database = ('GUERRIERI_DATABASE = {\n    "X": {\n        "abilita": [\n'
+                '            {"nome": "a", "lista": ["p", "q"]},\n            {"nome": "b"},\n        ],\n    },\n}\n')
+    (tmp_path / "Database_Guerriero.py").write_text(database, encoding="utf-8")
+    applicate, _, saltate = applica_voci.applica_voci(
+        [vg("X", "abilita[1].nome", "b", "bb"), vg("X", "abilita[0].lista", ["p", "q"], ["p", "qq"])], tmp_path)
+    assert len(applicate) == 2 and saltate == []
+
+
+def test_r3_carta_che_non_sta_su_righe_sue_non_si_toglie(tmp_path):
+    database = ('DATABASE_SPECIALI = {\n'
+                '    "A": {"nome": "A"}, "B": {"nome": "B"},\n'
+                '    "C": {\n        "nome": "C",\n    }, "D": {"nome": "D"},\n'
+                '}\n')
+    (tmp_path / "Database_Speciale.py").write_text(database, encoding="utf-8")
+    voci = [{"id": "B", "modulo": "Database_Speciale", "chiave": "B", "attuale": "B", "operazione": "rimuovi_carta"},
+            {"id": "A", "modulo": "Database_Speciale", "chiave": "A", "attuale": "A", "operazione": "rimuovi_carta"},
+            {"id": "C", "modulo": "Database_Speciale", "chiave": "C", "attuale": "C", "operazione": "rimuovi_carta"}]
+    applicate, _, saltate = applica_voci.applica_voci(voci, tmp_path)
+    assert applicate == []
+    assert [m for _, m in saltate] == ["la carta non sta su righe sue: non si toglie in automatico"] * 3
+    assert (tmp_path / "Database_Speciale.py").read_text(encoding="utf-8") == database
+
+
+def test_r5_dizionari_resi_con_lo_spazio_dopo_i_due_punti(guerrieri):
+    nuovo = {"valore": 9, "armatura": 4, "extra": {"a": [1, True], "b": None}}
+    applicate, _, saltate = applica_voci.applica_voci(
+        [vg("Alfa", "stats", {"valore": 3, "armatura": 4}, nuovo)], guerrieri)
+    assert len(applicate) == 1 and saltate == []
+    assert ('"stats": {"valore": 9, "armatura": 4, "extra": {"a": [1, True], "b": None}},'
+            in leggi_g(guerrieri))
+    assert db_guerrieri(guerrieri)["Alfa"]["stats"] == nuovo
+
+
+def test_r6_sostituisci_con_percorso_che_finisce_con_un_indice_e_malformata(guerrieri):
+    with pytest.raises(ValueError, match="sostituisci"):
+        applica_voci.applica_voci([vg("Gamma", "tags[0]", "a", "z")], guerrieri)
+    assert leggi_g(guerrieri) == DATABASE_GUERRIERI
+
+
+@pytest.mark.parametrize("chiave", ["Alfa", "Beta", "Gamma"])
+def test_r7_rimuovi_carta_togliendo_la_carta_sbagliata_e_saltata(guerrieri, monkeypatch, chiave):
+    """Se la rimozione portasse via un'altra carta (o più carte), l'elenco delle carte non è quello atteso."""
+    altra = "Gamma" if chiave != "Gamma" else "Alfa"
+    originale = applica_voci._togli_carta
+
+    def sbagliata(testo, nodo_database, indice):
+        # toglie la carta `altra` e non quella chiesta
+        chiavi = [k.value for k in nodo_database.keys]
+        return originale(testo, nodo_database, chiavi.index(altra))
+
+    monkeypatch.setattr(applica_voci, "_togli_carta", sbagliata)
+    _, _, saltate = applica_voci.applica_voci([vg(chiave, attuale=chiave, operazione="rimuovi_carta")], guerrieri)
+    assert "elenco delle carte" in saltate[0][1]
+    assert leggi_g(guerrieri) == DATABASE_GUERRIERI

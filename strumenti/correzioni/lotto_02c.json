@@ -39,6 +39,16 @@
     "target": "Guerriero",
     "timing": "Fase Combattimento"
    },
+   "proposto": [
+    {
+     "nome": "I guerrieri alleati uccidono automaticamente",
+     "descrizione": "Mentre è in gioco, tutti i guerrieri Mishima nella tua Squadra con V uguale a 8 o meno, uccidono automaticamente i guerrieri che feriscono",
+     "tipo": "Combattimento",
+     "costo_destino": 0,
+     "target": "Guerriero",
+     "timing": "Fase Combattimento"
+    }
+   ],
    "motivo": "la carta non dà l'uccisione automatica a sé stesso, solo ai compagni"
   },
   {
@@ -76,6 +86,24 @@
     "target": "Guerrieri Cybertronic con V uguale a 9 o meno",
     "timing": "Fase Combattimento"
    },
+   "proposto": [
+    {
+     "nome": "Immune agli effetti dell'Oscura Simmetria",
+     "descrizione": "Immune agli effetti dell'Oscura Simmetria ma non ai Doni degli Apostoli",
+     "tipo": "Immunita",
+     "costo_destino": 0,
+     "target": "Guerriero",
+     "timing": "Sempre"
+    },
+    {
+     "nome": "I guerrieri alleati uccidono automaticamente",
+     "descrizione": "Mentre è in gioco, tutti i guerrieri Cybertronic nella tua Squadra con V uguale a 9 o meno, uccidono automaticamente i guerrieri che feriscono",
+     "tipo": "Combattimento",
+     "costo_destino": 0,
+     "target": "Guerriero",
+     "timing": "Fase Combattimento"
+    }
+   ],
    "motivo": "stessa uccisione automatica registrata due volte"
   },
   {
@@ -93,6 +121,16 @@
     "target": "Guerriero",
     "timing": "Fase Combattimento"
    },
+   "proposto": [
+    {
+     "nome": "I guerrieri alleati uccidono automaticamente",
+     "descrizione": "I Figli di Ilian uccidono automaticamente i guerrieri feriti",
+     "tipo": "Combattimento",
+     "costo_destino": 0,
+     "target": "Figlio di Ilian",
+     "timing": "Fase Combattimento"
+    }
+   ],
    "motivo": "uccisione automatica propria non stampata: resta quella per i compagni"
   },
   {
@@ -110,6 +148,16 @@
     "target": "Guerriero",
     "timing": "Fase Combattimento"
    },
+   "proposto": [
+    {
+     "nome": "I guerrieri alleati uccidono automaticamente",
+     "descrizione": "Mentre è in gioco Zenithiani Assassini dell'Anima uccidono automaticamente i guerrieri feriti",
+     "tipo": "Combattimento",
+     "costo_destino": 0,
+     "target": "Zenithiani Assassini dell'Anima",
+     "timing": "Fase Combattimento"
+    }
+   ],
    "motivo": "uccisione automatica propria non stampata: resta quella per i compagni"
   },
   {
@@ -127,6 +175,16 @@
     "target": "Guerriero",
     "timing": "Fase Combattimento"
    },
+   "proposto": [
+    {
+     "nome": "I guerrieri alleati uccidono automaticamente",
+     "descrizione": "Mentre è in gioco, tutti i guerrieri feriti dagli INTRUSI CALLISTONIANI sono automaticamente uccisi",
+     "tipo": "Combattimento",
+     "costo_destino": 0,
+     "target": "Guerriero",
+     "timing": "Fase Combattimento"
+    }
+   ],
    "motivo": "uccisione automatica propria non stampata: resta quella per i compagni"
   },
   {
@@ -143,6 +201,7 @@
     "tipo_attivazione": "Combattimento",
     "limitazioni": []
    },
+   "proposto": [],
    "motivo": "«Uccide Automaticamente» è dell'Hellblaster, non dell'Hellhound"
   },
   {
@@ -160,6 +219,7 @@
     "target": "Se stesso",
     "timing": "Sempre"
    },
+   "proposto": [],
    "motivo": "l'immunità non è sulla carta"
   },
   {
@@ -177,6 +237,16 @@
     "target": "Se stesso",
     "timing": "Sempre"
    },
+   "proposto": [
+    {
+     "nome": "Uccide Automaticamente",
+     "descrizione": "Ogni guerriero ferito da Cairath è automaticamente morto e viene tolto dal gioco, non solo scartato",
+     "tipo": "Combattimento",
+     "costo_destino": 0,
+     "target": "Se stesso",
+     "timing": "Combattimento"
+    }
+   ],
    "motivo": "l'immunità non è sulla carta"
   },
   {
@@ -194,6 +264,24 @@
     "target": "",
     "timing": "Sempre"
    },
+   "proposto": [
+    {
+     "nome": "Immune agli effetti dell'Arte",
+     "descrizione": "Immune agli effetti dell'Arte",
+     "tipo": "Immunita",
+     "costo_destino": 0,
+     "target": "Tutte le Discipline",
+     "timing": "Sempre"
+    },
+    {
+     "nome": "Trasforma guerrieri uccisi in alleati",
+     "descrizione": "I Doomtrooper uccisi da lui diventano Legionari di Semai sotto il tuo controllo. Scarta il morto",
+     "tipo": "Modificatore",
+     "costo_destino": 1,
+     "target": "Doomtrooper",
+     "timing": "Fase Combattimento"
+    }
+   ],
    "motivo": "«Guarisce se stesso» che la carta non ha (la chiave è quella nuova di K70, commit 2d)"
   }
  ]

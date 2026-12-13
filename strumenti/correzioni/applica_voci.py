@@ -11,7 +11,8 @@ Operazioni (campo `operazione` della voce, `sostituisci` se assente):
   - `sostituisci`: il valore di un campo, anche annidato (`abilita[1].nome`, `stats.valore`),
     scalare oppure lista/dizionario di letterali; `attuale` e `proposto` sono i due valori;
   - `rimuovi_elemento`: toglie un elemento da una lista (`campo` finisce con `[indice]`,
-    `attuale` è l'elemento atteso); se era l'ultimo la lista resta `[]`;
+    `attuale` è l'elemento atteso, `proposto` la lista attesa dopo la rimozione); se era l'ultimo
+    la lista resta `[]`;
   - `rimuovi_carta`: toglie una carta dal database (`attuale` è il suo campo `nome`);
   - `rinomina_chiave`: cambia la chiave della carta (`chiave` -> `proposto`); il campo `nome`
     interno si cambia con una voce `sostituisci` a parte, che usa la chiave nuova.
@@ -53,6 +54,7 @@ from __future__ import annotations
 
 import argparse
 import ast
+import copy
 import io
 import json
 import re
@@ -91,8 +93,14 @@ def _scrive(percorso: Path, testo: str, bom: bool) -> None:
 
 
 def _uguali(a: Any, b: Any) -> bool:
-    """Uguaglianza che tiene conto del tipo: 1 e True sono valori diversi."""
-    return type(a) is type(b) and a == b
+    """Uguaglianza che tiene conto del tipo, anche dentro liste e dizionari: 1 e True sono diversi."""
+    if type(a) is not type(b):
+        return False
+    if isinstance(a, list):
+        return len(a) == len(b) and all(_uguali(x, y) for x, y in zip(a, b))
+    if isinstance(a, dict):
+        return list(a) == list(b) and all(_uguali(a[k], b[k]) for k in a)
+    return a == b
 
 
 def _letterale(valore: Any) -> str:
@@ -107,7 +115,7 @@ OPERAZIONI = ("sostituisci", "rimuovi_elemento", "rimuovi_carta", "rinomina_chia
 # Chiavi obbligatorie per operazione (`modulo` e `chiave` servono sempre).
 CHIAVI_OBBLIGATORIE = {
     "sostituisci": ("modulo", "chiave", "campo", "attuale", "proposto"),
-    "rimuovi_elemento": ("modulo", "chiave", "campo", "attuale"),
+    "rimuovi_elemento": ("modulo", "chiave", "campo", "attuale", "proposto"),
     "rimuovi_carta": ("modulo", "chiave", "attuale"),
     "rinomina_chiave": ("modulo", "chiave", "proposto"),
 }
@@ -160,6 +168,35 @@ def _controlla_voci(voci: List[Dict[str, Any]]) -> None:
                                  "(per togliere un elemento di lista c'è `rimuovi_elemento`)")
         if operazione == "rinomina_chiave" and not (isinstance(voce["proposto"], str) and voce["proposto"]):
             raise ValueError(f"{etichetta}: `proposto` deve essere la nuova chiave (testo non vuoto)")
+        if operazione == "rimuovi_elemento" and not isinstance(voce["proposto"], list):
+            raise ValueError(f"{etichetta}: per `rimuovi_elemento` `proposto` è la lista attesa dopo la rimozione")
+    rinomine = _mappa_rinomine(voci)
+    for (modulo, vecchia), _ in rinomine.items():
+        _, catena = _segui_rinomine(modulo, vecchia, rinomine, ())
+        if catena[-1] in catena[:-1]:
+            raise ValueError(f"catena di rinomine circolare: {' -> '.join(map(repr, catena))}")
+
+
+def _mappa_rinomine(voci: List[Dict[str, Any]]) -> Dict[Tuple[str, str], str]:
+    return {(v["modulo"], v["chiave"]): v["proposto"] for v in voci if v.get("operazione") == "rinomina_chiave"}
+
+
+def _segui_rinomine(modulo: str, chiave: str, rinomine: Dict[Tuple[str, str], str], presenti
+                    ) -> Tuple[Optional[str], List[str]]:
+    """
+    Segue le rinomine A -> B -> C a partire da `chiave`. Restituisce (prima chiave tra `presenti`
+    incontrata dopo `chiave`, oppure None; l'elenco dei nomi toccati dalla catena). La catena si
+    ferma se ritorna su un nome già visto (ciclo): l'ultimo nome dell'elenco è allora ripetuto.
+    """
+    catena = [chiave]
+    while (modulo, catena[-1]) in rinomine:
+        successivo = rinomine[(modulo, catena[-1])]
+        catena.append(successivo)
+        if successivo in catena[:-1]:
+            return None, catena
+        if successivo in presenti:
+            return successivo, catena
+    return None, catena
 
 
 # --- lettura dell'albero -----------------------------------------------------------------
@@ -327,15 +364,61 @@ def _resto_invariato(prima: str, dopo: str, variabile: str, operazione: str, chi
     return None
 
 
+def _radice_come_atteso(prima: str, dopo: str, variabile: str, chiave: str, percorso: List[Tuple[str, Any]],
+                        operazione: str, proposto: Any) -> Optional[str]:
+    """
+    `_resto_invariato` guarda i campi di primo livello e lascia fuori quello toccato. Qui si
+    controlla anche quello: letto prima e dopo come valore, deve differire solo nel punto del
+    percorso (sostituito con `proposto`, o con l'elemento tolto). Dà il motivo della discordanza.
+    Se il campo contiene qualcosa che non è un letterale (un nome come DOOMTROOPER) il confronto
+    non è possibile e la verifica resta quella di `_resto_invariato` (limite documentato nel README).
+    """
+    radice = percorso[0][1]
+    try:
+        vecchio = ast.literal_eval(_trova_valore(_carta(ast.parse(prima), variabile, chiave)[1], radice))
+        nuovo = ast.literal_eval(_trova_valore(_carta(ast.parse(dopo), variabile, chiave)[1], radice))
+    except (ValueError, SyntaxError, _NonTrovato, TypeError):
+        return None
+    atteso = copy.deepcopy(vecchio)
+    try:
+        if len(percorso) == 1:
+            atteso = proposto
+        else:
+            contenitore = atteso
+            for _, parte in percorso[1:-1]:
+                contenitore = contenitore[parte]
+            ultimo = percorso[-1][1]
+            if operazione == "sostituisci":
+                contenitore[ultimo] = proposto
+            else:
+                del contenitore[ultimo]
+    except (KeyError, IndexError, TypeError):
+        return None
+    if not _uguali(nuovo, atteso):
+        return f"dopo la modifica il campo «{radice}» è cambiato anche fuori dal punto indicato"
+    return None
+
+
 # --- una voce ----------------------------------------------------------------------------------
 
+def _nomi_delle_carte(albero: ast.Module, variabile: str) -> List[Any]:
+    """Il campo `nome` di ogni carta del database (per le carte che lo hanno come letterale)."""
+    nomi = []
+    for valore in _trova_nodo_database(albero, variabile).values:
+        nodo = _trova_valore(valore, "nome") if isinstance(valore, ast.Dict) else None
+        if isinstance(nodo, ast.Constant):
+            nomi.append(nodo.value)
+    return nomi
+
+
 def _elabora(testo: str, voce: Dict[str, Any], variabile: str, successive: List[Dict[str, Any]],
-             rinomine: Optional[Dict[str, str]] = None) -> Tuple[str, Any]:
+             rinomine: Optional[Dict[Tuple[str, str], str]] = None,
+             rimozioni: Optional[set] = None) -> Tuple[str, Any]:
     """
     Applica una voce al testo di un database.
-    `rinomine` è {(modulo, vecchia chiave): nuova} delle voci `rinomina_chiave` dell'elenco (di tutto
-    l'elenco, anche le precedenti): serve a riconoscere come già applicata una voce che parla
-    di una carta poi rinominata, quando si riesegue sul repository già corretto.
+    `rinomine` è {(modulo, vecchia chiave): nuova} delle voci `rinomina_chiave` dell'elenco e
+    `rimozioni` l'insieme {(modulo, chiave)} delle voci `rimuovi_carta` (di tutto l'elenco, anche
+    le precedenti): spiegano l'assenza di una carta quando si riesegue sul repository già corretto.
     Returns: ("applicata", testo_nuovo) | ("gia", None) | ("saltata", motivo)
     """
     operazione = voce.get("operazione", "sostituisci")
@@ -350,7 +433,10 @@ def _elabora(testo: str, voce: Dict[str, Any], variabile: str, successive: List[
     if operazione == "rinomina_chiave":
         nuova = voce["proposto"]
         if chiave not in chiavi:
-            return ("gia", None) if nuova in chiavi else ("saltata", "carta non trovata nel database")
+            # già applicata se la carta c'è col nome nuovo, o se questo è a sua volta rinominato (A -> B -> C)
+            if nuova in chiavi or _segui_rinomine(voce["modulo"], nuova, rinomine or {}, chiavi)[0] is not None:
+                return "gia", None
+            return "saltata", "carta non trovata nel database"
         if nuova in chiavi:
             return "saltata", "la nuova chiave esiste già nel database"
         nodo_database = _trova_nodo_database(albero, variabile)
@@ -362,18 +448,24 @@ def _elabora(testo: str, voce: Dict[str, Any], variabile: str, successive: List[
         try:
             nodo_database, nodo_carta = _carta(albero, variabile, chiave)
         except _NonTrovato as errore:
-            # rimuovi_carta: una carta assente a lavoro fatto è «già applicata»
             if operazione == "rimuovi_carta":
+                # Assente a lavoro fatto = «già applicata», ma solo se non c'è più nessuna carta con
+                # quel `nome` sotto un'altra chiave (una chiave scritta male non deve passare per fatta).
+                if voce["attuale"] in _nomi_delle_carte(albero, variabile):
+                    return "saltata", ("la chiave non c'è, ma esiste una carta con `nome` "
+                                       f"{voce['attuale']!r} sotto un'altra chiave: chiave sbagliata?")
                 return "gia", None
-            nuova_chiave = (rinomine or {}).get((voce["modulo"], chiave))
-            if nuova_chiave is not None and nuova_chiave in chiavi:
+            if (voce["modulo"], chiave) in (rimozioni or set()):
+                return "gia", None          # la carta è stata tolta da una voce `rimuovi_carta` dell'elenco
+            trovata, catena = _segui_rinomine(voce["modulo"], chiave, rinomine or {}, chiavi)
+            if trovata is not None:
                 # La carta è stata rinominata: la voce è già applicata solo se lo è sulla chiave nuova.
-                con_chiave_nuova = [{**v, "chiave": nuova_chiave} if (v["modulo"], v["chiave"]) == (voce["modulo"], chiave)
-                                    else v for v in successive]
-                esito, dato = _elabora(testo, {**voce, "chiave": nuova_chiave}, variabile, con_chiave_nuova)
+                con_chiave_nuova = [{**v, "chiave": trovata} if (v["modulo"], v["chiave"]) in
+                                    {(voce["modulo"], nome) for nome in catena} else v for v in successive]
+                esito, dato = _elabora(testo, {**voce, "chiave": trovata}, variabile, con_chiave_nuova)
                 if esito == "gia":
                     return "gia", None
-                return "saltata", (f"la carta è stata rinominata in {nuova_chiave!r} e lì la voce "
+                return "saltata", (f"la carta è stata rinominata in {trovata!r} e lì la voce "
                                    f"non risulta già applicata ({dato if esito == 'saltata' else 'da applicare'})")
             return "saltata", str(errore)
 
@@ -417,10 +509,13 @@ def _elabora(testo: str, voce: Dict[str, Any], variabile: str, successive: List[
                 except _NonTrovato as errore:
                     return "saltata", str(errore)
                 indice = percorso[-1][1]
+                if _uguali(elementi, voce["proposto"]):
+                    return "gia", None              # la lista è già quella attesa dopo la rimozione
                 if indice >= len(elementi) or not _uguali(elementi[indice], voce["attuale"]):
-                    if not any(_uguali(e, voce["attuale"]) for e in elementi):
-                        return "gia", None          # l'elemento non c'è più
-                    return "saltata", f"`attuale` non coincide con l'elemento [{indice}]"
+                    return "saltata", (f"`attuale` non coincide con l'elemento [{indice}] e la lista non è "
+                                       "quella attesa dopo la rimozione (`proposto`)")
+                if not _uguali(elementi[:indice] + elementi[indice + 1:], voce["proposto"]):
+                    return "saltata", "togliendo l'elemento la lista non diventerebbe quella attesa (`proposto`)"
                 nuovo = _togli_elemento(testo, lista, indice)
 
     # --- controlli sul risultato -----------------------------------------------------------
@@ -442,6 +537,9 @@ def _elabora(testo: str, voce: Dict[str, Any], variabile: str, successive: List[
             if not _uguali(_letterale_di(lista_nuova), atteso):
                 return "saltata", "dopo la rimozione la lista non è quella attesa"
         motivo = _resto_invariato(testo, nuovo, variabile, operazione, chiave, campo_radice, chiave_dopo)
+        if not motivo and operazione in ("sostituisci", "rimuovi_elemento"):
+            motivo = _radice_come_atteso(testo, nuovo, variabile, chiave, _percorso(voce["campo"]), operazione,
+                                         voce.get("proposto") if operazione == "sostituisci" else None)
     except _NonTrovato as errore:
         return "saltata", f"dopo la modifica: {errore}"
     if motivo:
@@ -469,7 +567,8 @@ def applica_voci(voci: List[Dict[str, Any]], cartella_database: Path = CARTELLA_
     gia_applicate: List[Dict[str, Any]] = []
     saltate: List[Tuple[Dict[str, Any], str]] = []
 
-    rinomine = {(v["modulo"], v["chiave"]): v["proposto"] for v in voci if v.get("operazione") == "rinomina_chiave"}
+    rinomine = _mappa_rinomine(voci)
+    rimozioni = {(v["modulo"], v["chiave"]) for v in voci if v.get("operazione") == "rimuovi_carta"}
 
     for posizione, voce in enumerate(voci):
         modulo = voce["modulo"]
@@ -481,7 +580,7 @@ def applica_voci(voci: List[Dict[str, Any]], cartella_database: Path = CARTELLA_
             originali[nome_file], con_bom[nome_file] = _legge(cartella_database / nome_file)
             testi[nome_file] = originali[nome_file]
 
-        esito, dato = _elabora(testi[nome_file], voce, variabile, voci[posizione + 1:], rinomine)
+        esito, dato = _elabora(testi[nome_file], voce, variabile, voci[posizione + 1:], rinomine, rimozioni)
         if esito == "applicata":
             testi[nome_file] = dato
             applicate.append(voce)
@@ -525,7 +624,8 @@ def main(argv: List[str] | None = None) -> int:
     print(f"voci lette: {len(voci)}  {verbo}: {len(applicate)}  "
           f"già applicate: {len(gia_applicate)}  saltate: {len(saltate)}")
     for voce, motivo in saltate:
-        print(f"  SALTATA {voce.get('id', '?')} {voce['modulo']}:{voce['chiave']}.{voce['campo']}: {motivo}")
+        dove = voce.get("campo") or voce.get("operazione", "")      # rimuovi_carta e rinomina_chiave non hanno `campo`
+        print(f"  SALTATA {voce.get('id', '?')} {voce['modulo']}:{voce['chiave']}.{dove}: {motivo}")
     return 1 if saltate else 0
 
 

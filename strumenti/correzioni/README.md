@@ -39,16 +39,39 @@ Il campo `operazione` della voce sceglie cosa fare (`sostituisci` se manca):
 | `operazione` | Campi della voce | Effetto |
 |---|---|---|
 | `sostituisci` | `campo`, `attuale`, `proposto` | cambia un valore, anche annidato (`abilita[1].nome`, `stats.valore`); scalare, lista o dizionario di letterali (lista resa su una riga) |
-| `rimuovi_elemento` | `campo` (finisce con `[i]`), `attuale` (l'elemento atteso) | toglie l'elemento `i` della lista, con la sua virgola; se era l'unico resta `[]`; già applicata se l'elemento non c'è più |
-| `rimuovi_carta` | `attuale` (il campo `nome` della carta) | toglie la carta dal database, con la riga vuota che la separava; già applicata se la carta non c'è più |
-| `rinomina_chiave` | `chiave` (vecchia), `proposto` (nuova) | cambia la chiave della carta, restando al suo posto; il campo `nome` interno si cambia con una voce `sostituisci` a parte, che usa la chiave nuova; salta se la nuova esiste già |
+| `rimuovi_elemento` | `campo` (finisce con `[i]`), `attuale` (l'elemento atteso), `proposto` (la LISTA attesa dopo la rimozione) | toglie l'elemento `i` della lista, con la sua virgola; se era l'unico resta `[]`; già applicata solo se la lista è già `proposto`; saltata se `attuale` non coincide e la lista non è `proposto` |
+| `rimuovi_carta` | `attuale` (il campo `nome` della carta) | toglie la carta dal database, con la riga vuota che la separava; già applicata se la chiave non c'è più E nessun'altra carta ha quel `nome` (una chiave scritta male è una discordanza) |
+| `rinomina_chiave` | `chiave` (vecchia), `proposto` (nuova) | cambia la chiave della carta, restando al suo posto; il campo `nome` interno si cambia con una voce `sostituisci` a parte, che usa la chiave nuova; salta se la nuova esiste già; le catene A -> B -> C si seguono per intero (una catena circolare è una voce malformata) |
 
 Controlli in più: dopo ogni voce il resto del database (stesse carte, stesso ordine, stessi
 campi) deve risultare identico all'albero `ast` di prima, tranne la modifica attesa; le
 rimozioni non possono portare via un commento; un percorso o un'operazione non validi fermano
 tutto prima di scrivere (uscita 2). Le voci che seguono una rinomina usano la chiave nuova.
 
-Limiti: nessun inserimento di elementi, campi o carte; i valori da sostituire sono letterali.
+### Cosa si scrive quando alcune voci sono saltate
+
+Una voce saltata non ferma le altre: si segnala (motivo compreso, anche per `rimuovi_carta` e
+`rinomina_chiave`, che non hanno `campo`) e si prosegue; l'uscita è 1. Un file si scrive se almeno una
+sua voce è stata applicata, e contiene SOLO le applicate; un file senza voci applicate non si tocca
+(byte per byte). Solo una voce malformata ferma tutto prima di scrivere (uscita 2).
+
+### «Già applicata»
+
+Serve a rieseguire sul repository già corretto, e non deve coprire gli errori di scrittura. Vale solo se
+lo stato lo dimostra: il valore è `proposto` (o quello di una voce successiva sullo stesso campo), la
+lista è già quella attesa, la carta è assente e nessuna carta ha più quel `nome`, oppure una voce
+`rinomina_chiave` / `rimuovi_carta` dell'elenco spiega l'assenza della chiave (le voci che parlano
+della carta con il nome vecchio si ricontrollano sul nome nuovo, lungo tutta la catena).
+
+Limiti noti:
+- una `rinomina_chiave` con la chiave vecchia scritta male e la nuova già presente risulta «già applicata»
+  (non c'è nulla nello stato che permetta di distinguerla);
+- un refuso in `attuale` di una `rimuovi_elemento` a lavoro già fatto non si vede (la lista è `proposto`):
+  si vede quando la rimozione è ancora da fare (voce saltata);
+- il confronto «cambia solo il punto indicato» sul campo toccato (`abilita[1].nome`: nient'altro dentro
+  `abilita` deve cambiare) richiede che il campo sia fatto di soli letterali; se contiene un nome come
+  `DOOMTROOPER` resta il controllo sugli altri campi della carta;
+- nessun inserimento di elementi, campi o carte; i valori da sostituire sono letterali.
 
 ## File di voci
 
