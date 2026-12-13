@@ -41,6 +41,7 @@ from source.cards.Guerriero import (
     vale_come_doomtrooper
 )
 from source.cards.Equipaggiamento import Equipaggiamento
+from source.cards.regole_associazione import e_personalita, e_nefarita
 from source.cards.Speciale import Speciale
 from source.cards.Fortificazione import Fortificazione
 from source.cards.Missione import Missione
@@ -135,7 +136,7 @@ DISTRIBUZIONE_BASE = {
     'arte': (0.09, 0.14),               # 9-14%
     'reliquia': (0.04, 0.07),           # 4-7%
     'warzone': (0.04, 0.08),            # 4-8%
-    'missione': 2                       # max 2 carte (numero fisso)
+    'missione': 2                       # NON USATO: il numero di Missioni e' scelto a caso tra 2 e 5 in `calcola_distribuzione_carte`
 }
 
 # Ridistribuzione quando Oscura Simmetria e/o Arte non sono utilizzate
@@ -405,6 +406,36 @@ def modificatore_utilizzabile(condizione: Any) -> bool:
     """
     testo_condizione = str(condizione or "").lower()
     return "uso ristretto:" not in testo_condizione or "incrementa con costo:" in testo_condizione
+
+def quantita_consigliata_di_default(guerriero: Any) -> int:
+    """
+    Le copie da inserire per un guerriero senza `quantita_minima_consigliata`, in base al
+    valore (maggiore costo, meno copie). Una Personalita' va sempre in una sola copia,
+    come i guerrieri di valore alto: il confronto era sbagliato (5.1.1) e non scattava mai.
+    """
+    if guerriero.stats.valore >= 10 or e_personalita(guerriero):
+        return 1
+    if 7 <= guerriero.stats.valore < 10:
+        min_val = random.randint(1, 2)
+        return random.randint(min_val, min_val + 2)
+    if 4 <= guerriero.stats.valore < 7:
+        min_val = random.randint(1, 3)
+        return random.randint(min_val, min_val + 2)
+    min_val = random.randint(1, 2)
+    return random.randint(min_val, min_val + 1)
+
+
+def guerriero_del_tipo_dedicato(guerrieri: List[Any], solo_nefarita: bool, solo_personalita: bool) -> bool:
+    """
+    Vero se tra i guerrieri ce n'e' almeno uno del tipo a cui la carta e' dedicata
+    ("Solo Nefarita" / "Solo Personalita"): in tal caso la carta pesa di piu' nel mazzo.
+
+    Il tipo si legge con `e_nefarita` / `e_personalita`, non confrontando `guerriero.tipo`
+    (un enum) con una stringa, che non e' mai vero (5.1.1).
+    """
+    return any((solo_nefarita and e_nefarita(g)) or (solo_personalita and e_personalita(g))
+               for g in guerrieri)
+
 
 # ================================================================================
 # CLASSE PRINCIPALE PER LA CREAZIONE DEL MAZZO
@@ -1261,22 +1292,8 @@ class CreatoreMazzo:
                 # l'euristica sottostante non veniva mai eseguita, e un guerriero con
                 # quantita_minima_consigliata a 0 avrebbe bloccato il ciclo while.
                 if quantita_consigliata < 1:
-                    
-                    if guerriero.stats.valore >= 10 or guerriero.tipo == 'Personalita':                                        
-                        quantita_consigliata = 1             
-                        
-                    elif 7 <= guerriero.stats.valore < 10: # 7 e 8                        
-                        min_val = random.randint(1, 2)                    
-                        quantita_consigliata = random.randint(min_val, min_val + 2)                
+                    quantita_consigliata = quantita_consigliata_di_default(guerriero)
 
-                    elif 4 <= guerriero.stats.valore < 7: # 7 e 8                                
-                        min_val = random.randint(1, 3)
-                        quantita_consigliata = random.randint(min_val, min_val + 2)                                
-
-                    else: 
-                        min_val = random.randint(1, 2)                                    
-                        quantita_consigliata = random.randint(min_val, min_val + 1)                
-                    
                 # Il tetto delle 5 copie è cumulativo sull'intero mazzo: va scalato di quanto
                 # già inserito nelle tornate precedenti del ciclo while.
                 copie_ancora_ammesse = MAX_COPIE_PER_CARTA_MAZZO - quantita_utilizzata[guerriero.nome]
@@ -1468,11 +1485,8 @@ class CreatoreMazzo:
                     solo_nefarita = f"Solo Nefarita" in carta.restrizioni
                     solo_personalita = f"Solo Personalita" in carta.restrizioni
 
-                    if  solo_nefarita or solo_personalita: # or solo_seguace_apostolo:
-                        for guerriero in tutti_guerrieri:
-                            if ( solo_nefarita and guerriero.tipo == 'Nefarita' ) or ( solo_personalita and guerriero.tipo == 'Personalita' ):
-                                fattore_incremento *= 1.5 # aumenta del 50% il fattore di incremento se la carta è dedicata a nefariti
-                                break 
+                    if guerriero_del_tipo_dedicato(tutti_guerrieri, solo_nefarita, solo_personalita):
+                        fattore_incremento *= 1.5 # aumenta del 50% il fattore di incremento se la carta è dedicata a nefariti/personalità e nel mazzo c'è uno di loro
             
             # Usata solo per il bonus di punteggio più sotto, non per bypassare la
             # compatibilità: una carta "Generica" può comunque avere `restrizioni` più

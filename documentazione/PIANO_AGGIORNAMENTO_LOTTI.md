@@ -166,7 +166,7 @@ Nessuna è decisa qui. Per ognuna: la domanda pronta, chi si ferma, chi procede.
 - **Lotto 3**: cercare il nome in tutti i tipi di attivazione, oppure correggere il `tipo` nel database (5.1.15).
 - **Lotto 4**:
   - forma provvisoria di K60 (escludere V 0 dalla formula o V stimato);
-  - 5.1.19, da proporre e non da correggere;
+  - 5.1.19, da proporre e non da correggere; [Superato il 13/12/2026: l'utente conferma che è un difetto da correggere; il 4f richiede Fase A con misura dell'impatto, vedi «Aggiornamenti in corso d'opera», decisione 9.]
   - GUI delle espansioni: scelta multipla che mostra le effettive, oppure scelta singola della più alta;
   - requisito d'espansione di *Golgotha* come dato della carta (campo nuovo) o come regola nel codice.
 - **Lotto 5**: valori nuovi di vocabolario (elenco nel lotto); come escludere *Grande Stratega* e *Famoso Collezionista* (K111).
@@ -290,7 +290,7 @@ Nessuna è decisa qui. Per ognuna: la domanda pronta, chi si ferma, chi procede.
    - **4a**: 5.1.1, 5.1.18, 5.1.14, commento di `DISTRIBUZIONE_BASE` (5.1.22).
    - **4b**: 5.1.13, K60 provvisorio.
    - **4c**: 5.1.25 (espansioni incrementali e carta *Golgotha*).
-   - **4d**: 5.1.19, solo proposta.
+   - **4d**: 5.1.19, solo proposta. [Superato il 13/12/2026: l'utente conferma che è un difetto da correggere; il 4f richiede Fase A con misura dell'impatto, vedi «Aggiornamenti in corso d'opera», decisione 9.]
 2. **Prerequisiti**: Lotto 2 (tipo e keyword «Mortificator», K45, K46).
 3. **File e funzioni**:
    - **5.1.1** — `Creatore_Mazzo.py:1265` (`seleziona_guerrieri`) e `:1473` (`seleziona_carte_supporto`): confrontare con `TipoGuerriero.PERSONALITA`. «Nefarita» non è un valore dell'enum: proporre il confronto sulla keyword «Nefarita», come fa `valuta_restrizioni`.
@@ -306,7 +306,7 @@ Nessuna è decisa qui. Per ognuna: la domanda pronta, chi si ferma, chi procede.
      - da precisare con l'utente: lista vuota (oggi «tutte le carte»); carte con set fuori enum; *Apocalypse* dopo Golgotha;
      - *Golgotha*: requisito d'espansione come dato della carta. È un campo nuovo, da proporre: tocca `Guerriero.to_dict`/`from_dict` (`:556-660`) ed eventualmente l'editor;
      - GUI `source/gui/creatore_gui.py:415-491`: scelta multipla che mostra le effettive, o scelta singola (PySide6). La GUI delle collezioni (`:282-322`) non cambia.
-   - **5.1.19**: solo una relazione dei rami che non leggono `valore_strategico` e `fondamentale` (`:1447-1451`, `:1484`, `:1535-1566`, ramo Fratellanza ×400). Non si scrive finché l'utente non conferma che è un difetto.
+   - **5.1.19**: solo una relazione dei rami che non leggono `valore_strategico` e `fondamentale` (`:1447-1451`, `:1484`, `:1535-1566`, ramo Fratellanza ×400). Non si scrive finché l'utente non conferma che è un difetto. [Superato il 13/12/2026: l'utente conferma che è un difetto da correggere; il 4f richiede Fase A con misura dell'impatto, vedi «Aggiornamenti in corso d'opera», decisione 9.]
 4. **Verifica**:
    - *Avamposto di Marte* con orientamento Capitol ×14, punteggio 61,99 (oggi ×5,6 e 24,8);
    - il +50% «Solo Personalita» scatta; l'euristica delle copie distingue le Personalità;
@@ -633,3 +633,12 @@ Altri percorsi rilevanti:
   - Effetti «scarta carte» da valutare in modo sistematico nei Lotti 9 e 10: le carte con abilità «Scarta Carta» e quelle il cui testo scarta ma la cui abilità ha un altro nome (*Hellblaster*, «Modifica Azione»; *Nave Scout*, *Pipistrello Velenoso*, *Dispositivo di Disturbo*, *Spirito di Nathaniel*, *Pugnale Sacrificale*).
   - *Nimrod MK I* (Inquisition) NON ha «Attacca Due Avversari» e non è stato modificato: bonus incrementale in S («per ogni ulteriore Azione +4»). Candidato del Lotto 6 (bonus condizionati e incrementali). Non è la stessa carta de *Il Cannone Automatico Nimrod* (Base, Capitol, Lancia Razzi): la tabella dell'utente le fondeva. Un test lo tiene fermo.
   - Dalla scansione semantica (`/home/marco/Sviluppo/_misure_mutant/lotto_03d/scansione_semantica.md`): 8 Equipaggiamenti «Assegna Carte» e 7 «Uccide automaticamente» condizionati sono pesati per eccesso rispetto alla descrizione (da vedere nei Lotti 9 e 10).
+- **13/12/2026, Lotto 4a (5.1.1, 5.1.14, 5.1.22):** il confronto del tipo del guerriero passa dalla stringa all'enum tramite `e_personalita` e `e_nefarita` (`regole_associazione.py`, usate anche dalle restrizioni «Solo Personalita» / «Solo Nefarita»); l'euristica delle copie consigliate è in `quantita_consigliata_di_default` e il fattore ×1,5 delle carte dedicate in `guerriero_del_tipo_dedicato` (`Creatore_Mazzo.py`). `Equipaggiamento.modifica_principale_effettuata`: con C = S = 0 la carta è «armatura» se dà un bonus ad A (qualunque tipo), altrimenti «azioni». Il commento di `DISTRIBUZIONE_BASE` per le Missioni dice ora «non usato, 2-5 a caso». Misure: nessuna differenza di potenze e compatibilità; mazzi da 80 cambiati 1/20 (std), 6/20 (solo Warzone), 2/20 (lista di enum); 5.1.1 nessuna differenza. Restano «azioni» le Armature senza bonus numerico (es. Armatura Benedetta, solo immunità). Le 4 Speciali con modificatore 0 (Goffaggine, Bersaglio Errato, Senza Tregua, Impalato) non sono state toccate: punto a parte.
+- **Decisioni dell'utente sulla Fase A del Lotto 4 (13/12/2026):**
+  1. 5.1.18 (4b): orientamento Doomtrooper ×10 invece di ×4, accettato.
+  2. 5.1.14: Klein Helitek Dragonfly, Reaver Trasporto Truppe e Scudo Portatile Potenziato vanno in «armatura» (fatto nel 4a).
+  3. K60 (4c): Mercenario con V stimato 15 (potenza 4,5).
+  4. 5.1.13 (4c): regola dei Mortificator come proposta (keyword «Mortificator»; chiunque attacca, un Doomtrooper non li attacca; Crenshaw Il Redentore non attacca la Fratellanza).
+  5-8. (4d, 4e) come raccomandato: lista vuota di espansioni = tutte, valore sconosciuto = errore, Apocalypse accettata solo come «tutte»; GUI delle espansioni intatta nel 4d (poi scelta singola «espansione più alta»); requisito di Golgotha come campo dato `requisiti_espansione`; K68: gli Apostoli restano seguaci di se stessi tramite `e_seguace_di`, identità dal nome della carta.
+  9. 5.1.19 è un difetto da correggere; il 4f richiede Fase A con misura dell'impatto.
+  10. Crenshaw Il Mortificator è del set Base e Crenshaw Il Redentore del set Mortificator: verificato nel database, entrambi corretti, nessuna modifica.

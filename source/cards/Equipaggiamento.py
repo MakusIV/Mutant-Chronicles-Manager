@@ -190,15 +190,20 @@ class Equipaggiamento:
     
 
     def modifica_principale_effettuata(self) -> str:
+        """
+        La categoria in cui la carta modifica il guerriero: "combattimento", "sparare",
+        "armatura" o "azioni" (usata dal bilanciamento della distribuzione per categoria).
 
-        if self.modificatori_combattimento >= self.modificatori_sparare:
-            return "combattimento"
-        elif self.modificatori_sparare > self.modificatori_combattimento:
-            return "sparare"
-        elif self.e_armatura() and self.modificatori_armatura != 0:
-            return "armatura"
-        else:
-            return "azioni"
+        Con C e S entrambi a 0 la carta non agisce su nessuna delle due: e' "armatura" se
+        da' un bonus all'Armatura (qualunque sia il suo tipo: un veicolo o uno scudo che
+        aumenta A vale come armatura), altrimenti "azioni". Prima si controllava
+        `C >= S` per primo e il caso C = S = 0 finiva sempre in "combattimento" (5.1.14).
+        """
+        c = self.modificatori_combattimento
+        s = self.modificatori_sparare
+        if c == 0 and s == 0:
+            return "armatura" if self.modificatori_armatura != 0 else "azioni"
+        return "combattimento" if c >= s else "sparare"
 
     def puo_essere_assegnato_a_guerriero(self, guerriero: Any) -> Dict[str, Any]:
         """

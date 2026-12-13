@@ -28,6 +28,26 @@ from typing import Any, Dict, List
 from source.cards.Guerriero import Fazione, TipoGuerriero, DOOMTROOPER, vale_come_doomtrooper
 
 
+def e_personalita(guerriero: Any) -> bool:
+    """
+    Vero se il guerriero e' una Personalita'. Basta una delle due dichiarazioni: nel
+    database 27 Personalita' su 29 portano il solo `tipo`, e nessuna la sola keyword.
+
+    `tipo` e' un enum `TipoGuerriero`: confrontarlo con la stringa 'Personalita' non
+    e' mai vero (era il difetto 5.1.1 in `Creatore_Mazzo.py`).
+    """
+    return (guerriero.tipo == TipoGuerriero.PERSONALITA
+            or bool(guerriero.keywords and "Personalita" in guerriero.keywords))
+
+
+def e_nefarita(guerriero: Any) -> bool:
+    """
+    Vero se il guerriero e' un Nefarita. "Nefarita" non e' un valore di `TipoGuerriero`:
+    si dichiara solo con la keyword.
+    """
+    return bool(guerriero.keywords and "Nefarita" in guerriero.keywords)
+
+
 def valuta_restrizioni(restrizioni: List[str], guerriero: Any) -> Dict[str, Any]:
     """
     Valuta una lista di stringhe di restrizione contro un guerriero.
@@ -118,13 +138,12 @@ def valuta_restrizioni(restrizioni: List[str], guerriero: Any) -> Dict[str, Any]
                 risultato["errori"].append("Solo Comandanti")
 
         elif "Solo Nefarit" in restrizione:  # copre "Nefarita" e "Nefariti"
-            if not guerriero.keywords or "Nefarita" not in guerriero.keywords:
+            if not e_nefarita(guerriero):
                 risultato["puo_assegnare"] = False
                 risultato["errori"].append("Solo Nefarita")
 
         elif "Non utilizzabile da Personalita" in restrizione:
-            if (guerriero.tipo == TipoGuerriero.PERSONALITA
-                    or (guerriero.keywords and "Personalita" in guerriero.keywords)):
+            if e_personalita(guerriero):
                 risultato["puo_assegnare"] = False
                 risultato["errori"].append("Non utilizzabile da Personalita")
 
@@ -132,8 +151,7 @@ def valuta_restrizioni(restrizioni: List[str], guerriero: Any) -> Dict[str, Any]
             # Basta una delle due dichiarazioni: nel database 27 Personalita' su
             # 29 portano il solo `tipo`, e nessuna la sola keyword. Pretenderle
             # entrambe lasciava fuori quasi tutte le Personalita' del gioco.
-            if not (guerriero.tipo == TipoGuerriero.PERSONALITA
-                    or (guerriero.keywords and "Personalita" in guerriero.keywords)):
+            if not e_personalita(guerriero):
                 risultato["puo_assegnare"] = False
                 risultato["errori"].append("Solo Personalita")
 
