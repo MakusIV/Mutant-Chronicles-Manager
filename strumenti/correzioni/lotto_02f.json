@@ -1,0 +1,46 @@
+{
+ "voci": [
+  {
+   "id": "L2f-01",
+   "origine": "regola K5 (decisione dell'utente)",
+   "modulo": "Database_Guerriero",
+   "chiave": "Sgt McBride",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Blood Beret"
+   ],
+   "motivo": "«CONSIDERATO UN BLOOD BERET»"
+  },
+  {
+   "id": "L2f-02",
+   "origine": "regola K5 (decisione dell'utente)",
+   "modulo": "Database_Guerriero",
+   "chiave": "Sentinella del Tempio",
+   "campo": "keywords",
+   "attuale": [
+    "Seguace di Ilian"
+   ],
+   "proposto": [
+    "Seguace di Ilian",
+    "Templare"
+   ],
+   "motivo": "«Considerato un Templare»"
+  },
+  {
+   "id": "L2f-03",
+   "origine": "regola K5 (decisione dell'utente)",
+   "modulo": "Database_Guerriero",
+   "chiave": "Cavalleria Aerea",
+   "campo": "keywords",
+   "attuale": [
+    "Aeronave"
+   ],
+   "proposto": [
+    "Aeronave",
+    "Cavalleria Aerea"
+   ],
+   "motivo": "il titolo è il gruppo (regola K5): K28 le dava solo «Aeronave»"
+  }
+ ]
+}

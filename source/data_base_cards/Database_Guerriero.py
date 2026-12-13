@@ -1597,7 +1597,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             }
         ],
         "testo_carta": "PERSONALITÀ. CONSIDERATO UN BLOOD BERET. Quando McBride è in gioco, tutti i Blood Beret, (ma non McBride stesso), guadagnano un +1 in C e S.",
-        "keywords": [],
+        "keywords": ["Blood Beret"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True
@@ -1704,7 +1704,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         },
         "abilita": [],
         "testo_carta": "CONSIDERATO UN'AERONAVE. Può solo attaccare in combattimento a distanza, e non può essere attaccato in Corpo a Corpo. Non può andare in copertura. Armi e carte Equipaggiamento non possono essere giocate sulla Cavalleria Aerea. La Cavalleria Aerea non tiene conto dei bonus delle Fortificazioni.",
-        "keywords": ["Aeronave"],
+        "keywords": ["Aeronave", "Cavalleria Aerea"],
         "restrizioni": ["Non può andare in copertura", "Carte Equipaggiamento non Assegnabili", "Bonus relativi alle Fortificazioni non ricevibile"],
         "stato_gioco": {
             "pronto": True
@@ -3952,7 +3952,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             }
         ],
         "testo_carta": "SEGUACE DI ILIAN. Considerato un Templare. Mentre questa carta è in gioco, tutti i Tuoi Templari sono immuni all'Arte.",
-        "keywords": ["Seguace di Ilian"],
+        "keywords": ["Seguace di Ilian", "Templare"],
         "restrizioni": [],
         "stato_gioco": {
             "pronto": True

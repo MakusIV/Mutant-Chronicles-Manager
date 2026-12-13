@@ -42,12 +42,12 @@ GRUPPI = {
                            "Charles W. Colding", "Generale Costance Romanov"],
     # K21, K27
     "Membro del Clan": ["Membro del Clan", "Sean Gallagher"],
-    # K25, K26
+    # K25, K26 (Blood Beret: Sgt McBride, «considerato un Blood Beret», Lotto 2f)
     "Golden Lion": ["Golden Lion", "Timothy Macguire", "Murdoch"],
-    "Blood Beret": ["Blood Beret"],
+    "Blood Beret": ["Blood Beret", "Sgt McBride"],
     # K28
     "Aeronave": ["Cavalleria Aerea", "Pilota Trevor Bartholomew"],
-    "Cavalleria Aerea": ["Pilota Trevor Bartholomew"],
+    "Cavalleria Aerea": ["Cavalleria Aerea", "Pilota Trevor Bartholomew"],
     # K35-K37
     "Cacciatore": ["Vince Diamond", "Cacciatore", "Coral Beach"],
     "Corazziere": ["Cyril Dent", "Corazziere", "Atilla III"],
@@ -68,15 +68,7 @@ GRUPPI = {
     # K77
     "Pretorian Stalker": ["Pretorian Stalker", "Pretorian Di Behemoth"],
     "Tutore": ["Tutore"],
-    "Templare": ["Templare"],
-}
-
-# Carte che per il loro testo dovrebbero avere la keyword e oggi non ce l'hanno: attendono la decisione
-# dell'utente (Lotto 2f). Sono escluse dal confronto esatto qui sopra e segnalate dai test xfail in fondo.
-IN_ATTESA = {
-    ("Blood Beret", "Sgt McBride"): "«CONSIDERATO UN BLOOD BERET»",
-    ("Templare", "Sentinella del Tempio"): "«Considerato un Templare»",
-    ("Cavalleria Aerea", "Cavalleria Aerea"): "il titolo è il gruppo (regola unica K5); K28 le dà solo «Aeronave»",
+    "Templare": ["Templare", "Sentinella del Tempio"],
 }
 
 CASI = [(gruppo, carta) for gruppo, carte in GRUPPI.items() for carta in carte]
@@ -90,9 +82,7 @@ def test_la_carta_ha_la_keyword_del_suo_gruppo(gruppo, carta):
 @pytest.mark.parametrize("gruppo", sorted(GRUPPI))
 def test_il_gruppo_ha_esattamente_i_suoi_membri(gruppo):
     """Negativo: nessun'altra carta porta la keyword (e nessuna ne ha perso una)."""
-    in_attesa = {c for (g, c) in IN_ATTESA if g == gruppo}
-    # le carte in attesa si segnalano da sole (xfail strict, in fondo): se una prende la keyword, cade quello
-    membri = {c for c, d in GUERRIERI_DATABASE.items() if gruppo in d["keywords"]} - in_attesa
+    membri = {c for c, d in GUERRIERI_DATABASE.items() if gruppo in d["keywords"]}
     assert membri == set(GRUPPI[gruppo]), (
         f"{gruppo}: in più {sorted(membri - set(GRUPPI[gruppo]))}, in meno {sorted(set(GRUPPI[gruppo]) - membri)}")
 
@@ -101,7 +91,7 @@ def test_ogni_gruppo_nel_titolo_ha_la_keyword_con_lo_stesso_nome():
     """I gruppi che compaiono nel titolo di una carta: la carta con quel nome ha la keyword."""
     for gruppo in ("Free Marine", "Sea Lion", "Fanteria", "Ranger Venusiano", "Etoiles Mortant",
                    "Samurai", "Hatamoto", "Porta Stendardo", "Membro del Clan", "Golden Lion",
-                   "Blood Beret", "Cacciatore", "Corazziere", "Mortificator", "Valkiria",
+                   "Blood Beret", "Cavalleria Aerea", "Cacciatore", "Corazziere", "Mortificator", "Valkiria",
                    "Inquisitore", "Arcangelo", "Pretorian Stalker", "Tutore", "Templare",
                    "Figlio di Ilian", "Zenithiano Assassino dell'Anima", "Intruso Callistoniano"):
         assert gruppo in GUERRIERI_DATABASE[gruppo]["keywords"], gruppo
@@ -155,10 +145,3 @@ def test_gli_apostoli_restano_seguaci_di_se_stessi():
 def test_gli_apostoli_hanno_la_keyword_apostolo():
     for carta in APOSTOLI:
         assert GUERRIERI_DATABASE[carta]["keywords"] == ["Apostolo"], carta
-
-
-@pytest.mark.parametrize("gruppo,carta", sorted(IN_ATTESA), ids=[f"{g}-{c}" for g, c in sorted(IN_ATTESA)])
-def test_carte_che_dovrebbero_avere_la_keyword_e_oggi_non_ce_l_hanno(request, gruppo, carta):
-    request.applymarker(pytest.mark.xfail(
-        strict=True, reason=f"Lotto 2f: in attesa di decisione dell'utente ({IN_ATTESA[(gruppo, carta)]})"))
-    assert gruppo in GUERRIERI_DATABASE[carta]["keywords"]
