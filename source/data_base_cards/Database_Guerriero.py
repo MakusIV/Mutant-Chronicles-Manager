@@ -262,7 +262,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         },
         "abilita": [
             {
-                "nome": "Assegna Carte",
+                "nome": "Assegna Carta",
                 "descrizione": "Assegna un guerriero Bauhaus non personalità all'Aiuto di Campo. Questo guerriero ed eventuali copie di questo presenti nella tua squadra guadagnano un +4 in C, S, A e V mentre l'Aiuto di Campo è vivo e nella Squadra.",
                 "tipo": "Carte",
                 "costo_destino": 0,
@@ -363,11 +363,11 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         },
         "abilita": [
             {
-                "nome": "Uccide Automaticamente",
-                "descrizione": "Se ferisce, uccide automaticamente",
+                "nome": "I guerrieri alleati uccidono automaticamente",
+                "descrizione": "Mentre è in gioco, tutti i guerrieri Bauhaus nella tua Squadra con V uguale a 9 o meno, uccidono automaticamente i guerrieri che feriscono",
                 "tipo": "Combattimento", 
                 "costo_destino": 0,
-                "target": "Guerrieri feriti dai guerrieri Bauhaus nella Tua Squadra con V uguale a 9 o meno",
+                "target": "Guerriero",
                 "timing": "Fase Combattimento"
             }
         ],
@@ -663,11 +663,11 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         },
         "abilita": [
             {
-                "nome": "Uccide Automaticamente",
-                "descrizione": "Se ferisce, uccide automaticamente",
+                "nome": "I guerrieri alleati uccidono automaticamente",
+                "descrizione": "Mentre è in gioco, tutti i guerrieri Capitol nella tua Squadra con V uguale a 8 o meno, uccidono automaticamente i guerrieri che feriscono",
                 "tipo": "Combattimento", 
                 "costo_destino": 0,
-                "target": "Guerrieri feriti dai guerrieri Capitol nella tua Squadra con V uguale a 8 o meno",
+                "target": "Guerriero",
                 "timing": "Fase Combattimento"
             }
         ],
@@ -913,7 +913,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         },
         "abilita": [
             {
-                "nome": "Aumenta caratteristiche se equipaggiati con Ticker",
+                "nome": "Aumenta caratteristica",
                 "descrizione": "Aumenta le caratteristiche di Combattimento e Sparare di +1",
                 "tipo": "Modificatore",
                 "costo_destino": 0,
@@ -1361,11 +1361,11 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         },
         "abilita": [
             {
-                "nome": "Converte azioni in azioni di attacco",
-                "descrizione": "Mentre l'Executive è in gioco tu puoi convertire ogni numero di azioni non di attacco in azioni di attacco ma queste devono essere compiute da guerrieri Cybertronic",
-                "tipo": "Modificatore",
+                "nome": "Converte azioni in azioni d'attacco",
+                "descrizione": "Mentre l'Executive è in gioco tu puoi convertire ogni numero di Azioni non di attacco in Azioni d'attacco, ma queste devono essere compiute da guerrieri Cybertronic",
+                "tipo": "Azioni",
                 "costo_destino": 0,
-                "target": "Guerriero",
+                "target": "Guerrieri Cybertronic",
                 "timing": "Sempre"
             }        ],
         "testo_carta": "PERSONALITÀ. LEADER CORPORATIVO. Non può mai prendere parte al combattimento né andare in copertura. Mentre l'Executive è in gioco tu puoi convertire ogni numero di Azioni non di attacco in Azioni d'attacco, ma queste devono essere compiute da guerrieri Cybertronic.",
@@ -1400,12 +1400,12 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             "valore": 20
         },
         "abilita": [{
-                "nome": "Converte Azioni in Azioni d'Attacco",
-                "descrizione": "Mentre il Maresciallo è in gioco tu puoi convertire ogni numero di Azioni non di attacco in Azioni d'attacco",
+                "nome": "Converte azioni in azioni d'attacco",
+                "descrizione": "Mentre il Maresciallo è in gioco tu puoi convertire ogni numero di Azioni non di attacco in Azioni d'attacco, ma queste devono essere compiute da guerrieri Imperiali",
                 "tipo": "Azioni",
                 "costo_destino": 0,
                 "target": "Guerrieri Imperiali",
-                "timing": "Mentre questo guerriero è presente"
+                "timing": "Sempre"
             }],
         "testo_carta": "PERSONALITÀ. LEADER CORPORATIVO. Non può mai prendere parte al combattimento né andare in copertura. Mentre il Maresciallo è in gioco tu puoi convertire ogni numero di Azioni non di attacco in Azioni d'attacco, ma queste devono essere compiute da guerrieri Imperiali.",
         "keywords": ["Leader Corporativo", "Personalita"],
@@ -2238,7 +2238,16 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             "armatura": 0,
             "valore": 20
         },
-        "abilita": [],
+        "abilita": [
+            {
+                "nome": "Converte azioni in azioni d'attacco",
+                "descrizione": "Mentre il Lord è in gioco tu puoi convertire ogni numero di Azioni non di attacco in Azioni d'attacco, ma queste devono essere compiute da guerrieri Mishima",
+                "tipo": "Azioni",
+                "costo_destino": 0,
+                "target": "Guerrieri Mishima",
+                "timing": "Sempre"
+            }
+        ],
         "testo_carta": "PERSONALITÀ. LEADER CORPORATIVO. Non può mai prendere parte al combattimento né andare in copertura. Mentre il Lord è in gioco tu puoi convertire ogni numero di Azioni non di attacco in Azioni d'attacco, ma queste devono essere compiute da guerrieri Mishima.",
         "keywords": ["Leader Corporativo", "Personalita"],
         "restrizioni": ["Non può prendere parte al combattimento", "Non può andare in copertura"],
@@ -2397,7 +2406,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         },
         "abilita": [
             {
-                "nome": "Lancia Arte e/o Incantesimo dell'Arte  specifica",
+                "nome": "Lancia Arte e/o Incantesimo dell'Arte specifica",
                 "descrizione": "Lancia Arte della Cinetica e l'Arte della Manipolazione",
                 "tipo": "Arte",
                 "costo_destino": 0,
@@ -4378,7 +4387,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         },
         "abilita": [
             {
-                "nome": "Guarisce guerriero ferito",
+                "nome": "Guarisce guerriero",
                 "descrizione": "Può curare un Doomtrooper ferito (facendolo tornare sano) al costo di tre azioni. Non può curare un morto.",
                 "tipo": "Guarigione",
                 "costo_destino": 0,
@@ -5910,7 +5919,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         },
         "abilita": [
             {
-                "nome": "Immunità Oscura Simmetria",
+                "nome": "Immune agli effetti dell'Oscura Simmetria",
                 "descrizione": "Immune a tutte le carte dell'Oscura Simmetria",
                 "tipo": "Immunita",
                 "costo_destino": 0,
@@ -5950,11 +5959,11 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         },
         "abilita": [
             {
-                "nome": "Converte azioni in azioni di attacco",
+                "nome": "Converte azioni in azioni d'attacco",
                 "descrizione": "Mentre il Presidente Colding è in gioco tu puoi convertire ogni numero di Azioni non di attacco in Azioni d'attacco, ma queste devono essere compiute da guerrieri Capitol",
-                "tipo": "Modificatore",
+                "tipo": "Azioni",
                 "costo_destino": 0,
-                "target": "Guerriero",
+                "target": "Guerrieri Capitol",
                 "timing": "Sempre"
             }
         ],
@@ -5990,11 +5999,11 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         },
         "abilita": [
             {
-                "nome": "Converte azioni in azioni di attacco",
+                "nome": "Converte azioni in azioni d'attacco",
                 "descrizione": "Mentre il Generale è in gioco tu puoi convertire ogni numero di Azioni non di attacco in Azioni d'attacco, ma queste devono essere compiute da guerrieri Bauhaus",
-                "tipo": "Modificatore",
+                "tipo": "Azioni",
                 "costo_destino": 0,
-                "target": "Guerriero",
+                "target": "Guerrieri Bauhaus",
                 "timing": "Sempre"
             }
         ],

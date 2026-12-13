@@ -25,7 +25,8 @@ python3 strumenti/correzioni/applica_voci.py strumenti/correzioni/lotto_01.json 
     strumenti/correzioni/lotto_01b.json strumenti/correzioni/lotto_01c.json \
     strumenti/correzioni/lotto_02a.json strumenti/correzioni/lotto_02b.json \
     strumenti/correzioni/lotto_02d.json strumenti/correzioni/lotto_02c.json \
-    strumenti/correzioni/lotto_02f.json   # esce 0
+    strumenti/correzioni/lotto_02f.json strumenti/correzioni/lotto_03.json \
+    strumenti/correzioni/lotto_03_tipi.json   # esce 0
 ```
 
 L'ordine del Lotto 2 è a, b, d, c: la `d` rinomina i due Nefariti e la `c` usa i nomi nuovi. Le voci
@@ -90,6 +91,8 @@ Limiti noti:
 | `lotto_02d.json` | Lotto 2d: 5 voci, i due Nefariti rinominati (K70) e la Speciale doppia *Medico Da Campo* tolta (K62). Va prima della `c`. |
 | `lotto_02c.json` | Lotto 2c: 13 voci, abilità e restrizioni (K17, K22, K32-K34, K66, K69, K71, K90, K124). *Il Nefarita Di Semai* col nome nuovo. |
 | `lotto_02f.json` | Lotto 2f: 3 voci, keyword di gruppo decise dall'utente con la regola K5: *Sgt McBride* («Blood Beret»), *Sentinella del Tempio* («Templare»), *Cavalleria Aerea* («Cavalleria Aerea»). Va dopo la `b` (in pratica ultima). |
+| `lotto_03.json` | Lotto 3b: 25 voci, nomi e forme delle abilità dei guerrieri: K7 (*Aiuto Di Campo*), K8 (*Grizzly*), K9 (*Capitano Capitol* e, per lo stesso difetto, *Capitano Bauhaus*: nome, descrizione e bersaglio come il *Capitano Cybertronic*), K15/K16/K44 (i cinque Leader Corporativi: nome «Converte azioni in azioni d'attacco», tipo «Azioni», bersaglio per fazione; *Lord Nozaki* con l'abilità inserita da `inserisci_elemento`), K43, K49, K62. Non contiene K31 (*Wolfbane*) né i nomi «Immunita» di K51-K53 (debiti di pesatura, vedi `test_vocabolario_abilita.py`). |
+| `lotto_03_tipi.json` | Lotto 3b: 24 voci, 5.1.15: `tipo_attivazione` di 23 abilità degli Equipaggiamenti e `tipo_potere` del *Falcone dei Pellegrini* (K144) portati al tipo sotto cui il vocabolario le conosce. |
 
 Le voci `W<nnn>` portano l'indice nel `correzioni_db.json` del wiki (generato il 2026-12-07,
 sola lettura). La `W057` (*Spada Violator*, «IMPERIALE») è scartata: superata dalla `W145`

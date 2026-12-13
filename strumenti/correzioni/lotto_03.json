@@ -1,0 +1,262 @@
+{
+ "voci": [
+  {
+   "id": "L3-K7-01",
+   "origine": "wiki K7",
+   "modulo": "Database_Guerriero",
+   "chiave": "Aiuto Di Campo",
+   "campo": "abilita[0].nome",
+   "attuale": "Assegna Carte",
+   "proposto": "Assegna Carta",
+   "motivo": "nome del vocabolario dei guerrieri, come il Jito"
+  },
+  {
+   "id": "L3-K8-01",
+   "origine": "wiki K8",
+   "modulo": "Database_Guerriero",
+   "chiave": "Carro Armato Grizzly",
+   "campo": "abilita[0].nome",
+   "attuale": "Immunità Oscura Simmetria",
+   "proposto": "Immune agli effetti dell'Oscura Simmetria",
+   "motivo": "«Immune a tutte le carte dell'Oscura Simmetria»: immunità completa, nome del vocabolario"
+  },
+  {
+   "id": "L3-K9-CAP-n",
+   "origine": "wiki K9",
+   "modulo": "Database_Guerriero",
+   "chiave": "Capitano Capitol",
+   "campo": "abilita[0].nome",
+   "attuale": "Uccide Automaticamente",
+   "proposto": "I guerrieri alleati uccidono automaticamente",
+   "motivo": "la carta fa uccidere ai guerrieri della Squadra, non al Capitano: forma del Capitano Cybertronic"
+  },
+  {
+   "id": "L3-K9-CAP-d",
+   "origine": "wiki K9",
+   "modulo": "Database_Guerriero",
+   "chiave": "Capitano Capitol",
+   "campo": "abilita[0].descrizione",
+   "attuale": "Se ferisce, uccide automaticamente",
+   "proposto": "Mentre è in gioco, tutti i guerrieri Capitol nella tua Squadra con V uguale a 8 o meno, uccidono automaticamente i guerrieri che feriscono",
+   "motivo": "testo stampato"
+  },
+  {
+   "id": "L3-K9-CAP-t",
+   "origine": "wiki K9",
+   "modulo": "Database_Guerriero",
+   "chiave": "Capitano Capitol",
+   "campo": "abilita[0].target",
+   "attuale": "Guerrieri feriti dai guerrieri Capitol nella tua Squadra con V uguale a 8 o meno",
+   "proposto": "Guerriero",
+   "motivo": "come il Capitano Cybertronic: la soglia di V sta nella descrizione"
+  },
+  {
+   "id": "L3-K9-BAU-n",
+   "origine": "wiki K9 (stesso difetto, deciso dall'utente)",
+   "modulo": "Database_Guerriero",
+   "chiave": "Capitano Bauhaus",
+   "campo": "abilita[0].nome",
+   "attuale": "Uccide Automaticamente",
+   "proposto": "I guerrieri alleati uccidono automaticamente",
+   "motivo": "la carta fa uccidere ai guerrieri della Squadra, non al Capitano: forma del Capitano Cybertronic"
+  },
+  {
+   "id": "L3-K9-BAU-d",
+   "origine": "wiki K9 (stesso difetto, deciso dall'utente)",
+   "modulo": "Database_Guerriero",
+   "chiave": "Capitano Bauhaus",
+   "campo": "abilita[0].descrizione",
+   "attuale": "Se ferisce, uccide automaticamente",
+   "proposto": "Mentre è in gioco, tutti i guerrieri Bauhaus nella tua Squadra con V uguale a 9 o meno, uccidono automaticamente i guerrieri che feriscono",
+   "motivo": "testo stampato"
+  },
+  {
+   "id": "L3-K9-BAU-t",
+   "origine": "wiki K9 (stesso difetto, deciso dall'utente)",
+   "modulo": "Database_Guerriero",
+   "chiave": "Capitano Bauhaus",
+   "campo": "abilita[0].target",
+   "attuale": "Guerrieri feriti dai guerrieri Bauhaus nella Tua Squadra con V uguale a 9 o meno",
+   "proposto": "Guerriero",
+   "motivo": "come il Capitano Cybertronic: la soglia di V sta nella descrizione"
+  },
+  {
+   "id": "L3-K16-COL-n",
+   "origine": "wiki K16",
+   "modulo": "Database_Guerriero",
+   "chiave": "Charles W. Colding",
+   "campo": "abilita[0].nome",
+   "attuale": "Converte azioni in azioni di attacco",
+   "proposto": "Converte azioni in azioni d'attacco",
+   "motivo": "nome canonico (come stampato e come nel vocabolario)"
+  },
+  {
+   "id": "L3-K16-COL-t",
+   "origine": "wiki K16",
+   "modulo": "Database_Guerriero",
+   "chiave": "Charles W. Colding",
+   "campo": "abilita[0].tipo",
+   "attuale": "Modificatore",
+   "proposto": "Azioni",
+   "motivo": "il vocabolario classifica il nome sotto «azioni»"
+  },
+  {
+   "id": "L3-K16-COL-g",
+   "origine": "wiki K16",
+   "modulo": "Database_Guerriero",
+   "chiave": "Charles W. Colding",
+   "campo": "abilita[0].target",
+   "attuale": "Guerriero",
+   "proposto": "Guerrieri Capitol",
+   "motivo": "la carta limita l'effetto ai guerrieri Capitol"
+  },
+  {
+   "id": "L3-K16-ROM-n",
+   "origine": "wiki K16",
+   "modulo": "Database_Guerriero",
+   "chiave": "Generale Costance Romanov",
+   "campo": "abilita[0].nome",
+   "attuale": "Converte azioni in azioni di attacco",
+   "proposto": "Converte azioni in azioni d'attacco",
+   "motivo": "nome canonico (come stampato e come nel vocabolario)"
+  },
+  {
+   "id": "L3-K16-ROM-t",
+   "origine": "wiki K16",
+   "modulo": "Database_Guerriero",
+   "chiave": "Generale Costance Romanov",
+   "campo": "abilita[0].tipo",
+   "attuale": "Modificatore",
+   "proposto": "Azioni",
+   "motivo": "il vocabolario classifica il nome sotto «azioni»"
+  },
+  {
+   "id": "L3-K16-ROM-g",
+   "origine": "wiki K16",
+   "modulo": "Database_Guerriero",
+   "chiave": "Generale Costance Romanov",
+   "campo": "abilita[0].target",
+   "attuale": "Guerriero",
+   "proposto": "Guerrieri Bauhaus",
+   "motivo": "la carta limita l'effetto ai guerrieri Bauhaus"
+  },
+  {
+   "id": "L3-K44-EXE-n",
+   "origine": "wiki K44",
+   "modulo": "Database_Guerriero",
+   "chiave": "Il Diciannovesimo Executive",
+   "campo": "abilita[0].nome",
+   "attuale": "Converte azioni in azioni di attacco",
+   "proposto": "Converte azioni in azioni d'attacco",
+   "motivo": "nome canonico (come stampato e come nel vocabolario)"
+  },
+  {
+   "id": "L3-K44-EXE-t",
+   "origine": "wiki K44",
+   "modulo": "Database_Guerriero",
+   "chiave": "Il Diciannovesimo Executive",
+   "campo": "abilita[0].tipo",
+   "attuale": "Modificatore",
+   "proposto": "Azioni",
+   "motivo": "il vocabolario classifica il nome sotto «azioni»"
+  },
+  {
+   "id": "L3-K44-EXE-g",
+   "origine": "wiki K44",
+   "modulo": "Database_Guerriero",
+   "chiave": "Il Diciannovesimo Executive",
+   "campo": "abilita[0].target",
+   "attuale": "Guerriero",
+   "proposto": "Guerrieri Cybertronic",
+   "motivo": "la carta limita l'effetto ai guerrieri Cybertronic"
+  },
+  {
+   "id": "L3-K44-EXE-d",
+   "origine": "wiki K44",
+   "modulo": "Database_Guerriero",
+   "chiave": "Il Diciannovesimo Executive",
+   "campo": "abilita[0].descrizione",
+   "attuale": "Mentre l'Executive è in gioco tu puoi convertire ogni numero di azioni non di attacco in azioni di attacco ma queste devono essere compiute da guerrieri Cybertronic",
+   "proposto": "Mentre l'Executive è in gioco tu puoi convertire ogni numero di Azioni non di attacco in Azioni d'attacco, ma queste devono essere compiute da guerrieri Cybertronic",
+   "motivo": "testo come stampato"
+  },
+  {
+   "id": "L3-K15-JOH-n",
+   "origine": "wiki K15",
+   "modulo": "Database_Guerriero",
+   "chiave": "Maresciallo di Campo Johnstone",
+   "campo": "abilita[0].nome",
+   "attuale": "Converte Azioni in Azioni d'Attacco",
+   "proposto": "Converte azioni in azioni d'attacco",
+   "motivo": "forma unica dei cinque Leader Corporativi"
+  },
+  {
+   "id": "L3-K15-JOH-d",
+   "origine": "wiki K15",
+   "modulo": "Database_Guerriero",
+   "chiave": "Maresciallo di Campo Johnstone",
+   "campo": "abilita[0].descrizione",
+   "attuale": "Mentre il Maresciallo è in gioco tu puoi convertire ogni numero di Azioni non di attacco in Azioni d'attacco",
+   "proposto": "Mentre il Maresciallo è in gioco tu puoi convertire ogni numero di Azioni non di attacco in Azioni d'attacco, ma queste devono essere compiute da guerrieri Imperiali",
+   "motivo": "testo completo come stampato"
+  },
+  {
+   "id": "L3-K15-JOH-m",
+   "origine": "wiki K15",
+   "modulo": "Database_Guerriero",
+   "chiave": "Maresciallo di Campo Johnstone",
+   "campo": "abilita[0].timing",
+   "attuale": "Mentre questo guerriero è presente",
+   "proposto": "Sempre",
+   "motivo": "come Colding, Romanov, Executive"
+  },
+  {
+   "id": "L3-K15-NOZ",
+   "origine": "wiki K15",
+   "modulo": "Database_Guerriero",
+   "chiave": "Lord Nozaki",
+   "operazione": "inserisci_elemento",
+   "campo": "abilita[0]",
+   "attuale": [],
+   "proposto": {
+    "nome": "Converte azioni in azioni d'attacco",
+    "descrizione": "Mentre il Lord è in gioco tu puoi convertire ogni numero di Azioni non di attacco in Azioni d'attacco, ma queste devono essere compiute da guerrieri Mishima",
+    "tipo": "Azioni",
+    "costo_destino": 0,
+    "target": "Guerrieri Mishima",
+    "timing": "Sempre"
+   },
+   "motivo": "stessa abilità di Colding, Romanov, Johnstone, Executive (testo stampato identico)"
+  },
+  {
+   "id": "L3-K43-01",
+   "origine": "wiki K43",
+   "modulo": "Database_Guerriero",
+   "chiave": "Contorsionista",
+   "campo": "abilita[0].nome",
+   "attuale": "Aumenta caratteristiche se equipaggiati con Ticker",
+   "proposto": "Aumenta caratteristica",
+   "motivo": "nome del vocabolario; la condizione resta in target e descrizione"
+  },
+  {
+   "id": "L3-K49-01",
+   "origine": "wiki K49",
+   "modulo": "Database_Guerriero",
+   "chiave": "Mortificator",
+   "campo": "abilita[0].nome",
+   "attuale": "Lancia Arte e/o Incantesimo dell'Arte  specifica",
+   "proposto": "Lancia Arte e/o Incantesimo dell'Arte specifica",
+   "motivo": "due spazi nel nome"
+  },
+  {
+   "id": "L3-K62-01",
+   "origine": "wiki K62",
+   "modulo": "Database_Guerriero",
+   "chiave": "Medico Da Campo",
+   "campo": "abilita[0].nome",
+   "attuale": "Guarisce guerriero ferito",
+   "proposto": "Guarisce guerriero",
+   "motivo": "nome già nel vocabolario degli Equipaggiamenti, ora anche in quello dei guerrieri"
+  }
+ ]
+}

@@ -193,7 +193,7 @@ DATABASE_EQUIPAGGIAMENTO = {
                 "nome": "Modifica Stato",
                 "descrizione": "Scarta quest'Arma dopo averla usata. Se l'avversario non è stato ucciso, subisce un -1 in V ogni Turno, a meno che il giocatore spenda 3D ogni Turno. Se la V del guerriero diventa zero, viene scartata la sua carta",
                 "costo_attivazione": 0,
-                "tipo_attivazione": "Modificatore",
+                "tipo_attivazione": "Azioni",
                 "limitazioni": ["Si scarta dopo l'uso"]
             }
         ],
@@ -450,7 +450,7 @@ DATABASE_EQUIPAGGIAMENTO = {
                 "nome": "Modifica Stato",
                 "descrizione": "I guerrieri uccisi con il Shrieketh diventano Eretici sotto il Tuo controllo. Il guerriero morto è scartato. Puoi esaminare la Tua Collezione, prendere un Eretico e metterlo direttamente nel Tuo Schieramento. Se non hai una carta Eretico per rappresentarlo perdi questa possibilità",
                 "costo_attivazione": 0,
-                "tipo_attivazione": "Modificatore",
+                "tipo_attivazione": "Azioni",
                 "limitazioni": ["Richiede una carta Eretico nella collezione"]
             }
         ],
@@ -578,7 +578,7 @@ DATABASE_EQUIPAGGIAMENTO = {
                 "nome": "Modifica Azione",
                 "descrizione": "Il guerriero può evadere ogni combattimento Corpo a Corpo spendendo 5D. Ogni volta che il guerriero usa il Purple Shark in un combattimento, lancia una moneta. Se il risultato è testa il guerriero è ferito e la carta Purple Shark è scartata",
                 "costo_attivazione": 5,
-                "tipo_attivazione": "Modificatore",
+                "tipo_attivazione": "Azioni",
                 "limitazioni": ["Rischio di essere ferito e perdere la carta"]
             }
         ],
@@ -656,7 +656,7 @@ DATABASE_EQUIPAGGIAMENTO = {
                 "nome": "Modifica Azione",
                 "descrizione": "Un guerriero può attaccare usando due Pistole",
                 "costo_attivazione": 0,
-                "tipo_attivazione": "Modificatore",
+                "tipo_attivazione": "Azioni",
                 "limitazioni": []
             }
         ],
@@ -769,7 +769,7 @@ DATABASE_EQUIPAGGIAMENTO = {
                 "nome": "Modifica Azione",
                 "descrizione": "Un guerriero può detonare un Fumogeno scartando questa carta. Il guerriero può ritirarsi da un combattimento prima che questo abbia inizio, ponendo fine all'Azione d'Attacco dell'avversario",
                 "costo_attivazione": 0,
-                "tipo_attivazione": "Modificatore",
+                "tipo_attivazione": "Azioni",
                 "limitazioni": ["Si scarta dopo l'uso"]
             }
         ],
@@ -1003,7 +1003,7 @@ DATABASE_EQUIPAGGIAMENTO = {
                 "nome": "Modifica Azione",
                 "descrizione": "Questa conversione ti permette di utilizzare un'Arma da fuoco anche nei combattimenti Corpo a Corpo",
                 "costo_attivazione": 0,
-                "tipo_attivazione": "Modificatore",
+                "tipo_attivazione": "Azioni",
                 "limitazioni": []
             }
         ],
@@ -1158,7 +1158,7 @@ DATABASE_EQUIPAGGIAMENTO = {
                 "nome": "Modifica Azione",
                 "descrizione": "Se questo guerriero è attaccato, può immediatamente Andare in Copertura. Gira la carta del guerriero a faccia in giù",
                 "costo_attivazione": 0,
-                "tipo_attivazione": "Modificatore",
+                "tipo_attivazione": "Azioni",
                 "limitazioni": []
             }
         ],
@@ -1201,7 +1201,7 @@ DATABASE_EQUIPAGGIAMENTO = {
                 "nome": "Modifica Azione",
                 "descrizione": "Si possono utilizzare due Pistole contemporaneamente",
                 "costo_attivazione": 0,
-                "tipo_attivazione": "Modificatore",
+                "tipo_attivazione": "Azioni",
                 "limitazioni": []
             }
         ],
@@ -1445,7 +1445,7 @@ DATABASE_EQUIPAGGIAMENTO = {
                 "nome": "Modifica Azione",
                 "descrizione": "Può Attaccare due avversari diversi nella stessa Azione. Gli Attacchi sono condotti separatamente. Annuncia entrambi gli attacchi, prima di risolvere il primo. Qualsiasi modificatore giocato per il primo combattimento, vale anche per il secondo. Altri modificatori possono essere aggiunti nel secondo combattimento.",
                 "costo_attivazione": 0,
-                "tipo_attivazione": "Modificatore",
+                "tipo_attivazione": "Azioni",
                 "limitazioni": []
             }
         ],
@@ -1539,7 +1539,7 @@ DATABASE_EQUIPAGGIAMENTO = {
                 "nome": "Modifica Azione",
                 "descrizione": "Spendendo un'Azione, puoi scartare una Fortificazione in gioco",
                 "costo_attivazione": 1,
-                "tipo_attivazione": "Modificatore",
+                "tipo_attivazione": "Azioni",
                 "limitazioni": []
             }
         ],
@@ -1960,7 +1960,7 @@ DATABASE_EQUIPAGGIAMENTO = {
                 "nome": "Incrementa Azioni",
                 "descrizione": "Questo guerriero può compiere un'Azione extra (compreso l'Attacco), durante ogni Tuo turno.",
                 "costo_attivazione": 0,
-                "tipo_attivazione": "Modificatore",
+                "tipo_attivazione": "Azioni",
                 "limitazioni": []
             }
         ],
@@ -2124,7 +2124,7 @@ DATABASE_EQUIPAGGIAMENTO = {
                 "nome": "Modifica Stato",
                 "descrizione": "I Doomtrooper feriti dall'Arma d'ora in poi sono considerati Eretici, perdono ogni Legame e non sono più Doomtrooper. Essi possono Attaccare (ed essere Attaccati da) qualsiasi guerriero e possono ricevere i DONI DELL'OSCURA SIMMETRIA. Armi legate ad un'ICONA specifica sono scartate.",
                 "costo_attivazione": 0,
-                "tipo_attivazione": "Modificatore",
+                "tipo_attivazione": "Azioni",
                 "limitazioni": []
             }
         ],
@@ -2174,7 +2174,7 @@ DATABASE_EQUIPAGGIAMENTO = {
                 "nome": "Modifica Azione",
                 "descrizione": "Quando utilizzi l'Icarus non si possono usare altre Armi.",
                 "costo_attivazione": 0,
-                "tipo_attivazione": "Modificatore",
+                "tipo_attivazione": "Azioni",
                 "limitazioni": ["Non si possono usare altre Armi"]
             }
         ],
@@ -2460,7 +2460,7 @@ DATABASE_EQUIPAGGIAMENTO = {
                 "nome": "Modifica Azione",
                 "descrizione": "Un guerriero può avere solo un Elmetto Comando. Questo guerriero può fare, ogni turno, un'azione extra di combattimento.",
                 "costo_attivazione": 0,
-                "tipo_attivazione": "Modificatore",
+                "tipo_attivazione": "Azioni",
                 "limitazioni": ["Un guerriero può avere solo un Elmetto Comando"]
             }
         ],
@@ -2503,7 +2503,7 @@ DATABASE_EQUIPAGGIAMENTO = {
                 "nome": "Modifica Azione",
                 "descrizione": "Un guerriero può avere solo un Computer Tattico. Questo guerriero può cambiare, una volta, la tattica di combattimento durante ogni fase di combattimento a cui partecipa.",
                 "costo_attivazione": 0,
-                "tipo_attivazione": "Modificatore",
+                "tipo_attivazione": "Azioni",
                 "limitazioni": ["Un guerriero può avere solo un Computer Tattico", "Solo una volta per fase di combattimento"]
             }
         ],
@@ -2624,7 +2624,7 @@ DATABASE_EQUIPAGGIAMENTO = {
                 "nome": "Modifica Azione",
                 "descrizione": "Il guerriero non può utilizzare altre carte Equipaggiamento mentre utilizza il Furga ma attacca sempre per primo nelle sparatorie (S). Se l'avversario sopravvive potrà rispondere al fuoco.",
                 "costo_attivazione": 0,
-                "tipo_attivazione": "Modificatore",
+                "tipo_attivazione": "Azioni",
                 "limitazioni": ["Non può utilizzare altre carte Equipaggiamento"]
             }
         ],
@@ -2753,7 +2753,7 @@ DATABASE_EQUIPAGGIAMENTO = {
                 "nome": "Attacca sempre per primo",
                 "descrizione": "Il guerriero non può utilizzare carte Equipaggiamento quando utilizza il Dragonfish. Questo guerriero attacca sempre per primo, se l'avversario sopravvive può rispondere all'Attacco. Avversari feriti dal Dragonfish sono automaticamente uccisi.",
                 "costo_attivazione": 0,
-                "tipo_attivazione": "Modificatore",
+                "tipo_attivazione": "Azioni",
                 "limitazioni": ["Non può utilizzare altre carte Equipaggiamento"]
             },
             {
@@ -3017,7 +3017,7 @@ DATABASE_EQUIPAGGIAMENTO = {
                 "nome": "Modifica Stato",
                 "descrizione": "Se il guerriero che possiede quest'arma viene ucciso o scartato mescola il META CANNON nel tuo mazzo di carte da pescare. Se il guerriero è invece permanentemente rimosso dal gioco, il Meta Cannon viene posto nella pila delle carte scartate.",
                 "costo_attivazione": 0,
-                "tipo_attivazione": "Modificatore",
+                "tipo_attivazione": "Azioni",
                 "limitazioni": []
             }
         ],
@@ -3060,7 +3060,7 @@ DATABASE_EQUIPAGGIAMENTO = {
                 "nome": "Attacca sempre per primo",
                 "descrizione": "Il guerriero non può usare altre carte equipaggiamento mentre utilizza il B52 ma attacca sempre per primo negli scontri a fuoco (S).",
                 "costo_attivazione": 0,
-                "tipo_attivazione": "Modificatore",
+                "tipo_attivazione": "Azioni",
                 "limitazioni": ["Non può usare altre carte equipaggiamento"]
             }
         ],
@@ -3103,7 +3103,7 @@ DATABASE_EQUIPAGGIAMENTO = {
                 "nome": "Modifica Azione",
                 "descrizione": "Guerrieri che utilizzano il Jet Pack non possono utilizzare altre carte equipaggiamento e non usufruscono dei bonus delle fortificazioni. I guerrieri avversari non ricevono i bonus positivi dei WARZONE.",
                 "costo_attivazione": 0,
-                "tipo_attivazione": "Modificatore",
+                "tipo_attivazione": "Azioni",
                 "limitazioni": ["Non può utilizzare altre carte equipaggiamento", "Non usufruscono dei bonus delle fortificazioni"]
             }
         ],
@@ -4822,7 +4822,7 @@ DATABASE_EQUIPAGGIAMENTO = {
                 "nome": "Modifica Azione",
                 "descrizione": "Il guerriero può attaccare due avversari in un'azione; il Maestro deve scegliere due bersagli prima che il combattimento inizi, e lo stesso guerriero può essere attaccato due volte. Guadagna un +3 in S per ogni Attacco, trattato individualmente",
                 "costo_attivazione": 0,
-                "tipo_attivazione": "Combattimento",
+                "tipo_attivazione": "Azioni",
                 "limitazioni": []
             }
         ],
@@ -4964,7 +4964,7 @@ DATABASE_EQUIPAGGIAMENTO = {
                 "nome": "Guarisce Guerriero",
                 "descrizione": "Metti tre Segnalini sulla Pistola quando la giochi. Può curare un qualsiasi altro guerriero al costo di un'Azione. Togli un Segnalino per ogni guarigione. Scarta la carta quando non ha più Segnalini. I Doomtrooper non possono curare guerrieri dell'Oscura Legione e viceversa.",
                 "costo_attivazione": 0,
-                "tipo_attivazione": "Azione",
+                "tipo_attivazione": "Guarigione",
                 "limitazioni": ["I Doomtrooper non possono curare guerrieri dell'Oscura Legione e viceversa"]
             }
         ],
@@ -5061,7 +5061,7 @@ DATABASE_EQUIPAGGIAMENTO = {
                 "nome": "Aumenta Effetto",
                 "descrizione": "Se il guerriero spende un'Azione per prendere la mira immediatamente prima dell'Azione di Attacco, guadagna un ulteriore +4 in S per quel combattimento",
                 "costo_attivazione": 0,
-                "tipo_attivazione": "Azione",
+                "tipo_attivazione": "Modificatore",
                 "limitazioni": ["Deve prendere la mira immediatamente prima dell'Azione di Attacco"]
             }
         ],

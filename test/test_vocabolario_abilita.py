@@ -22,8 +22,11 @@ import collections
 import pytest
 
 from source.data_base_cards.Database_Equipaggiamento import DATABASE_EQUIPAGGIAMENTO
+from source.data_base_cards.Database_Guerriero import GUERRIERI_DATABASE
 from source.data_base_cards.Database_Reliquia import DATABASE_RELIQUIE
-from source.logic.vocabolario_potenza import VOCABOLARIO_EQUIPAGGIAMENTO, VOCABOLARIO_RELIQUIA
+from source.logic.vocabolario_potenza import (
+    VOCABOLARIO_EQUIPAGGIAMENTO, VOCABOLARIO_GUERRIERO, VOCABOLARIO_RELIQUIA, applica_bonus_abilita,
+)
 
 
 def _vocabolario_del_blocco(vocabolario):
@@ -242,6 +245,110 @@ def test_requisiti_speciali_delle_reliquie_resta_vuoto():
     assert not popolati, (
         "queste Reliquie ora dichiarano `requisiti_speciali`, la cui logica non è mai "
         f"stata esercitata: {sorted(popolati)}")
+
+
+# --------------------------------------------------------------------------
+# Guerriero: `abilita` (Lotto 3b)
+# --------------------------------------------------------------------------
+
+# DEBITI DI PESATURA, non «abilità ignorate». Richiesta dell'utente (13/12/2026): le
+# caratteristiche delle carte che non sono C, S, A (permessi, effetti di gruppo, abilità non
+# registrate) devono essere considerate e pesate nella selezione delle carte al pari della
+# potenza. Ogni voce qui sotto è un'abilità che oggi NON pesa (il nome non è nel vocabolario dei
+# guerrieri, o il suo effetto non è modellato) e porta il lotto che la chiude: finché non è
+# chiusa, la carta vale nella selezione meno di quanto dovrebbe. Non si aggiunge un moltiplicatore
+# per far tornare il test: si chiude il debito nel lotto indicato (o si decide, dove c'è scritto
+# «da decidere») e si toglie la voce, perché il test sentinella la segnala appena la voce pesa.
+# Chiave: (carta, nome dell'abilità) come nel database.
+ABILITA_GUERRIERI_SENZA_PUNTEGGIO: dict[tuple[str, str], str] = {
+    ("Laura Vestale Benedetta", "Immunita"):
+        "Lotto 8: nome e contenuto delle immunità (K52); l'immunità è delle Valkirie, non sua",
+    ("L'Arcinquisitore Nikodemus", "Immunita"):
+        "Lotto 8: nome e contenuto delle immunità (K53); immunità completa",
+    ("Cardinale Durand", "Immunita"):
+        "Lotto 9 (K51): la carta non dà immunità, la toglie; l'abilità va riscritta, non rinominata",
+    ("Valpurgius", "Assegna Carte"):
+        "Lotto 9 (K73): permesso sui Doni di un Apostolo non modellato; nome da decidere",
+    ("Alakhai Il Furbo", "Assegna Carte"):
+        "Lotto 9 (K73): riceve i Doni di ogni Apostolo, non modellato",
+    ("Billy", "Riceve Doni Apostoli"):
+        "Lotto 9 (K67, K73): tipo «Dono degli Apostoli», letto da Oscura_Simmetria.py, non pesa nella potenza",
+    ("Cacciatore Oscuro", "Ataccabile solo dalla Fratellanza"):
+        "Lotto 10 (K78): abilità da riscrivere (il -3 in A non è registrato)",
+    ("Semai-Signore dell'Odio", "Combattimento tra Doomtrooper"):
+        "Lotto 10 (K68): effetto degli Apostoli non modellato",
+    ("Cardinale Dominic", "Modifica Azione"):
+        "Lotto 12 (K54, facoltativo): obbligo di scegliere l'avversario",
+    ("Lane Chung", "Modifica Azione"):
+        "Lotto 12 (5.3): obbligo di annuncio dell'attacco",
+    ("Pam Afton", "Sinergia con Lane Chung"):
+        "Lotto 12 (5.3): legame fra due carte, senza voce nel catalogo",
+    ("L'Innominabile", "Uccisione Automatica dei Feriti"):
+        "Lotto 12 (5.3): Non-Combattente a potenza 0, il valore sta nell'effetto",
+    ("Cavalleria Leggera Wolfbane", "Decrementa caratteristiche"):
+        "da decidere (K31): il malus è sugli avversari, rinominarla «Aumenta caratteristica» lo nasconderebbe",
+    ("Nicholai", "Lancia Incantesimi di Combattimento Personale"):
+        "da decidere: nome fuori catalogo (K47/K50 trattano solo la keyword)",
+}
+
+
+def _abilita_dei_guerrieri():
+    for carta, dati in GUERRIERI_DATABASE.items():
+        for i, abilita in enumerate(dati.get("abilita") or []):
+            yield carta, i, abilita.get("tipo", ""), abilita.get("nome", "")
+
+
+def _pesa(vocabolario, tipo, nome):
+    return applica_bonus_abilita(1.0, str(tipo), str(nome), vocabolario) != 1.0
+
+
+def test_ogni_abilita_dei_guerrieri_e_classificata():
+    """Pesa nella potenza CON IL SUO TIPO, oppure è un debito dichiarato con il lotto che lo chiude."""
+    fuori = [f"{carta} [{i}] tipo {tipo!r} nome {nome!r}"
+             for carta, i, tipo, nome in _abilita_dei_guerrieri()
+             if not _pesa(VOCABOLARIO_GUERRIERO, tipo, nome) and (carta, nome) not in ABILITA_GUERRIERI_SENZA_PUNTEGGIO]
+    assert not fuori, ("abilità dei guerrieri che non pesano e non sono dichiarate fra i debiti di pesatura:\n  "
+                       + "\n  ".join(fuori))
+
+
+@pytest.mark.parametrize("chiave,causa", sorted(ABILITA_GUERRIERI_SENZA_PUNTEGGIO.items()))
+def test_i_debiti_di_pesatura_dei_guerrieri_sono_ancora_tali(chiave, causa):
+    """Sentinella: quando un debito si chiude (il nome pesa, o l'abilità sparisce) la voce va tolta."""
+    carta, nome = chiave
+    presenti = [(t, n) for c, _, t, n in _abilita_dei_guerrieri() if c == carta and n == nome]
+    assert presenti, f"{carta}: «{nome}» non compare più nel database. Togli la voce ({causa})."
+    assert not any(_pesa(VOCABOLARIO_GUERRIERO, t, n) for t, n in presenti), (
+        f"{carta}: «{nome}» ora pesa nella potenza. Togli la voce dall'elenco ({causa}).")
+
+
+# --------------------------------------------------------------------------
+# Ogni abilità pesa con il PROPRIO tipo (5.1.15)
+# --------------------------------------------------------------------------
+
+
+def test_ogni_abilita_degli_equipaggiamenti_pesa_con_il_proprio_tipo():
+    """
+    `test_ogni_abilita_speciale_e_classificata` confronta solo il NOME, sotto qualunque tipo: non vede
+    un nome riconosciuto sotto un altro tipo (23 abilità prima del Lotto 3: «Modifica Azione» come
+    Modificatore, «Guarisce Guerriero» come Azione, ...), che invece non pesava.
+    """
+    fuori = []
+    for carta, dati in DATABASE_EQUIPAGGIAMENTO.items():
+        for i, a in enumerate(dati.get("abilita_speciali") or []):
+            nome = str(a.get("nome", "")).lower().strip()
+            if nome not in ABILITA_SENZA_PUNTEGGIO and not _pesa(VOCABOLARIO_EQUIPAGGIAMENTO, a.get("tipo_attivazione", ""), nome):
+                fuori.append(f"{carta} [{i}] tipo {a.get('tipo_attivazione')!r} nome {a.get('nome')!r}")
+    assert not fuori, "abilità che non pesano con il proprio tipo:\n  " + "\n  ".join(fuori)
+
+
+def test_ogni_potere_delle_reliquie_pesa_con_il_proprio_tipo():
+    fuori = []
+    for carta, dati in DATABASE_RELIQUIE.items():
+        for i, p in enumerate(dati.get("poteri") or []):
+            nome = str(p.get("nome", "")).lower().strip()
+            if nome not in POTERI_SENZA_PUNTEGGIO and not _pesa(VOCABOLARIO_RELIQUIA, p.get("tipo_potere", ""), nome):
+                fuori.append(f"{carta} [{i}] tipo {p.get('tipo_potere')!r} nome {p.get('nome')!r}")
+    assert not fuori, "poteri che non pesano con il proprio tipo:\n  " + "\n  ".join(fuori)
 
 
 # --------------------------------------------------------------------------

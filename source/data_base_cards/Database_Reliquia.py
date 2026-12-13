@@ -742,7 +742,7 @@ DATABASE_RELIQUIE = {
             {
                 "nome": "Lancia Arte",
                 "descrizione": "Il Falcone può conservare un incantesimo dell'Arte. Metti un qualsiasi incantesimo a faccia in giù sotto il Falcone. Il guerriero non ha bisogno di essere un Maestro in quell'Arte. Egli potrà lanciare l'incantesimo in ogni momento. L'incantesimo rimane con il Falcone dopo essere stato lanciato. Potrà essere lanciato nuovamente, ma una sola volta tra una Fase Pescare e l'altra",
-                "tipo_potere": "Carte",
+                "tipo_potere": "Arte",
                 "costo_attivazione": 0,
                 "tipo_attivazione": "Automatico",
                 "limitazioni": [

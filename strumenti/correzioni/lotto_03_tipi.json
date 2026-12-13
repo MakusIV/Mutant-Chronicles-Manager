@@ -1,0 +1,244 @@
+{
+ "voci": [
+  {
+   "id": "L3-T-01",
+   "origine": "wiki 5.1.15",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Granata Batteriologica",
+   "campo": "abilita_speciali[0].tipo_attivazione",
+   "attuale": "Modificatore",
+   "proposto": "Azioni",
+   "motivo": "«Modifica Stato» e' nel vocabolario sotto «azioni»"
+  },
+  {
+   "id": "L3-T-02",
+   "origine": "wiki 5.1.15",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Shrieketh",
+   "campo": "abilita_speciali[0].tipo_attivazione",
+   "attuale": "Modificatore",
+   "proposto": "Azioni",
+   "motivo": "«Modifica Stato» e' nel vocabolario sotto «azioni»"
+  },
+  {
+   "id": "L3-T-03",
+   "origine": "wiki 5.1.15",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Purple Shark",
+   "campo": "abilita_speciali[0].tipo_attivazione",
+   "attuale": "Modificatore",
+   "proposto": "Azioni",
+   "motivo": "«Modifica Azione» e' nel vocabolario sotto «azioni»"
+  },
+  {
+   "id": "L3-T-04",
+   "origine": "wiki 5.1.15",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Sherman.74 Modello 13 Bolter",
+   "campo": "abilita_speciali[0].tipo_attivazione",
+   "attuale": "Modificatore",
+   "proposto": "Azioni",
+   "motivo": "«Modifica Azione» e' nel vocabolario sotto «azioni»"
+  },
+  {
+   "id": "L3-T-05",
+   "origine": "wiki 5.1.15",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Fumogeno",
+   "campo": "abilita_speciali[0].tipo_attivazione",
+   "attuale": "Modificatore",
+   "proposto": "Azioni",
+   "motivo": "«Modifica Azione» e' nel vocabolario sotto «azioni»"
+  },
+  {
+   "id": "L3-T-06",
+   "origine": "wiki 5.1.15",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Baionetta",
+   "campo": "abilita_speciali[0].tipo_attivazione",
+   "attuale": "Modificatore",
+   "proposto": "Azioni",
+   "motivo": "«Modifica Azione» e' nel vocabolario sotto «azioni»"
+  },
+  {
+   "id": "L3-T-07",
+   "origine": "wiki 5.1.15",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Psycoscanner",
+   "campo": "abilita_speciali[0].tipo_attivazione",
+   "attuale": "Modificatore",
+   "proposto": "Azioni",
+   "motivo": "«Modifica Azione» e' nel vocabolario sotto «azioni»"
+  },
+  {
+   "id": "L3-T-08",
+   "origine": "wiki 5.1.15",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Pistola Punisher",
+   "campo": "abilita_speciali[0].tipo_attivazione",
+   "attuale": "Modificatore",
+   "proposto": "Azioni",
+   "motivo": "«Modifica Azione» e' nel vocabolario sotto «azioni»"
+  },
+  {
+   "id": "L3-T-09",
+   "origine": "wiki 5.1.15",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "AG-17 Panzer_Knacker",
+   "campo": "abilita_speciali[0].tipo_attivazione",
+   "attuale": "Modificatore",
+   "proposto": "Azioni",
+   "motivo": "«Modifica Azione» e' nel vocabolario sotto «azioni»"
+  },
+  {
+   "id": "L3-T-10",
+   "origine": "wiki 5.1.15",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Hellblaster",
+   "campo": "abilita_speciali[1].tipo_attivazione",
+   "attuale": "Modificatore",
+   "proposto": "Azioni",
+   "motivo": "«Modifica Azione» e' nel vocabolario sotto «azioni»"
+  },
+  {
+   "id": "L3-T-11",
+   "origine": "wiki 5.1.15",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Libro della Legge",
+   "campo": "abilita_speciali[0].tipo_attivazione",
+   "attuale": "Modificatore",
+   "proposto": "Azioni",
+   "motivo": "«Incrementa Azioni» e' nel vocabolario sotto «azioni»"
+  },
+  {
+   "id": "L3-T-12",
+   "origine": "wiki 5.1.15",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Proiettili di Tenebra",
+   "campo": "abilita_speciali[0].tipo_attivazione",
+   "attuale": "Modificatore",
+   "proposto": "Azioni",
+   "motivo": "«Modifica Stato» e' nel vocabolario sotto «azioni»"
+  },
+  {
+   "id": "L3-T-13",
+   "origine": "wiki 5.1.15",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Icarus",
+   "campo": "abilita_speciali[0].tipo_attivazione",
+   "attuale": "Modificatore",
+   "proposto": "Azioni",
+   "motivo": "«Modifica Azione» e' nel vocabolario sotto «azioni»"
+  },
+  {
+   "id": "L3-T-14",
+   "origine": "wiki 5.1.15",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Elmetto Comando",
+   "campo": "abilita_speciali[0].tipo_attivazione",
+   "attuale": "Modificatore",
+   "proposto": "Azioni",
+   "motivo": "«Modifica Azione» e' nel vocabolario sotto «azioni»"
+  },
+  {
+   "id": "L3-T-15",
+   "origine": "wiki 5.1.15",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Computer Tattico",
+   "campo": "abilita_speciali[0].tipo_attivazione",
+   "attuale": "Modificatore",
+   "proposto": "Azioni",
+   "motivo": "«Modifica Azione» e' nel vocabolario sotto «azioni»"
+  },
+  {
+   "id": "L3-T-16",
+   "origine": "wiki 5.1.15",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Furga 750",
+   "campo": "abilita_speciali[0].tipo_attivazione",
+   "attuale": "Modificatore",
+   "proposto": "Azioni",
+   "motivo": "«Modifica Azione» e' nel vocabolario sotto «azioni»"
+  },
+  {
+   "id": "L3-T-17",
+   "origine": "wiki 5.1.15",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Dragonfish",
+   "campo": "abilita_speciali[0].tipo_attivazione",
+   "attuale": "Modificatore",
+   "proposto": "Azioni",
+   "motivo": "«Attacca sempre per primo» e' nel vocabolario sotto «azioni»"
+  },
+  {
+   "id": "L3-T-18",
+   "origine": "wiki 5.1.15",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Meta Cannon",
+   "campo": "abilita_speciali[1].tipo_attivazione",
+   "attuale": "Modificatore",
+   "proposto": "Azioni",
+   "motivo": "«Modifica Stato» e' nel vocabolario sotto «azioni»"
+  },
+  {
+   "id": "L3-T-19",
+   "origine": "wiki 5.1.15",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Fuoristrada GT B52",
+   "campo": "abilita_speciali[0].tipo_attivazione",
+   "attuale": "Modificatore",
+   "proposto": "Azioni",
+   "motivo": "«Attacca sempre per primo» e' nel vocabolario sotto «azioni»"
+  },
+  {
+   "id": "L3-T-20",
+   "origine": "wiki 5.1.15",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Jet Pack",
+   "campo": "abilita_speciali[0].tipo_attivazione",
+   "attuale": "Modificatore",
+   "proposto": "Azioni",
+   "motivo": "«Modifica Azione» e' nel vocabolario sotto «azioni»"
+  },
+  {
+   "id": "L3-T-21",
+   "origine": "wiki 5.1.15",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Il Cannone Automatico Nimrod",
+   "campo": "abilita_speciali[0].tipo_attivazione",
+   "attuale": "Combattimento",
+   "proposto": "Azioni",
+   "motivo": "«Modifica Azione» e' nel vocabolario sotto «azioni»"
+  },
+  {
+   "id": "L3-T-22",
+   "origine": "wiki 5.1.15",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Pistola Coaugulante",
+   "campo": "abilita_speciali[0].tipo_attivazione",
+   "attuale": "Azione",
+   "proposto": "Guarigione",
+   "motivo": "«Guarisce Guerriero» e' nel vocabolario sotto «guarigione»"
+  },
+  {
+   "id": "L3-T-23",
+   "origine": "wiki 5.1.15",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "SR MX XII Assailant",
+   "campo": "abilita_speciali[0].tipo_attivazione",
+   "attuale": "Azione",
+   "proposto": "Modificatore",
+   "motivo": "«Aumenta Effetto» e' nel vocabolario sotto «modificatore»"
+  },
+  {
+   "id": "L3-T-24",
+   "origine": "wiki 5.1.15, K144",
+   "modulo": "Database_Reliquia",
+   "chiave": "Il Falcone Dei Pellegrini",
+   "campo": "poteri[0].tipo_potere",
+   "attuale": "Carte",
+   "proposto": "Arte",
+   "motivo": "«Lancia Arte» e' nel vocabolario sotto «arte»"
+  }
+ ]
+}
