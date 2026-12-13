@@ -5211,7 +5211,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             "valore": 7
         },
         "abilita": [],
-        "testo_carta": "PERSONALITÀ. Puoi aggiungere Stahler alla Tua Squadra o al Tuo Schieramento. E' considerato sia un Doomtrooper che un Eretico dell'Oscura Simmetria. Può ricevere i DONI DELL'OSCURA SIMMETRIA e i DONI DI ALGEROTH. Spendendo un'Azione puoi farlo entrare o uscire dalla Tua Squadra o Schieramento.",
+        "testo_carta": "PERSONALITÀ. Puoi aggiungere Stahler alla Tua Squadra o al Tuo Schieramento. È considerato sia un Doomtrooper che un Eretico dell'Oscura Simmetria. Può ricevere i DONI DELL'OSCURA SIMMETRIA e i DONI DI ALGEROTH. Spendendo un'Azione puoi farlo entrare o uscire dalla Tua Squadra o Schieramento.",
         "keywords": [
             "Eretico",
             "Doomtrooper senza legame"

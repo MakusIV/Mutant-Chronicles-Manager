@@ -1,0 +1,26 @@
+{
+ "lotto": "1c",
+ "fonte": "revisione del Lotto 1: i soli due testi toccati dal Lotto 1 in cui «E'» era rimasto",
+ "voci": [
+  {
+   "id": "N081-bis",
+   "origine": "normalizzazione accenti",
+   "modulo": "Database_Guerriero",
+   "chiave": "Erwin Stahler",
+   "campo": "testo_carta",
+   "attuale": "PERSONALITÀ. Puoi aggiungere Stahler alla Tua Squadra o al Tuo Schieramento. E' considerato sia un Doomtrooper che un Eretico dell'Oscura Simmetria. Può ricevere i DONI DELL'OSCURA SIMMETRIA e i DONI DI ALGEROTH. Spendendo un'Azione puoi farlo entrare o uscire dalla Tua Squadra o Schieramento.",
+   "proposto": "PERSONALITÀ. Puoi aggiungere Stahler alla Tua Squadra o al Tuo Schieramento. È considerato sia un Doomtrooper che un Eretico dell'Oscura Simmetria. Può ricevere i DONI DELL'OSCURA SIMMETRIA e i DONI DI ALGEROTH. Spendendo un'Azione puoi farlo entrare o uscire dalla Tua Squadra o Schieramento.",
+   "motivo": "«E'» con apostrofo al posto di «È» nel testo già toccato dal Lotto 1 (Lotto 1c); decisione dell'utente"
+  },
+  {
+   "id": "N130",
+   "origine": "normalizzazione accenti",
+   "modulo": "Database_Speciale",
+   "chiave": "Ritorsione",
+   "campo": "testo_carta",
+   "attuale": "GIOCABILE DURANTE IL COMBATTIMENTO SU UN GUERRIERO AL QUALE E' STATA ASSEGNATA UNA CARTA DELL'OSCURA SIMMETRIA. Tutti i modificatori positivi alla C, S o A relativi alla carta dell'Oscura Simmetria diventano negativi nel corso di questo combattimento. I valori non possono comunque scendere al di sotto di 0.",
+   "proposto": "GIOCABILE DURANTE IL COMBATTIMENTO SU UN GUERRIERO AL QUALE È STATA ASSEGNATA UNA CARTA DELL'OSCURA SIMMETRIA. Tutti i modificatori positivi alla C, S o A relativi alla carta dell'Oscura Simmetria diventano negativi nel corso di questo combattimento. I valori non possono comunque scendere al di sotto di 0.",
+   "motivo": "«E'» con apostrofo al posto di «È» nel testo già toccato dal Lotto 1 (Lotto 1c); decisione dell'utente"
+  }
+ ]
+}

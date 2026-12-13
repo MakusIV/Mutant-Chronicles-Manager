@@ -7249,7 +7249,7 @@ DATABASE_SPECIALI = {
                 "limitazioni": []
             }
         ],
-        "testo_carta": "GIOCABILE DURANTE IL COMBATTIMENTO SU UN GUERRIERO AL QUALE E' STATA ASSEGNATA UNA CARTA DELL'OSCURA SIMMETRIA. Tutti i modificatori positivi alla C, S o A relativi alla carta dell'Oscura Simmetria diventano negativi nel corso di questo combattimento. I valori non possono comunque scendere al di sotto di 0.",
+        "testo_carta": "GIOCABILE DURANTE IL COMBATTIMENTO SU UN GUERRIERO AL QUALE È STATA ASSEGNATA UNA CARTA DELL'OSCURA SIMMETRIA. Tutti i modificatori positivi alla C, S o A relativi alla carta dell'Oscura Simmetria diventano negativi nel corso di questo combattimento. I valori non possono comunque scendere al di sotto di 0.",
         "keywords": [],
         "restrizioni": [],
         "valore_strategico": 1,
