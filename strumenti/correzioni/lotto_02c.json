@@ -1,0 +1,200 @@
+{
+ "voci": [
+  {
+   "id": "L2c-01",
+   "origine": "wiki K33",
+   "modulo": "Database_Guerriero",
+   "chiave": "Atilla III",
+   "campo": "restrizioni",
+   "attuale": [],
+   "proposto": [
+    "Carte delle Arti non Assegnabili"
+   ],
+   "motivo": "come gli altri Cybertronic: «Carte delle Arti non Assegnabili»"
+  },
+  {
+   "id": "L2c-02",
+   "origine": "wiki K34",
+   "modulo": "Database_Guerriero",
+   "chiave": "Coral Beach",
+   "campo": "restrizioni",
+   "attuale": [],
+   "proposto": [
+    "Carte delle Arti non Assegnabili"
+   ],
+   "motivo": "come gli altri Cybertronic: «Carte delle Arti non Assegnabili»"
+  },
+  {
+   "id": "L2c-03",
+   "origine": "wiki K17",
+   "modulo": "Database_Guerriero",
+   "chiave": "Shugo",
+   "operazione": "rimuovi_elemento",
+   "campo": "abilita[0]",
+   "attuale": {
+    "nome": "Uccide Automaticamente",
+    "descrizione": "Se ferisce, uccide automaticamente",
+    "tipo": "Combattimento",
+    "costo_destino": 0,
+    "target": "Guerriero",
+    "timing": "Fase Combattimento"
+   },
+   "motivo": "la carta non dà l'uccisione automatica a sé stesso, solo ai compagni"
+  },
+  {
+   "id": "L2c-04",
+   "origine": "wiki K22",
+   "modulo": "Database_Guerriero",
+   "chiave": "Comandante in Capo",
+   "campo": "abilita[0].nome",
+   "attuale": "Uccide Automaticamente",
+   "proposto": "I guerrieri alleati uccidono automaticamente",
+   "motivo": "sostituire con l'effetto stampato per i compagni"
+  },
+  {
+   "id": "L2c-05",
+   "origine": "wiki K22",
+   "modulo": "Database_Guerriero",
+   "chiave": "Comandante in Capo",
+   "campo": "abilita[0].descrizione",
+   "attuale": "I guerrieri imperiali della squadra con V <= 8, uccidono automaticamente",
+   "proposto": "Mentre è in gioco, tutti i guerrieri Imperiali nella tua Squadra con V uguale a 8 o meno, uccidono automaticamente i guerrieri che feriscono",
+   "motivo": "descrizione dell'effetto stampato"
+  },
+  {
+   "id": "L2c-06",
+   "origine": "wiki K32",
+   "modulo": "Database_Guerriero",
+   "chiave": "Capitano Cybertronic",
+   "operazione": "rimuovi_elemento",
+   "campo": "abilita[1]",
+   "attuale": {
+    "nome": "Uccide Automaticamente",
+    "descrizione": "Se ferisce, uccide automaticamente",
+    "tipo": "Combattimento",
+    "costo_destino": 0,
+    "target": "Guerrieri Cybertronic con V uguale a 9 o meno",
+    "timing": "Fase Combattimento"
+   },
+   "motivo": "stessa uccisione automatica registrata due volte"
+  },
+  {
+   "id": "L2c-07",
+   "origine": "wiki K71",
+   "modulo": "Database_Guerriero",
+   "chiave": "Rampollo di Ilian",
+   "operazione": "rimuovi_elemento",
+   "campo": "abilita[0]",
+   "attuale": {
+    "nome": "Uccide Automaticamente",
+    "descrizione": "Se ferisce, uccide automaticamente",
+    "tipo": "Combattimento",
+    "costo_destino": 0,
+    "target": "Guerriero",
+    "timing": "Fase Combattimento"
+   },
+   "motivo": "uccisione automatica propria non stampata: resta quella per i compagni"
+  },
+  {
+   "id": "L2c-08",
+   "origine": "wiki K71",
+   "modulo": "Database_Guerriero",
+   "chiave": "Comandante Zenithiano",
+   "operazione": "rimuovi_elemento",
+   "campo": "abilita[0]",
+   "attuale": {
+    "nome": "Uccide Automaticamente",
+    "descrizione": "Se ferisce, uccide automaticamente",
+    "tipo": "Combattimento",
+    "costo_destino": 0,
+    "target": "Guerriero",
+    "timing": "Fase Combattimento"
+   },
+   "motivo": "uccisione automatica propria non stampata: resta quella per i compagni"
+  },
+  {
+   "id": "L2c-09",
+   "origine": "wiki K71",
+   "modulo": "Database_Guerriero",
+   "chiave": "Conquistatore Callistoniano",
+   "operazione": "rimuovi_elemento",
+   "campo": "abilita[0]",
+   "attuale": {
+    "nome": "Uccide Automaticamente",
+    "descrizione": "Se ferisce, uccide automaticamente",
+    "tipo": "Combattimento",
+    "costo_destino": 0,
+    "target": "Guerriero",
+    "timing": "Fase Combattimento"
+   },
+   "motivo": "uccisione automatica propria non stampata: resta quella per i compagni"
+  },
+  {
+   "id": "L2c-10",
+   "origine": "wiki K90",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Hellhound",
+   "operazione": "rimuovi_elemento",
+   "campo": "abilita_speciali[0]",
+   "attuale": {
+    "nome": "Uccide Automaticamente",
+    "descrizione": "Gli avversari feriti dall'Hellblaster sono automaticamente uccisi. Spendendo un'Azione, puoi scartare una Fortificazione in gioco. Puoi spendere più di un'azione in questo modo.",
+    "costo_attivazione": 1,
+    "tipo_attivazione": "Combattimento",
+    "limitazioni": []
+   },
+   "motivo": "«Uccide Automaticamente» è dell'Hellblaster, non dell'Hellhound"
+  },
+  {
+   "id": "L2c-11",
+   "origine": "wiki K66",
+   "modulo": "Database_Guerriero",
+   "chiave": "Furia Immacolata",
+   "operazione": "rimuovi_elemento",
+   "campo": "abilita[0]",
+   "attuale": {
+    "nome": "Immune agli effetti dell'Oscura Simmetria",
+    "descrizione": "Le carte dell'Oscura Simmetria non possono essere assegnate alle Furie Immacolate",
+    "tipo": "Immunita",
+    "costo_destino": 0,
+    "target": "Se stesso",
+    "timing": "Sempre"
+   },
+   "motivo": "l'immunità non è sulla carta"
+  },
+  {
+   "id": "L2c-12",
+   "origine": "wiki K66+K124",
+   "modulo": "Database_Guerriero",
+   "chiave": "Cairath",
+   "operazione": "rimuovi_elemento",
+   "campo": "abilita[1]",
+   "attuale": {
+    "nome": "Immune agli effetti dell'Oscura Simmetria",
+    "descrizione": "Le carte dell'Oscura Simmetria non possono essere assegnate a Cairath",
+    "tipo": "Immunita",
+    "costo_destino": 0,
+    "target": "Se stesso",
+    "timing": "Sempre"
+   },
+   "motivo": "l'immunità non è sulla carta"
+  },
+  {
+   "id": "L2c-13",
+   "origine": "wiki K69",
+   "modulo": "Database_Guerriero",
+   "chiave": "Il Nefarita Di Semai",
+   "campo": "abilita[2]",
+   "operazione": "rimuovi_elemento",
+   "attuale": {
+    "nome": "Guarisce se stesso",
+    "descrizione": "Se Ferito, il Nefarita  può guarire se stesso spendendo 7D",
+    "tipo": "Guarigione",
+    "costo_destino": 7,
+    "target": "",
+    "timing": "Sempre"
+   },
+   "motivo": "«Guarisce se stesso» che la carta non ha (la chiave è quella nuova di K70, commit 2d)"
+  }
+ ]
+}

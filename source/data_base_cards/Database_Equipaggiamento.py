@@ -1284,15 +1284,7 @@ DATABASE_EQUIPAGGIAMENTO = {
             "valore": 5
         },
         "modificatori_speciali": [],
-        "abilita_speciali": [
-            {
-                "nome": "Uccide Automaticamente",
-                "descrizione": "Gli avversari feriti dall'Hellblaster sono automaticamente uccisi. Spendendo un'Azione, puoi scartare una Fortificazione in gioco. Puoi spendere più di un'azione in questo modo.",
-                "costo_attivazione": 1,
-                "tipo_attivazione": "Combattimento",
-                "limitazioni": []
-            }
-        ],
+        "abilita_speciali": [],
         "requisiti": ["Non può usare altre CARTE Equipaggiamento"],
         "fazioni_permesse": ["Oscura Legione"],
         "restrizioni_guerriero": [],

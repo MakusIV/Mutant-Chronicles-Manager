@@ -955,14 +955,6 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
                 "timing": "Sempre"
             },
             {
-                "nome": "Uccide Automaticamente",
-                "descrizione": "Se ferisce, uccide automaticamente",
-                "tipo": "Combattimento", 
-                "costo_destino": 0,
-                "target": "Guerrieri Cybertronic con V uguale a 9 o meno",
-                "timing": "Fase Combattimento"
-            },
-            {
                 "nome": "I guerrieri alleati uccidono automaticamente",
                 "descrizione": "Mentre è in gioco, tutti i guerrieri Cybertronic nella tua Squadra con V uguale a 9 o meno, uccidono automaticamente i guerrieri che feriscono",
                 "tipo": "Combattimento", 
@@ -1861,8 +1853,8 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         },
         "abilita": [
             {
-                "nome": "Uccide Automaticamente",
-                "descrizione": "I guerrieri imperiali della squadra con V <= 8, uccidono automaticamente",
+                "nome": "I guerrieri alleati uccidono automaticamente",
+                "descrizione": "Mentre è in gioco, tutti i guerrieri Imperiali nella tua Squadra con V uguale a 8 o meno, uccidono automaticamente i guerrieri che feriscono",
                 "tipo": "Combattimento", 
                 "costo_destino": 0,
                 "target": "Guerriero",
@@ -2213,14 +2205,6 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             "valore": 9
         },
         "abilita": [
-            {
-                "nome": "Uccide Automaticamente",
-                "descrizione": "Se ferisce, uccide automaticamente",
-                "tipo": "Combattimento", 
-                "costo_destino": 0,
-                "target": "Guerriero",
-                "timing": "Fase Combattimento"
-            },
             {
                 "nome": "I guerrieri alleati uccidono automaticamente",
                 "descrizione": "Mentre è in gioco, tutti i guerrieri Mishima nella tua Squadra con V uguale a 8 o meno, uccidono automaticamente i guerrieri che feriscono",
@@ -3524,14 +3508,6 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         },
         "abilita": [
             {
-                "nome": "Uccide Automaticamente",
-                "descrizione": "Se ferisce, uccide automaticamente",
-                "tipo": "Combattimento", 
-                "costo_destino": 0,
-                "target": "Guerriero",
-                "timing": "Fase Combattimento"
-            },
-            {
                 "nome": "I guerrieri alleati uccidono automaticamente",
                 "descrizione": "Mentre è in gioco Zenithiani Assassini dell'Anima uccidono automaticamente i guerrieri feriti",
                 "tipo": "Combattimento", 
@@ -3858,14 +3834,6 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         },
         "abilita": [
             {
-                "nome": "Uccide Automaticamente",
-                "descrizione": "Se ferisce, uccide automaticamente",
-                "tipo": "Combattimento", 
-                "costo_destino": 0,
-                "target": "Guerriero",
-                "timing": "Fase Combattimento"
-            },
-            {
                 "nome": "I guerrieri alleati uccidono automaticamente",
                 "descrizione": "I Figli di Ilian uccidono automaticamente i guerrieri feriti",
                 "tipo": "Combattimento", 
@@ -4145,14 +4113,6 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         },
         "abilita": [
             {
-                "nome": "Uccide Automaticamente",
-                "descrizione": "Se ferisce, uccide automaticamente",
-                "tipo": "Combattimento", 
-                "costo_destino": 0,
-                "target": "Guerriero",
-                "timing": "Fase Combattimento"
-            },
-            {
                 "nome": "I guerrieri alleati uccidono automaticamente",
                 "descrizione": "Mentre è in gioco, tutti i guerrieri feriti dagli INTRUSI CALLISTONIANI sono automaticamente uccisi",
                 "tipo": "Combattimento", 
@@ -4226,14 +4186,6 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
                 "costo_destino": 1,
                 "target": "Doomtrooper",
                 "timing": "Fase Combattimento"
-            },
-            {
-                "nome": "Guarisce se stesso",
-                "descrizione": "Se Ferito, il Nefarita  può guarire se stesso spendendo 7D",
-                "tipo": "Guarigione",
-                "costo_destino": 7,
-                "target": "",
-                "timing": "Sempre"
             }],
         "testo_carta": "SEGUACE DI SEMAI. IMMUNE AGLI EFFETTI DELLE ARTI. I Doomtroopers uccisi da lui diventano Legionari di Semai sotto il Tuo controllo. Scarta il morto, esamina la Tua Collezione e introduci un Legionario di Semai nel Tuo Schieramento. Se non hai una carta per rappresentarlo, perdi questa possibilità.",
         "keywords": ["Seguace di Semai", "Nefarita"],
@@ -4606,7 +4558,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             "Corazziere",
             "Immune all'Oscura Simmetria"
         ],
-        "restrizioni": [],
+        "restrizioni": ["Carte delle Arti non Assegnabili"],
         "stato_gioco": {
             "pronto": True
         },
@@ -4634,7 +4586,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             "Cacciatore",
             "Immune ai Doni dell'Oscura Simmetria"
         ],
-        "restrizioni": [],
+        "restrizioni": ["Carte delle Arti non Assegnabili"],
         "stato_gioco": {
             "pronto": True
         },
@@ -5592,14 +5544,6 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
                 "costo_destino": 0,
                 "target": "Se stesso",
                 "timing": "Combattimento"
-            },
-            {
-                "nome": "Immune agli effetti dell'Oscura Simmetria",
-                "descrizione": "Le carte dell'Oscura Simmetria non possono essere assegnate a Cairath",
-                "tipo": "Immunita",
-                "costo_destino": 0,
-                "target": "Se stesso",
-                "timing": "Sempre"
             }
         ],
         "testo_carta": "SEGUACE DI DEMNOGONIS. Ogni guerriero ferito da Cairath è automaticamente morto e viene tolto dal gioco, non solo scartato. Le carte dell'Oscura Simmetria non possono essere assegnate a Cairaths.",
@@ -5739,16 +5683,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
             "armatura": 7,
             "valore": 8
         },
-        "abilita": [
-            {
-                "nome": "Immune agli effetti dell'Oscura Simmetria",
-                "descrizione": "Le carte dell'Oscura Simmetria non possono essere assegnate alle Furie Immacolate",
-                "tipo": "Immunita",
-                "costo_destino": 0,
-                "target": "Se stesso",
-                "timing": "Sempre"
-            }
-        ],
+        "abilita": [],
         "testo_carta": "SEGUACE DI ALGEROTH. Le carte dell'Oscura Simmetria non possono essere assegnate alle Furie Immacolate.",
         "keywords": [
             "Seguace di Algeroth"
