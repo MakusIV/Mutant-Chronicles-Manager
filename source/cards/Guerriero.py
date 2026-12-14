@@ -33,10 +33,15 @@ def espansioni_effettive(scelte) -> List[str]:
     precede: ["Warzone"] da' Base, Inquisition e Warzone. Accetta stringhe o membri di
     `Set_Espansione` e restituisce stringhe.
 
-    - lista vuota o None: tutte le espansioni;
+    - lista vuota o None: tutte le espansioni; una stringa sola o un `Set_Espansione` singolo (non un elenco)
+      solleva TypeError;
     - "Apocalypse": non ha carte e vale solo come «tutte le espansioni»;
     - un valore che non e' un'espansione: ValueError con l'elenco dei valori ammessi.
     """
+    if isinstance(scelte, (str, Set_Espansione)):
+        # Una stringa sola si scorrerebbe lettera per lettera («Espansione sconosciuta: ['W', 'a', ...]»)
+        raise TypeError(f"espansioni_effettive vuole un elenco di espansioni, non {scelte!r}: "
+                        f"usare [{str(getattr(scelte, 'value', scelte))!r}]")
     valori = [str(getattr(scelta, "value", scelta)) for scelta in (scelte or [])]
     if not valori:
         return list(ORDINE_ESPANSIONI)

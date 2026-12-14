@@ -33,7 +33,7 @@ except ImportError:
 
 # Import delle classi delle carte (solo le classi, non le funzioni di creazione)
 from source.cards.Guerriero import (
-    Guerriero, Fazione, Set_Espansione, Rarity, TipoGuerriero
+    Guerriero, Fazione, Set_Espansione, Rarity, TipoGuerriero, espansioni_effettive
 )
 from source.cards.Equipaggiamento import Equipaggiamento
 from source.cards.regole_associazione import e_seguace_di, apostoli_di, descrizione_seguace_di
@@ -1248,9 +1248,10 @@ def determina_orientamento_collezione(collezione: CollezioneGiocatore, espansion
     tutti_guerrieri = collezione.get_carte_per_tipo_mazzo('guerriero')    
     guerrieri_disponibili = []
     
-    # Entrambi i lati del confronto vanno normalizzati al valore testuale: `set_espansione`
-    # può essere una stringa o un enum Set_Espansione a seconda della classe carta.
-    espansioni_valide = {str(getattr(e, 'value', e)) for e in espansioni_richieste}
+    # Come nei mazzi, scegliere un'espansione include anche il Set base e le precedenti (5.1.25), e la lista
+    # vuota vale «tutte»: prima si contavano le sole espansioni elencate. `set_espansione` puo' essere una
+    # stringa o un enum Set_Espansione a seconda della classe carta: il confronto e' sul valore testuale.
+    espansioni_valide = set(espansioni_effettive(espansioni_richieste))
 
     for carta in tutti_guerrieri:
             if hasattr(carta, 'set_espansione'):
@@ -1317,6 +1318,7 @@ def determina_orientamento_collezione(collezione: CollezioneGiocatore, espansion
     lista_apostoli = []
     lista_fazioni = []
     lista_arte = []
+    orientamento = None
 
     # oscura legione  e doomtrooper superiori a fratellanza
     if guerrieri_oscura_legione_totale > guerrieri_fratellanza_totale < guerrieri_doomtrooper_totale:
@@ -1371,6 +1373,22 @@ def determina_orientamento_collezione(collezione: CollezioneGiocatore, espansion
             lista_apostoli = primi_tre_apostoli[:2] # due apostoli per limitare numero carte oscura simmetria per contenere numero carte arte utilizzabili da più seguaci
             orientamento = 'doomtrooper-fratellanza-oscura legione'                                
                                 
+
+    if orientamento is None:
+        # Nessuno dei tre confronti a coppie e' vero: collezione vuota, di un solo gruppo, o con i due gruppi
+        # minori a pari peso. Prima la variabile restava senza valore e la funzione sollevava UnboundLocalError.
+        # Si scelgono tutti i gruppi presenti, con le stesse liste del caso a tre gruppi.
+        gruppi = []
+        if guerrieri_doomtrooper_totale > 0:
+            gruppi.append('doomtrooper')
+            lista_fazioni = prime_tre_fazioni_doomtrooper[:2]
+        if guerrieri_fratellanza_totale > 0:
+            gruppi.append('fratellanza')
+            lista_arte = prime_sei_arti[:3]
+        if guerrieri_oscura_legione_totale > 0:
+            gruppi.append('oscura legione')
+            lista_apostoli = primi_tre_apostoli[:2]
+        orientamento = '-'.join(gruppi)
 
     if guerrieri_eretici > 10:
             orientamento += '-eretici'
