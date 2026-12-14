@@ -160,6 +160,49 @@ def test_con_l_orientamento_apostolo_l_orrore_entra_come_un_seguace():
     assert "Necromutante" not in nomi            # seguace di Algeroth: fuori orientamento
 
 
+def _punteggi_guerrieri(nomi, orientamento):
+    """{nome: punteggio} calcolati da `seleziona_guerrieri` (variabile locale `punteggi`, letta al ritorno)."""
+    import random
+    import sys
+    collezione = CollezioneGiocatore(1)
+    for nome in nomi:
+        collezione.aggiungi_carta(_guerriero(nome), 1)
+    catturato = {}
+
+    def profilo(frame, evento, _arg):
+        if evento == "return" and frame.f_code.co_name == "seleziona_guerrieri":
+            catturato.update(frame.f_locals.get("punteggi", {}))
+
+    random.seed(1)
+    sys.setprofile(profilo)
+    try:
+        CreatoreMazzo(collezione).seleziona_guerrieri(
+            espansioni_richieste=[], oscura_legione=True, orientamento_apostolo=orientamento,
+            numero_guerrieri_target=10)
+    finally:
+        sys.setprofile(None)
+    return catturato
+
+
+def test_il_bonus_d_orientamento_dell_orrore_si_applica_una_volta_sola():
+    """
+    L'Orrore e' seguace di tutti e cinque gli Apostoli, ma come ogni seguace riceve il bonus d'orientamento una
+    volta sola: il suo punteggio con due o con cinque Apostoli scelti e' quello con uno solo. Se il bonus si
+    moltiplicasse per ogni Apostolo scelto (x6 alla n) l'Orrore passerebbe sempre per primo.
+    """
+    nomi = [ORRORE, "Figlio di Ilian", "Necromutante"]
+    con_ilian = _punteggi_guerrieri(nomi, ["Ilian"])
+    con_due = _punteggi_guerrieri(nomi, ["Semai", "Ilian"])
+    con_cinque = _punteggi_guerrieri(nomi, list(APOSTOLI))
+    assert ORRORE in con_ilian and "Figlio di Ilian" in con_ilian
+    assert con_due[ORRORE] == pytest.approx(con_ilian[ORRORE])
+    assert con_cinque[ORRORE] == pytest.approx(con_ilian[ORRORE])
+    # un seguace di un solo Apostolo non cambia: il bonus c'e' finche' il suo Apostolo e' fra i scelti
+    assert con_due["Figlio di Ilian"] == pytest.approx(con_ilian["Figlio di Ilian"])
+    assert con_cinque["Figlio di Ilian"] == pytest.approx(con_ilian["Figlio di Ilian"])
+    assert "Necromutante" not in con_ilian      # seguace di Algeroth: fuori orientamento, non e' valutato
+
+
 def _apostoli_dell_orientamento(nomi):
     collezione = CollezioneGiocatore(1)
     for nome in nomi:
@@ -237,3 +280,38 @@ def test_un_dono_solo_nefarita_non_si_rompe_con_un_guerriero_senza_keyword():
     senza = crea_guerriero(nome="Cavia", fazione=Fazione.OSCURA_LEGIONE)
     senza.keywords = None
     assert not dono.puo_essere_associata_a_guerriero(senza)["puo_lanciare"]
+
+
+# --------------------------------------------------------------------------
+# «Personalita» dei Doni e delle Missioni: la lettura passa da `e_personalita`
+# (tipo oppure keyword; sui dati reali coincidono, quindi servono guerrieri sintetici)
+# --------------------------------------------------------------------------
+
+
+@pytest.mark.parametrize("tipo, keywords, e_una_personalita", [
+    ("PERSONALITA", [], True),                  # solo il tipo
+    ("NORMALE", ["Personalita"], True),         # solo la keyword
+    ("NORMALE", [], False),
+])
+def test_un_dono_non_utilizzabile_su_personalita_le_riconosce_dal_tipo_e_dalla_keyword(tipo, keywords, e_una_personalita):
+    from conftest import SPEC_CARTE, crea_guerriero
+    from source.cards.Guerriero import TipoGuerriero
+    carta = SPEC_CARTE["Oscura_Simmetria"].costruisci("Non può essere usato su Personalita")
+    guerriero = crea_guerriero(fazione=Fazione.OSCURA_LEGIONE, tipo=getattr(TipoGuerriero, tipo), keywords=keywords)
+    assert SPEC_CARTE["Oscura_Simmetria"].permesso(carta, guerriero) is (not e_una_personalita)
+
+
+@pytest.mark.parametrize("tipo, keywords, e_una_personalita", [
+    ("PERSONALITA", [], True),
+    ("NORMALE", ["Personalita"], True),
+    ("NORMALE", [], False),
+])
+def test_una_missione_solo_personalita_le_riconosce_dal_tipo_e_dalla_keyword(tipo, keywords, e_una_personalita):
+    """«Missione Speciale» (Base): restrizioni_guerriero «Solo Personalita»."""
+    from conftest import crea_guerriero
+    from source.cards.Guerriero import TipoGuerriero
+    carta = crea_missione_da_database("Missione Speciale")
+    assert carta.restrizioni_guerriero == ["Solo Personalita"]
+    guerriero = crea_guerriero(fazione=Fazione.CAPITOL, tipo=getattr(TipoGuerriero, tipo), keywords=keywords)
+    errori = carta.puo_essere_associata_a(guerriero)["errori"]
+    assert ("Solo Personalita" in errori) is (not e_una_personalita)

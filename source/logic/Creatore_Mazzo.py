@@ -1227,10 +1227,13 @@ class CreatoreMazzo:
                     ammesso = True
                     
                 elif orientamento_apostolo and len(orientamento_apostolo) > 0 :                    
-                    for apostolo in orientamento_apostolo:
-                        if e_seguace_di(guerriero, apostolo):
-                            bonus_moltiplicatore *= BONUS_ORIENTAMENTO
-                            ammesso = True
+                    # Il bonus si applica UNA volta sola se il guerriero e' seguace di almeno uno degli Apostoli
+                    # scelti. Prima un guerriero era seguace di un solo Apostolo e il ciclo moltiplicava al piu' una
+                    # volta; l'Orrore Vesticolare (seguace di tutti e cinque) lo avrebbe moltiplicato una volta per
+                    # Apostolo dell'orientamento (x6 alla n) e sarebbe entrato sempre per primo.
+                    if any(e_seguace_di(guerriero, apostolo) for apostolo in orientamento_apostolo):
+                        bonus_moltiplicatore *= BONUS_ORIENTAMENTO
+                        ammesso = True
                                                 
                 if ammesso:
                     _assegnazione_punteggio_guerriero_ammesso(self, guerriero)

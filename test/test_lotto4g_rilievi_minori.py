@@ -54,6 +54,20 @@ def test_un_mortificator_di_un_altra_fazione_attacca_chiunque(fazione):
         assert mortificator.puo_attaccare(crea_guerriero_da_nome(bersaglio))["puo_attaccare"], (fazione, bersaglio)
 
 
+def test_la_fratellanza_attacca_un_mortificator_dell_oscura_legione():
+    """
+    Decisione dell'utente (rilievo 2): non c'e' una regola «la Fratellanza non attacca i Mortificator» a parte;
+    un Mortificator dell'Oscura Legione (sintetico: oggi sono tutti della Fratellanza) e' un bersaglio dell'Oscura
+    Legione come un altro per la regola «la Fratellanza attacca solo l'Oscura Legione». Rimettere il ramo
+    «Fratellanza non puo' attaccare Mortificator» lo vieterebbe.
+    """
+    mortificator = _sintetico("Cavia Mortificator", Fazione.OSCURA_LEGIONE, ["Mortificator"])
+    laura = crea_guerriero_da_nome(LAURA)
+    assert laura.puo_attaccare(mortificator)["puo_attaccare"]
+    # un Mortificator di un'altra fazione, invece, resta fuori dal «solo Oscura Legione»
+    assert not laura.puo_attaccare(_sintetico("Cavia", Fazione.MERCENARIO, ["Mortificator"]))["puo_attaccare"]
+
+
 # --------------------------------------------------------------------------
 # Rilievo 3: Ninja e Shadow Walker (Assassini) non sono Mortificator
 # --------------------------------------------------------------------------
@@ -61,18 +75,30 @@ def test_un_mortificator_di_un_altra_fazione_attacca_chiunque(fazione):
 
 @pytest.mark.parametrize("nome", ["Ninja", "Toshiro"])
 def test_ninja_e_shadow_walker_non_sono_mortificator(nome):
-    carta = crea_guerriero_da_nome(nome)                 # Ninja: Mishima, Inquisition; Toshiro: Mishima, Golgotha
+    """
+    Ninja (Mishima, Inquisition) e Toshiro (Mishima, Golgotha) hanno «Assassino», non «Mortificator», e oggi
+    non passano dal ramo dei Mortificator: rispondono come un Mishima qualunque, per ogni bersaglio. Se
+    passassero dal ramo Mortificator la risposta cambierebbe (attaccherebbero la Fratellanza). Il confronto vale
+    finche' R-ASSASSINO non e' chiusa; con la regola degli Assassini dovra' diventare un test sul solo ramo
+    Mortificator (il Ninja continuera' a non esserlo).
+    """
+    carta = crea_guerriero_da_nome(nome)
     assert carta.ha_keyword("Assassino")
     assert not carta.ha_keyword("Mortificator")
-    assert "non attacca mai" not in carta.puo_attaccare(crea_guerriero_da_nome(LAURA))["motivo"]
+    mishima_qualunque = _sintetico("Cavia Mishima", Fazione.MISHIMA, [])
+    for bersaglio in (LAURA, "Samurai", MITCH_HUNTER, "Cacciatore Oscuro", "Nicholai"):
+        assert carta.puo_attaccare(crea_guerriero_da_nome(bersaglio)) == \
+            mishima_qualunque.puo_attaccare(crea_guerriero_da_nome(bersaglio)), (nome, bersaglio)
 
 
-@pytest.mark.xfail(strict=True, reason=(
-    "Ninja.jpg: «Può Attaccare qualsiasi guerriero»; REGOLAMENTO_UNIFICATO.md 261 e 464: gli Assassini attaccano "
-    "chiunque. La regola dei Ninja/Shadow Walker non e' ancora in puo_attaccare (voce aperta del Lotto 4g)."))
+@pytest.mark.xfail(strict=True, raises=AssertionError, reason=(
+    "R-ASSASSINO (voce aperta, Lotto 9). Ninja.jpg: «Può Attaccare qualsiasi guerriero»; REGOLAMENTO_UNIFICATO.md "
+    "261 e 464: gli Assassini attaccano chiunque. La regola dei Ninja/Shadow Walker non e' ancora in puo_attaccare."))
 @pytest.mark.parametrize("attaccante", ["Ninja", "Toshiro"])
 @pytest.mark.parametrize("bersaglio", [LAURA, "Samurai"])      # Fratellanza; stessa corporazione (Mishima)
 def test_un_assassino_mishima_attacca_qualsiasi_guerriero(attaccante, bersaglio):
+    """R-ASSASSINO. `raises=AssertionError`: un guerriero rinominato (None) non deve passare per un XFAIL."""
+    assert crea_guerriero_da_nome(attaccante) is not None and crea_guerriero_da_nome(bersaglio) is not None
     assert crea_guerriero_da_nome(attaccante).puo_attaccare(crea_guerriero_da_nome(bersaglio))["puo_attaccare"]
 
 

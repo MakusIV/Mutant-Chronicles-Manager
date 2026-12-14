@@ -70,6 +70,22 @@ def _orientamento(nomi, espansioni=TUTTE):
     return determina_orientamento_collezione(collezione, espansioni)
 
 
+def test_il_filtro_per_espansione_esclude_le_espansioni_piu_alte():
+    """
+    Mitch Hunter (Base), Toshiro (Golgotha) e Orrore Vesticolare (Mortificator): con ["Base"] contano i soli
+    Doomtrooper di Base; con [] (tutte) anche l'Oscura Legione (l'Orrore) e la Mishima (Toshiro). Se il filtro
+    contasse sempre tutte le espansioni, i due casi sarebbero uguali.
+    """
+    nomi = [MITCH_HUNTER, "Toshiro", "Orrore Vesticolare"]
+    solo_base = _orientamento(nomi, ["Base"])
+    assert solo_base["doomtrooper"] and not solo_base["oscura_legione"]
+    assert "Mishima" not in solo_base["orientamento_doomtrooper"]
+    tutte = _orientamento(nomi, [])
+    assert tutte["doomtrooper"] and tutte["oscura_legione"]
+    assert "Mishima" in tutte["orientamento_doomtrooper"]
+    assert tutte == _orientamento(nomi, TUTTE)
+
+
 def test_una_collezione_vuota_non_ha_nessun_orientamento():
     orientamento = _orientamento([])
     assert not any(orientamento[k] for k in
@@ -97,4 +113,7 @@ def test_un_pareggio_fra_i_due_gruppi_minori_sceglie_tutti_e_tre():
     """
     orientamento = _orientamento([MITCH_HUNTER, LAURA, "Legionario di Semai", "Legionario Urlante"])
     assert orientamento["doomtrooper"] and orientamento["fratellanza"] and orientamento["oscura_legione"]
-    assert orientamento["orientamento_apostolo"] and orientamento["orientamento_arte"]
+    # le stesse liste del caso a tre gruppi: 2 fazioni, 3 arti, 2 Apostoli
+    assert len(orientamento["orientamento_doomtrooper"]) == 2
+    assert len(orientamento["orientamento_arte"]) == 3
+    assert len(orientamento["orientamento_apostolo"]) == 2
