@@ -489,7 +489,7 @@ def avvia_interfaccia() -> int:
         from PySide6.QtCore import Qt
         from PySide6.QtGui import QImageReader, QPixmap
         from PySide6.QtWidgets import (
-            QAbstractItemView, QApplication, QCheckBox, QFormLayout, QHBoxLayout,
+            QAbstractItemView, QApplication, QCheckBox, QFormLayout, QGridLayout, QHBoxLayout,
             QHeaderView, QLabel, QLineEdit, QMainWindow, QMessageBox, QPushButton,
             QSizePolicy, QSpinBox, QSplitter, QTextEdit, QTreeWidget,
             QTreeWidgetItem, QVBoxLayout, QWidget,
@@ -612,11 +612,31 @@ def avvia_interfaccia() -> int:
     campo_quantita_minima.setRange(*LIMITI_CAMPI["quantita_minima_consigliata"])
     campo_fondamentale = QCheckBox("Carta fondamentale per la creazione del mazzo")
 
+    # Requisiti d'espansione: una casella per espansione con carte, nell'ordine di uscita. Una carta con
+    # requisiti è disponibile solo se TUTTE le espansioni spuntate sono in uso
+    # (`filtra_carte_per_espansioni`); scegliendo un'espansione si usano anche le precedenti.
+    caselle_requisiti = {nome: QCheckBox(nome) for nome in ORDINE_ESPANSIONI}
+    riga_requisiti = QWidget()
+    disposizione_requisiti = QGridLayout(riga_requisiti)     # su due righe: non allarga il pannello
+    disposizione_requisiti.setContentsMargins(0, 0, 0, 0)
+    for posto, casella in enumerate(caselle_requisiti.values()):
+        disposizione_requisiti.addWidget(casella, posto // 3, posto % 3)
+    disposizione_requisiti.setColumnStretch(3, 1)
+    etichetta_disponibilita = QLabel("")
+    etichetta_disponibilita.setWordWrap(True)
+
+    contenitore_requisiti = QWidget()
+    disposizione_contenitore = QVBoxLayout(contenitore_requisiti)
+    disposizione_contenitore.setContentsMargins(0, 0, 0, 0)
+    disposizione_contenitore.addWidget(riga_requisiti)
+    disposizione_contenitore.addWidget(etichetta_disponibilita)
+
     modulo_editabile = QFormLayout()
     modulo_editabile.addRow("Valore strategico:", campo_valore_strategico)
     modulo_editabile.addRow("Quantità posseduta:", campo_quantita)
     modulo_editabile.addRow("Quantità minima consigliata:", campo_quantita_minima)
     modulo_editabile.addRow("", campo_fondamentale)
+    modulo_editabile.addRow("Richiede le espansioni:", contenitore_requisiti)
 
     pulsante_salva = QPushButton("Salva modifiche")
     pulsante_salva.setEnabled(False)
@@ -645,13 +665,24 @@ def avvia_interfaccia() -> int:
     carta_corrente: Dict[str, Optional[Any]] = {"tipologia": None, "chiave": None}
     modificato = {"valore": False}
 
+    def requisiti_spuntati() -> List[str]:
+        return [nome for nome, casella in caselle_requisiti.items() if casella.isChecked()]
+
     def valori_correnti() -> Dict[str, Any]:
         return {
             "valore_strategico": campo_valore_strategico.value(),
             "quantita": campo_quantita.value(),
             "quantita_minima_consigliata": campo_quantita_minima.value(),
             "fondamentale": campo_fondamentale.isChecked(),
+            CAMPO_REQUISITI: requisiti_spuntati(),
         }
+
+    def aggiorna_disponibilita(dati: Dict[str, Any]) -> None:
+        """Dice da quale scelta di espansione la carta compare, dati il suo set e i requisiti spuntati."""
+        minima = espansione_minima(dati.get("set_espansione", ""), requisiti_spuntati())
+        etichetta_disponibilita.setText(
+            f"Compare scegliendo almeno: {minima} (con le precedenti)" if minima
+            else "Mai disponibile: il set della carta non è tra le espansioni con carte")
 
     def segna_modificato() -> None:
         modificato["valore"] = True
@@ -663,20 +694,31 @@ def avvia_interfaccia() -> int:
     campo_quantita_minima.valueChanged.connect(lambda _: segna_modificato())
     campo_fondamentale.toggled.connect(lambda _: segna_modificato())
 
+    def al_cambio_requisiti() -> None:
+        segna_modificato()
+        if carta_corrente["tipologia"] is not None:
+            aggiorna_disponibilita(database_per_tipologia[carta_corrente["tipologia"]][carta_corrente["chiave"]])
+
+    for casella in caselle_requisiti.values():
+        casella.toggled.connect(lambda _: al_cambio_requisiti())
+
     def carica_carta_nei_campi(nome_tipologia: str, chiave_carta: str) -> None:
         """Popola titolo, campi editabili e pannello di sola lettura per una carta."""
         dati = database_per_tipologia[nome_tipologia][chiave_carta]
 
-        for campo in (campo_valore_strategico, campo_quantita, campo_quantita_minima,
-                      campo_fondamentale):
+        campi_bloccati = (campo_valore_strategico, campo_quantita, campo_quantita_minima,
+                          campo_fondamentale, *caselle_requisiti.values())
+        for campo in campi_bloccati:
             campo.blockSignals(True)
         campo_valore_strategico.setValue(int(dati.get("valore_strategico", 0) or 0))
         campo_quantita.setValue(int(dati.get("quantita", 0) or 0))
         campo_quantita_minima.setValue(int(dati.get("quantita_minima_consigliata", 0) or 0))
         campo_fondamentale.setChecked(bool(dati.get("fondamentale", False)))
-        for campo in (campo_valore_strategico, campo_quantita, campo_quantita_minima,
-                      campo_fondamentale):
+        for nome, casella in caselle_requisiti.items():
+            casella.setChecked(nome in (dati.get(CAMPO_REQUISITI) or []))
+        for campo in campi_bloccati:
             campo.blockSignals(False)
+        aggiorna_disponibilita(dati)
 
         titolo.setText(f"{dati.get('nome', chiave_carta)}  <span style='font-weight:normal; "
                         f"font-size:10pt'>({nome_tipologia})</span>")
@@ -708,8 +750,8 @@ def avvia_interfaccia() -> int:
 
         errori = []
         for campo, nuovo_valore in nuovi_valori.items():
-            if dati.get(campo) == nuovo_valore:
-                continue  # invariato: non serve toccare il file
+            if dati.get(campo, [] if campo == CAMPO_REQUISITI else None) == nuovo_valore:
+                continue  # invariato (per i requisiti, chiave assente = lista vuota): il file non si tocca
             try:
                 scrivi_campo_carta(tipologia, chiave_carta, campo, nuovo_valore)
                 dati[campo] = nuovo_valore
