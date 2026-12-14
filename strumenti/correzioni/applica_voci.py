@@ -74,6 +74,7 @@ if str(RADICE_PROGETTO) not in sys.path:
 from source.gui.editor_carte_gui import (  # noqa: E402
     CARTELLA_DATABASE,
     TIPOLOGIE,
+    PosizioniAst,
     _trova_nodo_database,
     _trova_valore,
 )
@@ -254,28 +255,7 @@ def _valore_corrente(testo: str, variabile: str, chiave: str, campo: str) -> Tup
 
 # --- scrittura -----------------------------------------------------------------------------
 
-class _Posizioni:
-    """Conversione (riga, colonna in byte di `ast`) -> indice di carattere nel testo."""
-
-    def __init__(self, testo: str):
-        self.testo = testo
-        self.righe = testo.split("\n")
-        self.inizi = [0]
-        for riga in self.righe:
-            self.inizi.append(self.inizi[-1] + len(riga) + 1)
-
-    def indice(self, numero_riga: int, colonna_byte: int) -> int:
-        riga = self.righe[numero_riga - 1]
-        return self.inizi[numero_riga - 1] + len(riga.encode("utf-8")[:colonna_byte].decode("utf-8"))
-
-    def inizio(self, nodo: ast.AST) -> int:
-        return self.indice(nodo.lineno, nodo.col_offset)
-
-    def fine(self, nodo: ast.AST) -> int:
-        return self.indice(nodo.end_lineno, nodo.end_col_offset)
-
-    def inizio_riga(self, indice: int) -> int:
-        return self.testo.rfind("\n", 0, indice) + 1
+_Posizioni = PosizioniAst      # una sola traduzione (riga, colonna in byte) -> carattere, condivisa con l'editor
 
 
 def _commenti(testo: str) -> List[str]:

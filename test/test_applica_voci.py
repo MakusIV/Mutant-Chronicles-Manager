@@ -81,8 +81,8 @@ def test_salta_carta_o_campo_inesistenti(cartella):
 
 
 def test_testo_con_accenti_sulla_stessa_riga(cartella):
-    """_sostituisci_span dell'editor usa gli offset di ast (byte) come indici di carattere:
-    con gli accenti taglierebbe nel punto sbagliato. Lo script deve convertirli."""
+    """Le colonne di ast sono in byte UTF-8: con gli accenti sulla stessa riga vanno convertite in
+    indici di carattere (PosizioniAst, la stessa traduzione dell'editor)."""
     vecchio = "GIOCABILE SU QUALSIASI PERSONALITÁ, SE PUÓ PARTECIPARE. Più è meglio."
     nuovo = "GIOCABILE SU QUALSIASI PERSONALITÀ, SE PUÒ PARTECIPARE. Più è meglio."
     applicate, _, saltate = applica_voci.applica_voci(
@@ -226,6 +226,19 @@ def test_crlf_e_bom_si_conservano_byte_per_byte(tmp_path):
     assert risultato == b"\xef\xbb\xbf" + atteso
     assert risultato.count(b"\r\n") == originale.count(b"\r\n")
     assert risultato.count(b"\n") == risultato.count(b"\r\n")          # nessun LF isolato
+
+
+def test_il_solo_cr_e_un_fine_riga_come_per_ast(tmp_path):
+    """Per ast anche il solo \\r va a capo: un file con quel fine riga ha le righe contate come lui."""
+    originale = DATABASE_FINTO.replace("\n", "\r").encode("utf-8")
+    percorso = tmp_path / "Database_Speciale.py"
+    percorso.write_bytes(originale)
+    applicate, _, saltate = applica_voci.applica_voci(
+        [voce("Altra", "rarity", "Common", "Rare"), voce("Altra", "testo_carta", "Testo èèè", "Testo è")], tmp_path)
+    assert len(applicate) == 2 and saltate == []
+    assert percorso.read_bytes() == originale.replace(b'"rarity": "Common",\r        "testo_carta": "Testo',
+                                                      b'"rarity": "Rare",\r        "testo_carta": "Testo').replace(
+        "Testo èèè".encode(), "Testo è".encode())
 
 
 def test_separatori_di_riga_insoliti_non_sfalsano_le_righe(tmp_path):

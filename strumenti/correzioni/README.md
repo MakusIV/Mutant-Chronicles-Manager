@@ -108,18 +108,17 @@ sola lettura). La `W057` (*Spada Violator*, «IMPERIALE») è scartata: superata
 (PERSONALITÀ, PUÒ, è, potrà) al posto di acuto, apostrofo o assenza, e lo spazio tolto
 prima della virgola in *SSW4200P*.
 
-## Nota: bug noto di `_sostituisci_span` (editor_carte_gui.py), non corretto
+## Nota: `_sostituisci_span` (editor_carte_gui.py), corretto nel Lotto E
 
-Due difetti della funzione, che l'editor non ha ancora perché scrive solo interi e booleani:
+Due difetti della funzione, che l'editor non aveva ancora emerso perché scrive solo interi e booleani, ora corretti:
 
-- `ast` dà le colonne in **byte UTF-8**, `_sostituisci_span` le usa come indici di
-  **carattere**. Conta ciò che **precede il valore sulla stessa riga** (e il valore stesso se
-  è su più righe), non il tipo del valore: oggi il prefisso è `        "quantita": `, tutto
-  ASCII, quindi l'editor è al sicuro; basterebbe una riga con un accento prima del valore
-  (un testo di carta, un nome, un commento) per farlo tagliare nel punto sbagliato. Provato:
-  con testi accentati 92 voci su 329 producevano sintassi rotta.
-- divide con `str.splitlines()`, che spezza anche su `\x0c`, `\x85`, U+2028/9, mentre `ast`
-  conta solo `\n`: una stringa con quei caratteri sposta le righe successive.
+- `ast` dà le colonne in **byte UTF-8** e la funzione le usava come indici di **carattere**: con un accento prima del
+  valore sulla stessa riga (o dentro il valore) tagliava nel punto sbagliato, con sintassi rotta oppure, peggio, con un
+  dato sbagliato e un file ancora valido (`"quantita": 3 }` -> 4 scritto come `34}`).
+- divideva con `str.splitlines()`, che spezza anche su `\x0b`, `\x0c`, `\x1c`-`\x1e`, `\x85`, U+2028/9, mentre `ast`
+  conta solo `\n`, `\r\n` e il solo `\r`: una stringa con quei caratteri spostava le righe successive.
 
-`applica_voci.py` li aggira (`_sostituisci_nodo`: offset convertiti, divisione solo su `\n`).
-L'editor non è stato modificato.
+La traduzione (riga, colonna in byte) -> indice di carattere è ora una sola, `PosizioniAst` in `editor_carte_gui.py`,
+usata sia dall'editor sia da `applica_voci.py` (che prima aveva una classe `_Posizioni` sua, con `split("\n")`: il solo
+`\r` non era contato). Il Lotto 1a era stato applicato con la conversione fatta a monte; la riesecuzione di tutti i
+commit con voci sui database del commit padre dà file identici byte per byte.
