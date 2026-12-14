@@ -412,7 +412,7 @@ DATABASE_SPECIALI = {
         # deve essere questa restrizione, che però era scritta in un modo che nessun ramo
         # riconosce — quello esistente è «Non utilizzabile dalla Fratellanza».
         "restrizioni": ["Non utilizzabile dalla Fratellanza"],
-        "valore_strategico": 1,
+        "valore_strategico": 10,
         "quantita": 1,
         "quantita_minima_consigliata": 1,
         "fondamentale": True
@@ -1612,7 +1612,7 @@ DATABASE_SPECIALI = {
         "testo_carta": "GIOCABILE IN OGNI MOMENTO. Puoi scambiare la Tua Pila Punti Destino con quella dell'avversario.",
         "keywords": [],
         "restrizioni": [],
-        "valore_strategico": 1,
+        "valore_strategico": 10,
         "quantita": 1,
         "quantita_minima_consigliata": 1,
         "fondamentale": True
@@ -2371,7 +2371,7 @@ DATABASE_SPECIALI = {
         "testo_carta": "GIOCABILE IN OGNI MOMENTO. Aggiungi 10D nella Pila Destino.",
         "keywords": [],
         "restrizioni": [],
-        "valore_strategico": 1,
+        "valore_strategico": 10,
         "quantita": 3,
         "quantita_minima_consigliata": 2,
         "fondamentale": True
@@ -2674,7 +2674,7 @@ DATABASE_SPECIALI = {
         "testo_carta": "GIOCABILE IN OGNI MOMENTO. QUESTA CARTA RIMANE IN GIOCO. Mentre la Corvè è in gioco, guadagni 1D durante la Tua Fase Pescare per ogni guerriero con Valore 4 o meno che hai in gioco. Puoi avere una sola Corvè alla volta in gioco.",
         "keywords": [],
         "restrizioni": ["Massimo una Corvè per volta in gioco"],
-        "valore_strategico": 1,
+        "valore_strategico": 10,
         "quantita": 20,
         "quantita_minima_consigliata": 1,
         "fondamentale": True
@@ -2857,7 +2857,7 @@ DATABASE_SPECIALI = {
         "testo_carta": "GIOCABILE SU QUALSIASI GUERRIERO DURANTE IL COMBATTIMENTO. Se il valore di Attacco complessivo (C+S) di questo guerriero è più del doppio del valore A del suo avversario, allora viene direttamente ucciso, invece che ferito.",
         "keywords": [],
         "restrizioni": [],
-        "valore_strategico": 1,
+        "valore_strategico": 10,
         "quantita": 19,
         "quantita_minima_consigliata": 3,
         "fondamentale": True
@@ -3262,7 +3262,7 @@ DATABASE_SPECIALI = {
         "testo_carta": "GIOCABILE IN OGNI MOMENTO. Tutte le carte Equipaggiamento in gioco, sono scartate, eccetto quelle che sono nelle mani dei SEGUACI DI ALGEROTH.",
         "keywords": ["Seguace di Algeroth"],
         "restrizioni": [],
-        "valore_strategico": 1,
+        "valore_strategico": 10,
         "quantita": 1,
         "quantita_minima_consigliata": 1,
         "fondamentale": True
@@ -5419,7 +5419,7 @@ DATABASE_SPECIALI = {
         "testo_carta": "GIOCABILE DURANTE UN COMBATTIMENTO CORPO A CORPO IN CUI UN TUO GUERRIERO DELL'OSCURA LEGIONE SI STA DIFENDENDO DALL'ATTACCO DI UN DOOMTROOPER. Il Doomtrooper è scartato immediatamente. Non si guadagnano punti.",
         "keywords": [],
         "restrizioni": ["Solo Oscura Legione"],
-        "valore_strategico": 1,
+        "valore_strategico": 10,
         "quantita": 1,
         "quantita_minima_consigliata": 1,
         "fondamentale": True

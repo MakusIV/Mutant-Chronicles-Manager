@@ -886,7 +886,7 @@ DATABASE_OSCURA_SIMMETRIA = {
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
         "contatori_oscura": {},
-        "valore_strategico": 7,
+        "valore_strategico": 10,
         "quantita": 4,
         "quantita_minima_consigliata": 2,
         "fondamentale": True

@@ -3791,7 +3791,7 @@ GUERRIERI_DATABASE: Dict[str, Dict[str, Any]] = {
         "stato_gioco": {
             "pronto": True
         },
-        "valore_strategico": 11,
+        "valore_strategico": 10,
         "quantita":7,
         "quantita_minima_consigliata":4, # utilizzata per la creazione del mazzo
         "fondamentale": True # utilizzata per la creazione del mazzo: indica se la carta è importante per la preparazione del mazzo (es. personaggi unici, carte speciali fondamentali)        

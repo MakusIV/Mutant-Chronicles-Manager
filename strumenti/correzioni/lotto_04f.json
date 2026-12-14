@@ -1,0 +1,94 @@
+{
+ "voci": [
+  {
+   "id": "L4F-VS-01",
+   "origine": "decisione dell'utente 14/12/2026, Lotto 4f (5.1.19)",
+   "modulo": "Database_Guerriero",
+   "chiave": "Legionario Benedetto",
+   "campo": "valore_strategico",
+   "attuale": 11,
+   "proposto": 10,
+   "motivo": "la scala di valore_strategico e' 0-10 (l'editor la limita a 10); la carta uccide automaticamente i guerrieri feriti e merita il massimo"
+  },
+  {
+   "id": "L4F-VS-02",
+   "origine": "decisione dell'utente 14/12/2026, Lotto 4f (5.1.19)",
+   "modulo": "Database_Speciale",
+   "chiave": "Nato Fortunato",
+   "campo": "valore_strategico",
+   "attuale": 1,
+   "proposto": 10,
+   "motivo": "Speciale [Base] fondamentale: fondamentale deve «coprire» il valore strategico (10)"
+  },
+  {
+   "id": "L4F-VS-03",
+   "origine": "decisione dell'utente 14/12/2026, Lotto 4f (5.1.19)",
+   "modulo": "Database_Speciale",
+   "chiave": "Cambiamento Della Fortuna",
+   "campo": "valore_strategico",
+   "attuale": 1,
+   "proposto": 10,
+   "motivo": "Speciale [Base] fondamentale: fondamentale deve «coprire» il valore strategico (10)"
+  },
+  {
+   "id": "L4F-VS-04",
+   "origine": "decisione dell'utente 14/12/2026, Lotto 4f (5.1.19)",
+   "modulo": "Database_Speciale",
+   "chiave": "Carma Positivo",
+   "campo": "valore_strategico",
+   "attuale": 1,
+   "proposto": 10,
+   "motivo": "Speciale [Base] fondamentale: fondamentale deve «coprire» il valore strategico (10)"
+  },
+  {
+   "id": "L4F-VS-05",
+   "origine": "decisione dell'utente 14/12/2026, Lotto 4f (5.1.19)",
+   "modulo": "Database_Speciale",
+   "chiave": "Corve",
+   "campo": "valore_strategico",
+   "attuale": 1,
+   "proposto": 10,
+   "motivo": "Speciale [Inquisition] fondamentale: fondamentale deve «coprire» il valore strategico (10)"
+  },
+  {
+   "id": "L4F-VS-06",
+   "origine": "decisione dell'utente 14/12/2026, Lotto 4f (5.1.19)",
+   "modulo": "Database_Speciale",
+   "chiave": "Ferocia",
+   "campo": "valore_strategico",
+   "attuale": 1,
+   "proposto": 10,
+   "motivo": "Speciale [Inquisition] fondamentale: fondamentale deve «coprire» il valore strategico (10)"
+  },
+  {
+   "id": "L4F-VS-07",
+   "origine": "decisione dell'utente 14/12/2026, Lotto 4f (5.1.19)",
+   "modulo": "Database_Speciale",
+   "chiave": "L'Ira Di Algeroth",
+   "campo": "valore_strategico",
+   "attuale": 1,
+   "proposto": 10,
+   "motivo": "Speciale [Inquisition] fondamentale: fondamentale deve «coprire» il valore strategico (10)"
+  },
+  {
+   "id": "L4F-VS-08",
+   "origine": "decisione dell'utente 14/12/2026, Lotto 4f (5.1.19)",
+   "modulo": "Database_Speciale",
+   "chiave": "Morte Istantanea",
+   "campo": "valore_strategico",
+   "attuale": 1,
+   "proposto": 10,
+   "motivo": "Speciale [Warzone] fondamentale: fondamentale deve «coprire» il valore strategico (10)"
+  },
+  {
+   "id": "L4F-VS-09",
+   "origine": "decisione dell'utente 14/12/2026, Lotto 4f (5.1.19)",
+   "modulo": "Database_Oscura_Simmetria",
+   "chiave": "Evocazione Oscura",
+   "campo": "valore_strategico",
+   "attuale": 7,
+   "proposto": 10,
+   "motivo": "Oscura Simmetria [Inquisition] fondamentale: fondamentale deve «coprire» il valore strategico (10)"
+  }
+ ]
+}
