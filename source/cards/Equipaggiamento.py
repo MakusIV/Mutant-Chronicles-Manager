@@ -195,8 +195,9 @@ class Equipaggiamento:
         "armatura" o "azioni" (usata dal bilanciamento della distribuzione per categoria).
 
         Con C e S entrambi a 0 la carta non agisce su nessuna delle due: e' "armatura" se
-        da' un bonus all'Armatura (qualunque sia il suo tipo: un veicolo o uno scudo che
-        aumenta A vale come armatura), altrimenti "azioni". Prima si controllava
+        modifica l'Armatura, in aumento o in diminuzione (qualunque sia il suo tipo: un veicolo o uno
+        scudo che aumenta A vale come armatura; il Giubbotto Antiproiettile, A -4, e' un'Armatura),
+        altrimenti "azioni". Prima si controllava
         `C >= S` per primo e il caso C = S = 0 finiva sempre in "combattimento" (5.1.14).
         """
         c = self.modificatori_combattimento

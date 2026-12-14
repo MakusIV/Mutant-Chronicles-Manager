@@ -394,13 +394,12 @@ class Guerriero:
                 risultato["motivo"] = f"{self.nome} non attacca mai un guerriero della Fratellanza"
 
         elif self.fazione == Fazione.FRATELLANZA:
-            # Fratellanza può attaccare solo Oscura Legione (i Mortificator sono esclusi dal ramo sopra)
+            # Fratellanza può attaccare solo Oscura Legione (i Mortificator sono esclusi dal ramo sopra).
+            # Un Mortificator bersaglio e' rifiutato da questa stessa regola finche' e' della Fratellanza:
+            # il regolamento non dice altro, quindi non c'e' una regola a parte (era un ramo irraggiungibile).
             if bersaglio.fazione != Fazione.OSCURA_LEGIONE:
                 risultato["puo_attaccare"] = False
                 risultato["motivo"] = "Fratellanza può attaccare solo Oscura Legione"
-            elif bersaglio.ha_keyword("Mortificator"):
-                risultato["puo_attaccare"] = False
-                risultato["motivo"] = "Fratellanza non può attaccare Mortificator"
 
         elif self.fazione == Fazione.OSCURA_LEGIONE:
             # Oscura Legione può attaccare chiunque

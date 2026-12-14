@@ -103,12 +103,7 @@ def test_le_due_crenshaw_sono_carte_distinte():
     assert mortificator.set_espansione == "Base"
 
 
-def test_assassino_non_basta_per_attaccare_chiunque():
-    """Il Ninja/Shadow Walker Mishima e' un Assassino ma non un Mortificator: questa regola non lo riguarda."""
-    from source.cards.Guerriero import Fazione as F
-    ninja = Guerriero("Cavia", F.MISHIMA, combattimento=1, sparare=1, armatura=1, valore=1)
-    ninja.keywords = ["Assassino"]
-    assert not ninja.puo_attaccare(crea_guerriero_da_nome(LAURA))["puo_attaccare"]
+# Il Ninja e Toshiro (Assassini Mishima) non sono Mortificator: vedi test_lotto4g_rilievi_minori.py
 
 
 # --------------------------------------------------------------------------
