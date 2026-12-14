@@ -41,7 +41,7 @@ from source.cards.Guerriero import (
     vale_come_doomtrooper
 )
 from source.cards.Equipaggiamento import Equipaggiamento
-from source.cards.regole_associazione import e_personalita, e_nefarita, e_seguace_di, APOSTOLI
+from source.cards.regole_associazione import e_personalita, e_nefarita, e_seguace_di, apostolo_da_keywords, APOSTOLI
 from source.cards.Speciale import Speciale
 from source.cards.Fortificazione import Fortificazione
 from source.cards.Missione import Missione
@@ -3602,33 +3602,19 @@ def estrai_apostolo_da_keywords(keywords: List[str], nome: str = "") -> str:
     """
     if not keywords:
         return "Oscura Legione"
-    
-    # Mappatura delle keywords agli apostoli
-    mapping_apostoli = {
-        "Seguace di Algeroth": "Algeroth",
-        "Seguace di Semai": "Semai", 
-        "Seguace di Muawijhe": "Muawijhe",
-        "Seguace di Ilian": "Ilian",
-        "Seguace di Demnogonis": "Demnogonis",
-        # Varianti alternative
-        "Cultista di Muawijhe": "Muawijhe",
-        "Cultista di Demnogonis": "Demnogonis",
-        "Cultista di Semai": "Semai",
-        "Cultista di Ilian": "Ilian",
-        "Cultista di Algeroth": "Algeroth"
-    }
-    
-    # Gli Apostoli (keyword «Apostolo») si riconoscono dal nome della carta
-    if "Apostolo" in keywords:
+
+    # Seguaci e Apostoli (questi ultimi dal nome della carta): la lettura e' di `apostolo_da_keywords`.
+    # Chi e' «Seguace di tutti gli Apostoli» non ha una cartella sua: resta in «Oscura Legione».
+    apostolo = apostolo_da_keywords(keywords, nome)
+    if apostolo:
+        return apostolo
+
+    # «Cultista di X» senza «Seguace di X»
+    for keyword in keywords:
         for apostolo in APOSTOLI:
-            if nome.startswith(apostolo):
+            if keyword == f"Cultista di {apostolo}":
                 return apostolo
 
-    # Cerca nelle keywords del guerriero
-    for keyword in keywords:
-        if keyword in mapping_apostoli:
-            return mapping_apostoli[keyword]
-    
     # Se non trova nessun seguace, ritorna la categoria generale
     return "Oscura Legione"
 

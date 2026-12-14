@@ -10,7 +10,7 @@ from typing import Dict, List, Optional, Any, Union
 from enum import Enum
 import json
 from source.cards.Guerriero import Guerriero, Fazione, Rarity, Set_Espansione, TipoGuerriero, DOOMTROOPER, vale_come_doomtrooper  # Import dalle classi esistenti
-from source.cards.regole_associazione import valuta_restrizioni, e_seguace_di
+from source.cards.regole_associazione import valuta_restrizioni, e_seguace_di, e_personalita, e_nefarita
 
 
 
@@ -194,20 +194,17 @@ class Missione:
                 for restrizione in self.restrizioni_guerriero:
 
                     if "Non Personalita" in restrizione:
-                        if (bersaglio.tipo == TipoGuerriero.PERSONALITA
-                                or (bersaglio.keywords and "Personalita" in bersaglio.keywords)):
+                        if e_personalita(bersaglio):
                             risultato["puo_assegnare"] = False
                             risultato["errori"].append("Non Personalita")
 
                     elif "Solo Personalita" in restrizione:
-                        if not (bersaglio.tipo == TipoGuerriero.PERSONALITA
-                                or (bersaglio.keywords and "Personalita" in bersaglio.keywords)):
+                        if not e_personalita(bersaglio):
                             risultato["puo_assegnare"] = False
                             risultato["errori"].append("Solo Personalita")
 
                     elif "Solo Nefarita" in restrizione:
-                        if (bersaglio.keywords is None or bersaglio.keywords == []
-                                or "Nefarita" not in bersaglio.keywords):
+                        if not e_nefarita(bersaglio):
                             risultato["puo_assegnare"] = False
                             risultato["errori"].append("Solo Nefarita")
 

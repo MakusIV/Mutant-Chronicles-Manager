@@ -23,7 +23,7 @@ strutturalmente diversa (disciplina/abilità per Arte, controlli diretti per
 membership per Oscura Simmetria), non una catena elif su stringhe di restrizione.
 """
 
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, List, Optional, Tuple
 
 from source.cards.Guerriero import (
     Fazione, TipoGuerriero, DOOMTROOPER, vale_come_doomtrooper, ApostoloOscuraSimmetria)
@@ -31,30 +31,57 @@ from source.cards.Guerriero import (
 APOSTOLI = tuple(a.value for a in ApostoloOscuraSimmetria if a.value)
 
 
-def apostolo_di(guerriero: Any) -> Optional[str]:
+SEGUACE_DI_TUTTI_GLI_APOSTOLI = "Seguace di tutti gli Apostoli"
+
+
+def apostolo_da_keywords(keywords: Optional[List[str]], nome: str = "") -> Optional[str]:
     """
-    L'Apostolo a cui appartiene il guerriero (es. "Algeroth"), o None.
+    L'Apostolo specifico a cui appartiene un guerriero, date le sue keyword e il suo nome, o None.
 
     Due vie: la keyword «Seguace di X» (i seguaci) oppure, per un Apostolo (keyword «Apostolo»,
     che non ha piu' «Seguace di <se stesso>»), l'Apostolo che e' lui stesso, riconosciuto dal
     NOME della carta, che comincia con quello dell'Apostolo («Algeroth-Apostolo della Guerra»,
     «Demnogonis il Corruttore», ...). Un Apostolo conta come seguace di se stesso (K68).
+    Vale None anche per chi e' «Seguace di tutti gli Apostoli»: non ha un Apostolo solo (vedi `apostoli_di`).
     """
-    keywords = getattr(guerriero, "keywords", None) or []
+    keywords = keywords or []
     for apostolo in APOSTOLI:
         if f"Seguace di {apostolo}" in keywords:
             return apostolo
     if "Apostolo" in keywords:
-        nome = getattr(guerriero, "nome", "") or ""
         for apostolo in APOSTOLI:
-            if nome.startswith(apostolo):
+            if (nome or "").startswith(apostolo):
                 return apostolo
     return None
 
 
+def apostolo_di(guerriero: Any) -> Optional[str]:
+    """L'Apostolo specifico a cui appartiene il guerriero (es. "Algeroth"), o None."""
+    return apostolo_da_keywords(getattr(guerriero, "keywords", None), getattr(guerriero, "nome", ""))
+
+
+def apostoli_di(guerriero: Any) -> Tuple[str, ...]:
+    """
+    Tutti gli Apostoli di cui il guerriero e' seguace: uno solo, nessuno, oppure i cinque per
+    chi e' «considerato un seguace di tutti e cinque gli Apostoli» (Orrore Vesticolare).
+    """
+    if SEGUACE_DI_TUTTI_GLI_APOSTOLI in (getattr(guerriero, "keywords", None) or []):
+        return APOSTOLI
+    apostolo = apostolo_di(guerriero)
+    return (apostolo,) if apostolo else ()
+
+
+def descrizione_seguace_di(guerriero: Any) -> Optional[str]:
+    """«Seguace di <Apostolo>» o «Seguace di tutti gli Apostoli», per la visualizzazione; None se non e' seguace."""
+    if SEGUACE_DI_TUTTI_GLI_APOSTOLI in (getattr(guerriero, "keywords", None) or []):
+        return SEGUACE_DI_TUTTI_GLI_APOSTOLI
+    apostolo = apostolo_di(guerriero)
+    return f"Seguace di {apostolo}" if apostolo else None
+
+
 def e_seguace_di(guerriero: Any, apostolo: str) -> bool:
-    """Vero se il guerriero e' un seguace dell'Apostolo indicato o l'Apostolo stesso."""
-    return apostolo_di(guerriero) == apostolo
+    """Vero se il guerriero e' un seguace dell'Apostolo indicato, o l'Apostolo stesso."""
+    return apostolo in apostoli_di(guerriero)
 
 
 def e_personalita(guerriero: Any) -> bool:

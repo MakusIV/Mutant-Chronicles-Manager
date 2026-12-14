@@ -9,7 +9,7 @@ from typing import List, Optional, Dict, Any, Union
 from dataclasses import dataclass
 import json
 from source.cards.Guerriero import Fazione, Rarity, Set_Espansione, ApostoloOscuraSimmetria, TipoOscuraSimmetria , TipoGuerriero # Corretto percorso import
-from source.cards.regole_associazione import e_seguace_di
+from source.cards.regole_associazione import e_seguace_di, e_personalita, e_nefarita
 
 
 
@@ -213,17 +213,14 @@ class Oscura_Simmetria:
             risultato["puo_lanciare"] = False
             risultato["errori"].append("Solo Eretici")
 
-        if "Solo Nefarita" in self.restrizioni and "Nefarita" not in guerriero.keywords:
+        if "Solo Nefarita" in self.restrizioni and not e_nefarita(guerriero):
             risultato["puo_lanciare"] = False
             risultato["errori"].append("Solo Nefarita")
 
         # Come per «Solo Personalita» nelle altre classi: basta una delle due
         # dichiarazioni. Qui si guardava il solo `tipo`, e una Personalità dichiarata
         # nelle sole keyword sarebbe sfuggita all'esclusione.
-        e_personalita = (guerriero.tipo == TipoGuerriero.PERSONALITA
-                         or (guerriero.keywords and "Personalita" in guerriero.keywords))
-
-        if "Non può essere usato su Personalita" in self.restrizioni and e_personalita:
+        if "Non può essere usato su Personalita" in self.restrizioni and e_personalita(guerriero):
             risultato["puo_lanciare"] = False
             risultato["errori"].append("Solo Non Personalita")
         
