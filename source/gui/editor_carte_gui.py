@@ -28,10 +28,11 @@ from __future__ import annotations
 import ast
 import html
 import importlib
+import re
 import sys
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, List, Optional, Tuple
 
 RADICE_PROGETTO = Path(__file__).resolve().parents[2]
 CARTELLA_DATABASE = RADICE_PROGETTO / "source" / "data_base_cards"
@@ -60,6 +61,13 @@ CAMPI_MODIFICABILI = (
     "quantita_minima_consigliata",
     "fondamentale",
 )
+
+# Intervalli ammessi per i campi interi (gli stessi dei controlli numerici dell'interfaccia).
+LIMITI_CAMPI = {
+    "valore_strategico": (0, 10),
+    "quantita": (0, 999),
+    "quantita_minima_consigliata": (0, 999),
+}
 
 
 @dataclass(frozen=True)
@@ -132,21 +140,90 @@ def _trova_valore(nodo_dict: ast.Dict, chiave: str) -> Optional[ast.expr]:
     return None
 
 
+# Fine riga come li conta `ast`: \n, \r\n e il solo \r (NON \x0b, \x0c, \x1c-\x1e, \x85, U+2028/9, che
+# `str.splitlines` spezza invece).
+_FINE_RIGA = re.compile(r"\r\n|\r|\n")
+
+
+class PosizioniAst:
+    """
+    Traduce le coordinate di `ast` in indici di carattere del testo.
+
+    `ast` numera le righe da 1 contandole come l'interprete (vedi `_FINE_RIGA`) e dà le colonne
+    (`col_offset`, `end_col_offset`) in BYTE UTF-8 dall'inizio della riga, non in caratteri: un
+    carattere accentato prima del valore sulla stessa riga sposta le colonne di un byte in più.
+    """
+
+    def __init__(self, testo: str):
+        self.testo = testo
+        self.inizi = [0] + [m.end() for m in _FINE_RIGA.finditer(testo)]
+
+    def indice(self, numero_riga: int, colonna_byte: int) -> int:
+        """Indice di carattere di (riga 1-indicizzata, colonna in byte)."""
+        inizio = self.inizi[numero_riga - 1]
+        fine = self.inizi[numero_riga] if numero_riga < len(self.inizi) else len(self.testo)
+        parte = self.testo[inizio:fine].encode("utf-8")[:colonna_byte]
+        return inizio + len(parte.decode("utf-8"))      # solleva se la colonna cade dentro un carattere
+
+    def inizio(self, nodo: ast.AST) -> int:
+        return self.indice(nodo.lineno, nodo.col_offset)
+
+    def fine(self, nodo: ast.AST) -> int:
+        return self.indice(nodo.end_lineno, nodo.end_col_offset)
+
+    def inizio_riga(self, indice: int) -> int:
+        """Indice del primo carattere della riga che contiene `indice`."""
+        return max(i for i in self.inizi if i <= indice)
+
+
 def _sostituisci_span(testo: str, riga_inizio: int, col_inizio: int,
                        riga_fine: int, col_fine: int, frammento: str) -> str:
-    """Sostituisce la porzione di testo delimitata dalle coordinate (1-indicizzate,
-    come le fornisce `ast`) con `frammento`, lasciando invariato tutto il resto."""
-    righe = testo.splitlines(keepends=True)
-    if riga_inizio == riga_fine:
-        riga = righe[riga_inizio - 1]
-        righe[riga_inizio - 1] = riga[:col_inizio] + frammento + riga[col_fine:]
-    else:
-        prima = righe[riga_inizio - 1][:col_inizio]
-        ultima = righe[riga_fine - 1][col_fine:]
-        righe[riga_inizio - 1] = prima + frammento
-        righe[riga_fine - 1] = ultima
-        del righe[riga_inizio:riga_fine - 1]
-    return "".join(righe)
+    """Sostituisce la porzione di testo delimitata dalle coordinate di `ast` (righe 1-indicizzate,
+    colonne in BYTE UTF-8) con `frammento`, lasciando invariato tutto il resto."""
+    posizioni = PosizioniAst(testo)
+    a = posizioni.indice(riga_inizio, col_inizio)
+    b = posizioni.indice(riga_fine, col_fine)
+    return testo[:a] + frammento + testo[b:]
+
+
+def _leggi_sorgente(percorso: Path) -> Tuple[str, bool]:
+    """Il testo del file senza traduzione dei fine riga, e se aveva il BOM (tolto)."""
+    grezzo = percorso.read_bytes()
+    bom = grezzo.startswith(b"\xef\xbb\xbf")
+    return (grezzo[3:] if bom else grezzo).decode("utf-8"), bom
+
+
+def _scrivi_sorgente(percorso: Path, testo: str, bom: bool) -> None:
+    percorso.write_bytes((b"\xef\xbb\xbf" if bom else b"") + testo.encode("utf-8"))
+
+
+def valida_valore_campo(campo: str, valore: Any) -> Any:
+    """
+    Controlla il valore da scrivere in un campo modificabile e lo restituisce.
+
+    Raises:
+        ValueError: campo non modificabile o valore non ammesso (un bool non è un intero)
+    """
+    if campo not in CAMPI_MODIFICABILI:
+        raise ValueError(f"Campo non modificabile da questo editor: {campo}")
+    if campo == "fondamentale":
+        if not isinstance(valore, bool):
+            raise ValueError(f"{campo} deve essere vero o falso, non {valore!r}")
+        return valore
+    minimo, massimo = LIMITI_CAMPI[campo]
+    if isinstance(valore, bool) or not isinstance(valore, int) or not minimo <= valore <= massimo:
+        raise ValueError(f"{campo} deve essere un intero tra {minimo} e {massimo}, non {valore!r}")
+    return valore
+
+
+def _senza_campo(albero: ast.Module, variabile: str, chiave_carta: str, campo: str) -> str:
+    """Impronta dell'albero con il campo di quella carta tolto: serve a provare che il resto è invariato."""
+    nodo_carta = _trova_valore(_trova_nodo_database(albero, variabile), chiave_carta)
+    for i, chiave in enumerate(nodo_carta.keys):
+        if isinstance(chiave, ast.Constant) and chiave.value == campo:
+            del nodo_carta.keys[i], nodo_carta.values[i]
+            break
+    return ast.dump(albero)
 
 
 def scrivi_campo_carta(tipologia: TipologiaCarte, chiave_carta: str,
@@ -156,7 +233,7 @@ def scrivi_campo_carta(tipologia: TipologiaCarte, chiave_carta: str,
 
     Individua lo span esatto del valore attuale tramite `ast` e lo sostituisce con la
     rappresentazione letterale del nuovo valore: il resto del file (altre carte,
-    commenti, formattazione) resta identico byte per byte.
+    commenti, formattazione, fine riga e BOM) resta identico byte per byte.
 
     Args:
         tipologia: La tipologia della carta (individua file e variabile)
@@ -166,13 +243,13 @@ def scrivi_campo_carta(tipologia: TipologiaCarte, chiave_carta: str,
 
     Raises:
         KeyError: se la carta o il campo non esistono nel sorgente
-        ValueError: se il file risultante non è più sintatticamente valido
+        ValueError: valore non ammesso, oppure file risultante non valido o diverso da
+            quello atteso (il file su disco resta com'era)
     """
-    if campo not in CAMPI_MODIFICABILI:
-        raise ValueError(f"Campo non modificabile da questo editor: {campo}")
+    nuovo_valore = valida_valore_campo(campo, nuovo_valore)
 
     percorso = CARTELLA_DATABASE / tipologia.file
-    testo_originale = percorso.read_text(encoding="utf-8")
+    testo_originale, bom = _leggi_sorgente(percorso)
     albero = ast.parse(testo_originale)
 
     nodo_database = _trova_nodo_database(albero, tipologia.variabile)
@@ -192,9 +269,17 @@ def scrivi_campo_carta(tipologia: TipologiaCarte, chiave_carta: str,
         repr(nuovo_valore),
     )
 
-    # Verifica che la sostituzione non abbia rotto la sintassi prima di scrivere su disco.
-    ast.parse(testo_modificato)
-    percorso.write_text(testo_modificato, encoding="utf-8")
+    # Verifiche prima di scrivere: il file è valido, il campo riletto è quello voluto e nient'altro è cambiato.
+    albero_nuovo = ast.parse(testo_modificato)
+    nodo_letto = _trova_valore(_trova_valore(_trova_nodo_database(albero_nuovo, tipologia.variabile),
+                                              chiave_carta), campo)
+    if nodo_letto is None or repr(ast.literal_eval(nodo_letto)) != repr(nuovo_valore):
+        raise ValueError(f"Dopo la scrittura {campo!r} di {chiave_carta!r} non vale {nuovo_valore!r}: "
+                         "nessuna modifica scritta")
+    if (_senza_campo(albero_nuovo, tipologia.variabile, chiave_carta, campo)
+            != _senza_campo(ast.parse(testo_originale), tipologia.variabile, chiave_carta, campo)):
+        raise ValueError("La modifica avrebbe toccato altro oltre al campo: nessuna modifica scritta")
+    _scrivi_sorgente(percorso, testo_modificato, bom)
 
 
 # ================================================================================
@@ -421,11 +506,11 @@ def avvia_interfaccia() -> int:
     titolo.setWordWrap(True)
 
     campo_valore_strategico = QSpinBox()
-    campo_valore_strategico.setRange(0, 10)
+    campo_valore_strategico.setRange(*LIMITI_CAMPI["valore_strategico"])
     campo_quantita = QSpinBox()
-    campo_quantita.setRange(0, 999)
+    campo_quantita.setRange(*LIMITI_CAMPI["quantita"])
     campo_quantita_minima = QSpinBox()
-    campo_quantita_minima.setRange(0, 999)
+    campo_quantita_minima.setRange(*LIMITI_CAMPI["quantita_minima_consigliata"])
     campo_fondamentale = QCheckBox("Carta fondamentale per la creazione del mazzo")
 
     modulo_editabile = QFormLayout()
