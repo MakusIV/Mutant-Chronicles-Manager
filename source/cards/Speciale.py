@@ -155,6 +155,9 @@ class Speciale:
         
         # Attributi per espansioni
         self.set_espansione = Set_Espansione.BASE
+        # Espansioni che devono essere in uso perche' la carta sia disponibile in un mazzo (la carta
+        # appartiene a un'espansione ma richiama cio' che esce con un'altra); vuota = nessun requisito
+        self.requisiti_espansione: List[str] = []
         self.numero_carta = ""
         
         # Stato di gioco
@@ -530,6 +533,7 @@ class Speciale:
             "durata": self.durata.value,
             "timing": self.timing.value,
             "set_espansione": self.set_espansione,
+            "requisiti_espansione": self.requisiti_espansione,
             "numero_carta": self.numero_carta,
             "max_copie_per_combattimento": self.max_copie_per_combattimento,
             "max_copie_per_turno": self.max_copie_per_turno,
@@ -574,6 +578,7 @@ class Speciale:
         speciale.durata = DurataSpeciale(data["durata"])
         speciale.timing = TimingSpeciale(data["timing"])
         speciale.set_espansione = data["set_espansione"]
+        speciale.requisiti_espansione = list(data.get("requisiti_espansione", []))
         speciale.numero_carta = data.get("numero_carta", "")
         speciale.max_copie_per_combattimento = data.get("max_copie_per_combattimento", 1)
         speciale.max_copie_per_turno = data.get("max_copie_per_turno", 1)

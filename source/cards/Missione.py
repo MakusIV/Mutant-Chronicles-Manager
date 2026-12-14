@@ -113,6 +113,9 @@ class Missione:
         
         # Attributi per espansioni
         self.set_espansione = Set_Espansione.BASE
+        # Espansioni che devono essere in uso perche' la carta sia disponibile in un mazzo (la carta
+        # appartiene a un'espansione ma richiama cio' che esce con un'altra); vuota = nessun requisito
+        self.requisiti_espansione: List[str] = []
         self.numero_carta = ""
         
         # Restrizioni e condizioni
@@ -424,6 +427,7 @@ class Missione:
                 "descrizione": self.ricompensa.descrizione
             },
             "set_espansione": self.set_espansione,
+            "requisiti_espansione": self.requisiti_espansione,
             "numero_carta": self.numero_carta,
             "testo_carta": self.testo_carta,
             "flavour_text": self.flavour_text,
@@ -482,6 +486,7 @@ class Missione:
         )
         
         missione.set_espansione = data["set_espansione"]
+        missione.requisiti_espansione = list(data.get("requisiti_espansione", []))
         missione.numero_carta = data["numero_carta"]
         missione.testo_carta = data["testo_carta"]
         missione.flavour_text = data["flavour_text"]

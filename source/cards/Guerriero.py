@@ -676,7 +676,7 @@ class Guerriero:
         guerriero.flavour_text = data.get("flavour_text", "")
         guerriero.keywords = data["keywords"]
         guerriero.restrizioni = data["restrizioni"]
-        guerriero.requisiti_espansione = data.get("requisiti_espansione", [])
+        guerriero.requisiti_espansione = list(data.get("requisiti_espansione", []))
         guerriero.equipaggiamento = data.get("equipaggiamento", [])
         guerriero.valore_strategico = data["valore_strategico"]
         guerriero.quantita = data.get("quantita", 0)

@@ -102,6 +102,9 @@ class Fortificazione:
         self.tipo: str = TipoFortificazione.FORTIFICAZIONE_GENERICA
         self.rarity: Rarity = Rarity.COMMON
         self.set_espansione: Set_Espansione = Set_Espansione.BASE
+        # Espansioni che devono essere in uso perche' la carta sia disponibile in un mazzo (la carta
+        # appartiene a un'espansione ma richiama cio' che esce con un'altra); vuota = nessun requisito
+        self.requisiti_espansione: List[str] = []
         self.numero_carta: str = ""
         
         # Regole di posizionamento
@@ -510,6 +513,7 @@ class Fortificazione:
             "tipo": self.tipo.value,
             "rarity": self.rarity.value,
             "set_espansione": self.set_espansione.value,
+            "requisiti_espansione": self.requisiti_espansione,
             "numero_carta": self.numero_carta,
             "area_compatibile": self.area_compatibile.value,
             "beneficiario": self.beneficiario.value,
@@ -565,6 +569,7 @@ class Fortificazione:
         fortificazione.tipo = TipoFortificazione(data["tipo"])
         fortificazione.rarity = Rarity(data["rarity"])
         fortificazione.set_espansione = Set_Espansione(data["set_espansione"])
+        fortificazione.requisiti_espansione = list(data.get("requisiti_espansione", []))
         fortificazione.area_compatibile = AreaCompatibile(data["area_compatibile"])
         fortificazione.beneficiario = BeneficiarioFortificazione(data["beneficiario"])
         

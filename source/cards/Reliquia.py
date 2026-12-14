@@ -144,6 +144,9 @@ class Reliquia:
         
         # Attributi per espansioni
         self.set_espansione = Set_Espansione.BASE.value
+        # Espansioni che devono essere in uso perche' la carta sia disponibile in un mazzo (la carta
+        # appartiene a un'espansione ma richiama cio' che esce con un'altra); vuota = nessun requisito
+        self.requisiti_espansione: List[str] = []
         self.numero_carta = ""
         
         # Metadati
@@ -524,6 +527,7 @@ class Reliquia:
                 } for p in self.poteri
             ],
             "set_espansione": self.set_espansione,
+            "requisiti_espansione": self.requisiti_espansione,
             "numero_carta": self.numero_carta,
             "testo_carta": self.testo_carta,
             "flavour_text": self.flavour_text,
@@ -599,6 +603,7 @@ class Reliquia:
             reliquia.poteri.append(potere)
         
         reliquia.set_espansione = Set_Espansione(data["set_espansione"])
+        reliquia.requisiti_espansione = list(data.get("requisiti_espansione", []))
         reliquia.numero_carta = data.get("numero_carta", "")
         reliquia.testo_carta = data["testo_carta"]
         reliquia.flavour_text = data.get("flavour_text", "")

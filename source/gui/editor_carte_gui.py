@@ -28,11 +28,14 @@ from __future__ import annotations
 import ast
 import html
 import importlib
+import json
 import re
 import sys
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
+
+from source.cards.Guerriero import ORDINE_ESPANSIONI
 
 RADICE_PROGETTO = Path(__file__).resolve().parents[2]
 CARTELLA_DATABASE = RADICE_PROGETTO / "source" / "data_base_cards"
@@ -53,13 +56,17 @@ CARTELLA_IMMAGINI_PER_TIPOLOGIA = {
 
 ESTENSIONI_IMMAGINE = (".jpg", ".jpeg", ".png")
 
-# Le quattro proprietà modificabili da questo editor. Tutte le altre chiavi del
-# dizionario di una carta sono mostrate ma non editabili.
+# Le proprietà modificabili da questo editor. Tutte le altre chiavi del dizionario di una
+# carta sono mostrate ma non editabili. `requisiti_espansione` (lista delle espansioni che
+# devono essere in uso perché la carta sia disponibile in un mazzo) esiste in tutte le tipologie
+# ma nei database compare solo nelle carte che ne hanno bisogno.
+CAMPO_REQUISITI = "requisiti_espansione"
 CAMPI_MODIFICABILI = (
     "valore_strategico",
     "quantita",
     "quantita_minima_consigliata",
     "fondamentale",
+    CAMPO_REQUISITI,
 )
 
 # Intervalli ammessi per i campi interi (gli stessi dei controlli numerici dell'interfaccia).
@@ -68,6 +75,12 @@ LIMITI_CAMPI = {
     "quantita": (0, 999),
     "quantita_minima_consigliata": (0, 999),
 }
+
+# Dove si scrive `requisiti_espansione` in una carta che non lo ha ancora: (posizione, chiave).
+# Nei Guerrieri subito DOPO `restrizioni`, come in Golgotha; nelle altre tipologie subito PRIMA di
+# `valore_strategico`, che esiste in tutte (Equipaggiamento non ha `restrizioni`).
+ANCORAGGIO_REQUISITI_PER_TIPOLOGIA = {"Guerriero": ("dopo", "restrizioni")}
+ANCORAGGIO_REQUISITI_PREDEFINITO = ("prima", "valore_strategico")
 
 
 @dataclass(frozen=True)
@@ -197,15 +210,52 @@ def _scrivi_sorgente(percorso: Path, testo: str, bom: bool) -> None:
     percorso.write_bytes((b"\xef\xbb\xbf" if bom else b"") + testo.encode("utf-8"))
 
 
-def valida_valore_campo(campo: str, valore: Any) -> Any:
+def normalizza_requisiti_espansione(valori: Any) -> List[str]:
     """
-    Controlla il valore da scrivere in un campo modificabile e lo restituisce.
+    Valida e normalizza una lista di requisiti d'espansione: stringhe tra `ORDINE_ESPANSIONI`
+    (Base, Inquisition, Warzone, Mortificator, Golgotha), senza ripetizioni, nell'ordine di uscita.
+    «Base» e i requisiti già implicati dalla cascata delle espansioni sono ammessi (innocui).
+
+    «Apocalypse» è escluso: `espansioni_effettive` non lo restituisce mai, quindi una carta che lo
+    richiedesse non sarebbe disponibile in nessuna scelta. Una stringa sola non è una lista.
+
+    Raises:
+        ValueError: se `valori` non è una lista o contiene un valore non ammesso o ripetuto
+    """
+    if not isinstance(valori, (list, tuple)):
+        raise ValueError(f"{CAMPO_REQUISITI} deve essere una lista, non {valori!r}")
+    ignoti = [v for v in valori if not (isinstance(v, str) and v in ORDINE_ESPANSIONI)]
+    if ignoti:
+        raise ValueError(f"{CAMPO_REQUISITI}: valori non ammessi {ignoti}. Ammessi: {ORDINE_ESPANSIONI}")
+    if len(set(valori)) != len(valori):
+        raise ValueError(f"{CAMPO_REQUISITI}: valori ripetuti in {list(valori)}")
+    return [v for v in ORDINE_ESPANSIONI if v in valori]
+
+
+def espansione_minima(set_espansione: Any, requisiti: List[str]) -> Optional[str]:
+    """
+    La prima espansione della scelta dell'utente con cui la carta diventa disponibile, cioè la più
+    avanzata tra la sua e i suoi requisiti (criterio incrementale di `espansioni_effettive`).
+    `set_espansione` può essere una stringa o un `Set_Espansione` (in Fortificazione e Reliquia lo
+    è). None se il set non è tra le espansioni con carte (es. «Sconosciuto»): mai disponibile.
+    """
+    set_carta = str(getattr(set_espansione, "value", set_espansione))
+    if set_carta not in ORDINE_ESPANSIONI:
+        return None
+    return ORDINE_ESPANSIONI[max(ORDINE_ESPANSIONI.index(v) for v in [set_carta, *requisiti])]
+
+
+def valida_valore_campo(tipologia: TipologiaCarte, campo: str, valore: Any) -> Any:
+    """
+    Controlla il valore da scrivere in un campo modificabile e lo restituisce normalizzato.
 
     Raises:
         ValueError: campo non modificabile o valore non ammesso (un bool non è un intero)
     """
     if campo not in CAMPI_MODIFICABILI:
         raise ValueError(f"Campo non modificabile da questo editor: {campo}")
+    if campo == CAMPO_REQUISITI:
+        return normalizza_requisiti_espansione(valore)
     if campo == "fondamentale":
         if not isinstance(valore, bool):
             raise ValueError(f"{campo} deve essere vero o falso, non {valore!r}")
@@ -214,6 +264,17 @@ def valida_valore_campo(campo: str, valore: Any) -> Any:
     if isinstance(valore, bool) or not isinstance(valore, int) or not minimo <= valore <= massimo:
         raise ValueError(f"{campo} deve essere un intero tra {minimo} e {massimo}, non {valore!r}")
     return valore
+
+
+def _letterale_campo(valore: Any, rientro: str, a_capo: str) -> str:
+    """Il valore come letterale Python. Le liste di stringhe vanno una per riga, tra doppi apici e
+    col rientro della chiave, come nei database; la lista vuota è `[]`."""
+    if isinstance(valore, list):
+        if not valore:
+            return "[]"
+        elementi = [f"{rientro}    {json.dumps(v, ensure_ascii=False)}" for v in valore]
+        return "[" + a_capo + ("," + a_capo).join(elementi) + a_capo + rientro + "]"
+    return repr(valore)
 
 
 def _senza_campo(albero: ast.Module, variabile: str, chiave_carta: str, campo: str) -> str:
@@ -226,6 +287,33 @@ def _senza_campo(albero: ast.Module, variabile: str, chiave_carta: str, campo: s
     return ast.dump(albero)
 
 
+def _inserisci_requisiti(testo: str, posizioni: PosizioniAst, nodo_carta: ast.Dict, tipologia: TipologiaCarte,
+                         chiave_carta: str, valore: List[str], a_capo: str) -> str:
+    """Il testo con la chiave `requisiti_espansione` inserita su righe sue, nel punto d'ancoraggio della
+    tipologia. Non servono virgole: si inserisce prima della riga di una chiave già esistente.
+
+    Raises:
+        ValueError: se l'ancora manca o le chiavi non stanno ciascuna su una riga propria
+    """
+    posizione, ancora = ANCORAGGIO_REQUISITI_PER_TIPOLOGIA.get(tipologia.nome, ANCORAGGIO_REQUISITI_PREDEFINITO)
+    chiavi = [k.value if isinstance(k, ast.Constant) else None for k in nodo_carta.keys]
+    errore = f"Impossibile inserire {CAMPO_REQUISITI!r} in {chiave_carta!r}: "
+    if ancora not in chiavi:
+        raise ValueError(errore + f"manca la chiave {ancora!r}")
+    indice = chiavi.index(ancora) + (1 if posizione == "dopo" else 0)
+    if indice >= len(chiavi):
+        raise ValueError(errore + f"manca una chiave dopo {ancora!r}")
+    successiva = nodo_carta.keys[indice]
+    inizio_chiave = posizioni.inizio(successiva)
+    inizio_riga = posizioni.inizio_riga(inizio_chiave)
+    rientro = testo[inizio_riga:inizio_chiave]
+    precedente = nodo_carta.values[indice - 1] if indice > 0 else None
+    if rientro.strip() or (precedente is not None and precedente.end_lineno >= successiva.lineno):
+        raise ValueError(errore + "le chiavi non stanno ciascuna su una riga propria")
+    riga_nuova = f'{rientro}"{CAMPO_REQUISITI}": {_letterale_campo(valore, rientro, a_capo)},{a_capo}'
+    return testo[:inizio_riga] + riga_nuova + testo[inizio_riga:]
+
+
 def scrivi_campo_carta(tipologia: TipologiaCarte, chiave_carta: str,
                         campo: str, nuovo_valore: Any) -> None:
     """
@@ -233,20 +321,22 @@ def scrivi_campo_carta(tipologia: TipologiaCarte, chiave_carta: str,
 
     Individua lo span esatto del valore attuale tramite `ast` e lo sostituisce con la
     rappresentazione letterale del nuovo valore: il resto del file (altre carte,
-    commenti, formattazione, fine riga e BOM) resta identico byte per byte.
+    commenti, formattazione, fine riga e BOM) resta identico byte per byte. `requisiti_espansione`, se
+    la carta non lo ha, viene inserito su righe sue (vedi `_inserisci_requisiti`); una lista vuota con la
+    chiave assente non scrive nulla.
 
     Args:
         tipologia: La tipologia della carta (individua file e variabile)
         chiave_carta: La chiave della carta nel dizionario
         campo: Il nome del campo da aggiornare (deve essere in CAMPI_MODIFICABILI)
-        nuovo_valore: Il nuovo valore (int o bool, a seconda del campo)
+        nuovo_valore: Il nuovo valore (int, bool o lista di stringhe, a seconda del campo)
 
     Raises:
         KeyError: se la carta o il campo non esistono nel sorgente
         ValueError: valore non ammesso, oppure file risultante non valido o diverso da
             quello atteso (il file su disco resta com'era)
     """
-    nuovo_valore = valida_valore_campo(campo, nuovo_valore)
+    nuovo_valore = valida_valore_campo(tipologia, campo, nuovo_valore)
 
     percorso = CARTELLA_DATABASE / tipologia.file
     testo_originale, bom = _leggi_sorgente(percorso)
@@ -258,16 +348,25 @@ def scrivi_campo_carta(tipologia: TipologiaCarte, chiave_carta: str,
     if nodo_carta is None or not isinstance(nodo_carta, ast.Dict):
         raise KeyError(f"Carta {chiave_carta!r} non trovata in {tipologia.variabile}")
 
+    posizioni = PosizioniAst(testo_originale)
+    a_capo = "\r\n" if "\r\n" in testo_originale else "\n"
     nodo_valore = _trova_valore(nodo_carta, campo)
-    if nodo_valore is None:
+    if nodo_valore is not None:
+        riga = testo_originale[posizioni.inizio_riga(posizioni.inizio(nodo_valore)):posizioni.inizio(nodo_valore)]
+        rientro = riga[:len(riga) - len(riga.lstrip())]
+        testo_modificato = _sostituisci_span(
+            testo_originale,
+            nodo_valore.lineno, nodo_valore.col_offset,
+            nodo_valore.end_lineno, nodo_valore.end_col_offset,
+            _letterale_campo(nuovo_valore, rientro, a_capo),
+        )
+    elif campo == CAMPO_REQUISITI:
+        if nuovo_valore == []:
+            return          # chiave assente = nessun requisito: non c'è nulla da scrivere
+        testo_modificato = _inserisci_requisiti(testo_originale, posizioni, nodo_carta, tipologia,
+                                                chiave_carta, nuovo_valore, a_capo)
+    else:
         raise KeyError(f"Campo {campo!r} non trovato su {chiave_carta!r}")
-
-    testo_modificato = _sostituisci_span(
-        testo_originale,
-        nodo_valore.lineno, nodo_valore.col_offset,
-        nodo_valore.end_lineno, nodo_valore.end_col_offset,
-        repr(nuovo_valore),
-    )
 
     # Verifiche prima di scrivere: il file è valido, il campo riletto è quello voluto e nient'altro è cambiato.
     albero_nuovo = ast.parse(testo_modificato)

@@ -128,6 +128,9 @@ class Arte:
         
         # Attributi per espansioni
         self.set_espansione = Set_Espansione.BASE
+        # Espansioni che devono essere in uso perche' la carta sia disponibile in un mazzo (la carta
+        # appartiene a un'espansione ma richiama cio' che esce con un'altra); vuota = nessun requisito
+        self.requisiti_espansione: List[str] = []
         self.numero_carta = ""
         
         # Stato di gioco
@@ -514,6 +517,7 @@ class Arte:
             "timing": self.timing.value,
             "icona_gestione": self.icona_gestione.value,
             "set_espansione": self.set_espansione,
+            "requisiti_espansione": self.requisiti_espansione,
             "numero_carta": self.numero_carta,
             "effetti": [
                 {
@@ -564,6 +568,7 @@ class Arte:
             arte.icona_gestione = TipoIcona(data["icona_gestione"])
         
         arte.set_espansione = data["set_espansione"]
+        arte.requisiti_espansione = list(data.get("requisiti_espansione", []))
         arte.numero_carta = data.get("numero_carta", "")
         arte.testo_carta = data["testo_carta"]
         arte.flavour_text = data.get("flavour_text", "")

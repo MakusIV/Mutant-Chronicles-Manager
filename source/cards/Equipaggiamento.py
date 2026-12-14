@@ -125,6 +125,9 @@ class Equipaggiamento:
         
         # Metadati
         self.set_espansione = Set_Espansione.BASE
+        # Espansioni che devono essere in uso perche' la carta sia disponibile in un mazzo (la carta
+        # appartiene a un'espansione ma richiama cio' che esce con un'altra); vuota = nessun requisito
+        self.requisiti_espansione: List[str] = []
         self.numero_carta = ""
         
         # Stato di gioco
@@ -423,6 +426,7 @@ class Equipaggiamento:
             "flavour_text": self.flavour_text,
             "keywords": self.keywords,
             "set_espansione": self.set_espansione,
+            "requisiti_espansione": self.requisiti_espansione,
             "numero_carta": self.numero_carta,
             "compatibilita": {
                 "compatibile_con": self.compatibile_con,
@@ -448,6 +452,7 @@ class Equipaggiamento:
         equipaggiamento.tipo = TipoEquipaggiamento(data["tipo"]) if data["tipo"] in [t.value for t in TipoEquipaggiamento] else TipoEquipaggiamento.EQUIPAGGIAMENTO_GENERICO
         equipaggiamento.rarity = Rarity(data["rarity"])
         equipaggiamento.set_espansione = data["set_espansione"]
+        equipaggiamento.requisiti_espansione = list(data.get("requisiti_espansione", []))
         
         # Configura statistiche
         stats = data["statistiche"]

@@ -128,6 +128,9 @@ class Oscura_Simmetria:
         
         # Attributi per espansioni
         self.set_espansione = set_espansione
+        # Espansioni che devono essere in uso perche' la carta sia disponibile in un mazzo (la carta
+        # appartiene a un'espansione ma richiama cio' che esce con un'altra); vuota = nessun requisito
+        self.requisiti_espansione: List[str] = []
         self.numero_carta = ""
         
         # Stato di gioco
@@ -639,6 +642,7 @@ class Oscura_Simmetria:
             "durata": self.durata.value,
             "timing": self.timing.value,
             "set_espansione": self.set_espansione,
+            "requisiti_espansione": self.requisiti_espansione,
             "numero_carta": self.numero_carta,
             "effetti": [
                 {
@@ -685,6 +689,7 @@ class Oscura_Simmetria:
         carta.durata = DurataOscura(data["durata"])
         carta.timing = TimingOscura(data["timing"])
         carta.set_espansione = data["set_espansione"]
+        carta.requisiti_espansione = list(data.get("requisiti_espansione", []))
         carta.numero_carta = data.get("numero_carta", "")
         carta.testo_carta = data["testo_carta"]
         carta.flavour_text = data.get("flavour_text", "")
