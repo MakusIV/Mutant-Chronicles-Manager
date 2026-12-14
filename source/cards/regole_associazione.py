@@ -55,6 +55,32 @@ def apostolo_da_keywords(keywords: Optional[List[str]], nome: str = "") -> Optio
     return None
 
 
+def apostoli_della_carta(carta: Any) -> Tuple[str, ...]:
+    """
+    Gli Apostoli a cui una CARTA (non un guerriero) e' legata, indipendentemente dall'orientamento
+    del mazzo; () se non e' legata a nessuno. Nell'ordine:
+      1. `apostolo_padre` (Oscura Simmetria) e `apostolo_specifico` (Cittadelle);
+      2. «Seguace di tutti gli Apostoli»: i cinque (come `apostoli_di` per l'Orrore Vesticolare);
+      3. «Seguace di X» / «Solo Seguaci di X» in `keywords`, `restrizioni_guerriero` e `restrizioni`
+         (Plague Gun, la Missione *Portale Del Grande Conquistatore*), per ogni Apostolo.
+    Non si usa `apostolo_da_keywords`: restituisce un solo Apostolo, legge solo le keyword e riconosce
+    gli Apostoli dal nome, che per una carta non vale. Il plurale «Seguaci di X» non e' una keyword.
+    """
+    for campo in ("apostolo_padre", "apostolo_specifico"):
+        valore = getattr(carta, campo, None)
+        valore = getattr(valore, "value", valore)
+        if valore in APOSTOLI:
+            return (valore,)
+    vincoli: List[str] = []
+    for campo in ("keywords", "restrizioni_guerriero", "restrizioni"):
+        elenco = getattr(carta, campo, None)
+        if isinstance(elenco, list):
+            vincoli.extend(v for v in elenco if isinstance(v, str))
+    if SEGUACE_DI_TUTTI_GLI_APOSTOLI in vincoli or "Solo Seguaci di tutti gli Apostoli" in vincoli:
+        return APOSTOLI
+    return tuple(a for a in APOSTOLI if f"Seguace di {a}" in vincoli or f"Solo Seguaci di {a}" in vincoli)
+
+
 def apostolo_di(guerriero: Any) -> Optional[str]:
     """L'Apostolo specifico a cui appartiene il guerriero (es. "Algeroth"), o None."""
     return apostolo_da_keywords(getattr(guerriero, "keywords", None), getattr(guerriero, "nome", ""))

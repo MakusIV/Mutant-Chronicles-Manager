@@ -41,7 +41,7 @@ from source.cards.Guerriero import (
     vale_come_doomtrooper
 )
 from source.cards.Equipaggiamento import Equipaggiamento
-from source.cards.regole_associazione import e_personalita, e_nefarita, e_seguace_di, apostolo_da_keywords, APOSTOLI
+from source.cards.regole_associazione import e_personalita, e_nefarita, e_seguace_di, apostolo_da_keywords, apostoli_della_carta, APOSTOLI
 from source.cards.Speciale import Speciale
 from source.cards.Fortificazione import Fortificazione
 from source.cards.Missione import Missione
@@ -1585,7 +1585,11 @@ class CreatoreMazzo:
                                 apostolo_carta = apostolo
                                 break
 
-                    if apostolo_carta and apostolo_carta not in orientamento_apostolo:
+                    # L'Apostolo della carta si riconosce anche quando NON e' fra quelli scelti (Cittadelle, Plague Gun,
+                    # Portale Del Grande Conquistatore): serve solo a marcarla fuori orientamento, il x10 resta dato come sopra.
+                    # Una carta legata a tutti gli Apostoli (Orrore-like) non e' mai fuori.
+                    apostoli_carta = apostoli_della_carta(carta)
+                    if apostoli_carta and not any(a in orientamento_apostolo for a in apostoli_carta):
                         fuori_orientamento = True
 
                     if apostolo_carta and apostolo_carta in orientamento_apostolo:

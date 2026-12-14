@@ -133,13 +133,16 @@ def test_arte_di_disciplina_non_scelta_non_scavalca_quella_scelta():
 
 
 def test_dono_di_apostolo_non_scelto_non_scavalca_quello_scelto():
+    """Orientamento Algeroth: il Dono fondamentale di Semai (x100 se non fosse fuori orientamento) non scavalca quello
+    di Algeroth con valore strategico 10 (x10 * 5 = 50). Lo «Scelto» ha vs=10: con vs=1 (x14) non avrebbe misurato
+    che conserva il fattore (revisione del 4f, mutazioni R17-R19)."""
     from source.cards.Oscura_Simmetria import Oscura_Simmetria
     db = _mod("Oscura_Simmetria").DATABASE_OSCURA_SIMMETRIA
     sq = _guerrieri("Necromutante", "Legionario di Semai")  # Seguaci di Algeroth e di Semai
     carte = [Oscura_Simmetria.from_dict(_clone(db, "Apertura Dimensionale", "Fuori", apostolo_padre="Semai", restrizioni=["Solo Seguaci di Semai"],
                                                keywords=["Seguace di Semai"], fondamentale=True, valore_strategico=10)),
              Oscura_Simmetria.from_dict(_clone(db, "Apertura Dimensionale", "Scelto", apostolo_padre="Algeroth", restrizioni=["Solo Seguaci di Algeroth"],
-                                               keywords=["Seguace di Algeroth"], fondamentale=False, valore_strategico=1))]
+                                               keywords=["Seguace di Algeroth"], fondamentale=False, valore_strategico=10))]
     assert _prima_in_classifica(carte, sq, "oscura_simmetria", oscura_legione=True,
                                 orientamento_apostolo=["Algeroth"]) == "Scelto"
 
