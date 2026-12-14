@@ -1451,6 +1451,9 @@ class CreatoreMazzo:
         BONUS_CULTISTA = 2 # Fattore applicato se selezionati CULTISTI     
         BONUS_STRATEGICO = 4 # Fattore applicato in base all'assegnazione del valore "valore_strategico" da parte dell'utente
         BONUS_FONDAMENTALE = 100 # Fattore applicato se la carta è fondamentale
+        # 5.1.19: `fattore_incremento` (valore_strategico, oppure fondamentale che lo sostituisce) pesa il punteggio
+        # finale UNA volta, in ogni ramo. Fa eccezione la carta che l'orientamento scelto lascia a x1
+        # (`fuori_orientamento`: Arte di una disciplina non scelta, carta di un Apostolo non scelto).
         # Fattore applicato quando la carta concede un potenziamento maggiore a un guerriero
         # gia' presente nel mazzo (campo `guerrieri_avvantaggiati`). Volutamente contenuto:
         # il vantaggio e' reale ma vale su un solo guerriero, non su tutta la squadra.
@@ -1474,6 +1477,7 @@ class CreatoreMazzo:
                 continue
 
             bonus_moltiplicatore = 1.0
+            fuori_orientamento = False # la carta e' lasciata a x1 dall'orientamento scelto (Arte di una disciplina non scelta, carta di un Apostolo non scelto)
             fattore_incremento = 1 # fattore di incremento del rating assegnato alla carta se è fondamentale
 
             if hasattr(carta, 'valore_strategico') and carta.valore_strategico != None and carta.valore_strategico > 0:
@@ -1502,14 +1506,10 @@ class CreatoreMazzo:
                     if guerriero_del_tipo_dedicato(tutti_guerrieri, solo_nefarita, solo_personalita):
                         fattore_incremento *= 1.5 # aumenta del 50% il fattore di incremento se la carta è dedicata a nefariti/personalità e nel mazzo c'è uno di loro
             
-            # Usata solo per il bonus di punteggio più sotto, non per bypassare la
-            # compatibilità: una carta "Generica" può comunque avere `restrizioni` più
-            # specifiche (es. Fogne, fazioni_permesse Generica ma "Solo Eretici") che
-            # vanno rispettate anche se la carta è fondamentale. Il bypass che c'era qui
-            # ignorava `restrizioni` del tutto: bastava fazioni_permesse=Generica perché
-            # una carta fondamentale finisse nel mazzo anche senza alcun guerriero che la
-            # rendesse davvero utilizzabile.
-            carta_generica_fondamentale = Fazione.GENERICA in fazioni and carta.fondamentale
+            # La compatibilità carta-guerriero vale anche per le carte fondamentali: una carta
+            # "Generica" può avere `restrizioni` più specifiche (es. Fogne, fazioni_permesse
+            # Generica ma "Solo Eretici") e non finisce nel mazzo senza un guerriero che la usi.
+            # Il peso di `fondamentale` e di `valore_strategico` si applica più sotto, una volta sola.
 
             # Verifica compatibilità carta - guerrieri
             carta_compatibile, numero_guerrieri_compatibili = self._carta_compatibile_con_guerrieri(carta, tutti_guerrieri)
@@ -1537,10 +1537,10 @@ class CreatoreMazzo:
             if doomtrooper and doomtrooper_dedicata: # la carta è dedicata ai doomtrooper o è generica (fazione None)        
                             
                 if orientamento_doomtrooper_dedicata: #la carta è dedicata ai doomtrooper con fazione inclusa nell'orientamento: 
-                    bonus_moltiplicatore *= BONUS_ORIENTAMENTO * fattore_incremento # triplica il punteggio se la fazione è anche nell'orientamento doomtrooper
+                    bonus_moltiplicatore *= BONUS_ORIENTAMENTO # triplica il punteggio se la fazione è anche nell'orientamento doomtrooper
             
                 elif "Doomtrooper" in fazioni or any(f in (FAZIONI_DOOMTROOPER + [Fazione.FRATELLANZA]) for f in fazioni): # la carta è dedicata a tutti i doomtrooper
-                    bonus_moltiplicatore *= BONUS_SPECIALIZZAZIONE * fattore_incremento # aumenta il punteggio se la fazione è nei doomtroopers
+                    bonus_moltiplicatore *= BONUS_SPECIALIZZAZIONE # aumenta il punteggio se la fazione è nei doomtroopers
 
                 else: # la carta è dedicata ad una fazione doomtrooper non presente nelle fazioni della carta
                     pass # eventuale decremento del bous se necessario (non implementato)
@@ -1554,20 +1554,22 @@ class CreatoreMazzo:
                             
                             disciplina = carta.disciplina.value
                             if disciplina in orientamento_arte:                            
-                                    bonus_moltiplicatore *= BONUS_ORIENTAMENTO * fattore_incremento # triplica se il fratello lancia la specifica arte
+                                    bonus_moltiplicatore *= BONUS_ORIENTAMENTO # triplica se il fratello lancia la specifica arte
                             elif disciplina == DisciplinaArte.TUTTE.value:
-                                bonus_moltiplicatore *= (BONUS_ORIENTAMENTO + 1) * fattore_incremento   # triplica se il fratello lancia la specifica arte                    
+                                bonus_moltiplicatore *= (BONUS_ORIENTAMENTO + 1)   # triplica se il fratello lancia la specifica arte                    
+                            else:
+                                fuori_orientamento = True
                         else: # non sono definite arti preferite
-                            bonus_moltiplicatore *= BONUS_SPECIALIZZAZIONE * fattore_incremento # aumenta il punteggio se la fazione è nei doomtroopers
+                            bonus_moltiplicatore *= BONUS_SPECIALIZZAZIONE # aumenta il punteggio se la fazione è nei doomtroopers
                 else:
-                    bonus_moltiplicatore *= BONUS_SPECIALIZZAZIONE  * fattore_incremento # aumenta il punteggio se la fazione è nei doomtroopers
+                    bonus_moltiplicatore *= BONUS_SPECIALIZZAZIONE # aumenta il punteggio se la fazione è nei doomtroopers
             
              # Orientamento Apostolo (per guerrieri Oscura Legione)
             # Orientamento Apostolo (per guerrieri Oscura Legione)
             if oscura_legione and oscura_legione_dedicata: # la carta è dedicata alla oscura legione 
 
                 if carta.tipo.value in ["Dono dell'Oscura Simmetria", "Dono dell'Oscura Legione"]:
-                    bonus_moltiplicatore *= BONUS_SPECIALIZZAZIONE * fattore_incremento
+                    bonus_moltiplicatore *= BONUS_SPECIALIZZAZIONE
 
                 elif orientamento_apostolo and len(orientamento_apostolo) > 0 : # la carta è dedicata alla oscura legione e sono definiti gli apostoli preferiti
 
@@ -1583,8 +1585,11 @@ class CreatoreMazzo:
                                 apostolo_carta = apostolo
                                 break
 
+                    if apostolo_carta and apostolo_carta not in orientamento_apostolo:
+                        fuori_orientamento = True
+
                     if apostolo_carta and apostolo_carta in orientamento_apostolo:
-                        bonus_moltiplicatore *= BONUS_ORIENTAMENTO * fattore_incremento
+                        bonus_moltiplicatore *= BONUS_ORIENTAMENTO
 
                     elif tipo_carta == 'oscura_simmetria' and not self._dono_utilizzabile_dai_guerrieri(carta, tutti_guerrieri):
                         # Dono di un Apostolo fuori orientamento e che nessun guerriero del
@@ -1607,9 +1612,6 @@ class CreatoreMazzo:
             # riconosciuto qui, dove i guerrieri scelti sono noti.
             if self._bonus_condizionato_attivabile(carta, tutti_guerrieri):
                 bonus_moltiplicatore *= BONUS_SINERGIA
-            # Carta generica fondamentale (il bonus_moltiplicatore utilizzato per il calcolo del punteggio non viene valutato per la condizione fondamentale nelle assegnazioni per orientamento)
-            if carta_generica_fondamentale:
-                bonus_moltiplicatore *= BONUS_FONDAMENTALE # aumenta di un ulteriore fattore (BONUS_FONDAMENTALE) il bonus per carte generiche fondamentali
 
             # Valutazione per carte con keyword di incremento specifico
             if hasattr(carta, "keywords") and "Ulteriore incremento per specifico guerriero, fazione o corporazione" in carta.keywords:
@@ -1691,7 +1693,9 @@ class CreatoreMazzo:
                 # mazzo se la selezione dei guerrieri è vuota. La guardia resta come difesa
                 # per un'eventuale invocazione diretta della funzione.
                 fattore_compatibilita = 1 + 2 * numero_guerrieri_compatibili / numero_guerrieri if numero_guerrieri else 1.0 # raddoppia se la metà dei guerrieri può utilizzare la carta, triplica se tutti
-                punteggio = potenza * fattore_compatibilita * bonus_moltiplicatore
+                if fuori_orientamento:
+                    fattore_incremento = 1 # l'orientamento scelto ha escluso la carta: ne' valore strategico ne' fondamentale la riabilitano
+                punteggio = potenza * fattore_compatibilita * bonus_moltiplicatore * fattore_incremento
                 carte_con_punteggio.append((carta, punteggio))
         
         # Ordina per potenza
