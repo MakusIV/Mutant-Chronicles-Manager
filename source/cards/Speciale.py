@@ -13,6 +13,7 @@ from dataclasses import dataclass
 import json
 from source.cards.Guerriero import Fazione, Rarity, Set_Espansione  # Import dalle classi esistenti
 from source.cards.regole_associazione import valuta_restrizioni
+from source.logic.vocabolario_potenza import VALORE_EQUIVALENTE_SPECIALE, e_valore_speciale_modificatore
 
 
 class TipoSpeciale(Enum):
@@ -179,38 +180,37 @@ class Speciale:
     
 
     def modifica_principale_effettuata(self) -> str:
+        """
+        La categoria della carta per la distribuzione del mazzo (DISTRIBUZIONE_SPECIALE):
+        "combattimento", "sparare", "armatura" o "azioni".
 
-        combattimento = 0
-        sparare = 0
-        armatura = 0
-            
+        È la statistica con il bonus più alto quando TUTTI gli effetti sono modificatori di C, S o A
+        con un valore intero o un valore speciale del vocabolario («x3», «+X»…, che vale
+        VALORE_EQUIVALENTE_SPECIALE); altrimenti "azioni". Senza nessun bonus positivo la carta è
+        "azioni": prima il pareggio a 0 finiva in "combattimento" (*Goffaggine*, *Bersaglio Errato*,
+        *Impalato*, *Senza Tregua*), come negli Equipaggiamenti prima della 5.1.14.
+        """
+        massimi = {"combattimento": 0, "sparare": 0, "armatura": 0}
+
         for effetto in self.effetti:
-        
-            tipo_effetto = effetto.tipo_effetto # es. "Modificatore", "Controllo", "Danno", etc.
-            valore = effetto.valore # valore numerico dell'effetto (se applicabile)
-            statistica_target = effetto.statistica_target # quale statistica viene modificata (C, S, A, V)
+            valore = effetto.valore
+            if effetto.tipo_effetto != "Modificatore" or effetto.statistica_target not in massimi:
+                return 'azioni'
+            if e_valore_speciale_modificatore(valore):
+                valore = VALORE_EQUIVALENTE_SPECIALE
+            elif not isinstance(valore, int) or isinstance(valore, bool):
+                return 'azioni'
+            massimi[effetto.statistica_target] = max(massimi[effetto.statistica_target], valore)
 
-            if tipo_effetto == "Modificatore" and statistica_target in ["combattimento", "sparare", "armatura"] and isinstance(valore, int) == True:
-                            
-                if statistica_target == 'combattimento':
-                    combattimento = valore if valore > combattimento else combattimento
-                elif statistica_target == 'sparare':
-                    sparare = valore if valore > sparare else sparare
-                elif statistica_target == 'armatura':
-                    armatura = valore if valore > armatura else armatura
-                
-            else:
-                return 'azioni'   
-
+        combattimento, sparare, armatura = massimi["combattimento"], massimi["sparare"], massimi["armatura"]
+        if max(combattimento, sparare, armatura) <= 0:
+            return 'azioni'
         if combattimento >= sparare and combattimento >= armatura:
-            result = 'combattimento'
-        elif sparare >= combattimento and sparare >= armatura:
-            result = 'sparare'
-        else:
-            result = 'armatura'
-        
-        return result
-            
+            return 'combattimento'
+        if sparare >= armatura:
+            return 'sparare'
+        return 'armatura'
+
     def get_costo_destino(self) -> int:
         """
         Restituisce il costo in Destiny Points per giocare questa carta

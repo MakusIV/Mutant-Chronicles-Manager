@@ -35,6 +35,7 @@ from source.logic.Creatore_Collezione import creazione_Collezione_Giocatore, car
 from source.logic.vocabolario_potenza import (
     applica_bonus_abilita, VOCABOLARIO_GUERRIERO, VOCABOLARIO_EQUIPAGGIAMENTO,
     VOCABOLARIO_FORTIFICAZIONE, VOCABOLARIO_RELIQUIA, VOCABOLARIO_WARZONE,
+    VALORI_SPECIALI_MODIFICATORI, VALORE_EQUIVALENTE_SPECIALE, e_valore_speciale_modificatore,
 )
 from source.cards.Guerriero import (
     espansioni_effettive, Guerriero, Fazione, Set_Espansione, Rarity, TipoGuerriero, DisciplinaArte, DOOMTROOPER,
@@ -274,8 +275,8 @@ FAZIONI_OSCURA_LEGIONE = [Fazione.OSCURA_LEGIONE]
 # (parole intere in Equipaggiamento, lettere singole in Fortificazione/Reliquia/Warzone).
 STATISTICHE_MODIFICATORI = ["sparare", "combattimento", "armatura", "s", "a", "c"]
 
-# Valori non numerici che indicano un potenziamento molto forte.
-VALORI_SPECIALI_MODIFICATORI = ["raddoppiate", "uguale alla più elevata", "x3"]
+# Valori non numerici che indicano un potenziamento molto forte: VALORI_SPECIALI_MODIFICATORI e
+# e_valore_speciale_modificatore stanno in vocabolario_potenza.py (li legge anche Speciale.py).
 
 # Pesi con cui bonus e penalità concorrono al punteggio. Molte carte potenziano una
 # statistica e contemporaneamente ne penalizzano un'altra (es. la Trincea: +2 in A e
@@ -377,7 +378,7 @@ def livello_bonus_modificatore(valore: Any, contro_avversario: bool = False) -> 
         0 = valore nullo o non interpretabile; ±1 = piccolo (1/2), ±2 = medio (3/4),
         ±3 = grande (>= 5)
     """
-    if any(speciale in str(valore or "").lower() for speciale in VALORI_SPECIALI_MODIFICATORI):
+    if e_valore_speciale_modificatore(valore):
         return 3
 
     numero = valore_efficace_modificatore(valore, contro_avversario)
@@ -799,7 +800,7 @@ class CreatoreMazzo:
             if not statistica_di_combattimento(statistica) or "ristretto:" in condizione:
                 continue
 
-            if any(speciale in valore for speciale in VALORI_SPECIALI_MODIFICATORI):
+            if e_valore_speciale_modificatore(valore):
                 potenza += 10  # Considera raddoppiate come +10 per il calcolo della potenza
             else:
                 numero = valore_numerico_modificatore(modificatore.valore)
@@ -939,7 +940,12 @@ class CreatoreMazzo:
             # `valore` è un intero in una parte dei database e una stringa col segno ("+2")
             # nel resto: va normalizzato, altrimenti la maggior parte degli effetti non conta.
             # Il segno restituito è già riferito al giocatore: positivo = vantaggio.
-            valore = valore_efficace_modificatore(effetto.valore, contro_avversario)
+            # Un valore speciale («x3», «+X»…) vale VALORE_EQUIVALENTE_SPECIALE: prima «x3» era
+            # letto per caso come +3 (la prima cifra) e «+X» non contava.
+            if e_valore_speciale_modificatore(effetto.valore):
+                valore = -VALORE_EQUIVALENTE_SPECIALE if contro_avversario else VALORE_EQUIVALENTE_SPECIALE
+            else:
+                valore = valore_efficace_modificatore(effetto.valore, contro_avversario)
             if not valore:
                 continue
 

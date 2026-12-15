@@ -39,6 +39,28 @@ def normalizza_nome(testo: str) -> str:
     return re.sub(r"\bdi attacco\b", "d'attacco", t)
 
 
+# Valori non numerici del campo `valore` di un modificatore che indicano un potenziamento molto
+# forte o di entità non fissa. Si confrontano come sottostringhe del valore in minuscolo:
+# - «raddoppiat»: raddoppiate / raddoppiato (*Armatura Biologica*);
+# - «uguale alla più elevata» (Reliquia);
+# - «x3»: triplicata (Reliquia, *Senza Tregua*);
+# - «+x»: bonus pari a una grandezza che varia (*Impalato*: +X in A, con X il V base dell'impalato).
+# Li leggono la potenza di Equipaggiamento, Fortificazione e Warzone (fascia più alta), di Reliquia
+# (+10), delle carte Speciale/Arte/Oscura Simmetria (VALORE_EQUIVALENTE_SPECIALE) e la categoria di
+# `Speciale.modifica_principale_effettuata`.
+VALORI_SPECIALI_MODIFICATORI = ["raddoppiat", "uguale alla più elevata", "x3", "+x"]
+
+# Quanto vale un valore speciale dove serve un numero: il minimo della fascia «molto forte» (>= 5)
+# di `livello_bonus_modificatore`.
+VALORE_EQUIVALENTE_SPECIALE = 5
+
+
+def e_valore_speciale_modificatore(valore) -> bool:
+    """Vero se il `valore` di un modificatore è uno dei valori non numerici di VALORI_SPECIALI_MODIFICATORI."""
+    testo = str(valore or "").lower()
+    return any(speciale in testo for speciale in VALORI_SPECIALI_MODIFICATORI)
+
+
 # (nomi che fanno scattare la regola, moltiplicatore, modalità di confronto).
 # modalità "esatto": il nome dell'abilità deve comparire per intero in `nomi`
 # (riproduce sia `nome == "x"` sia `nome in ["x", "y"]` dell'originale).

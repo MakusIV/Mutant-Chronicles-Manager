@@ -1,0 +1,48 @@
+{
+ "voci": [
+  {
+   "id": "SM0-01",
+   "origine": "Speciali con modificatore 0 (decisione dell'utente del 15/12/2026, opzione B)",
+   "modulo": "Database_Speciale",
+   "chiave": "Senza Tregua",
+   "campo": "effetti[0].valore",
+   "attuale": 0,
+   "proposto": "x3",
+   "motivo": "L'immagine dice «La caratteristica C non modificata del Mortificator è triplicata»: «x3» è il valore del vocabolario VALORI_SPECIALI_MODIFICATORI per «triplicata» (già usato dalla Reliquia). Con 0 la carta finiva in «combattimento» solo per il pareggio a 0 e non contava nella potenza."
+  },
+  {
+   "id": "SM0-02",
+   "origine": "Speciali con modificatore 0 (decisione dell'utente del 15/12/2026, opzione B)",
+   "modulo": "Database_Speciale",
+   "chiave": "Senza Tregua",
+   "campo": "bersaglio",
+   "attuale": "Guerriero Avversario",
+   "proposto": "Qualsiasi Guerriero",
+   "motivo": "L'immagine dice «GIOCABILE DURANTE IL COMBATTIMENTO SU UN QUALSIASI MORTIFICATOR CHE STIA COMBATTENDO»: il bonus va al Mortificator su cui si gioca (di norma il proprio). Con «Guerriero Avversario» `bersaglio_e_avversario` capovolgeva il segno del bonus nella potenza."
+  },
+  {
+   "id": "SM0-03",
+   "origine": "Speciali con modificatore 0 (decisione dell'utente del 15/12/2026, opzione B)",
+   "modulo": "Database_Speciale",
+   "chiave": "Impalato",
+   "campo": "effetti[0].valore",
+   "attuale": 0,
+   "proposto": "+X",
+   "motivo": "L'immagine dice «Il guerriero impalato modifica di +X la caratteristica A dell'impalatore, dove X è il valore base V dell'impalato»: «+X» è il valore nuovo del vocabolario VALORI_SPECIALI_MODIFICATORI per un bonus di entità variabile. La carta passa da «combattimento» (pareggio a 0) ad «armatura»."
+  },
+  {
+   "id": "SM0-04",
+   "origine": "Speciali con modificatore 0 (decisione dell'utente del 15/12/2026, opzione B)",
+   "modulo": "Database_Speciale",
+   "chiave": "Bersaglio Errato",
+   "campo": "effetti[0].condizioni",
+   "attuale": [
+    "Guerriero con arma da corpo a corpo"
+   ],
+   "proposto": [
+    "Guerriero con arma da fuoco o fuoco/corpo a corpo"
+   ],
+   "motivo": "L'immagine dice «SU UN GUERRIERO CHE UTILIZZA UN'ARMA DA FUOCO O FUOCO/CORPO A CORPO» (la condizione «corpo a corpo» è quella di *Goffaggine*). Il campo `condizioni` oggi non ha consumatori."
+  }
+ ]
+}

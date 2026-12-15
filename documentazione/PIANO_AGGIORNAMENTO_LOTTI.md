@@ -713,7 +713,7 @@ Altre note della revisione: la creazione delle collezioni (`Creatore_Collezione.
 3. ~~**Lotto 4f:** 5.1.19 (rami che non leggono `valore_strategico` e `fondamentale`).~~ **Fatto il 14/12/2026** (4f-1 `da2af00`, 4f-2 `c5d7a89`; vedi la voce 4f in «Aggiornamenti in corso d'opera»). [Revisione del 4f chiusa dal 4f-3.] Da questo lotto restano: la **voce 5.1.26**, il **lotto dedicato a `BONUS_FONDAMENTALE` e al bilanciamento** (con la sessione di analisi dei valori, 14 carte con valore 10 non fondamentali), e le voci che non tornano annotate nella voce 4f.
 4. ~~**Lotto E:** correzione di `editor_carte_gui._sostituisci_span` (offset in byte usati come indici di carattere, `splitlines`); esporre `requisiti_espansione` nell'editor.~~ **Fatto il 14/12/2026** (E-1 `4390958`, E-2 `4991fcf`, E-3 `9b04fbf`, E-4 `017dc39`, E-5; vedi la voce «Lotto E» in «Aggiornamenti in corso d'opera»). Resta fuori: `Creatore_Collezione.py` non applica `requisiti_espansione`.
 5. **Lotto 3e (facoltativo; NON più urgente: dopo il 4f *Hellblaster* entra in 200 mazzi su 400 per la compatibilità, non per il ×1,3, vedi la revisione del 4f):** *Hellblaster* («Scarta Carta» ×1,3) ed *Elmetto Comando* («Incrementa Azioni»), dalla scansione semantica del 3d.
-6. **Le 4 Speciali con modificatore 0 che finiscono in «combattimento»** (*Goffaggine*, *Bersaglio Errato*, *Senza Tregua*, *Impalato*): da verificare a parte.
+6. ~~**Le 4 Speciali con modificatore 0 che finiscono in «combattimento»** (*Goffaggine*, *Bersaglio Errato*, *Senza Tregua*, *Impalato*): da verificare a parte.~~ **Fatto il 15/12/2026** (vedi «Speciali con modificatore 0» in fondo).
 7. **Lotti 5, 8, 6, 7, 9, 10, 11, 12** come da piano. Nel Lotto 5: K88/K112 con le due immagini ancora fuori dal commit, K92 Pistola Coagulante/Coaugulante (quale quantità e valore strategico tenere), compatibilità di *Jet Pack* e *Furga 750*, compatibilità di *Hellblaster* e *Combat Coordinator* [Inquisition] (vedi la voce «Revisione del Lotto 4f»), eccezione di Crenshaw Il Redentore (oggi per nome nel codice). Lotti 9 e 10: debiti di pesatura da proporre esplicitamente. Decisioni di sezione 7 ancora aperte: 7.1, 7.2, 7.3, 7.5 (parte non decisa), 7.6, 7.7.
 8. **Da segnalare al wiki quando l'utente lo avvisa:** *Valerie Duval* è Bauhaus (commit `6a186b7`); omonime non toccate dalla regola K5 (*Mercenario*, *L'Arcinquisitore Nikodemus*); K122 «Veicolo» rinviata; nessuna keyword «Inquisitore» per *L'Inquisitore Massimo*; il testo di *Erwin Stahler* («Oscura Simmetria») da rileggere sull'immagine; i cinque testi che cambiano regole (*Invulnerabile*, *Hellhound*, *Comandante di Reparto*, *Membro del Clan*, *Supporto Tattico*); *Nimrod MK I* (un solo avversario, +4 S per azione) e *Il Cannone Automatico Nimrod* (due avversari, +3 S per attacco) sono carte distinte.
 
@@ -782,7 +782,57 @@ Suite finale: 2013 passati, 2 saltati, 4 xfail, 0 falliti. Golden e compatibilit
 
 **Prossime attività, in ordine:**
 1. Lotto 3e (facoltativo).
-2. Le 4 Speciali con modificatore 0.
+2. ~~Le 4 Speciali con modificatore 0.~~ **Fatto il 15/12/2026** (vedi sotto).
 3. Lotti 5, 8, 6, 7, 9, 10, 11, 12 (servono il wiki, quindi il notebook o una copia del wiki su osboxes) e voce 5.1.26.
 4. Lotto di bilanciamento dei valori.
 5. `Creatore_Collezione.py` e `requisiti_espansione`.
+
+## Speciali con modificatore 0 (15/12/2026, VM osboxes)
+
+**Problema.** *Goffaggine*, *Bersaglio Errato*, *Impalato* e *Senza Tregua* avevano un solo effetto «Modificatore» con valore 0. `Speciale.modifica_principale_effettuata` dava loro la categoria «combattimento» per il pareggio a 0 (lo stesso difetto della 5.1.14 negli Equipaggiamenti); la categoria pesa nel punteggio tramite `DISTRIBUZIONE_SPECIALE` (×1,12 per combattimento/sparare/armatura, ×1,64 per azioni).
+
+**Testi letti sulle immagini.**
+
+| Carta | Effetto stampato |
+|---|---|
+| *Goffaggine* | devia su un alleato un colpo corpo a corpo |
+| *Bersaglio Errato!* | devia su un alleato un colpo d'arma da fuoco |
+| *Impalato* | +X in A, con X il V base dell'impalato |
+| *Senza Tregua* | C base del Mortificator ×3 |
+
+**Decisione dell'utente: opzione B.** *Impalato* resta un bonus d'armatura e *Senza Tregua* uno di combattimento, tramite il vocabolario dei valori speciali. Valore nuovo `"+X"`, peso +5 nella potenza, correzione di «raddoppiato» nello stesso lotto.
+
+**Fatto:**
+- **Vocabolario:** `VALORI_SPECIALI_MODIFICATORI` passa da `Creatore_Mazzo.py` a `source/logic/vocabolario_potenza.py`, che non importa nulla dal progetto, così lo legge anche `Speciale.py`. Si aggiungono:
+  - `e_valore_speciale_modificatore`;
+  - `VALORE_EQUIVALENTE_SPECIALE = 5`, il minimo della fascia «molto forte».
+
+  Valori: `"raddoppiat"`, che ora copre anche «raddoppiato» di *Armatura Biologica*; `"uguale alla più elevata"`; `"x3"`; `"+x"`, nuovo. Prima di aggiungerli è stato verificato che nessun altro `valore` dei 9 database contenga queste sottostringhe.
+- **`Speciale.modifica_principale_effettuata`:**
+  - un valore del vocabolario su C/S/A vale 5;
+  - senza bonus positivo la carta è «azioni».
+
+  Cambiano solo *Goffaggine* e *Bersaglio Errato* (combattimento → azioni) e *Impalato* (combattimento → armatura); *Senza Tregua* resta «combattimento». Confronto carta per carta delle 326 Speciali.
+- **`_calcola_potenza_carta_stats`** (Speciale, Arte, Oscura Simmetria): un valore del vocabolario vale ±5, con il segno del bersaglio. Prima «x3» era letto come +3 (la prima cifra) e «+X» non contava. Arte e Oscura Simmetria non hanno valori del vocabolario: punteggi invariati.
+- **Dati** (`strumenti/correzioni/lotto_speciali_mod0.json`, 4 voci, aggiunto a `ORDINE_LOTTI` e al README):
+  - SM0-01: *Senza Tregua* `effetti[0].valore` 0 → `"x3"`;
+  - SM0-02: *Senza Tregua* `bersaglio` «Guerriero Avversario» → «Qualsiasi Guerriero» (la carta si gioca «su un qualsiasi Mortificator»; il bersaglio avversario capovolgeva il segno nella potenza);
+  - SM0-03: *Impalato* `effetti[0].valore` 0 → `"+X"`;
+  - SM0-04: *Bersaglio Errato* `effetti[0].condizioni` «arma da corpo a corpo» → «arma da fuoco o fuoco/corpo a corpo».
+
+  La rigiocata a secco di tutti i lotti dà 499 voci già applicate, 0 saltate.
+- **Test:** `test/test_speciali_modificatore_zero.py`, 38 test (carte reali e sintetiche, vocabolario, potenza, segno). 8 mutazioni su 8 intercettate.
+
+**Misure** (`~/Sviluppo/_misure_mutant/speciali_mod0/`, sulla VM):
+- 56 mazzi carta per carta: identici. Le quattro carte non entrano in questi mazzi né prima né dopo; per esempio, nel mazzo Golgotha con la collezione completa *Bersaglio Errato* è 45ª su 312 Speciali e ne servono 23.
+- `compat`, `fascia1`, `redistrib`, `validate`: identici.
+- `potenze`: cambia solo *Armatura Biologica* (6,0 → 7,17), con `potenze_golden.json` rigenerato su quella sola riga.
+- `punteggi`: cambiano solo *Impalato* e *Senza Tregua* (2,0 → 5,25).
+- **Suite:** 2031 passati, 3 saltati, 4 xfail, 0 falliti.
+
+**Resta, per il Lotto 6 (statistiche ed effetti):** 7 Speciali classificate «azioni» per valori non interi o effetti misti:
+- valori scritti come testo: *Riconoscimento*, *Onorificenza* (`'+3'` S e `'+1'` V), *Menzione D'Onore* (`'+3'` C e `'+1'` V);
+- valori descrittivi: *Rinforzi* (`'7D per compagno'`), *Lotta Senza Quartiere* (`'2D extra per attacco'`);
+- valori vuoti: *Frenesia Dei Necromutanti*, *Baratro*.
+
+**Per il Lotto 5:** *Senza Tregua* («su un qualsiasi Mortificator») non ha ancora una restrizione «Solo Mortificator».

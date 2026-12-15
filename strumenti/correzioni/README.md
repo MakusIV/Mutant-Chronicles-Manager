@@ -27,7 +27,8 @@ python3 strumenti/correzioni/applica_voci.py strumenti/correzioni/lotto_01.json 
     strumenti/correzioni/lotto_02d.json strumenti/correzioni/lotto_02c.json \
     strumenti/correzioni/lotto_02f.json strumenti/correzioni/lotto_03.json \
     strumenti/correzioni/lotto_03_tipi.json strumenti/correzioni/lotto_03d.json \
-    strumenti/correzioni/lotto_04e.json strumenti/correzioni/lotto_04f.json   # esce 0
+    strumenti/correzioni/lotto_04e.json strumenti/correzioni/lotto_04f.json \
+    strumenti/correzioni/lotto_speciali_mod0.json   # esce 0
 ```
 
 L'ordine del Lotto 2 è a, b, d, c: la `d` rinomina i due Nefariti e la `c` usa i nomi nuovi. Le voci

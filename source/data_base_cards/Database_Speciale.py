@@ -4785,7 +4785,7 @@ DATABASE_SPECIALI = {
                 "valore": 0,
                 "statistica_target": "combattimento",
                 "descrizione_effetto": "Il guerriero manca il bersaglio designato e colpisce un guerriero alleato nella squadra o nello schieramento del giocatore che utilizzava l'arma. Il giocatore che gioca questa carta sceglie il bersaglio. La vittima non risponde al fuoco e non ottieni guadagni punto non si possono giocare altre carte durante il combattimento.",
-                "condizioni": ["Guerriero con arma da corpo a corpo"],
+                "condizioni": ["Guerriero con arma da fuoco o fuoco/corpo a corpo"],
                 "limitazioni": ["Bersaglio alleato", "Non si possono giocare altre carte"]
             }
         ],
@@ -7077,7 +7077,7 @@ DATABASE_SPECIALI = {
             {
                 "nome_effetto": "Impalato",
                 "tipo_effetto": "Modificatore",
-                "valore": 0,
+                "valore": "+X",
                 "statistica_target": "armatura",
                 "descrizione_effetto": "GIOCABILE SU UN GUERRIERO DELL'OSCURA LEGIONE DURANTE IL COMBATTIMENTO CORPO A CORPO. Il guerriero impala permanentemente il suo avversario se decide di ferirlo (non vengono guadagnati punti). Posiziona l'avversario sotto la carta del guerriero dell'Oscura Legione. Il guerriero impalato modifica di +X la caratteristica A dell'impalatore, dove X è il valore base V dell'impalato. Un guerriero può impalare un solo avversario.",
                 "condizioni": [],
@@ -7534,7 +7534,7 @@ DATABASE_SPECIALI = {
         "tipo": "Speciale",
         "rarity": "Common",
         "fazioni_permesse": [],
-        "bersaglio": "Guerriero Avversario",
+        "bersaglio": "Qualsiasi Guerriero",
         "durata": "Durante questo Combattimento",
         "timing": "In Combattimento",
         "set_espansione": "Mortificator",
@@ -7545,7 +7545,7 @@ DATABASE_SPECIALI = {
             {
                 "nome_effetto": "Senza Tregua",
                 "tipo_effetto": "Modificatore",
-                "valore": 0,
+                "valore": "x3",
                 "statistica_target": "combattimento",
                 "descrizione_effetto": "GIOCABILE DURANTE IL COMBATTIMENTO SU UN QUALSIASI MORTIFICATOR CHE STIA COMBATTENDO. La caratteristica C non modificata del Mortificator è triplicata fino alla fine del combattimento.",
                 "condizioni": [],
