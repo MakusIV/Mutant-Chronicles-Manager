@@ -727,6 +727,24 @@ Altre note della revisione: la creazione delle collezioni (`Creatore_Collezione.
 Suite finale: 2013 passati, 2 saltati, 4 xfail, 0 falliti. Golden e compatibilità invariati dal 4g in poi; i mazzi cambiano solo dove voluto (4g: Orrore nei mazzi con orientamento Apostolo; 4f: correzione B e *Legionario Benedetto*). Restano fuori dai commit, di proposito, `.claude/` e le due immagini spostate (Lotto 5). Le copie di lavoro in `_misure_mutant` sono state rimosse (restano relazioni, misure e script).
 
 **Prossime attività, in ordine:**
-1. **Revisione Opus del Lotto E** (non ancora fatta: la sessione si è chiusa subito dopo E-5). Punti da guardare: inserimento della chiave nei 9 database, `valida_valore_campo`, la GUI a griglia; difetti preesistenti emersi e non toccati (`Equipaggiamento.from_dict` con `fondamentale` che diventa una tupla per una virgola, `to_dict`/`from_dict` non inversi per Equipaggiamento, `to_dict` di Speciale e Fortificazione che falliscono su oggetti creati da `from_dict`).
+1. ~~**Revisione Opus del Lotto E** (non ancora fatta: la sessione si è chiusa subito dopo E-5). Punti da guardare: inserimento della chiave nei 9 database, `valida_valore_campo`, la GUI a griglia; difetti preesistenti emersi e non toccati (`Equipaggiamento.from_dict` con `fondamentale` che diventa una tupla per una virgola, `to_dict`/`from_dict` non inversi per Equipaggiamento, `to_dict` di Speciale e Fortificazione che falliscono su oggetti creati da `from_dict`).~~ **Fatta il 15/12/2026** (vedi «Revisione del Lotto E» più sotto).
 2. Verifica delle 17 carte con set «Sconosciuto» (rinviata dall'utente il 14/12/2026).
 3. Lotto 3e (facoltativo), le 4 Speciali con modificatore 0, poi Lotti 5, 8, 6, 7, 9, 10, 11, 12 come al punto 7 della chiusura del 13/12; voce 5.1.26; lotto di bilanciamento dei valori (`BONUS_FONDAMENTALE`, 14 carte con valore 10 non fondamentali, ×10 alle carte legate all'Apostolo scelto); `Creatore_Collezione.py` e `requisiti_espansione`.
+
+## Revisione del Lotto E (15/12/2026, VM osboxes)
+
+**Esito: nessun difetto bloccante.** Letti i diff di E-1…E-4 (`4390958`…`017dc39`).
+- **Suite su osboxes:** 2013 passati, 2 saltati, 4 xfail, 0 falliti (come alla chiusura del 14/12). Con `addopts = -q` in `pytest.ini`, `-q` sulla riga di comando toglie anche la riga di riepilogo.
+- **Database:** nei 9 `Database_*.py` (876 carte) i quattro campi numerici e booleani hanno il tipo giusto e stanno in `LIMITI_CAMPI`; nessuna carta ha chiavi ripetute (l'editor scriverebbe la prima occorrenza, Python usa l'ultima).
+- **Inserimento della chiave (punto 1):** prova su una copia dei database, carta per carta in tutte e 9 le tipologie: inserimento di `requisiti_espansione` (`["Golgotha"]`, `["Inquisition", "Warzone"]`, `[]`) e riscrittura di `quantita`, poi svuotamento a `[]` e nuova scrittura. 876 su 876 riuscite, valori riletti corretti; `["Apocalypse"]`, una stringa sola, valori ripetuti e `[None]` rifiutati.
+- **Dal database al mazzo:** le fabbriche dei 9 moduli passano tutte da `from_dict`, che legge il campo; `filtra_carte_per_espansioni` lo applica a ogni tipo. `Creatore_Collezione.py` resta fuori, come già annotato (punto (c) del 4d).
+- **`valida_valore_campo` (punto 2):** corretta; il parametro `tipologia` non è usato.
+- **GUI a griglia (punto 3):** corretta. Limite non raggiungibile oggi: un requisito presente nel database ma senza casella (per esempio «Apocalypse» scritto a mano) verrebbe sovrascritto, senza avviso, salvando un qualunque altro campo della carta, perché `salva_modifiche` confronta il valore del database con le caselle spuntate.
+- **Difetti preesistenti del 14/12, ridimensionati:**
+  - la virgola su `fondamentale` stava in un blocco irraggiungibile dopo il `return` di `Equipaggiamento.from_dict`: blocco eliminato (commit `95307c4`, suite invariata);
+  - `to_dict`/`from_dict` non inversi (Equipaggiamento, Speciale, Fortificazione): nessun chiamante di `to_dict` in `source/` o `strumenti/`, quindi latenti.
+- **Da tenere presente per il Lotto 5:** `Equipaggiamento.from_dict` non carica `compatibilita` (`compatibile_con`, `equipaggiamenti_richiesti`), che lo leggeva solo nel blocco eliminato. 14 equipaggiamenti hanno `compatibile_con` non vuoto nel database; oggi nessuna logica legge questi attributi dell'oggetto.
+- **Igiene del repo:** 47 file `.pyc` erano tracciati (committati prima della regola di `.gitignore`) e i test li riscrivevano, sporcando l'albero su ogni macchina: tolti dall'indice (commit `1a755b0`), restano su disco.
+- **Wiki:** `WIKI_LLM_DOOMTROOPER` non c'è su osboxes. Servono il wiki: Lotti 5, 8, 6, 7, 9, 10, 11, 12 e voce 5.1.26. Non serve: verifica delle 17 carte «Sconosciuto».
+
+**Prossime attività:** invariate dal punto 2 della chiusura del 14/12 (verifica delle 17 carte con set «Sconosciuto», poi il punto 3).
