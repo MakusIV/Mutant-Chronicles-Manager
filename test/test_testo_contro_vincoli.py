@@ -64,15 +64,9 @@ TIPI = [
 # Scostamenti accertati come difetti: il testo dichiara un vincolo che nessun campo
 # impone. Vanno svuotati correggendo il dato, non allungati.
 VINCOLI_NON_IMPOSTI = {
-    # Entrambe dichiarano «GUERRIERO NON-PERSONALITÀ» nel solo campo `condizioni`, che
-    # nessun consumatore legge, e hanno `restrizioni` vuoto. Restano scoperte per scelta:
-    # portano `set_espansione = "Sconosciuto"`, quindi il filtro sulle espansioni le tiene
-    # fuori da collezioni e mazzi, e non se ne trova la scansione. Sono 17 le carte in
-    # quello stato — vedi `test_le_carte_fuori_espansione_restano_note`.
-    ("Speciale", "Intimidazione", "PERSONALITÀ"):
-        "carta fuori espansione: non entra in collezioni né in mazzi",
-    ("Speciale", "Promozione Sul Campo", "PERSONALITÀ"):
-        "carta fuori espansione: non entra in collezioni né in mazzi",
+    # Vuoto dal 15/12/2026: le due voci (*Intimidazione*, *Promozione Sul Campo*) erano carte
+    # con set «Sconosciuto», tolte dal database con le altre 15 perché non esistono nel gioco
+    # (vedi `test_nessuna_carta_fuori_espansione`).
 }
 
 # Scostamenti che non sono difetti: il concetto compare nel testo per una ragione
@@ -179,18 +173,17 @@ def test_i_vincoli_non_imposti_sono_ancora_tali(chiave, causa):
     )
 
 
-# Carte che dichiarano un'espansione non riconosciuta: il filtro sulle espansioni le
-# tiene fuori da collezioni e mazzi, quindi i loro vincoli non hanno modo di sbagliare.
-# Sono elencate perché l'esclusione resti una scelta visibile e non una dimenticanza:
-# il giorno che una di queste ritrova la propria espansione, i suoi vincoli vanno
-# verificati come tutti gli altri.
+# Espansioni riconosciute. Una carta con un'espansione diversa resterebbe fuori, in silenzio,
+# da collezioni e mazzi, e i suoi vincoli non verrebbero mai messi alla prova: fino al
+# 15/12/2026 erano 17 (16 Speciali e 1 Arte con set «Sconosciuto»), tolte dal database
+# perché non esistono nel gioco (nessuna scansione, nessuna corrispondenza in DoomtrooperDB).
 ESPANSIONI_NOTE = {"Base", "Inquisition", "Warzone", "Golgotha", "Mortificator"}
 
 
-def test_le_carte_fuori_espansione_restano_note():
+def test_nessuna_carta_fuori_espansione():
     """
-    Il conteggio delle carte con un'espansione non riconosciuta non deve crescere
-    inavvertitamente: sono carte che il gioco non vede.
+    Nessuna carta dichiara un'espansione non riconosciuta: sarebbe una carta che il
+    gioco non vede.
     """
     fuori = []
     for tipo, modulo, variabile, _ in TIPI + [
@@ -202,8 +195,8 @@ def test_le_carte_fuori_espansione_restano_note():
             if espansione and espansione not in ESPANSIONI_NOTE:
                 fuori.append(f"{tipo}: {chiave} ({espansione})")
 
-    assert len(fuori) == 17, (
-        f"le carte fuori espansione sono {len(fuori)}, non le 17 note:\n  "
+    assert not fuori, (
+        f"{len(fuori)} carte con un'espansione non riconosciuta:\n  "
         + "\n  ".join(sorted(fuori))
     )
 

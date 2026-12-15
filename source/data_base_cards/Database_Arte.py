@@ -1109,39 +1109,6 @@ CARTE_ARTE_DATABASE = {
         "fondamentale": False
     },
 
-    "Guarire": {
-        "nome": "Guarire",
-        "valore": 0,
-        "tipo": "Normale",
-        "disciplina": "Mentale",
-        "rarity": "Common",
-        "fazione_richiesta": "Fratellanza",
-        "fazioni_permesse": ["Fratellanza"],
-        "bersaglio": "Guerriero Avversario",
-        "durata": "Istantanea",
-        "timing": "Turno Proprio",
-        "set_espansione": "Sconosciuto",
-        "effetti": [
-            {
-                "nome_effetto": "Guarisce Guerriero",
-                "tipo_effetto": "Guarigione",
-                "valore": "5D",
-                "statistica_target": "",
-                "descrizione_effetto": "Al costo di 5D, un guerriero ferito guarisce",
-                "condizioni": ["Guerriero ferito", "Costo 5D"],
-                "limitazioni": []
-            }
-        ],
-        "testo_carta": "ARTE MENTALE. Al costo di 5D, un guerriero ferito guarisce.",
-        "keywords": [],
-        "restrizioni": [],
-        "contatori_speciali": {},
-        "valore_strategico": 6,
-        "quantita": 3,
-        "quantita_minima_consigliata": 1,
-        "fondamentale": False
-    },
-
     "Velocita": {
         "nome": "Velocita",
         "valore": 0,
