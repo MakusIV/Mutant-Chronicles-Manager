@@ -327,3 +327,99 @@ def test_guerriero_vincolato_ai_soli_doni_degli_apostoli():
     generico = _dono(tipo="GENERICA")
     assert _puo_lanciare(generico, libero)
     assert not _puo_lanciare(generico, vincolato)
+
+
+# --------------------------------------------------------------------------
+# Lotto 5a-2: «Solo <keyword di gruppo>» e «V >= N»
+# --------------------------------------------------------------------------
+
+CLASSI_CON_VOCABOLARIO = ["Equipaggiamento", "Reliquia", "Speciale", "Fortificazione", "Warzone"]
+
+
+@pytest.mark.parametrize("keyword", ["Mortificator", "Tutore", "Arcangelo", "Membro del Clan"])
+@pytest.mark.parametrize("nome_classe", CLASSI_CON_VOCABOLARIO)
+def test_solo_keyword_di_gruppo(nome_classe, keyword):
+    spec = SPEC_CARTE[nome_classe]
+    carta = spec.costruisci(f"Solo {keyword}")
+    assert spec.permesso(carta, crea_guerriero("si", CAPITOL, [keyword]))
+    assert spec.permesso(carta, crea_guerriero("si-piu-keyword", OL, ["Altro", keyword]))
+    assert not spec.permesso(carta, crea_guerriero("altra-keyword", CAPITOL, ["Altro"]))
+    assert not spec.permesso(carta, crea_guerriero("senza", CAPITOL, []))
+
+
+def test_solo_keyword_di_gruppo_non_scambia_un_gruppo_con_l_altro():
+    spec = SPEC_CARTE["Equipaggiamento"]
+    carta = spec.costruisci("Solo Tutore")
+    assert not spec.permesso(carta, crea_guerriero("mortificator", CAPITOL, ["Mortificator"]))
+
+
+def test_solo_keyword_fuori_elenco_resta_ignorata():
+    """
+    «Solo Mishima» e' una fazione, non una keyword: l'elenco chiuso non la cattura (resta il
+    difetto noto di Speciale, in RESTRIZIONI_IGNORATE). Un elenco aperto la farebbe respingere
+    tutti.
+    """
+    spec = SPEC_CARTE["Speciale"]
+    carta = spec.costruisci("Solo Mishima")
+    assert spec.permesso(carta, crea_guerriero("capitol", CAPITOL, []))
+    assert spec.permesso(carta, crea_guerriero("mishima", Fazione.MISHIMA, []))
+
+
+def test_le_forme_specifiche_hanno_la_precedenza_sul_ramo_generico():
+    spec = SPEC_CARTE["Equipaggiamento"]
+    carta = spec.costruisci("Solo Eretici")
+    assert spec.permesso(carta, crea_guerriero("e", OL, ["Eretico"]))
+    assert not spec.permesso(carta, crea_guerriero("n", OL, ["Mortificator"]))
+
+
+@pytest.mark.parametrize("nome_classe", CLASSI_CON_VOCABOLARIO)
+@pytest.mark.parametrize("limite", [3, 6, 9])
+def test_v_maggiore_o_uguale_ammette_il_limite_ed_esclude_il_precedente(nome_classe, limite):
+    """«V >= N» ammette esattamente N e N+1, ed esclude N-1: l'errore classico e' l'off-by-one."""
+    spec = SPEC_CARTE[nome_classe]
+    carta = spec.costruisci(f"Assegnabile a guerrieri con V >= {limite}")
+    assert spec.permesso(carta, crea_guerriero("limite", CAPITOL, valore=limite)), \
+        f"{nome_classe}: «V >= {limite}» esclude un guerriero di valore {limite}"
+    assert spec.permesso(carta, crea_guerriero("sopra", CAPITOL, valore=limite + 1))
+    assert not spec.permesso(carta, crea_guerriero("sotto", CAPITOL, valore=limite - 1)), \
+        f"{nome_classe}: «V >= {limite}» ammette un guerriero di valore {limite - 1}"
+
+
+def test_v_maggiore_o_uguale_legge_il_v_stampato():
+    """E7a: la soglia si legge su `stats.valore` (il V stampato), non su un V gia' modificato."""
+    from source.cards.regole_associazione import valuta_restrizioni
+    g = crea_guerriero("g", CAPITOL, valore=5)
+    assert not valuta_restrizioni(["Assegnabile a guerrieri con V >= 6"], g)["puo_assegnare"]
+    g.stats.valore = 6
+    assert valuta_restrizioni(["Assegnabile a guerrieri con V >= 6"], g)["puo_assegnare"]
+
+
+@pytest.mark.parametrize("restrizione", ["Solo Doomtrooper", "Solo Tutore", "Assegnabile a guerrieri con V >= 6",
+                                         "Assegnabile a guerrieri con V <= 6"])
+def test_una_reliquia_con_il_vocabolario_noto_non_stampa_errori(restrizione, capsys):
+    """K141: `Reliquia.from_dict` non deve segnalare come errore le forme del vocabolario di `valuta_restrizioni`."""
+    from source.cards.Reliquia import Reliquia
+    dati = {
+        "nome": "Prova", "valore": 0, "tipo": "Reliquia", "rarity": "Rare",
+        "restrizioni": {"fazioni_permesse": [], "corporazioni_specifiche": [restrizione], "tipi_guerriero": [],
+                        "keywords_richieste": [], "livello_minimo": 0},
+        "modificatori": [], "poteri": [], "set_espansione": "Inquisition", "testo_carta": "", "keywords": [],
+        "valore_strategico": 1,
+    }
+    from source.cards.Reliquia import TipoReliquia
+    dati["tipo"] = next(iter(TipoReliquia)).value
+    Reliquia.from_dict(dati)
+    assert "errore nell'assegnazione" not in capsys.readouterr().out
+
+
+def test_una_reliquia_con_una_corporazione_sconosciuta_stampa_ancora_l_errore(capsys):
+    from source.cards.Reliquia import Reliquia, TipoReliquia
+    dati = {
+        "nome": "Prova", "valore": 0, "tipo": next(iter(TipoReliquia)).value, "rarity": "Rare",
+        "restrizioni": {"fazioni_permesse": [], "corporazioni_specifiche": ["Inventata"], "tipi_guerriero": [],
+                        "keywords_richieste": [], "livello_minimo": 0},
+        "modificatori": [], "poteri": [], "set_espansione": "Inquisition", "testo_carta": "", "keywords": [],
+        "valore_strategico": 1,
+    }
+    Reliquia.from_dict(dati)
+    assert "errore nell'assegnazione" in capsys.readouterr().out

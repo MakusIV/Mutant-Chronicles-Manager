@@ -33,6 +33,13 @@ APOSTOLI = tuple(a.value for a in ApostoloOscuraSimmetria if a.value)
 
 SEGUACE_DI_TUTTI_GLI_APOSTOLI = "Seguace di tutti gli Apostoli"
 
+# Keyword di gruppo che una carta puo' richiedere con la forma «Solo <keyword>» (K59, K80, Icarus,
+# K137): il guerriero deve portare la keyword, scritta al singolare come sta nel database
+# («Solo Tutore», non «Solo Tutori»). Elenco chiuso: «Solo X» con X fuori elenco resta ignorata come
+# prima (es. «Solo Mishima» di Speciale, che e' una fazione e non una keyword). Per aggiungere un gruppo
+# basta una voce qui, con il caso positivo e quello negativo in test_restrizioni_associazione.py.
+KEYWORD_DI_GRUPPO_RISERVATE = ("Mortificator", "Tutore", "Arcangelo", "Membro del Clan")
+
 
 def apostolo_da_keywords(keywords: Optional[List[str]], nome: str = "") -> Optional[str]:
     """
@@ -261,5 +268,24 @@ def valuta_restrizioni(restrizioni: List[str], guerriero: Any) -> Dict[str, Any]
                 risultato["errori"].append(
                     f"Solo guerrieri con valore inferiore o uguale a {valore_richiesto}"
                 )
+
+        elif "Assegnabile a guerrieri con V >= " in restrizione:
+            # V stampato (E7a): `stats.valore`, non il V modificato da carte o abilita'
+            valore_richiesto = int(
+                restrizione.split("Assegnabile a guerrieri con V >= ")[1].strip()
+            )
+            if guerriero.stats.valore < valore_richiesto:
+                risultato["puo_assegnare"] = False
+                risultato["errori"].append(
+                    f"Solo guerrieri con valore maggiore o uguale a {valore_richiesto}"
+                )
+
+        elif (restrizione.startswith("Solo ")
+              and restrizione[len("Solo "):].strip() in KEYWORD_DI_GRUPPO_RISERVATE):
+            # Ultimo ramo: le forme specifiche («Solo Eretici», «Solo Seguaci di ...») hanno la precedenza.
+            keyword = restrizione[len("Solo "):].strip()
+            if keyword not in (guerriero.keywords or []):
+                risultato["puo_assegnare"] = False
+                risultato["errori"].append(f"Solo {keyword}")
 
     return risultato

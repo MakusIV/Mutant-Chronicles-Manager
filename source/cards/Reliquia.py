@@ -563,7 +563,7 @@ class Reliquia:
         #corporazioni.extend(t.value for t in Fazione)
         
         for f in restr_data["corporazioni_specifiche"]:
-            if f not in corporazioni and 'Assegnabile a guerrieri con V <=' != f[:len("Assegnabile a guerrieri con V <=")]:
+            if f not in corporazioni and not f.startswith(("Solo ", "Assegnabile a guerrieri con V ")):
                 print(f"errore nell'assegnazione della proprietà corporazioni_specifiche. La corporazione {f} non è presente nella lista delle corporazioni ammissibili. {[c for c in corporazioni]}")
         
         if "Doomtrooper" in restr_data["fazioni_permesse"]:
