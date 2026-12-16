@@ -952,3 +952,18 @@ Compatibilità di Speciali, Arti e Oscura Simmetria (K94-K100, K111-K115, K120, 
 - **Da segnalare al wiki:** i conteggi del catalogo sono superati (Fratellanza oggi 20 e non 21, Bauhaus 19 e non 18); il catalogo scrive «Corrotto dall'Oscurità», la chiave del database è *Corrotto Dall'Oscurita*; *Tecnologia Scadente* e *Soccorso Estremo* [Golgotha] non portano restrizioni per decisione dell'utente (guerriero avversario); K111 risolta con l'esclusione dei giocatori sempre abilitati a Reliquie e Warzone (*Famoso Collezionista* e *Grande Stratega* non entrano in mazzi e collezioni); *Yahoo!* è una Missione (Common, Golgotha, «Solo Doomtrooper o Eretici»).
 
 **Prossime attività, in ordine:** Lotto 5c (le misure dei mazzi devono includere gli scenari di soli Doomtrooper: `~/Sviluppo/_misure_mutant/revisione_lotto_05a/script/mazzi_extra.py`), poi 8, 6, 7 (7c: `compatibilita` e *Hellblaster*; 7e: K101 con la 5.1.21), 9, 10, 11, 12 e voce 5.1.26; lotto di bilanciamento dei valori; `Creatore_Collezione.py` e `requisiti_espansione`. **Il Lotto 5b è fatto.**
+
+## Chiusura della sessione del 16/12/2026
+
+**Fatto in questa sessione (notebook):**
+- controllo dei commit del 15/12 fatti su osboxes: suite e rigiocata delle voci verdi; confermata col wiki l'inesistenza delle 17 carte «Sconosciuto» (`6b78984`);
+- **Lotto 3e** (`8db435b`): *Hellblaster* «Scarta Carta», *Elmetto Comando* «Incrementa Azioni»;
+- **Lotto 5a** (5a-1…5a-4, `61a4104`…`ece1ab3`), **revisione Opus** (non bloccante; relazione in `~/Sviluppo/_misure_mutant/revisione_lotto_05a/REVISIONE.md`) e **correzione 5a-5** (`eb67df8`, D9 rivista: «Solo Doomtrooper» con fazioni vuote pesa come le sette fazioni nella selezione);
+- **Lotto 5b** (5b-1…5b-4, `4ba922e`…`d9cd563`): **NON ancora rivisto**;
+- pulizia di `~/Sviluppo/_misure_mutant` (da 23 GB a circa 0,3 GB: tolte le copie del repo, tenute relazioni, misure e script).
+
+Suite finale: 2325 passati, 3 saltati, 4 xfail, 0 falliti; rigiocata a secco di tutti i lotti: 628 voci già applicate, 0 saltate. Fuori dai commit, di proposito, resta solo `.claude/`.
+
+**Prossime attività, in ordine:**
+1. **Revisione Opus del Lotto 5b** (rinviata dall'utente alla sessione successiva). Misure obbligatorie: 180 mazzi (`lotto_04g/mazzi.py`), 160 mazzi con scenari di soli Doomtrooper (`revisione_lotto_05a/script/mazzi_extra.py`) e collezioni generate (K111). Punti da guardare: i due Doni K125, il ramo «Non utilizzabile su membri <Fazione>», l'esclusione K111 in mazzo, pool e limiti delle collezioni, la voce Missione di *Yahoo!*.
+2. Lotto 5c, poi 8, 6, 7, 9, 10, 11, 12 e le altre voci elencate nella sezione «Lotto 5b».
