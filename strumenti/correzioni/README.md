@@ -30,7 +30,8 @@ python3 strumenti/correzioni/applica_voci.py strumenti/correzioni/lotto_01.json 
     strumenti/correzioni/lotto_04e.json strumenti/correzioni/lotto_04f.json \
     strumenti/correzioni/lotto_speciali_mod0.json strumenti/correzioni/lotto_03e.json \
     strumenti/correzioni/lotto_05a.json strumenti/correzioni/lotto_05a_k88_k92.json \
-    strumenti/correzioni/lotto_05a_revisione.json strumenti/correzioni/lotto_05b.json   # esce 0
+    strumenti/correzioni/lotto_05a_revisione.json strumenti/correzioni/lotto_05b.json \
+    strumenti/correzioni/lotto_05b_k112.json   # esce 0
 ```
 
 L'ordine del Lotto 2 è a, b, d, c: la `d` rinomina i due Nefariti e la `c` usa i nomi nuovi. Le voci
@@ -110,6 +111,7 @@ Limiti noti:
 | `lotto_05a_k88_k92.json` | Lotto 5a (16/12/2026): 4 voci. *Il Vaso Di Pandora* tolto dalle Fortificazioni (la carta nuova tra gli Equipaggiamenti si scrive a mano, con l'immagine spostata), doppione *Pistola Coagulante* tolto, su *Pistola Coaugulante* `quantita` 0 → 6 e `valore_strategico` 1 → 4. Dopo `lotto_05a.json`. |
 | `lotto_05a_revisione.json` | Revisione del Lotto 5a (16/12/2026): 1 voce. *Pistola Coaugulante* [Inquisition] `abilita_speciali[0].costo_attivazione` 0 → 1 («al costo di un'Azione», come aveva il doppione tolto). Dopo `lotto_05a_k88_k92.json`. |
 | `lotto_05b.json` | Lotto 5b (16/12/2026): 71 voci su compatibilità di Speciali, Arti e Oscura Simmetria. K94: «Solo Doomtrooper» con `fazioni_permesse` vuota al posto dell'elenco delle sette fazioni (17 Speciali più *Corrotto Dall'Oscurita*; *Nato Fortunato*, *Battesimo Dell'Onore*, *Nota Efficienza*, *Tessera Del Clan* con le esclusioni stampate, 120 → 126 compatibili); il plurale «Solo Doomtroopers» riportato al singolare in 5 carte; K95 *Corrotto Dal Male* e K97 *Empatia Elementare* (con la keyword «Abilita l'Arte»); K96 *Cavalierato*, *Ingranaggio Nella Ruota*, *Raccomandazione* «Solo Doomtrooper» più «Non utilizzabile su membri <Fazione>»; K98 «Solo Mortificator» a *Il Labirinto Della Morte*, *Nascosto*, *Santo Protettore*, *Senza Tregua*; K99 «V <= 4» a *Truppe Speciali* e *Feroce Assassino*; K100 *Frenesia Dei Necromutanti* senza restrizione; K113 *Fantasma* e K114 *Scacciato* `tipo`; K120 *Esorcismo* senza keyword «Eretico»; K125 *Flusso Della Simmetria* e *Metti Giu* «Non può essere concesso a un Eretico»; K126 *Plagio* «Solo Seguaci di Ilian»; K130 keyword «Seguace di <Apostolo>» a 9 Doni. Dopo `lotto_05a_revisione.json`. |
+| `lotto_05b_k112.json` | Lotto 5b (16/12/2026): 1 voce, K112. `rimuovi_carta` *Yahoo!* [Golgotha] da `Database_Speciale`: è una Missione (icona di tipo verificata sull'immagine); la voce nuova è scritta a mano in `Database_Missione` (`restrizioni` «Solo Doomtrooper o Eretici», `quantita` 0, keyword solo «Missione») e l'immagine passa da `image/Speciali/` a `image/Missioni/` nello stesso commit. Dopo `lotto_05b.json`. |
 
 Le voci `W<nnn>` portano l'indice nel `correzioni_db.json` del wiki (generato il 2026-12-07,
 sola lettura). La `W057` (*Spada Violator*, «IMPERIALE») è scartata: superata dalla `W145`

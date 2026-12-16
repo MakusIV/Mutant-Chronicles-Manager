@@ -93,9 +93,9 @@ FALSI_SCOSTAMENTI = {
         "la Personalità è chi muore scatenando l'effetto, non chi riceve la carta",
     ("Speciale", "Soccorso Estremo", "DOOMTROOPER"):
         "il Doomtrooper è il guerriero di un altro giocatore la cui morte scatena l'effetto; la carta si riassegna a lui stesso, già Doomtrooper per definizione",
-    ("Speciale", "Yahoo!", "DOOMTROOPER"):
+    ("Missione", "Yahoo!", "DOOMTROOPER"):
         "«QUALSIASI DOOMTROOPER O ERETICO» è un'alternativa: chi la riceve ne soddisfa una",
-    ("Speciale", "Yahoo!", "ERETICO"):
+    ("Missione", "Yahoo!", "ERETICO"):
         "«QUALSIASI DOOMTROOPER O ERETICO» è un'alternativa: chi la riceve ne soddisfa una",
     ("Speciale", "Assicurazione Sulla Vita", "DOOMTROOPER"):
         "il Doomtrooper è il guerriero ucciso che scatena l'effetto sul giocatore, non un guerriero ricevente",

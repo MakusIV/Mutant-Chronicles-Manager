@@ -7159,39 +7159,6 @@ DATABASE_SPECIALI = {
         "fondamentale": False
     },
 
-    "Yahoo!": {
-        "nome": "Yahoo!",
-        "valore": None,
-        "tipo": "Speciale",
-        "rarity": "Common",
-        "fazioni_permesse": [],
-        "bersaglio": "Guerriero Proprio",
-        "durata": "Permanente",
-        "timing": "In Ogni Momento",
-        "set_espansione": "Golgotha",
-        "max_copie_per_combattimento": 1,
-        "max_copie_per_turno": 1,
-        "richiede_azione": False,
-        "effetti": [
-            {
-                "nome_effetto": "Yahoo!",
-                "tipo_effetto": "Modificatore",
-                "valore": 2,
-                "statistica_target": "punti_promozione",
-                "descrizione_effetto": "ASSEGNABILE A QUALSIASI DOOMTROOPER O ERETICO. Ogni volta che questo guerriero uccide un avversario guadagna 2 punti extra. Tutte le modifiche relative al conteggio dei punti guadagnati devono essere applicate PRIMA di aggiungere questi punti extra.",
-                "condizioni": [],
-                "limitazioni": []
-            }
-        ],
-        "testo_carta": "ASSEGNABILE A QUALSIASI DOOMTROOPER O ERETICO. Ogni volta che questo guerriero uccide un avversario guadagna 2 punti extra. Tutte le modifiche relative al conteggio dei punti guadagnati devono essere applicate PRIMA di aggiungere questi punti extra.",
-        "keywords": [],
-        "restrizioni": ["Solo Doomtrooper o Eretici"],
-        "valore_strategico": 1,
-        "quantita": 0,
-        "quantita_minima_consigliata": 1,
-        "fondamentale": False
-    },
-
     "Giorno Di Lutto": {
         "nome": "Giorno Di Lutto",
         "valore": None,

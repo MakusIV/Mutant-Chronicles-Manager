@@ -1,6 +1,6 @@
 """
 Lotto 5b: compatibilita' di Speciali, Arti e Oscura Simmetria, carta per carta, sui guerrieri veri.
-Ogni test ha il caso positivo e quello negativo. (Yahoo!: 5b-3; Famoso Collezionista e Grande Stratega: 5b-4.)
+Ogni test ha il caso positivo e quello negativo. (Famoso Collezionista e Grande Stratega: 5b-4.)
 """
 import importlib
 
@@ -148,3 +148,35 @@ def test_ogni_dono_degli_apostoli_ha_la_keyword_dell_apostolo():
 def test_esorcismo_non_ha_la_keyword_eretico():
     from source.data_base_cards.Database_Arte import CARTE_ARTE_DATABASE as A
     assert "Eretico" not in A["Esorcismo"]["keywords"]
+
+
+# ---- K112: Yahoo! e' una Missione ------------------------------------------------------------------------
+
+def test_yahoo_e_una_missione_non_una_speciale():
+    from source.data_base_cards.Database_Missione import DATABASE_MISSIONI
+    from source.data_base_cards.Database_Speciale import DATABASE_SPECIALI
+    assert "Yahoo!" in DATABASE_MISSIONI and "Yahoo!" not in DATABASE_SPECIALI
+
+
+def test_yahoo_va_a_doomtrooper_ed_eretici_come_prima():
+    ammessi = _spe("Yahoo!", "Missione", "Database_Missione", "crea_missione_da_database")
+    attesi = {n for n, d in GUERRIERI_DATABASE.items() if _dt(n) or "Eretico" in (d.get("keywords") or [])}
+    assert ammessi == attesi and len(attesi) == 133
+
+
+def test_yahoo_e_la_carta_stampata_nel_golgotha():
+    """La voce e' scritta a mano (nessun file di voci la protegge)."""
+    from source.data_base_cards.Database_Missione import DATABASE_MISSIONI, crea_missione_da_database
+    d = DATABASE_MISSIONI["Yahoo!"]
+    assert d["nome"] == "Yahoo!" and d["set_espansione"] == "Golgotha" and d["rarity"] == "Common"
+    assert d["testo_carta"].startswith("ASSEGNABILE A QUALSIASI DOOMTROOPER O ERETICO. Ogni volta che questo guerriero uccide")
+    assert d["restrizioni"] == ["Solo Doomtrooper o Eretici"] and d["quantita"] == 0
+    assert d["keywords"] == ["Missione"]          # non «Eretico»: descriverebbe il bersaglio (K102)
+    assert crea_missione_da_database("Yahoo!") is not None
+
+
+def test_yahoo_ha_l_immagine_nella_cartella_delle_missioni():
+    from pathlib import Path
+    radice = Path(__file__).resolve().parents[1] / "image"
+    assert (radice / "Missioni" / "Yahoo!.jpg").exists()
+    assert not (radice / "Speciali" / "Yahoo!.jpg").exists()

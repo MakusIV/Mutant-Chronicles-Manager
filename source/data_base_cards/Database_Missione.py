@@ -1091,6 +1091,45 @@ DATABASE_MISSIONI = {
         "fondamentale": False
     },
 
+    "Yahoo!": {
+        "nome": "Yahoo!",
+        "costo_azione": 1,
+        "tipo": "Guerriero",
+        "difficolta": "Normale",
+        "rarity": "Common",
+        "bersaglio": "Proprio Guerriero",
+        "fazioni_permesse": ["Generica"],
+        "corporazioni_specifiche": [],
+        "restrizioni_guerriero": [],
+        "obiettivo": {
+            "descrizione": "Nessun obiettivo da completare: la Missione resta attiva e il guerriero guadagna 2 punti extra a ogni uccisione",
+            "tipo_obiettivo": "Accumulo",
+            "valore_richiesto": 0,
+            "condizioni_speciali": []
+        },
+        "ricompensa": {
+            "punti_promozione": 2,
+            "punti_destino": 2,
+            "effetti_speciali": [
+                "Ogni volta che il guerriero uccide un avversario guadagna 2 punti extra, da aggiungere DOPO tutte le altre modifiche al conteggio dei punti guadagnati"
+            ],
+            "descrizione": "2 punti extra (Punti Promozione o Punti Destino, a scelta) per ogni avversario ucciso dal guerriero"
+        },
+        "set_espansione": "Golgotha",
+        "numero_carta": "",
+        "testo_carta": "ASSEGNABILE A QUALSIASI DOOMTROOPER O ERETICO. Ogni volta che questo guerriero uccide un avversario guadagna 2 punti extra. Tutte le modifiche relative al conteggio dei punti guadagnati devono essere applicate PRIMA di aggiungere questi punti extra.",
+        "flavour_text": "",
+        "keywords": [
+            "Missione"
+        ],
+        "restrizioni": ["Solo Doomtrooper o Eretici"],
+        "condizioni_speciali": [],
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
+
 }
 
 

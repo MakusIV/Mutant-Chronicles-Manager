@@ -1,0 +1,13 @@
+{
+ "voci": [
+  {
+   "id": "L5B-K112-01",
+   "origine": "wiki K112",
+   "modulo": "Database_Speciale",
+   "chiave": "Yahoo!",
+   "operazione": "rimuovi_carta",
+   "attuale": "Yahoo!",
+   "motivo": "e' una Missione (icona di tipo verificata sull'immagine): la voce nuova va scritta per intero in Database_Missione"
+  }
+ ]
+}
