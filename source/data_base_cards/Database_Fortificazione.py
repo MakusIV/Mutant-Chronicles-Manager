@@ -903,34 +903,6 @@ DATABASE_FORTIFICAZIONI = {
         "fondamentale": False
     },
 
-    "Il Vaso Di Pandora": {
-        "nome": "Il Vaso Di Pandora",
-        "costo_destino": 0,
-        "tipo": "Fortificazione Generica",
-        "rarity": "Common",
-        "set_espansione": "Mortificator",
-        "area_compatibile": "Assegnata a Guerriero",
-        "beneficiario": "Singolo Guerriero",
-        "corporazione_specifica": None,
-        "apostolo_specifico": None,
-        "unica_per_giocatore": True,
-        "distruttibile": True,
-        "bonus_armatura": 0,
-        "modificatori": [],
-        "abilita_speciali": [],
-        "requisiti": [],
-        "restrizioni": [],
-        "fazioni_permesse": [
-            "Oscura Legione"
-        ],
-        "testo_carta": "ASSEGNABILE A UN GUERRIERO DELL'OSCURA LEGIONE. Al costo di un'Azione, puoi mettere una carta dell'Oscura Simmetria nel Vaso. Per ogni carta messa nel Vaso, il guerriero guadagna un +1 in C e S. Gli effetti dell'Oscura Simmetria vengono ignorati.",
-        "keywords": [],
-        "valore_strategico": 1,
-        "quantita": 0,
-        "quantita_minima_consigliata": 1,
-        "fondamentale": False
-    },
-
     "Luna Memorial Hospital": {
         "nome": "Luna Memorial Hospital",
         "costo_destino": 0,

@@ -112,3 +112,27 @@ def test_k87_il_tipo_corrisponde_alla_carta_stampata(nome, tipo):
 def test_le_reliquie_non_hanno_effetti_fra_le_keywords_richieste():
     from source.data_base_cards.Database_Reliquia import DATABASE_RELIQUIE as R
     assert not {k for k, c in R.items() if c["restrizioni"]["keywords_richieste"]}
+
+
+# ---- spostamenti e doppioni (K88, K92) ---------------------------------------------------------
+
+def test_il_vaso_di_pandora_e_un_equipaggiamento_dell_oscura_legione():
+    from source.data_base_cards.Database_Equipaggiamento import DATABASE_EQUIPAGGIAMENTO
+    from source.data_base_cards.Database_Fortificazione import DATABASE_FORTIFICAZIONI
+    assert "Il Vaso Di Pandora" in DATABASE_EQUIPAGGIAMENTO
+    assert "Il Vaso Di Pandora" not in DATABASE_FORTIFICAZIONI
+    assert _eq("Il Vaso Di Pandora") == {n for n, d in GUERRIERI_DATABASE.items() if d["fazione"] == "Oscura Legione"}
+
+
+def test_il_vaso_di_pandora_ha_l_immagine_nella_cartella_degli_equipaggiamenti():
+    """La carta e' stata spostata di tipo: il file dell'immagine la segue (stessa cartella che la legge)."""
+    from pathlib import Path
+    radice = Path(__file__).resolve().parents[1] / "image"
+    assert (radice / "Equipaggiamento" / "Il_Vaso_Di_Pandora.jpg").exists()
+    assert not (radice / "Fortificazioni" / "Il_Vaso_Di_Pandora.jpg").exists()
+
+
+def test_la_pistola_coaugulante_e_una_sola():
+    from source.data_base_cards.Database_Equipaggiamento import DATABASE_EQUIPAGGIAMENTO as D
+    assert "Pistola Coagulante" not in D and "Pistola Coaugulante" in D
+    assert D["Pistola Coaugulante"]["quantita"] == 6 and D["Pistola Coaugulante"]["valore_strategico"] == 4

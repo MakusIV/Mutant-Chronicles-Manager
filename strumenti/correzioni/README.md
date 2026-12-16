@@ -29,7 +29,7 @@ python3 strumenti/correzioni/applica_voci.py strumenti/correzioni/lotto_01.json 
     strumenti/correzioni/lotto_03_tipi.json strumenti/correzioni/lotto_03d.json \
     strumenti/correzioni/lotto_04e.json strumenti/correzioni/lotto_04f.json \
     strumenti/correzioni/lotto_speciali_mod0.json strumenti/correzioni/lotto_03e.json \
-    strumenti/correzioni/lotto_05a.json   # esce 0
+    strumenti/correzioni/lotto_05a.json strumenti/correzioni/lotto_05a_k88_k92.json   # esce 0
 ```
 
 L'ordine del Lotto 2 è a, b, d, c: la `d` rinomina i due Nefariti e la `c` usa i nomi nuovi. Le voci
@@ -106,6 +106,7 @@ Limiti noti:
 | `lotto_speciali_mod0.json` | Speciali con modificatore 0 (15/12/2026): 4 voci. *Senza Tregua* (valore «x3», bersaglio «Qualsiasi Guerriero»), *Impalato* (valore «+X»), *Bersaglio Errato* (condizioni: arma da fuoco o fuoco/corpo a corpo). |
 | `lotto_03e.json` | Lotto 3e (16/12/2026): 3 voci, dalla scansione semantica del 3d. *Hellblaster* [Inquisition]: 2ª abilità «Modifica Azione» → «Scarta Carta», tipo «Azioni» → «Carte» (come *Icarus*); *Elmetto Comando* [Warzone]: «Modifica Azione» → «Incrementa Azioni». Va dopo `lotto_03_tipi.json` (L3-T-10 porta il tipo dell'Hellblaster ad «Azioni»). |
 | `lotto_05a.json` | Lotto 5a (16/12/2026): 49 voci su compatibilità di Equipaggiamenti e Reliquie (K59, K80-K87, K140-K142, più due voci fuori catalogo per decisione dell'utente). «Solo Mortificator» ai 9 Equipaggiamenti dei Mortificator, «Solo Arcangelo» a *Icarus*, «Solo Tutore» a *Combat Coordinator*, «V <= 5» al *Lanciafiamme Tormentor*, «Solo Doomtrooper» alle carte «a un Doomtrooper» (con `fazioni_permesse` vuota), `Generica` ai Veicoli e alle armi senza fazione stampata (compresi *Incrociatore Leggero Lancelot* e *TA 6500 Cybermech*), *Dragonfly* a Bauhaus, 9 `tipo` (K87), *Liber Ereticus* «V >= 6», K142 `keywords_richieste` vuote. Le 7 voci su `fazioni_permesse: DOOMTROOPER` richiedono lo strumento esteso del 5a-1. |
+| `lotto_05a_k88_k92.json` | Lotto 5a (16/12/2026): 4 voci. *Il Vaso Di Pandora* tolto dalle Fortificazioni (la carta nuova tra gli Equipaggiamenti si scrive a mano, con l'immagine spostata), doppione *Pistola Coagulante* tolto, su *Pistola Coaugulante* `quantita` 0 → 6 e `valore_strategico` 1 → 4. Dopo `lotto_05a.json`. |
 
 Le voci `W<nnn>` portano l'indice nel `correzioni_db.json` del wiki (generato il 2026-12-07,
 sola lettura). La `W057` (*Spada Violator*, «IMPERIALE») è scartata: superata dalla `W145`

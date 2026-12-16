@@ -854,4 +854,35 @@ Applicate 3, saltate 0. Decisione dell'utente: approvate le tre voci; lotto picc
 
 **Non toccato:** la compatibilità di *Hellblaster* («Associabile a qualsiasi Veicolo dell'Oscura Legione») resta per il Lotto 5, come già annotato.
 
-**Prossime attività, in ordine:** Lotto 5 (5a, 5b, 5c), poi 8, 6, 7, 9, 10, 11, 12 e voce 5.1.26; lotto di bilanciamento dei valori; `Creatore_Collezione.py` e `requisiti_espansione`.
+**Prossime attività, in ordine:** Lotto 5 (5a fatto il 16/12/2026, vedi sotto; restano 5b e 5c), poi 8, 6, 7, 9, 10, 11, 12 e voce 5.1.26; lotto di bilanciamento dei valori; `Creatore_Collezione.py` e `requisiti_espansione`.
+
+## Lotto 5a (16/12/2026, notebook)
+
+Compatibilità di Equipaggiamenti e Reliquie (K59, K80-K88, K92, K140-K142). Quattro commit, nessun push: 5a-1 (strumento), 5a-2 (codice), 5a-3 (dati), 5a-4 (spostamento del Vaso, doppione, golden, piano). Proposta completa, con le misure della fase di progetto: `~/Sviluppo/_misure_mutant/lotto_05a/PROPOSTA.md`.
+
+**Codice**
+- `applica_voci.py` legge il nome `DOOMTROOPER` (`NOMI_NOTI`, confrontato da un test con `Guerriero.DOOMTROOPER`); senza, le 7 voci su `fazioni_permesse: DOOMTROOPER` restavano saltate (D12).
+- `valuta_restrizioni` (`regole_associazione.py`): un solo ramo «Solo <keyword>» con elenco chiuso `KEYWORD_DI_GRUPPO_RISERVATE` (`Mortificator`, `Tutore`, `Arcangelo`, `Membro del Clan`, al singolare), e il ramo «Assegnabile a guerrieri con V >= N» (V stampato, E7a). «Solo Mishima» e simili restano ignorate come prima (D1, D2).
+- `Reliquia.from_dict`: i prefissi «Solo » e «Assegnabile a guerrieri con V » non sono più segnalati come corporazione sconosciuta (D11). `Equipaggiamento.from_dict` e il campo `compatibilita` non toccati: il modello si decide al 7c (D10).
+
+**Dati** (`lotto_05a.json`, 49 voci applicate, 0 saltate; `lotto_05a_k88_k92.json`, 4 voci applicate, 0 saltate; *Il Vaso Di Pandora* [Mortificator] come Equipaggiamento scritta a mano, approvata)
+- K59: 9 Equipaggiamenti dei Mortificator «Solo Mortificator», *Icarus* «Solo Arcangelo»; K80: *Combat Coordinator* [Inquisition] «Solo Tutore» (D4); K81: *Lanciafiamme Tormentor* «V <= 5»; K82: *Armatura Benedetta* senza fazione e «Solo Doomtrooper».
+- K83: *HMG MK.XIXB Charger*, *Southpaw Imperiale*, *Il Cannone Automatico Nimrod* [Base], *Retine Cibernetiche* Generica; K84: *Fuoristrada GT B52*, *Necromower*, *Nimrod MK I* [Inquisition], *Spada E Pistola Punisher*, *Ticker* da `DOOMTROOPER` a «Solo Doomtrooper» (126 compatibili, con i 5 Cultisti ed *Erwin Stahler*); K85: *Klein Helitek Dragonfly* Bauhaus; K86: *Bauhaus Great Infurior* Generica; K87: 9 `tipo` (D7, `categoria_arma` non toccata).
+- Fuori catalogo, decisione dell'utente del 16/12 (D8): *Incrociatore Leggero Lancelot* [Warzone] e *TA 6500 Cybermech* Generica (120 → 187). **Da riferire al wiki** (non sono voci del catalogo).
+- K140: *Liber Ereticus* «V >= 6» e keyword «Eretico» tolta; K141: *Armatura Del Vero Assassino* «Solo Doomtrooper»; K142: `keywords_richieste` vuote in quattro Reliquie (la condizione «se sei un Famoso Collezionista» è sempre vera, vedi K111).
+- K88/K92: *Il Vaso Di Pandora* spostato da Fortificazione a Equipaggiamento (Oscura Legione, `quantita` 0, potenza 2,475 provvisoria fino al Lotto 6), con l'immagine spostata in `image/Equipaggiamento/` nello stesso commit; tolto il doppione *Pistola Coagulante*, su *Pistola Coaugulante* `quantita` 0 → 6 e `valore_strategico` 1 → 4, `tipo` invariato (D5).
+
+**Misure** (`~/Sviluppo/_misure_mutant/lotto_05a/`, prima = HEAD `8db435b`, dopo = repository reale)
+- `compat` (tutte le carte × 187 guerrieri): 31 carte cambiate. I 9 Equipaggiamenti dei Mortificator 187 → 4; *Combat Coordinator* 66 → 1; *Icarus* 21 → 1; *Lanciafiamme Tormentor* 66 → 24; *Armatura Benedetta* 21 → 126; le cinque carte K84 e *Armatura Del Vero Assassino* 120 → 126; *Liber Ereticus* 10 → 11; *HMG*, *Southpaw*, *Il Cannone Automatico Nimrod*, *Retine Cibernetiche*, *Bauhaus Great Infurior*, *Lancelot*, *Cybermech* → 187; *Dragonfly* 120 → 19; *Il Vaso Di Pandora* Fortificazione 66 → Equipaggiamento 66. *Hellblaster* invariato.
+- `potenze`: cambiano solo 3 righe del golden (+ *Equipaggiamento|Il Vaso Di Pandora* 2,475; − *Equipaggiamento|Pistola Coagulante* 1,3; − *Fortificazione|Il Vaso Di Pandora* 0); *Pistola Coaugulante* non cambia potenza nonostante il valore strategico 4.
+- Mazzi (180: 9 scenari × 20 semi): tutti cambiati (il flusso casuale diverge), quindi si leggono le presenze: *Combat Coordinator* 180 → 12 (copie 360 → 24); *Hellblaster* 180 → 180; *Armatura Del Vero Assassino* 32 → 36; *Armatura Composita* 5 → 84; *Braccio Cibernetico* 26 → 140; *AC-40 Justifier* 93 → 172; *Sherman.74 Modello 13 Bolter* 0 → 24; *Arsenale Infame* 90 → 58; *Globo Dei Servi Minori* 102 → 70; *Pergamena D'Invocazione Sacrilega* 54 → 34. Scenario Eretico (40 mazzi): *Armatura Del Vero Assassino* 9 → 0, *Combat Coordinator* 40 → 0, *Hellblaster* 40 → 40. Il «dopo» sul repository reale coincide con quello misurato sulla copia in fase di progetto (0 mazzi diversi); *Lancelot* e *Cybermech* non compaiono in nessun mazzo, prima e dopo.
+- **Suite:** 2123 passati, 3 saltati, 4 xfail, 0 falliti (prima del lotto: 2031). `validate.py`: 0 FALLITE. 16 mutazioni su 16 intercettate: 3 sullo strumento (ramo `Name` spento, lista incompleta, qualunque nome), 5 sul codice (`>=` → `>`, elenco aperto, manca «Membro del Clan», ramo keyword spento, `Reliquia.from_dict` senza i prefissi), 5 sui dati (Mortificator senza restrizione, Tormentor V <= 6, Liber V >= 5, *Lancelot* non Generica, *Jet Pack* tipo sbagliato), 3 sui dati dello spostamento (Vaso Generica, *Pistola Coaugulante* `quantita` 0, immagine del Vaso mancante).
+- Aggiornati i test che fotografavano il vecchio stato: `test_lotto4b_orientamento_doomtrooper.py` (il *Cannone Nimrod* è Generica: sostituito da *AH_UH-19 Mitraglia Guardiano*), `RESTRIZIONI_IGNORATE` (tolti «Tutore» e «Arcangelo»), golden, `ORDINE_LOTTI`.
+
+**Effetti da tenere presenti**
+- D9: «Solo Doomtrooper» con `fazioni_permesse` vuota fa perdere il bonus ×4 di specializzazione (*Armatura Del Vero Assassino* 9 → 0 mazzi Eretico). Si chiude con la voce 5.1.26.
+- D3: il legame di *Hellblaster* «serve un Veicolo dell'Oscura Legione nel mazzo» resta per il Lotto 7c, insieme al modello di `compatibilita` (14 carte con `compatibile_con`, tre significati diversi).
+- K111 (chiarimento dell'utente): i giocatori sono SEMPRE abilitati a usare Reliquie e Warzone, quindi la condizione «se sei un Famoso Collezionista» del *Liber Ereticus* è sempre soddisfatta (in 5a corretta solo la soglia V, K140, e K142). Le carte *Famoso Collezionista* e *Grande Stratega* vanno escluse dalla creazione di mazzi E di collezioni: lo fa il **Lotto 5b**, non fatto qui.
+- Tema a parte: tutti gli Equipaggiamenti dei set Mortificator (17) e Golgotha (5) hanno `quantita` 0 e non entrano mai nelle collezioni generate.
+
+**Prossime attività, in ordine:** Lotto 5b (K111 compreso, *Yahoo!* K112) e 5c, poi 8, 6, 7 (7c: `compatibilita` e *Hellblaster*), 9, 10, 11, 12 e voce 5.1.26; lotto di bilanciamento dei valori; `Creatore_Collezione.py` e `requisiti_espansione`.

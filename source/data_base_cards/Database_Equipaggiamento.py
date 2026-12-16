@@ -2317,49 +2317,6 @@ DATABASE_EQUIPAGGIAMENTO = {
         "fondamentale": False
     },
 
-    "Pistola Coagulante": {
-        "nome": "Pistola Coagulante",
-        "valore": 0,
-        "tipo": "Equipaggiamento",
-        "categoria_arma": "Strumento",
-        "tipo_armatura": None,
-        "tipo_veicolo": None,
-        "rarity": "Common",
-        "statistiche": {
-            "combattimento": 0,
-            "sparare": 0,
-            "armatura": 0,
-            "valore": 0
-        },
-        "modificatori_speciali": [],
-        "abilita_speciali": [
-            {
-                "nome": "Guarisce Guerriero",
-                "descrizione": "Metti tre Segnalini sulla Pistola quando la giochi. Può curare un qualsiasi altro guerriero al costo di un'Azione, togli un Segnalino per ogni guarigione. Scarta la carta quando non ha più Segnalini. I Doomtrooper non possono curare guerrieri dell'Oscura Legione e viceversa.",
-                "costo_attivazione": 1,
-                "tipo_attivazione": "Guarigione",
-                "limitazioni": ["Doomtrooper non curano Oscura Legione e viceversa", "Limitata a 3 usi"]
-            }
-        ],
-        "requisiti": [],
-        "fazioni_permesse": ["Generica"],
-        "restrizioni_guerriero": [],
-        "valore_minimo_richiesto": 0,
-        "valore_minimo_richiesto_sparare": 0,
-        "meccaniche_armi": {},
-        "meccaniche_veicoli": {},
-        "testo_carta": "ASSEGNABILE A QUALSIASI GUERRIERO. Metti tre Segnalini sulla Pistola quando la giochi. Può curare un qualsiasi altro guerriero al costo di un'Azione, togli un Segnalino per ogni guarigione. Scarta la carta quando non ha più Segnalini. I Doomtrooper non possono curare guerrieri dell'Oscura Legione e viceversa.",
-        "keywords": [],
-        "set_espansione": "Inquisition",
-        "compatibilita": {
-            "compatibile_con": [],
-        },
-        "valore_strategico": 4,        
-        "quantita": 6,
-        "quantita_minima_consigliata": 1,
-        "fondamentale": False
-    },
-
     "Paramenti Sacri": {
         "nome": "Paramenti Sacri",
         "valore": 0,
@@ -4164,6 +4121,50 @@ DATABASE_EQUIPAGGIAMENTO = {
         "fondamentale": False
     },
 
+    "Il Vaso Di Pandora": {
+        "nome": "Il Vaso Di Pandora",
+        "valore": 0,
+        "tipo": "Equipaggiamento",
+        "categoria_arma": "Accessorio",
+        "tipo_armatura": None,
+        "tipo_veicolo": None,
+        "rarity": "Common",
+        "statistiche": {
+            "combattimento": 0,
+            "sparare": 0,
+            "armatura": 0,
+            "valore": 0
+        },
+        "modificatori_speciali": [
+            {
+                "statistica": "multiple: C, S",
+                "valore": "+1",
+                "condizione": "incrementa con costo: Al costo di un'Azione, per ogni carta dell'Oscura Simmetria messa nel Vaso",
+                "descrizione": "Per ogni carta dell'Oscura Simmetria messa nel Vaso il guerriero guadagna un +1 in C e S (gli effetti della carta messa nel Vaso vengono ignorati)"
+            }
+        ],
+        "abilita_speciali": [],
+        "requisiti": [
+            "Al costo di un'Azione, puoi mettere una carta dell'Oscura Simmetria nel Vaso",
+            "Gli effetti delle carte dell'Oscura Simmetria messe nel Vaso vengono ignorati"
+        ],
+        "fazioni_permesse": ["Oscura Legione"],
+        "restrizioni_guerriero": [],
+        "valore_minimo_richiesto": 0,
+        "valore_minimo_richiesto_sparare": 0,
+        "meccaniche_armi": {},
+        "meccaniche_veicoli": {},
+        "testo_carta": "ASSEGNABILE A UN GUERRIERO DELL'OSCURA LEGIONE. Al costo di un'Azione, puoi mettere una carta dell'Oscura Simmetria nel Vaso. Per ogni carta messa nel Vaso, il guerriero guadagna un +1 in C e S. Gli effetti dell'Oscura Simmetria vengono ignorati.",
+        "keywords": [],
+        "set_espansione": "Mortificator",
+        "compatibilita": {
+            "compatibile_con": [],
+        },
+        "valore_strategico": 1,
+        "quantita": 0,
+        "quantita_minima_consigliata": 1,
+        "fondamentale": False
+    },
     "Armatura Benedetta": {
         "nome": "Armatura Benedetta",
         "valore": 0,
@@ -4972,8 +4973,8 @@ DATABASE_EQUIPAGGIAMENTO = {
         "compatibilita": {
             "compatibile_con": [],
         },
-        "valore_strategico": 1,
-        "quantita": 0,
+        "valore_strategico": 4,
+        "quantita": 6,
         "quantita_minima_consigliata": 1,
         "fondamentale": False
     },

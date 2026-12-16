@@ -1,0 +1,42 @@
+{
+ "voci": [
+  {
+   "id": "L5A-S1",
+   "origine": "wiki K92",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Pistola Coagulante",
+   "operazione": "rimuovi_carta",
+   "attuale": "Pistola Coagulante",
+   "motivo": "voce doppia di «Pistola Coaugulante» (la carta; il nome stampato ha il refuso): l'immagine del doppione e' gia' stata tolta"
+  },
+  {
+   "id": "L5A-S2",
+   "origine": "wiki K92",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Pistola Coaugulante",
+   "campo": "quantita",
+   "attuale": 0,
+   "proposto": 6,
+   "motivo": "K92, opzione (b): la carta vera eredita la quantita' del doppione (con 0 non entra in nessuna collezione generata)"
+  },
+  {
+   "id": "L5A-S3",
+   "origine": "wiki K92",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Pistola Coaugulante",
+   "campo": "valore_strategico",
+   "attuale": 1,
+   "proposto": 4,
+   "motivo": "K92, opzione (b): la carta vera eredita il valore strategico del doppione"
+  },
+  {
+   "id": "L5A-S4",
+   "origine": "wiki K88",
+   "modulo": "Database_Fortificazione",
+   "chiave": "Il Vaso Di Pandora",
+   "operazione": "rimuovi_carta",
+   "attuale": "Il Vaso Di Pandora",
+   "motivo": "e' un Equipaggiamento (icona di tipo): la voce nuova va scritta per intero in Database_Equipaggiamento"
+  }
+ ]
+}
