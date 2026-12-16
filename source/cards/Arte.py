@@ -197,6 +197,10 @@ class Arte:
         lancia_arte_specifica = any( disciplina.lower() in target
                                      for target in discipline_arte_guerriero
                                      for disciplina in (DisciplinaArte.TUTTE.value, self.disciplina.value) )
+        # K115: una carta di disciplina «Tutte le Discipline» (Ripudio) la lancia «un qualsiasi guerriero in
+        # grado di lanciare incantesimi dell'Arte»: basta dichiararlo, qualunque sia la disciplina.
+        if self.disciplina == DisciplinaArte.TUTTE and dichiara_di_lanciare_arte:
+            lancia_arte_specifica = True
 
         if not ( lancia_incantesimi_combattimento_personale or lancia_arte_specifica ):
             risultato["puo_lanciare"] = False

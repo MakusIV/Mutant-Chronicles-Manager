@@ -452,3 +452,48 @@ def test_una_reliquia_con_una_corporazione_sconosciuta_stampa_ancora_l_errore(ca
     }
     Reliquia.from_dict(dati)
     assert "errore nell'assegnazione" in capsys.readouterr().out
+
+
+# --------------------------------------------------------------------------
+# Lotto 5b: «Non utilizzabile su membri <Fazione>» (K94, K96) e «Non può essere concesso a un Eretico» (K125)
+# --------------------------------------------------------------------------
+
+FAZIONI_DI_UN_GUERRIERO = [f.value for f in Fazione if f != Fazione.GENERICA]
+
+
+@pytest.mark.parametrize("nome_classe", ["Speciale", "Equipaggiamento", "Fortificazione", "Reliquia", "Warzone", "Missione"])
+@pytest.mark.parametrize("fazione", FAZIONI_DI_UN_GUERRIERO)
+def test_non_utilizzabile_su_membri_nega_alla_fazione_nominata_e_ammette_le_altre(nome_classe, fazione):
+    spec = SPEC_CARTE[nome_classe]
+    carta = spec.costruisci(f"Non utilizzabile su membri {fazione}")
+    assert not spec.permesso(carta, crea_guerriero("membro", Fazione(fazione)))
+    for altra in FAZIONI_DI_UN_GUERRIERO:
+        if altra != fazione:
+            assert spec.permesso(carta, crea_guerriero("altro", Fazione(altra))), f"{altra} respinta da «membri {fazione}»"
+
+
+@pytest.mark.parametrize("restrizione", ["Non utilizzabile su membri Generica", "Non utilizzabile su membri Inventata",
+                                         "Non utilizzabile su membri della Fratellanza", "Non utilizzabile su membri"])
+def test_una_fazione_fuori_elenco_non_respinge_nessuno(restrizione):
+    """Elenco chiuso (le fazioni di `Fazione`, tolta «Generica»): il refuso resta ignorato, come ogni «Solo X» sconosciuta."""
+    from source.cards.regole_associazione import valuta_restrizioni
+    for f in Fazione:
+        assert valuta_restrizioni([restrizione], crea_guerriero("g", f))["puo_assegnare"]
+
+
+def test_non_utilizzabile_su_membri_si_combina_con_solo_doomtrooper():
+    """K96: «Solo Doomtrooper» esclude l'Oscura Legione, «su membri» la fazione nominata: il resto passa."""
+    from source.cards.regole_associazione import valuta_restrizioni
+    r = ["Solo Doomtrooper", "Non utilizzabile su membri Imperiale"]
+    assert valuta_restrizioni(r, crea_guerriero("capitol", CAPITOL))["puo_assegnare"]
+    assert not valuta_restrizioni(r, crea_guerriero("imperiale", Fazione.IMPERIALE))["puo_assegnare"]
+    assert not valuta_restrizioni(r, crea_guerriero("ol", OL))["puo_assegnare"]
+
+
+def test_un_dono_non_concedibile_a_un_eretico_nega_l_eretico_e_ammette_gli_altri():
+    fazione = OL    # i Doni sono dell'Oscura Legione: un Doomtrooper non li riceve comunque
+    spec = SPEC_CARTE["Oscura_Simmetria"]
+    carta = spec.costruisci("Non può essere concesso a un Eretico")
+    assert not spec.permesso(carta, crea_guerriero("e", fazione, ["Eretico"]))
+    assert spec.permesso(carta, crea_guerriero("n", fazione, ["Mortificator"]))
+    assert spec.permesso(carta, crea_guerriero("s", fazione, []))

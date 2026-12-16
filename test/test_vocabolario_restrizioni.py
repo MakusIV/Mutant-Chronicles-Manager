@@ -153,7 +153,6 @@ RESTRIZIONI_IGNORATE = {
     # Doomtrooper e Oscura Legione, non le singole corporazioni.
     ("Speciale", "Solo Mishima"): "Speciale non riconosce le singole corporazioni",
     ("Speciale", "Solo Cybertronic"): "Speciale non riconosce le singole corporazioni",
-    ("Speciale", "Non utilizzabile su membri Cybertronic"): "nessun ramo per le singole corporazioni",
     ("Speciale", "Non utilizzabile su membri della Fratellanza"):
         "il ramo esistente è «Non utilizzabile dalla Fratellanza»",
     ("Speciale", "Non utilizzabile dall'Oscura Legione"):

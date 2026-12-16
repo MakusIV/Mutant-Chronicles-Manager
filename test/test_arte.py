@@ -53,6 +53,10 @@ def test_serve_la_disciplina_giusta(disciplina, nome_carta):
     assert carta.puo_essere_associata_a_guerriero(_maestro(disciplina)).get("puo_lanciare"), (
         f"{nome_carta}: un maestro di {disciplina} non può lanciarla"
     )
+    if disciplina == "Tutte le Discipline":
+        # K115 (Lotto 5b): Ripudio la lancia «un qualsiasi guerriero in grado di lanciare incantesimi dell'Arte»:
+        # il maestro di un'altra disciplina la lancia (vedi `test_una_carta_di_tutte_le_discipline_la_lancia_chi_lancia_l_arte`)
+        return
     assert not carta.puo_essere_associata_a_guerriero(_maestro(altra)).get("puo_lanciare"), (
         f"{nome_carta} ({disciplina}) è lanciabile da un maestro di {altra}"
     )
@@ -209,3 +213,40 @@ def test_senza_abilita_non_si_lancia():
         "un guerriero della Fratellanza senza abilità di Arte non deve poter lanciare "
         "incantesimi: il controllo sulla disciplina è saltato quando `abilita` è vuota"
     )
+
+
+# --------------------------------------------------------------------------
+# K115 (Lotto 5b): una carta di disciplina «Tutte le Discipline» (Ripudio)
+# --------------------------------------------------------------------------
+
+def _carte_di_tutte_le_discipline():
+    return [chiave for chiave in CARTE_ARTE_DATABASE
+            if crea_carta_da_database(chiave).disciplina.value == "Tutte le Discipline"]
+
+
+def test_ripudio_e_l_unica_carta_di_tutte_le_discipline():
+    """Il presupposto di K115: se un'altra carta usasse il valore, la regola «la lancia chi lancia l'Arte» andrebbe riletta."""
+    assert _carte_di_tutte_le_discipline() == ["Ripudio"]
+
+
+@pytest.mark.parametrize("target", ["Evocazione", "Cinetica", "Incantesimo di Combattimento Personale",
+                                    "Arte della Manipolazione ed Esorcismo"])
+def test_una_carta_di_tutte_le_discipline_la_lancia_chi_lancia_l_arte(target):
+    """«UN QUALSIASI GUERRIERO IN GRADO DI LANCIARE INCANTESIMI DELL'ARTE»: basta dichiarare un'abilità di Arte."""
+    ripudio = crea_carta_da_database("Ripudio")
+    assert ripudio.puo_essere_associata_a_guerriero(_maestro(target)).get("puo_lanciare")
+
+
+@pytest.mark.parametrize("fazione", [FRATELLANZA, Fazione.CAPITOL, Fazione.OSCURA_LEGIONE])
+def test_una_carta_di_tutte_le_discipline_non_la_lancia_chi_non_lancia_l_arte(fazione):
+    ripudio = crea_carta_da_database("Ripudio")
+    profano = crea_guerriero(nome="profano", fazione=fazione, abilita=[])
+    assert not ripudio.puo_essere_associata_a_guerriero(profano).get("puo_lanciare")
+
+
+def test_ripudio_e_lanciabile_da_tutti_e_soli_i_guerrieri_che_dichiarano_l_arte():
+    ripudio = crea_carta_da_database("Ripudio")
+    lanciatori = {n for n, g in GUERRIERI if any(a.tipo == "Arte" for a in g.abilita or [])}
+    ammessi = {n for n, g in GUERRIERI if ripudio.puo_essere_associata_a_guerriero(g).get("puo_lanciare")}
+    assert ammessi == lanciatori and len(lanciatori) == 25
+

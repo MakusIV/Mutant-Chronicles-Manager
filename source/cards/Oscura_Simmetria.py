@@ -11,6 +11,9 @@ import json
 from source.cards.Guerriero import Fazione, Rarity, Set_Espansione, ApostoloOscuraSimmetria, TipoOscuraSimmetria , TipoGuerriero # Corretto percorso import
 from source.cards.regole_associazione import e_seguace_di, e_personalita, e_nefarita
 
+# Restrizione dei Doni dell'Oscura Simmetria che «non possono essere concessi a un Eretico» (K125).
+RESTRIZIONE_NON_A_UN_ERETICO = "Non può essere concesso a un Eretico"
+
 
 
 class BersaglioOscura(Enum):
@@ -215,6 +218,11 @@ class Oscura_Simmetria:
         if "Solo Eretici" in self.restrizioni and "Eretico" not in guerriero.keywords:
             risultato["puo_lanciare"] = False
             risultato["errori"].append("Solo Eretici")
+
+        # K125: «NON PUÒ ESSERE CONCESSO A UN ERETICO» (Flusso della Simmetria, Metti Giù)
+        if RESTRIZIONE_NON_A_UN_ERETICO in self.restrizioni and "Eretico" in (guerriero.keywords or []):
+            risultato["puo_lanciare"] = False
+            risultato["errori"].append("Non può essere concesso a un Eretico")
 
         if "Solo Nefarita" in self.restrizioni and not e_nefarita(guerriero):
             risultato["puo_lanciare"] = False

@@ -40,6 +40,12 @@ SEGUACE_DI_TUTTI_GLI_APOSTOLI = "Seguace di tutti gli Apostoli"
 # basta una voce qui, con il caso positivo e quello negativo in test_restrizioni_associazione.py.
 KEYWORD_DI_GRUPPO_RISERVATE = ("Mortificator", "Tutore", "Arcangelo", "Membro del Clan")
 
+# «Non utilizzabile su membri <fazione>» (K96, K94: «un Doomtrooper non della Fratellanza»): la fazione e'
+# il valore di un membro di `Fazione`, tolta «Generica» (non e' la fazione di un guerriero). Elenco chiuso
+# come quello delle keyword di gruppo: un nome fuori elenco (un refuso) resta ignorato.
+PREFISSO_NON_SU_MEMBRI = "Non utilizzabile su membri "
+FAZIONI_NOMINABILI = tuple(f.value for f in Fazione if f != Fazione.GENERICA)
+
 
 def apostolo_da_keywords(keywords: Optional[List[str]], nome: str = "") -> Optional[str]:
     """
@@ -291,6 +297,13 @@ def valuta_restrizioni(restrizioni: List[str], guerriero: Any) -> Dict[str, Any]
             if not e_personalita(guerriero):
                 risultato["puo_assegnare"] = False
                 risultato["errori"].append("Solo Personalita")
+
+        elif restrizione.startswith(PREFISSO_NON_SU_MEMBRI):
+            # Il nome fuori da `FAZIONI_NOMINABILI` non respinge nessuno (come ogni restrizione sconosciuta)
+            fazione = restrizione[len(PREFISSO_NON_SU_MEMBRI):].strip()
+            if fazione in FAZIONI_NOMINABILI and guerriero.fazione.value == fazione:
+                risultato["puo_assegnare"] = False
+                risultato["errori"].append(f"Non utilizzabile su membri {fazione}")
 
         elif "Non utilizzabile dalla Fratellanza" in restrizione:
             if guerriero.fazione == Fazione.FRATELLANZA:
