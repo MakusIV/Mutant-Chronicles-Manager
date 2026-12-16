@@ -36,7 +36,7 @@ from source.cards.Guerriero import (
     Guerriero, Fazione, Set_Espansione, Rarity, TipoGuerriero, espansioni_effettive
 )
 from source.cards.Equipaggiamento import Equipaggiamento
-from source.cards.regole_associazione import e_seguace_di, apostoli_di, descrizione_seguace_di, fazioni_per_la_selezione
+from source.cards.regole_associazione import e_seguace_di, apostoli_di, descrizione_seguace_di, fazioni_per_la_selezione, esclusa_dalla_costruzione
 from source.cards.Speciale import Speciale
 from source.cards.Fortificazione import Fortificazione
 from source.cards.Missione import Missione
@@ -727,6 +727,8 @@ def seleziona_carte_casuali_per_tipo(
     # Filtra carte per set espansioni
     carte_disponibili = {}
     for nome, dati in database.items():
+        if esclusa_dalla_costruzione(dati):  # K111: Famoso Collezionista, Grande Stratega
+            continue
         if dati.get('set_espansione') in [s.value for s in set_espansioni]:
             if verifica_quantita_disponibile(nome, database):
                 carte_disponibili[nome] = dati
@@ -969,6 +971,8 @@ def calcola_numero_carte_assegnabili(espansioni_valide: List, numero_giocatori: 
             totale_carte_per_tipo['Equipaggiamento'] += dati.get('quantita', 0)
     
     for nome, dati in DATABASE_SPECIALI.items():
+        if esclusa_dalla_costruzione(dati):  # K111: non si assegnano, quindi non contano nei limiti
+            continue
         if dati.get('set_espansione') in valori_espansioni:
             totale_carte_per_tipo['Speciale'] += dati.get('quantita', 0)
     

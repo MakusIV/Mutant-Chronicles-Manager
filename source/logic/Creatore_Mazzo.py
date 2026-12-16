@@ -42,7 +42,7 @@ from source.cards.Guerriero import (
     vale_come_doomtrooper
 )
 from source.cards.Equipaggiamento import Equipaggiamento
-from source.cards.regole_associazione import e_personalita, e_nefarita, e_seguace_di, apostolo_da_keywords, apostoli_della_carta, APOSTOLI, fazioni_per_la_selezione
+from source.cards.regole_associazione import e_personalita, e_nefarita, e_seguace_di, apostolo_da_keywords, apostoli_della_carta, APOSTOLI, fazioni_per_la_selezione, esclusa_dalla_costruzione
 from source.cards.Speciale import Speciale
 from source.cards.Fortificazione import Fortificazione
 from source.cards.Missione import Missione
@@ -1442,6 +1442,8 @@ class CreatoreMazzo:
         tutte_carte = self.collezione.get_carte_per_tipo_mazzo(tipo_carta)
         # Filtra per espansioni
         carte_disponibili = self.filtra_carte_per_espansioni(tutte_carte, espansioni_richieste)
+        # K111: Famoso Collezionista e Grande Stratega non servono (si e' sempre abilitati a Reliquie e Warzone)
+        carte_disponibili = [c for c in carte_disponibili if not esclusa_dalla_costruzione(c)]
         
         if not carte_disponibili:
             return []

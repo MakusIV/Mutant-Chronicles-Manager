@@ -46,6 +46,11 @@ KEYWORD_DI_GRUPPO_RISERVATE = ("Mortificator", "Tutore", "Arcangelo", "Membro de
 PREFISSO_NON_SU_MEMBRI = "Non utilizzabile su membri "
 FAZIONI_NOMINABILI = tuple(f.value for f in Fazione if f != Fazione.GENERICA)
 
+# K111 (decisione dell'utente, 16/12/2026): i giocatori sono SEMPRE abilitati a usare Reliquie e Warzone, quindi le
+# due Speciali che lo abilitano non servono mai e non vanno ne' nei mazzi ne' nelle collezioni generate.
+# Elenco nel codice e non campo della carta: e' una regola della casa, non un dato stampato sulla carta.
+CARTE_NON_DA_COSTRUIRE = ("Famoso Collezionista", "Grande Stratega")
+
 
 def apostolo_da_keywords(keywords: Optional[List[str]], nome: str = "") -> Optional[str]:
     """
@@ -177,6 +182,11 @@ def restrizioni_della_carta(carta: Any) -> List[str]:
 def riservata_ai_doomtrooper(carta: Any) -> bool:
     """La carta ha la restrizione «Solo Doomtrooper» (forma esatta: «Solo Doomtrooper o Eretici» no)."""
     return RESTRIZIONE_SOLO_DOOMTROOPER in restrizioni_della_carta(carta)
+
+
+def esclusa_dalla_costruzione(carta: Any) -> bool:
+    """La carta (oggetto o dizionario del database) e' fra `CARTE_NON_DA_COSTRUIRE`: la costruzione di mazzi e collezioni la salta."""
+    return _campo(carta, "nome") in CARTE_NON_DA_COSTRUIRE
 
 
 def fazioni_per_la_selezione(fazioni: List[Any], carta: Any, come_enum: bool = False) -> List[Any]:

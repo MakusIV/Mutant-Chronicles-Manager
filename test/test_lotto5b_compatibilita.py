@@ -1,13 +1,14 @@
 """
 Lotto 5b: compatibilita' di Speciali, Arti e Oscura Simmetria, carta per carta, sui guerrieri veri.
-Ogni test ha il caso positivo e quello negativo. (Famoso Collezionista e Grande Stratega: 5b-4.)
+Ogni test ha il caso positivo e quello negativo. K111: Famoso Collezionista e Grande Stratega fuori da mazzi e collezioni.
 """
 import importlib
+import random
 
 import pytest
 
 from conftest import SPEC_CARTE
-from source.cards.regole_associazione import fazioni_per_la_selezione
+from source.cards.regole_associazione import CARTE_NON_DA_COSTRUIRE, esclusa_dalla_costruzione, fazioni_per_la_selezione
 from source.data_base_cards.Database_Guerriero import GUERRIERI_DATABASE, crea_guerriero_da_nome
 
 GUERRIERI = [(n, g) for n in GUERRIERI_DATABASE if (g := crea_guerriero_da_nome(n)) is not None]
@@ -180,3 +181,62 @@ def test_yahoo_ha_l_immagine_nella_cartella_delle_missioni():
     radice = Path(__file__).resolve().parents[1] / "image"
     assert (radice / "Missioni" / "Yahoo!.jpg").exists()
     assert not (radice / "Speciali" / "Yahoo!.jpg").exists()
+
+
+# ---- K111: Famoso Collezionista e Grande Stratega ---------------------------------------------------------
+
+def test_le_carte_non_da_costruire_sono_due_speciali_del_database():
+    from source.data_base_cards.Database_Speciale import DATABASE_SPECIALI
+    assert set(CARTE_NON_DA_COSTRUIRE) == {"Famoso Collezionista", "Grande Stratega"}
+    assert all(n in DATABASE_SPECIALI for n in CARTE_NON_DA_COSTRUIRE)
+
+
+def test_esclusa_dalla_costruzione_legge_oggetti_e_dizionari():
+    from source.data_base_cards.Database_Speciale import DATABASE_SPECIALI, crea_carta_da_database
+    for nome in CARTE_NON_DA_COSTRUIRE:
+        assert esclusa_dalla_costruzione(DATABASE_SPECIALI[nome]) and esclusa_dalla_costruzione(crea_carta_da_database(nome))
+    assert not esclusa_dalla_costruzione(DATABASE_SPECIALI["Cecchino"])
+    assert not esclusa_dalla_costruzione(crea_carta_da_database("Cecchino"))
+
+
+@pytest.mark.lento
+def test_un_mazzo_non_prende_le_carte_non_da_costruire_neppure_se_la_collezione_le_ha():
+    from source.logic.Creatore_Mazzo import CreatoreMazzo
+    from source.logic.Creatore_Collezione import CollezioneGiocatore
+    from source.data_base_cards.Database_Speciale import DATABASE_SPECIALI, crea_carta_da_database
+    squadra = [g for g in (crea_guerriero_da_nome(n) for n in ("Blood Beret", "Ussaro", "Sergente")) if g]
+    # una collezione di sole tre Speciali, due delle quali da escludere: senza il filtro entrerebbero tutte e tre
+    collezione = CollezioneGiocatore(1)
+    for nome in ("Famoso Collezionista", "Grande Stratega", "Onorificenza"):
+        collezione.aggiungi_carta(crea_carta_da_database(nome), 3)
+    creatore = CreatoreMazzo(collezione)
+    random.seed(1)
+    scelte = creatore.seleziona_carte_supporto(squadra=squadra, schieramento=[], espansioni_richieste=["Inquisition", "Warzone"],
+                                               tipo_carta="speciale", doomtrooper=True, fratellanza=False,
+                                               oscura_legione=False, numero_carte=20)
+    nomi = {c.nome for c in scelte}
+    assert nomi == {"Onorificenza"}
+
+
+@pytest.mark.parametrize("seme", range(1, 6))
+def test_le_collezioni_generate_non_contengono_le_carte_non_da_costruire(seme):
+    from source.logic.Creatore_Collezione import creazione_Collezione_Giocatore
+    from source.cards.Guerriero import Set_Espansione as SE
+    random.seed(seme)
+    import io, contextlib
+    with contextlib.redirect_stdout(io.StringIO()):
+        collezioni = creazione_Collezione_Giocatore(4, [SE.BASE, SE.INQUISITION, SE.WARZONE], orientamento=True)
+    for c in collezioni:
+        assert not [x for x in c.carte.get("speciale", []) if x.nome in CARTE_NON_DA_COSTRUIRE]
+
+
+def test_il_totale_per_tipo_dei_limiti_non_conta_le_carte_non_da_costruire():
+    from source.logic.Creatore_Collezione import calcola_numero_carte_assegnabili
+    from source.cards.Guerriero import Set_Espansione as SE
+    import io, contextlib
+    from source.data_base_cards.Database_Speciale import DATABASE_SPECIALI
+    with contextlib.redirect_stdout(io.StringIO()):
+        limiti = calcola_numero_carte_assegnabili([SE.INQUISITION, SE.WARZONE], 1)
+    totale = sum(d["quantita"] for d in DATABASE_SPECIALI.values()
+                 if d["set_espansione"] in ("Inquisition", "Warzone") and d["nome"] not in CARTE_NON_DA_COSTRUIRE)
+    assert limiti["Speciale"]["max"] == totale
