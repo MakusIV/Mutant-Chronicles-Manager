@@ -778,7 +778,7 @@ Suite finale: 2013 passati, 2 saltati, 4 xfail, 0 falliti. Golden e compatibilit
 - **Mazzi carta per carta** (`mazzi.py`: collezione completa e collezioni generate; 4 scenari Base, Inquisition, Golgotha e «tutte»; più semi; 56 mazzi): identici, stessa impronta md5.
 - **Suite:** 1993 passati, 3 saltati, 4 xfail, 0 falliti. Rispetto a 2013/2 mancano solo i 18 test parametrici sulle carte tolte e le 2 sentinelle di `VINCOLI_NON_IMPOSTI`, che ora è un parametro vuoto e quindi un test saltato.
 
-**Da fare sul notebook:** confermare con il wiki (`RAW/carte_MD/`) che nessuna delle 17 esiste. Se una esistesse, ripristinarla da `git show 0b9bb7d:source/data_base_cards/Database_Speciale.py` (o `Database_Arte.py`) e assegnarle il set. Da segnalare al wiki, se le cita.
+~~Da fare sul notebook: confermare con il wiki (`RAW/carte_MD/`) che nessuna delle 17 esiste. Se una esistesse, ripristinarla da `git show 0b9bb7d:source/data_base_cards/Database_Speciale.py` (o `Database_Arte.py`) e assegnarle il set. Da segnalare al wiki, se le cita.~~ **Fatto il 16/12/2026 sul notebook:** nessuna delle 17 ha immagine o scheda in `RAW/carte/` e `RAW/carte_MD/`; il wiki le elenca già tutte come «non è su nessun foglio di set: probabilmente inventata» (`wiki/_lavoro/confronto_db/RICONCILIAZIONE.md`, righe 108-128; `wiki/_lavoro/rarita/RARITA.md`). Nulla da ripristinare né da segnalare al wiki. Sul notebook anche: suite 2031 passati, 3 saltati, 4 xfail; `applica_voci --a-secco` su tutti i lotti 499 già applicate, 0 saltate; i testi del wiki di *Goffaggine*, *Bersaglio Errato!*, *Impalato* e *Senza Tregua* coincidono con le correzioni delle Speciali con modificatore 0.
 
 **Prossime attività, in ordine:**
 1. Lotto 3e (facoltativo).
