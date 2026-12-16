@@ -50,7 +50,7 @@ Uso (dalla radice del repository):
 Codice di uscita: 0 se nessuna voce è stata saltata, 1 se almeno una lo è, 2 se un file
 di voci è malformato.
 
-Limiti noti (si estendono nei lotti che ne hanno bisogno): nessun inserimento di campi o carte; i valori da sostituire devono essere letterali (niente nomi come DOOMTROOPER).
+Limiti noti (si estendono nei lotti che ne hanno bisogno): nessun inserimento di campi o carte; i valori da sostituire devono essere letterali, con l'eccezione dei nomi di `NOMI_NOTI` (`DOOMTROOPER`, letto come la lista delle sette fazioni).
 """
 
 from __future__ import annotations
@@ -235,7 +235,14 @@ def _risolvi(nodo: ast.expr, percorso: List[Tuple[str, Any]]) -> ast.expr:
     return nodo
 
 
+# Nomi che i database usano al posto di un letterale e che una voce può leggere e scrivere come lista
+# (un test li confronta con i valori veri di `source.cards.Guerriero`).
+NOMI_NOTI = {"DOOMTROOPER": ["Bauhaus", "Mishima", "Cybertronic", "Imperiale", "Capitol", "Mercenario", "Fratellanza"]}
+
+
 def _letterale_di(nodo: ast.expr) -> Any:
+    if isinstance(nodo, ast.Name) and nodo.id in NOMI_NOTI:
+        return list(NOMI_NOTI[nodo.id])
     try:
         return ast.literal_eval(nodo)
     except (ValueError, SyntaxError):

@@ -1434,3 +1434,68 @@ def test_una_voce_dopo_i_lotti_che_cambia_un_inserimento_non_rompe_la_riesecuzio
     assert [v["id"] for v in applicate] == ["L99"] and saltate == []
     applicate, gia, saltate = applica_voci.applica_voci(voci, copia)
     assert applicate == [] and saltate == [] and len(gia) == len(voci)
+
+
+# --- il nome DOOMTROOPER (Lotto 5a-1) ------------------------------------------------------------
+
+DOOMTROOPER_LISTA = ["Bauhaus", "Mishima", "Cybertronic", "Imperiale", "Capitol", "Mercenario", "Fratellanza"]
+DATABASE_CON_NOME = '''\
+from source.cards.Guerriero import DOOMTROOPER
+
+DATABASE_EQUIPAGGIAMENTO = {
+    "Ticker": {
+        "nome": "Ticker",
+        "fazioni_permesse": DOOMTROOPER,
+        "restrizioni_guerriero": [],
+    },
+    "Altra": {
+        "nome": "Altra",
+        "fazioni_permesse": DOOMTROOPER,
+        "restrizioni_guerriero": [],
+    },
+}
+'''
+
+
+def voce_nome(chiave, attuale, proposto, campo="fazioni_permesse"):
+    return {"id": "N", "modulo": "Database_Equipaggiamento", "chiave": chiave, "campo": campo,
+            "attuale": attuale, "proposto": proposto}
+
+
+def test_i_nomi_noti_coincidono_con_quelli_del_progetto():
+    """`NOMI_NOTI` e' una copia: se `DOOMTROOPER` cambia, la copia va aggiornata."""
+    from source.cards.Guerriero import DOOMTROOPER
+    assert applica_voci.NOMI_NOTI == {"DOOMTROOPER": list(DOOMTROOPER)} and DOOMTROOPER == DOOMTROOPER_LISTA
+
+
+def test_una_voce_sostituisce_il_nome_doomtrooper(tmp_path):
+    (tmp_path / "Database_Equipaggiamento.py").write_text(DATABASE_CON_NOME, encoding="utf-8")
+    applicate, gia, saltate = applica_voci.applica_voci(
+        [voce_nome("Ticker", DOOMTROOPER_LISTA, [])], tmp_path)
+    assert len(applicate) == 1 and not saltate
+    testo = (tmp_path / "Database_Equipaggiamento.py").read_text(encoding="utf-8")
+    # solo la carta indicata cambia; l'altra conserva il nome
+    assert testo.count("DOOMTROOPER,") == 1 and '"fazioni_permesse": [],' in testo
+
+
+def test_il_nome_doomtrooper_si_confronta_con_attuale(tmp_path):
+    (tmp_path / "Database_Equipaggiamento.py").write_text(DATABASE_CON_NOME, encoding="utf-8")
+    _, _, saltate = applica_voci.applica_voci([voce_nome("Ticker", ["Bauhaus"], [])], tmp_path)
+    assert len(saltate) == 1 and "non coincide" in saltate[0][1]
+    assert (tmp_path / "Database_Equipaggiamento.py").read_text(encoding="utf-8") == DATABASE_CON_NOME
+
+
+def test_una_voce_su_un_nome_non_noto_resta_saltata(tmp_path):
+    testo = DATABASE_CON_NOME.replace("DOOMTROOPER,\n        \"restrizioni_guerriero\": [],\n    },\n    \"Altra\"",
+                                      "ALTRO_NOME,\n        \"restrizioni_guerriero\": [],\n    },\n    \"Altra\"")
+    (tmp_path / "Database_Equipaggiamento.py").write_text(testo, encoding="utf-8")
+    _, _, saltate = applica_voci.applica_voci([voce_nome("Ticker", DOOMTROOPER_LISTA, [])], tmp_path)
+    assert len(saltate) == 1 and "letterale" in saltate[0][1]
+
+
+def test_la_voce_sul_nome_e_gia_applicata_alla_seconda_esecuzione(tmp_path):
+    (tmp_path / "Database_Equipaggiamento.py").write_text(DATABASE_CON_NOME, encoding="utf-8")
+    voce = voce_nome("Ticker", DOOMTROOPER_LISTA, [])
+    applica_voci.applica_voci([voce], tmp_path)
+    applicate, gia, saltate = applica_voci.applica_voci([voce], tmp_path)
+    assert not applicate and len(gia) == 1 and not saltate

@@ -76,7 +76,7 @@ Limiti noti:
 - il confronto «cambia solo il punto indicato» sul campo toccato (`abilita[1].nome`: nient'altro dentro
   `abilita` deve cambiare) richiede che il campo sia fatto di soli letterali; se contiene un nome come
   `DOOMTROOPER` resta il controllo sugli altri campi della carta;
-- nessun inserimento di campi o carte; i valori da sostituire sono letterali;
+- nessun inserimento di campi o carte; i valori da sostituire sono letterali, salvo i nomi di `NOMI_NOTI` in `applica_voci.py` (oggi `DOOMTROOPER`, letto come la lista delle sette fazioni e scritto come lista letterale: dal Lotto 5a);
 - «già applicata» di `inserisci_elemento`: vale se la lista è quella attesa dopo l'inserimento, oppure quella che si
   ottiene applicandole, in ordine, le voci successive sulla stessa carta che toccano quella lista o un suo elemento
   (`sostituisci`, `inserisci_elemento`, `rimuovi_elemento`: anche un `sostituisci` dell'intero campo). Non lo fa
