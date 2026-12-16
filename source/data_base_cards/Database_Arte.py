@@ -167,7 +167,7 @@ CARTE_ARTE_DATABASE = {
             }
         ],
         "testo_carta": "ARTE DEL CAMBIAMENTO. GIOCABILE IN OGNI MOMENTO. Al costo di 5D, potrai riportare alla normalità un Doomtrooper che era stato convertito in Eretico. Per poter eseguire l'Esorcismo dovrai, prima di tutto, scartare tutte le carte dell'Oscura Simmetria che gli erano state assegnate, al costo di 3D ognuna.",
-        "keywords": ["Eretico"],
+        "keywords": [],
         "restrizioni": [],
         "contatori_speciali": {},
         "valore_strategico": 1,
@@ -872,7 +872,7 @@ CARTE_ARTE_DATABASE = {
     "Fantasma": {
         "nome": "Fantasma",
         "valore": 0,
-        "tipo": "Normale",
+        "tipo": "Incantesimo Personale di Combattimento",
         "disciplina": "Cinetica",
         "rarity": "Uncommon",
         "fazione_richiesta": "Fratellanza",
@@ -1378,7 +1378,7 @@ CARTE_ARTE_DATABASE = {
     "Scacciato": {
         "nome": "Scacciato",
         "valore": 0,
-        "tipo": "Incantesimo di Combattimento",
+        "tipo": "Normale",
         "disciplina": "Cambiamento",
         "rarity": "Common",
         "fazione_richiesta": "Fratellanza",

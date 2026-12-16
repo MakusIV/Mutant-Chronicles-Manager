@@ -989,7 +989,7 @@ DATABASE_OSCURA_SIMMETRIA = {
         ],	 
         "testo_carta": "DONO DI ILIAN. Scegli un guerriero non-Personalità in gioco. Il guerriero che riceve questo dono, ha ora tutte le abilità (non C, S, A e V) segnate sulla carta del guerriero scelto, finché questa carta è in gioco. Puoi scegliere il guerriero che desideri copiare solo al momento in cui giochi questa carta e non lo puoi più modificare in seguito.",
         "keywords": ["Seguace di Ilian"],
-        "restrizioni": ["Solo Seguaci di Ilian", "Non può essere usato su Personalita"],
+        "restrizioni": ["Solo Seguaci di Ilian"],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
@@ -1366,7 +1366,7 @@ DATABASE_OSCURA_SIMMETRIA = {
         ],
         "testo_carta": "DONO DELL'OSCURA SIMMETRIA. Non può venire concesso a un Eretico. Questo guerriero può ricevere più copie di un qualsiasi DONO DELL'OSCURA SIMMETRIA (ma non DONI DELL'APOSTOLO) che diano dei bonus a C, S, A e / o V.",
         "keywords": [],
-        "restrizioni": [],
+        "restrizioni": ["Non può essere concesso a un Eretico"],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
@@ -1406,7 +1406,7 @@ DATABASE_OSCURA_SIMMETRIA = {
         ],
         "testo_carta": "DONO DELL'OSCURA SIMMETRIA. Non può essere concesso a un Eretico. Il guerriero può eliminare questa carta dal gioco per costringere un giocatore a scartare tutte le carte che ha in mano, o a scartare uno specifico Doomtrooper in gioco, o perdere 20D (a tua scelta).",
         "keywords": [],
-        "restrizioni": [],
+        "restrizioni": ["Non può essere concesso a un Eretico"],
         "corruzione_applicata": {},
         "mutazioni_applicate": {},
         "penalita_giocatore": {},
@@ -1495,7 +1495,7 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],
         "testo_carta": "DONO DI DEMNOGONIS. Una volta per Turno, al costo di tre Azioni, è possibile animare un compagno morto. Togli un guerriero dal mazzo di carte scartate e mettilo nel Tuo Schieramento; ora è considerato uno schiavo Non Morto. I suoi Valori di combattimento sono ridotti a metà (arrotondare per eccesso). Se viene ucciso nuovamente, verrà tolto dal gioco. Le carte dell'Oscura Simmetria non possono essere assegnate a un guerriero Non Morto.",
-        "keywords": [],
+        "keywords": ["Seguace di Demnogonis"],
         "restrizioni": [
             "Solo Seguaci di Demnogonis"
         ],
@@ -1539,7 +1539,7 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],
         "testo_carta": "DONO DI ALGEROTH. Può solo essere assegnato a un Nefarita di Algeroth. I Doomtroopers uccisi dal Nefarita diventano Legionari Non Morti sotto il Tuo controllo. Scarta il guerriero, esamina la Tua Collezione e metti un Legionario Non Morto direttamente nel Tuo Schieramento. Se non hai nessun carta per rappresentarlo perdi questa possibilità.",
-        "keywords": [],
+        "keywords": ["Seguace di Algeroth"],
         "restrizioni": [
             "Solo Nefarita",
             "Solo Seguaci di Algeroth"
@@ -1584,7 +1584,7 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],
         "testo_carta": "DONO DI ILIAN. Per ogni 10D spesi, questo guerriero può chiedere rinforzi al Tuo Schieramento. Somma le caratteristiche dei Tuoi guerrieri per questo combattimento. Il Tuo avversario può scegliere comunque quale guerriero attaccare.",
-        "keywords": [],
+        "keywords": ["Seguace di Ilian"],
         "restrizioni": [
             "Solo Seguaci di Ilian"
         ],
@@ -1628,7 +1628,7 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],
         "testo_carta": "DONO DI SEMAI. I Doomtroopers uccisi da questo guerriero non sono veramente morti. Diventano, invece Eretici dell'Oscura Legione. Da adesso in poi non è più un Doomtrooper. Il guerriero è mosso nel Suo Schieramento. Le carte dell'Oscura Legione possono essere giocate sul nuovo Eretico.",
-        "keywords": [],
+        "keywords": ["Seguace di Semai"],
         "restrizioni": [
             "Solo Seguaci di Semai"
         ],
@@ -1670,7 +1670,7 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],
         "testo_carta": "DONO DI SEMAI. Al costo di un'Azione, questo guerriero può evocare una Nebbia Fitta sul campo di battaglia. Nessun combattimento può avere luogo fino all'inizio del prossimo Turno.",
-        "keywords": [],
+        "keywords": ["Seguace di Semai"],
         "restrizioni": [
             "Solo Seguaci di Semai"
         ],
@@ -1710,7 +1710,7 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],
         "testo_carta": "DONI DI ILIAN. Questo guerriero ha sempre l'iniziativa nei combattimenti. Risolvi per primo il Tuo combattimento. Se ferisci l'avversario, il combattimento ha termine. Altrimenti risolvi anche il combattimento del Tuo avversario. In entrambi i casi, applica prima ogni modifica.",
-        "keywords": [],
+        "keywords": ["Seguace di Ilian"],
         "restrizioni": [
             "Solo Seguaci di Ilian"
         ],
@@ -1754,7 +1754,7 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],
         "testo_carta": "DONO DI ALGEROTH. Una volta per Turno, al costo di tre Azioni, un guerriero può invocare un Getto di Acido. È considerata un'Azione d'Attacco. Per ogni 3D, 1 Punto Danno viene subito da ogni guerriero in gioco (compreso chi usa questo Dono). Se il numero di Punti Danno eguaglia o supera il valore di A, il guerriero è ferito.",
-        "keywords": [],
+        "keywords": ["Seguace di Algeroth"],
         "restrizioni": [
             "Solo Seguaci di Algeroth"
         ],
@@ -1796,7 +1796,7 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],
         "testo_carta": "DONO DI DEMNOGONIS. Al costo di un'Azione, il guerriero può invecchiare un guerriero avversario. Poni un Segnapunti sulla carta del guerriero invecchiato. Ogni 3 Segnapunti, le caratteristiche C, S, A, V si abbassano di -1.",
-        "keywords": [],
+        "keywords": ["Seguace di Demnogonis"],
         "restrizioni": [
             "Solo Seguaci di Demnogonis"
         ],
@@ -1879,7 +1879,7 @@ DATABASE_OSCURA_SIMMETRIA = {
             }
         ],
         "testo_carta": "DONO DI ALGEROTH. Al costo di un'Azione, puoi Invocare la Pazzia su uno dei Tuoi guerrieri dell'Oscura Legione ferito. Il guerriero è guarito (illeso). Ogni volta che un guerriero è guarito in questo modo, metti sopra la carta un Segnapunti. Per ogni Segnapunti presente sul guerriero, il suo A subisce un -1.",
-        "keywords": [],
+        "keywords": ["Seguace di Algeroth"],
         "restrizioni": [
             "Solo Seguaci di Algeroth"
         ],

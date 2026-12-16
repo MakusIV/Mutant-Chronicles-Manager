@@ -1,0 +1,1011 @@
+{
+ "voci": [
+  {
+   "id": "L5B-01",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Agente Sovversivo",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Bauhaus",
+    "Mishima",
+    "Cybertronic",
+    "Imperiale",
+    "Capitol",
+    "Mercenario",
+    "Fratellanza"
+   ],
+   "proposto": [],
+   "motivo": "«SU UN DOOMTROOPER»: l'elenco delle fazioni non e' la regola stampata e lascia fuori i 5 Cultisti e Erwin Stahler (120 compatibili prima, 126 dopo); l'icona non limita chi la usa (5.1.7)"
+  },
+  {
+   "id": "L5B-02",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Agente Sovversivo",
+   "campo": "restrizioni",
+   "attuale": [
+    "Rimane in gioco dopo essere stata giocata"
+   ],
+   "proposto": [
+    "Solo Doomtrooper",
+    "Rimane in gioco dopo essere stata giocata"
+   ],
+   "motivo": "«Solo Doomtrooper» (forma esatta)"
+  },
+  {
+   "id": "L5B-03",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Attestato D'Onore",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Bauhaus",
+    "Mishima",
+    "Cybertronic",
+    "Imperiale",
+    "Capitol",
+    "Mercenario",
+    "Fratellanza"
+   ],
+   "proposto": [],
+   "motivo": "«SU UN DOOMTROOPER»: l'elenco delle fazioni non e' la regola stampata e lascia fuori i 5 Cultisti e Erwin Stahler (120 compatibili prima, 126 dopo); l'icona non limita chi la usa (5.1.7)"
+  },
+  {
+   "id": "L5B-04",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Attestato D'Onore",
+   "campo": "restrizioni",
+   "attuale": [
+    "Solo Doomtroopers"
+   ],
+   "proposto": [
+    "Solo Doomtrooper"
+   ],
+   "motivo": "«Solo Doomtrooper» (forma esatta) (plurale «Solo Doomtroopers»: non e' la forma che `riservata_ai_doomtrooper` riconosce)"
+  },
+  {
+   "id": "L5B-05",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Atto Eroico",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Bauhaus",
+    "Mishima",
+    "Cybertronic",
+    "Imperiale",
+    "Capitol",
+    "Mercenario",
+    "Fratellanza"
+   ],
+   "proposto": [],
+   "motivo": "«SU UN DOOMTROOPER»: l'elenco delle fazioni non e' la regola stampata e lascia fuori i 5 Cultisti e Erwin Stahler (120 compatibili prima, 126 dopo); l'icona non limita chi la usa (5.1.7)"
+  },
+  {
+   "id": "L5B-06",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Codice D'Onore",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Bauhaus",
+    "Mishima",
+    "Cybertronic",
+    "Imperiale",
+    "Capitol",
+    "Mercenario",
+    "Fratellanza"
+   ],
+   "proposto": [],
+   "motivo": "«SU UN DOOMTROOPER»: l'elenco delle fazioni non e' la regola stampata e lascia fuori i 5 Cultisti e Erwin Stahler (120 compatibili prima, 126 dopo); l'icona non limita chi la usa (5.1.7)"
+  },
+  {
+   "id": "L5B-07",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Corrotto Dall'Oscurita",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Bauhaus",
+    "Mishima",
+    "Cybertronic",
+    "Imperiale",
+    "Capitol",
+    "Mercenario",
+    "Fratellanza"
+   ],
+   "proposto": [],
+   "motivo": "«SU UN DOOMTROOPER»: l'elenco delle fazioni non e' la regola stampata e lascia fuori i 5 Cultisti e Erwin Stahler (120 compatibili prima, 126 dopo); l'icona non limita chi la usa (5.1.7)"
+  },
+  {
+   "id": "L5B-08",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Corrotto Dall'Oscurita",
+   "campo": "restrizioni",
+   "attuale": [
+    "Solo Doomtroopers"
+   ],
+   "proposto": [
+    "Solo Doomtrooper"
+   ],
+   "motivo": "«Solo Doomtrooper» (forma esatta) (plurale «Solo Doomtroopers»: non e' la forma che `riservata_ai_doomtrooper` riconosce)"
+  },
+  {
+   "id": "L5B-09",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Empatia Della Manipolazione",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Bauhaus",
+    "Mishima",
+    "Cybertronic",
+    "Imperiale",
+    "Capitol",
+    "Mercenario",
+    "Fratellanza"
+   ],
+   "proposto": [],
+   "motivo": "«SU UN DOOMTROOPER»: l'elenco delle fazioni non e' la regola stampata e lascia fuori i 5 Cultisti e Erwin Stahler (120 compatibili prima, 126 dopo); l'icona non limita chi la usa (5.1.7)"
+  },
+  {
+   "id": "L5B-10",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Empatia Della Manipolazione",
+   "campo": "restrizioni",
+   "attuale": [],
+   "proposto": [
+    "Solo Doomtrooper"
+   ],
+   "motivo": "«Solo Doomtrooper» (forma esatta)"
+  },
+  {
+   "id": "L5B-11",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Empatia Mentale",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Bauhaus",
+    "Mishima",
+    "Cybertronic",
+    "Imperiale",
+    "Capitol",
+    "Mercenario",
+    "Fratellanza"
+   ],
+   "proposto": [],
+   "motivo": "«SU UN DOOMTROOPER»: l'elenco delle fazioni non e' la regola stampata e lascia fuori i 5 Cultisti e Erwin Stahler (120 compatibili prima, 126 dopo); l'icona non limita chi la usa (5.1.7)"
+  },
+  {
+   "id": "L5B-12",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Empatia Mentale",
+   "campo": "restrizioni",
+   "attuale": [],
+   "proposto": [
+    "Solo Doomtrooper"
+   ],
+   "motivo": "«Solo Doomtrooper» (forma esatta)"
+  },
+  {
+   "id": "L5B-13",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Empatia Di Cambiamento",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Bauhaus",
+    "Mishima",
+    "Cybertronic",
+    "Imperiale",
+    "Capitol",
+    "Mercenario",
+    "Fratellanza"
+   ],
+   "proposto": [],
+   "motivo": "«SU UN DOOMTROOPER»: l'elenco delle fazioni non e' la regola stampata e lascia fuori i 5 Cultisti e Erwin Stahler (120 compatibili prima, 126 dopo); l'icona non limita chi la usa (5.1.7)"
+  },
+  {
+   "id": "L5B-14",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Empatia Di Cambiamento",
+   "campo": "restrizioni",
+   "attuale": [],
+   "proposto": [
+    "Solo Doomtrooper"
+   ],
+   "motivo": "«Solo Doomtrooper» (forma esatta)"
+  },
+  {
+   "id": "L5B-15",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Empatia Di Premonizione",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Bauhaus",
+    "Mishima",
+    "Cybertronic",
+    "Imperiale",
+    "Capitol",
+    "Mercenario",
+    "Fratellanza"
+   ],
+   "proposto": [],
+   "motivo": "«SU UN DOOMTROOPER»: l'elenco delle fazioni non e' la regola stampata e lascia fuori i 5 Cultisti e Erwin Stahler (120 compatibili prima, 126 dopo); l'icona non limita chi la usa (5.1.7)"
+  },
+  {
+   "id": "L5B-16",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Empatia Di Premonizione",
+   "campo": "restrizioni",
+   "attuale": [],
+   "proposto": [
+    "Solo Doomtrooper"
+   ],
+   "motivo": "«Solo Doomtrooper» (forma esatta)"
+  },
+  {
+   "id": "L5B-17",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Empatia Esorcista",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Bauhaus",
+    "Mishima",
+    "Cybertronic",
+    "Imperiale",
+    "Capitol",
+    "Mercenario",
+    "Fratellanza"
+   ],
+   "proposto": [],
+   "motivo": "«SU UN DOOMTROOPER»: l'elenco delle fazioni non e' la regola stampata e lascia fuori i 5 Cultisti e Erwin Stahler (120 compatibili prima, 126 dopo); l'icona non limita chi la usa (5.1.7)"
+  },
+  {
+   "id": "L5B-18",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Empatia Esorcista",
+   "campo": "restrizioni",
+   "attuale": [],
+   "proposto": [
+    "Solo Doomtrooper"
+   ],
+   "motivo": "«Solo Doomtrooper» (forma esatta)"
+  },
+  {
+   "id": "L5B-19",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Empatia Cinetica",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Bauhaus",
+    "Mishima",
+    "Cybertronic",
+    "Imperiale",
+    "Capitol",
+    "Mercenario",
+    "Fratellanza"
+   ],
+   "proposto": [],
+   "motivo": "«SU UN DOOMTROOPER»: l'elenco delle fazioni non e' la regola stampata e lascia fuori i 5 Cultisti e Erwin Stahler (120 compatibili prima, 126 dopo); l'icona non limita chi la usa (5.1.7)"
+  },
+  {
+   "id": "L5B-20",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Empatia Cinetica",
+   "campo": "restrizioni",
+   "attuale": [
+    "Solo Doomtroopers"
+   ],
+   "proposto": [
+    "Solo Doomtrooper"
+   ],
+   "motivo": "«Solo Doomtrooper» (forma esatta) (plurale «Solo Doomtroopers»: non e' la forma che `riservata_ai_doomtrooper` riconosce)"
+  },
+  {
+   "id": "L5B-21",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Guastatore",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Bauhaus",
+    "Mishima",
+    "Cybertronic",
+    "Imperiale",
+    "Capitol",
+    "Mercenario",
+    "Fratellanza"
+   ],
+   "proposto": [],
+   "motivo": "«SU UN DOOMTROOPER»: l'elenco delle fazioni non e' la regola stampata e lascia fuori i 5 Cultisti e Erwin Stahler (120 compatibili prima, 126 dopo); l'icona non limita chi la usa (5.1.7)"
+  },
+  {
+   "id": "L5B-22",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Guastatore",
+   "campo": "restrizioni",
+   "attuale": [
+    "Solo Doomtroopers"
+   ],
+   "proposto": [
+    "Solo Doomtrooper"
+   ],
+   "motivo": "«Solo Doomtrooper» (forma esatta) (plurale «Solo Doomtroopers»: non e' la forma che `riservata_ai_doomtrooper` riconosce)"
+  },
+  {
+   "id": "L5B-23",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Insubordinazione",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Bauhaus",
+    "Mishima",
+    "Cybertronic",
+    "Imperiale",
+    "Capitol",
+    "Mercenario",
+    "Fratellanza"
+   ],
+   "proposto": [],
+   "motivo": "«SU UN DOOMTROOPER»: l'elenco delle fazioni non e' la regola stampata e lascia fuori i 5 Cultisti e Erwin Stahler (120 compatibili prima, 126 dopo); l'icona non limita chi la usa (5.1.7)"
+  },
+  {
+   "id": "L5B-24",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Insubordinazione",
+   "campo": "restrizioni",
+   "attuale": [],
+   "proposto": [
+    "Solo Doomtrooper"
+   ],
+   "motivo": "«Solo Doomtrooper» (forma esatta)"
+  },
+  {
+   "id": "L5B-25",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Menzione D'Onore",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Bauhaus",
+    "Mishima",
+    "Cybertronic",
+    "Imperiale",
+    "Capitol",
+    "Mercenario",
+    "Fratellanza"
+   ],
+   "proposto": [],
+   "motivo": "«SU UN DOOMTROOPER»: l'elenco delle fazioni non e' la regola stampata e lascia fuori i 5 Cultisti e Erwin Stahler (120 compatibili prima, 126 dopo); l'icona non limita chi la usa (5.1.7)"
+  },
+  {
+   "id": "L5B-26",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Onorificenza",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Bauhaus",
+    "Mishima",
+    "Cybertronic",
+    "Imperiale",
+    "Capitol",
+    "Mercenario",
+    "Fratellanza"
+   ],
+   "proposto": [],
+   "motivo": "«SU UN DOOMTROOPER»: l'elenco delle fazioni non e' la regola stampata e lascia fuori i 5 Cultisti e Erwin Stahler (120 compatibili prima, 126 dopo); l'icona non limita chi la usa (5.1.7)"
+  },
+  {
+   "id": "L5B-27",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Onorificenza",
+   "campo": "restrizioni",
+   "attuale": [],
+   "proposto": [
+    "Solo Doomtrooper"
+   ],
+   "motivo": "«Solo Doomtrooper» (forma esatta)"
+  },
+  {
+   "id": "L5B-28",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Programmato",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Bauhaus",
+    "Mishima",
+    "Cybertronic",
+    "Imperiale",
+    "Capitol",
+    "Mercenario",
+    "Fratellanza"
+   ],
+   "proposto": [],
+   "motivo": "«SU UN DOOMTROOPER»: l'elenco delle fazioni non e' la regola stampata e lascia fuori i 5 Cultisti e Erwin Stahler (120 compatibili prima, 126 dopo); l'icona non limita chi la usa (5.1.7)"
+  },
+  {
+   "id": "L5B-29",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Programmato",
+   "campo": "restrizioni",
+   "attuale": [],
+   "proposto": [
+    "Solo Doomtrooper"
+   ],
+   "motivo": "«Solo Doomtrooper» (forma esatta)"
+  },
+  {
+   "id": "L5B-30",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Riconoscimento",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Bauhaus",
+    "Mishima",
+    "Cybertronic",
+    "Imperiale",
+    "Capitol",
+    "Mercenario",
+    "Fratellanza"
+   ],
+   "proposto": [],
+   "motivo": "«SU UN DOOMTROOPER»: l'elenco delle fazioni non e' la regola stampata e lascia fuori i 5 Cultisti e Erwin Stahler (120 compatibili prima, 126 dopo); l'icona non limita chi la usa (5.1.7)"
+  },
+  {
+   "id": "L5B-31",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Riconoscimento",
+   "campo": "restrizioni",
+   "attuale": [],
+   "proposto": [
+    "Solo Doomtrooper"
+   ],
+   "motivo": "«Solo Doomtrooper» (forma esatta)"
+  },
+  {
+   "id": "L5B-32",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Truppe Speciali",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Bauhaus",
+    "Mishima",
+    "Cybertronic",
+    "Imperiale",
+    "Capitol",
+    "Mercenario",
+    "Fratellanza"
+   ],
+   "proposto": [],
+   "motivo": "«SU UN DOOMTROOPER»: l'elenco delle fazioni non e' la regola stampata e lascia fuori i 5 Cultisti e Erwin Stahler (120 compatibili prima, 126 dopo); l'icona non limita chi la usa (5.1.7)"
+  },
+  {
+   "id": "L5B-33",
+   "origine": "wiki K94, K99",
+   "modulo": "Database_Speciale",
+   "chiave": "Truppe Speciali",
+   "campo": "restrizioni",
+   "attuale": [
+    "Solo Doomtroopers"
+   ],
+   "proposto": [
+    "Solo Doomtrooper",
+    "Assegnabile a guerrieri con V <= 4"
+   ],
+   "motivo": "K94 + K99: «OGNI DOOMTROOPER CON VALORE PARI A 4, O MENO»: il limite di V non e' registrato; V stampato (E7a) (plurale «Solo Doomtroopers»: non e' la forma che `riservata_ai_doomtrooper` riconosce)"
+  },
+  {
+   "id": "L5B-34",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Nato Fortunato",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Bauhaus",
+    "Mishima",
+    "Cybertronic",
+    "Imperiale",
+    "Capitol",
+    "Mercenario",
+    "Fratellanza"
+   ],
+   "proposto": [],
+   "motivo": "«UN DOOMTROOPER, NON DELLA FRATELLANZA»: l'elenco di sette fazioni lascia fuori i Cultisti (99 compatibili prima, 105 dopo)"
+  },
+  {
+   "id": "L5B-35",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Nato Fortunato",
+   "campo": "restrizioni",
+   "attuale": [
+    "Non utilizzabile dalla Fratellanza"
+   ],
+   "proposto": [
+    "Solo Doomtrooper",
+    "Non utilizzabile dalla Fratellanza"
+   ],
+   "motivo": "«Solo Doomtrooper» piu' l'esclusione stampata (forma gia' nel vocabolario)"
+  },
+  {
+   "id": "L5B-36",
+   "origine": "wiki K94, K96",
+   "modulo": "Database_Speciale",
+   "chiave": "Battesimo Dell'Onore",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Mishima",
+    "Bauhaus",
+    "Imperiale",
+    "Capitol"
+   ],
+   "proposto": [],
+   "motivo": "«OGNI DOOMTROOPER NON AFFILIATO ALLA FRATELLANZA O ALLA CYBERTRONIC»: l'elenco di quattro Corporazioni lascia fuori Mercenari e Cultisti (74 compatibili prima, 86 dopo)"
+  },
+  {
+   "id": "L5B-37",
+   "origine": "wiki K94, K96",
+   "modulo": "Database_Speciale",
+   "chiave": "Battesimo Dell'Onore",
+   "campo": "restrizioni",
+   "attuale": [],
+   "proposto": [
+    "Solo Doomtrooper",
+    "Non utilizzabile su membri Fratellanza",
+    "Non utilizzabile su membri Cybertronic"
+   ],
+   "motivo": "«Solo Doomtrooper» piu' le due esclusioni stampate"
+  },
+  {
+   "id": "L5B-38",
+   "origine": "wiki K94, K96",
+   "modulo": "Database_Speciale",
+   "chiave": "Nota Efficienza",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Mishima",
+    "Imperiale",
+    "Bauhaus",
+    "Capitol"
+   ],
+   "proposto": [],
+   "motivo": "«UN DOOMTROOPER NON DELLA FRATELLANZA E NON CYBERTRONIC»: l'elenco di quattro Corporazioni lascia fuori Mercenari e Cultisti (74 compatibili prima, 86 dopo)"
+  },
+  {
+   "id": "L5B-39",
+   "origine": "wiki K94, K96",
+   "modulo": "Database_Speciale",
+   "chiave": "Nota Efficienza",
+   "campo": "restrizioni",
+   "attuale": [
+    "Non utilizzabile su membri della Fratellanza",
+    "Non utilizzabile su membri Cybertronic"
+   ],
+   "proposto": [
+    "Solo Doomtrooper",
+    "Non utilizzabile su membri Fratellanza",
+    "Non utilizzabile su membri Cybertronic"
+   ],
+   "motivo": "«Solo Doomtrooper» piu' le due esclusioni stampate, nella forma unica «Non utilizzabile su membri <fazione>» (oggi «della Fratellanza», ignorata)"
+  },
+  {
+   "id": "L5B-40",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Tessera Del Clan",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Bauhaus",
+    "Mishima",
+    "Capitol",
+    "Mercenario"
+   ],
+   "proposto": [],
+   "motivo": "«OGNI DOOMTROOPER NON CYBERTRONIC»: l'elenco di quattro fazioni lascia fuori Imperiali, Fratellanza e Cultisti (62 compatibili prima, 107 dopo)"
+  },
+  {
+   "id": "L5B-41",
+   "origine": "wiki K94",
+   "modulo": "Database_Speciale",
+   "chiave": "Tessera Del Clan",
+   "campo": "restrizioni",
+   "attuale": [
+    "Solo Doomtrooper"
+   ],
+   "proposto": [
+    "Solo Doomtrooper",
+    "Non utilizzabile su membri Cybertronic"
+   ],
+   "motivo": "«Solo Doomtrooper» piu' l'esclusione stampata"
+  },
+  {
+   "id": "L5B-42",
+   "origine": "wiki K95",
+   "modulo": "Database_Speciale",
+   "chiave": "Corrotto Dal Male",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Oscura Legione"
+   ],
+   "proposto": [],
+   "motivo": "«GIOCABILE SU OGNI DOOMTROOPER»: l'icona Oscura Legione non limita chi la usa (5.1.7); 6 compatibili prima, 126 dopo"
+  },
+  {
+   "id": "L5B-43",
+   "origine": "wiki K96",
+   "modulo": "Database_Speciale",
+   "chiave": "Cavalierato",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Imperiale"
+   ],
+   "proposto": [],
+   "motivo": "«OGNI DOOMTROOPER NON IMPERIALE»: l'icona non limita chi la usa; con la sola fazione dell'icona erano compatibili 18/19/21 guerrieri (proprio quelli ESCLUSI dalla carta); ora 108/107/105"
+  },
+  {
+   "id": "L5B-44",
+   "origine": "wiki K96",
+   "modulo": "Database_Speciale",
+   "chiave": "Cavalierato",
+   "campo": "restrizioni",
+   "attuale": [],
+   "proposto": [
+    "Solo Doomtrooper",
+    "Non utilizzabile su membri Imperiale"
+   ],
+   "motivo": "«Solo Doomtrooper» piu' l'esclusione stampata «non Imperiale»"
+  },
+  {
+   "id": "L5B-45",
+   "origine": "wiki K96",
+   "modulo": "Database_Speciale",
+   "chiave": "Ingranaggio Nella Ruota",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Bauhaus"
+   ],
+   "proposto": [],
+   "motivo": "«OGNI DOOMTROOPER NON-BAUHAUS»: l'icona non limita chi la usa; con la sola fazione dell'icona erano compatibili 18/19/21 guerrieri (proprio quelli ESCLUSI dalla carta); ora 108/107/105"
+  },
+  {
+   "id": "L5B-46",
+   "origine": "wiki K96",
+   "modulo": "Database_Speciale",
+   "chiave": "Ingranaggio Nella Ruota",
+   "campo": "restrizioni",
+   "attuale": [],
+   "proposto": [
+    "Solo Doomtrooper",
+    "Non utilizzabile su membri Bauhaus"
+   ],
+   "motivo": "«Solo Doomtrooper» piu' l'esclusione stampata «non Bauhaus»"
+  },
+  {
+   "id": "L5B-47",
+   "origine": "wiki K96",
+   "modulo": "Database_Speciale",
+   "chiave": "Raccomandazione",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Capitol"
+   ],
+   "proposto": [],
+   "motivo": "«OGNI DOOMTROOPER NON CAPITOL»: l'icona non limita chi la usa; con la sola fazione dell'icona erano compatibili 18/19/21 guerrieri (proprio quelli ESCLUSI dalla carta); ora 108/107/105"
+  },
+  {
+   "id": "L5B-48",
+   "origine": "wiki K96",
+   "modulo": "Database_Speciale",
+   "chiave": "Raccomandazione",
+   "campo": "restrizioni",
+   "attuale": [],
+   "proposto": [
+    "Solo Doomtrooper",
+    "Non utilizzabile su membri Capitol"
+   ],
+   "motivo": "«Solo Doomtrooper» piu' l'esclusione stampata «non Capitol»"
+  },
+  {
+   "id": "L5B-49",
+   "origine": "wiki K97",
+   "modulo": "Database_Speciale",
+   "chiave": "Empatia Elementare",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Fratellanza"
+   ],
+   "proposto": [],
+   "motivo": "come le altre sei Empatie del Set Base: «GIOCABILE SU OGNI DOOMTROOPER»; 21 compatibili prima, 126 dopo"
+  },
+  {
+   "id": "L5B-50",
+   "origine": "wiki K97",
+   "modulo": "Database_Speciale",
+   "chiave": "Empatia Elementare",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Abilita l'Arte"
+   ],
+   "motivo": "come le altre Empatie: abilita l'Arte (esclusa dai mazzi senza Fratellanza, come le sorelle)"
+  },
+  {
+   "id": "L5B-51",
+   "origine": "wiki K98",
+   "modulo": "Database_Speciale",
+   "chiave": "Il Labirinto Della Morte",
+   "campo": "restrizioni",
+   "attuale": [],
+   "proposto": [
+    "Solo Mortificator"
+   ],
+   "motivo": "«UN MORTIFICATOR»: destinatario non registrato (187 compatibili prima, 4 dopo)"
+  },
+  {
+   "id": "L5B-52",
+   "origine": "wiki K98",
+   "modulo": "Database_Speciale",
+   "chiave": "Nascosto",
+   "campo": "restrizioni",
+   "attuale": [],
+   "proposto": [
+    "Solo Mortificator"
+   ],
+   "motivo": "«UN MORTIFICATOR»: destinatario non registrato (187 compatibili prima, 4 dopo)"
+  },
+  {
+   "id": "L5B-53",
+   "origine": "wiki K98",
+   "modulo": "Database_Speciale",
+   "chiave": "Santo Protettore",
+   "campo": "restrizioni",
+   "attuale": [],
+   "proposto": [
+    "Solo Mortificator"
+   ],
+   "motivo": "«UN MORTIFICATOR»: destinatario non registrato (187 compatibili prima, 4 dopo)"
+  },
+  {
+   "id": "L5B-54",
+   "origine": "wiki K98",
+   "modulo": "Database_Speciale",
+   "chiave": "Senza Tregua",
+   "campo": "restrizioni",
+   "attuale": [],
+   "proposto": [
+    "Solo Mortificator"
+   ],
+   "motivo": "«UN MORTIFICATOR»: destinatario non registrato (187 compatibili prima, 4 dopo)"
+  },
+  {
+   "id": "L5B-55",
+   "origine": "wiki K99",
+   "modulo": "Database_Speciale",
+   "chiave": "Feroce Assassino",
+   "campo": "restrizioni",
+   "attuale": [
+    "Solo Oscura Legione"
+   ],
+   "proposto": [
+    "Solo Oscura Legione",
+    "Assegnabile a guerrieri con V <= 4"
+   ],
+   "motivo": "«UN GUERRIERO DELL'OSCURA LEGIONE CON UN V PARI A 4 O MENO»: limite non registrato; V stampato (E7a); 66 compatibili prima, 16 dopo"
+  },
+  {
+   "id": "L5B-56",
+   "origine": "wiki K100",
+   "modulo": "Database_Speciale",
+   "chiave": "Frenesia Dei Necromutanti",
+   "campo": "restrizioni",
+   "attuale": [
+    "Solo Necromutanti"
+   ],
+   "proposto": [],
+   "motivo": "la carta agisce sui Necromutanti in gioco, non su chi la riceve: «Solo Necromutanti» la legava al solo guerriero Necromutante (1 compatibile prima, 66 dopo)"
+  },
+  {
+   "id": "L5B-57",
+   "origine": "wiki K113",
+   "modulo": "Database_Arte",
+   "chiave": "Fantasma",
+   "campo": "tipo",
+   "attuale": "Normale",
+   "proposto": "Incantesimo Personale di Combattimento",
+   "motivo": "stampato «INCANTESIMO DI COMBATTIMENTO PERSONALE»: Nicholai (tutti gli Incantesimi Personali) ne era escluso (17 compatibili prima, 18 dopo)"
+  },
+  {
+   "id": "L5B-58",
+   "origine": "wiki K114",
+   "modulo": "Database_Arte",
+   "chiave": "Scacciato",
+   "campo": "tipo",
+   "attuale": "Incantesimo di Combattimento",
+   "proposto": "Normale",
+   "motivo": "«GIOCABILE AL COSTO DI TRE AZIONI», nessun tipo stampato"
+  },
+  {
+   "id": "L5B-59",
+   "origine": "wiki K120",
+   "modulo": "Database_Arte",
+   "chiave": "Esorcismo",
+   "campo": "keywords",
+   "attuale": [
+    "Eretico"
+   ],
+   "proposto": [],
+   "motivo": "«Eretico» descrive il bersaglio: con l'orientamento Eretico prenderebbe il x2 (Creatore_Mazzo, ramo `orientamento_eretico`)"
+  },
+  {
+   "id": "L5B-60",
+   "origine": "wiki K125",
+   "modulo": "Database_Oscura_Simmetria",
+   "chiave": "Flusso Della Simmetria",
+   "campo": "restrizioni",
+   "attuale": [],
+   "proposto": [
+    "Non può essere concesso a un Eretico"
+   ],
+   "motivo": "stampato «NON PUÒ ESSERE CONCESSO A UN ERETICO», nessuna restrizione (58 compatibili prima, 45 dopo: i 13 Eretici dell'Oscura Legione)"
+  },
+  {
+   "id": "L5B-61",
+   "origine": "wiki K125",
+   "modulo": "Database_Oscura_Simmetria",
+   "chiave": "Metti Giu",
+   "campo": "restrizioni",
+   "attuale": [],
+   "proposto": [
+    "Non può essere concesso a un Eretico"
+   ],
+   "motivo": "stampato «NON PUÒ ESSERE CONCESSO A UN ERETICO», nessuna restrizione (58 compatibili prima, 45 dopo: i 13 Eretici dell'Oscura Legione)"
+  },
+  {
+   "id": "L5B-62",
+   "origine": "wiki K126",
+   "modulo": "Database_Oscura_Simmetria",
+   "chiave": "Plagio",
+   "campo": "restrizioni",
+   "attuale": [
+    "Solo Seguaci di Ilian",
+    "Non può essere usato su Personalita"
+   ],
+   "proposto": [
+    "Solo Seguaci di Ilian"
+   ],
+   "motivo": "«Scegli un guerriero non-Personalita'» riguarda il guerriero COPIATO, non chi riceve il Dono: Billy e Ilian-Signora del Vuoto erano esclusi (9 compatibili prima, 11 dopo)"
+  },
+  {
+   "id": "L5B-63",
+   "origine": "wiki K130",
+   "modulo": "Database_Oscura_Simmetria",
+   "chiave": "Getto Di Acido",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Seguace di Algeroth"
+   ],
+   "motivo": "Dono di Algeroth: manca la keyword «Seguace di Algeroth» che hanno gli altri Doni dell'Apostolo (nessun effetto oggi: il codice legge `apostolo_padre`)"
+  },
+  {
+   "id": "L5B-64",
+   "origine": "wiki K130",
+   "modulo": "Database_Oscura_Simmetria",
+   "chiave": "Invecchiare",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Seguace di Demnogonis"
+   ],
+   "motivo": "Dono di Demnogonis: manca la keyword «Seguace di Demnogonis» che hanno gli altri Doni dell'Apostolo (nessun effetto oggi: il codice legge `apostolo_padre`)"
+  },
+  {
+   "id": "L5B-65",
+   "origine": "wiki K130",
+   "modulo": "Database_Oscura_Simmetria",
+   "chiave": "Invocare Pazzia",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Seguace di Algeroth"
+   ],
+   "motivo": "Dono di Algeroth: manca la keyword «Seguace di Algeroth» che hanno gli altri Doni dell'Apostolo (nessun effetto oggi: il codice legge `apostolo_padre`)"
+  },
+  {
+   "id": "L5B-66",
+   "origine": "wiki K130",
+   "modulo": "Database_Oscura_Simmetria",
+   "chiave": "Morti Animati",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Seguace di Demnogonis"
+   ],
+   "motivo": "Dono di Demnogonis: manca la keyword «Seguace di Demnogonis» che hanno gli altri Doni dell'Apostolo (nessun effetto oggi: il codice legge `apostolo_padre`)"
+  },
+  {
+   "id": "L5B-67",
+   "origine": "wiki K130",
+   "modulo": "Database_Oscura_Simmetria",
+   "chiave": "Portale Dei Non Morti",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Seguace di Algeroth"
+   ],
+   "motivo": "Dono di Algeroth: manca la keyword «Seguace di Algeroth» che hanno gli altri Doni dell'Apostolo (nessun effetto oggi: il codice legge `apostolo_padre`)"
+  },
+  {
+   "id": "L5B-68",
+   "origine": "wiki K130",
+   "modulo": "Database_Oscura_Simmetria",
+   "chiave": "Portale Della Verita",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Seguace di Ilian"
+   ],
+   "motivo": "Dono di Ilian: manca la keyword «Seguace di Ilian» che hanno gli altri Doni dell'Apostolo (nessun effetto oggi: il codice legge `apostolo_padre`)"
+  },
+  {
+   "id": "L5B-69",
+   "origine": "wiki K130",
+   "modulo": "Database_Oscura_Simmetria",
+   "chiave": "Possesso",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Seguace di Semai"
+   ],
+   "motivo": "Dono di Semai: manca la keyword «Seguace di Semai» che hanno gli altri Doni dell'Apostolo (nessun effetto oggi: il codice legge `apostolo_padre`)"
+  },
+  {
+   "id": "L5B-70",
+   "origine": "wiki K130",
+   "modulo": "Database_Oscura_Simmetria",
+   "chiave": "Shroud",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Seguace di Semai"
+   ],
+   "motivo": "Dono di Semai: manca la keyword «Seguace di Semai» che hanno gli altri Doni dell'Apostolo (nessun effetto oggi: il codice legge `apostolo_padre`)"
+  },
+  {
+   "id": "L5B-71",
+   "origine": "wiki K130",
+   "modulo": "Database_Oscura_Simmetria",
+   "chiave": "Tempo Morto",
+   "campo": "keywords",
+   "attuale": [],
+   "proposto": [
+    "Seguace di Ilian"
+   ],
+   "motivo": "Dono di Ilian: manca la keyword «Seguace di Ilian» che hanno gli altri Doni dell'Apostolo (nessun effetto oggi: il codice legge `apostolo_padre`)"
+  }
+ ]
+}

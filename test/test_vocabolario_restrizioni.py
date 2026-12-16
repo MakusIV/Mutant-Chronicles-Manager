@@ -153,8 +153,6 @@ RESTRIZIONI_IGNORATE = {
     # Doomtrooper e Oscura Legione, non le singole corporazioni.
     ("Speciale", "Solo Mishima"): "Speciale non riconosce le singole corporazioni",
     ("Speciale", "Solo Cybertronic"): "Speciale non riconosce le singole corporazioni",
-    ("Speciale", "Non utilizzabile su membri della Fratellanza"):
-        "il ramo esistente è «Non utilizzabile dalla Fratellanza»",
     ("Speciale", "Non utilizzabile dall'Oscura Legione"):
         "il ramo esistente è «Non utilizzabile dalla Oscura Legione»: differisce per «dall'» contro «dalla»",
     ("Speciale", "Seguaci di Demnogonis"): "il ramo esistente è «Solo Seguaci di», manca «Solo»",
@@ -188,6 +186,7 @@ def _banco(nome_classe):
         return guerrieri
     return guerrieri + [
         crea_guerriero("capitol", Fazione.CAPITOL),
+        crea_guerriero("bauhaus", Fazione.BAUHAUS),
         crea_guerriero("fratellanza", Fazione.FRATELLANZA),
         crea_guerriero("mishima", Fazione.MISHIMA),
         crea_guerriero("cybertronic", Fazione.CYBERTRONIC),

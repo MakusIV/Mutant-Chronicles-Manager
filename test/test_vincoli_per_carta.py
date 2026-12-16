@@ -156,8 +156,10 @@ def test_nato_fortunato_esclude_la_fratellanza():
     """
     ammessi = _ammessi_di("Speciale", "Database_Speciale", "crea_carta_da_database",
                           "Nato Fortunato", None)
+    # K94 (Lotto 5b): `fazioni_permesse` vuota e «Solo Doomtrooper»: entrano anche i Cultisti e Erwin Stahler
+    # (prima l'elenco delle sette fazioni li lasciava fuori: 99 compatibili, ora 105)
     attesi = {nome for nome, dati in GUERRIERI_DATABASE.items()
-              if dati.get("fazione") in DOOMTROOPER
+              if _vale_come_doomtrooper(nome)
               and dati.get("fazione") != "Fratellanza"}
     assert ammessi == attesi, (
         f"ammessi a torto: {sorted(ammessi - attesi)}; "
@@ -246,6 +248,13 @@ def _partizione_oscura_simmetria():
     return modulo, apostoli, generici
 
 
+def _non_a_un_eretico(chiavi):
+    """I Doni fra `chiavi` che stampano «NON PUÒ ESSERE CONCESSO A UN ERETICO» (K125)."""
+    modulo, _, _ = _partizione_oscura_simmetria()
+    return [c for c in chiavi
+            if "Non può essere concesso a un Eretico" in (modulo.DATABASE_OSCURA_SIMMETRIA[c].get("restrizioni") or [])]
+
+
 def _quanti_riceve(nome_guerriero, chiavi):
     modulo, _, _ = _partizione_oscura_simmetria()
     guerriero = crea_guerriero_da_nome(nome_guerriero)
@@ -271,8 +280,9 @@ def test_chi_riceve_solo_doni_generici_e_escluso_dai_doni_degli_apostoli():
     for nome in con_restrizione:
         assert _quanti_riceve(nome, apostoli) == 0, (
             f"{nome} riceve Doni degli Apostoli pur potendo ricevere i soli generici")
-        assert _quanti_riceve(nome, generici) == len(generici), (
-            f"{nome} non riceve tutti i doni generici, che sono i soli a cui ha diritto")
+        # K125: Flusso della Simmetria e Metti Giù «non possono essere concessi a un Eretico»
+        assert _quanti_riceve(nome, generici) == len(generici) - len(_non_a_un_eretico(generici)), (
+            f"{nome} non riceve tutti i doni generici a cui ha diritto")
 
 
 def test_chi_riceve_solo_doni_di_apostoli_e_escluso_dai_generici():
@@ -348,7 +358,8 @@ def test_un_seguace_riceve_i_doni_del_proprio_apostolo_e_i_generici(nome_guerrie
                 if modulo.DATABASE_OSCURA_SIMMETRIA[c].get("apostolo_padre") != apostolo}
     assert not estranei, f"{nome_guerriero} riceve Doni di altri Apostoli: {sorted(estranei)}"
     assert ricevuti, f"{nome_guerriero} non riceve alcun Dono di {apostolo}"
-    assert _quanti_riceve(nome_guerriero, generici) == len(generici)
+    # Cultisti e Destroyer sono Eretici: non ricevono i due Doni «non concedibili a un Eretico» (K125)
+    assert _quanti_riceve(nome_guerriero, generici) == len(generici) - len(_non_a_un_eretico(generici))
 
 
 def _missione(nome):

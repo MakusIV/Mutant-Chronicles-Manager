@@ -97,8 +97,6 @@ FALSI_SCOSTAMENTI = {
         "«QUALSIASI DOOMTROOPER O ERETICO» è un'alternativa: chi la riceve ne soddisfa una",
     ("Speciale", "Yahoo!", "ERETICO"):
         "«QUALSIASI DOOMTROOPER O ERETICO» è un'alternativa: chi la riceve ne soddisfa una",
-    ("Speciale", "Santo Protettore", "DOOMTROOPER"):
-        "il Doomtrooper è il compagno coinvolto nel combattimento, la carta è giocata sul Mortificator",
     ("Speciale", "Assicurazione Sulla Vita", "DOOMTROOPER"):
         "il Doomtrooper è il guerriero ucciso che scatena l'effetto sul giocatore, non un guerriero ricevente",
     ("Speciale", "Pazzia Temporanea", "DOOMTROOPER"):

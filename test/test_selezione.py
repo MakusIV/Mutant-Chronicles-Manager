@@ -419,7 +419,7 @@ def test_le_carte_che_abilitano_l_arte_sono_marcate():
     incantesimo avversario e resta utile in un mazzo che all'Arte rinuncia.
     """
     marcate = _carte_che_abilitano_l_arte()
-    assert len(marcate) == 17, f"le carte marcate sono {len(marcate)}: {sorted(marcate)}"
+    assert len(marcate) == 18, f"le carte marcate sono {len(marcate)}: {sorted(marcate)}"
 
     speciale = importlib.import_module("source.data_base_cards.Database_Speciale")
     for nome in ("Interferenza", "Forza Di Volonta", "Distratto"):

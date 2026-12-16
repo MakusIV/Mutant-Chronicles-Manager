@@ -250,3 +250,11 @@ def test_ripudio_e_lanciabile_da_tutti_e_soli_i_guerrieri_che_dichiarano_l_arte(
     ammessi = {n for n, g in GUERRIERI if ripudio.puo_essere_associata_a_guerriero(g).get("puo_lanciare")}
     assert ammessi == lanciatori and len(lanciatori) == 25
 
+
+
+def test_fantasma_lo_lancia_anche_chi_lancia_gli_incantesimi_personali():
+    """K113: stampato «INCANTESIMO DI COMBATTIMENTO PERSONALE»: Nicholai (tutti gli Incantesimi Personali) lo lancia."""
+    fantasma = crea_carta_da_database("Fantasma")
+    assert fantasma.tipo.value == "Incantesimo Personale di Combattimento"
+    assert fantasma.puo_essere_associata_a_guerriero(crea_guerriero_da_nome("Nicholai")).get("puo_lanciare")
+    assert not fantasma.puo_essere_associata_a_guerriero(_maestro("Evocazione")).get("puo_lanciare")
