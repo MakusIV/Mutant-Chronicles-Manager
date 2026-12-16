@@ -28,7 +28,7 @@ python3 strumenti/correzioni/applica_voci.py strumenti/correzioni/lotto_01.json 
     strumenti/correzioni/lotto_02f.json strumenti/correzioni/lotto_03.json \
     strumenti/correzioni/lotto_03_tipi.json strumenti/correzioni/lotto_03d.json \
     strumenti/correzioni/lotto_04e.json strumenti/correzioni/lotto_04f.json \
-    strumenti/correzioni/lotto_speciali_mod0.json   # esce 0
+    strumenti/correzioni/lotto_speciali_mod0.json strumenti/correzioni/lotto_03e.json   # esce 0
 ```
 
 L'ordine del Lotto 2 è a, b, d, c: la `d` rinomina i due Nefariti e la `c` usa i nomi nuovi. Le voci
@@ -102,6 +102,8 @@ Limiti noti:
 | `lotto_03d.json` | Lotto 3d: 9 voci, rilievo M1: abilità di sei Equipaggiamenti. *Icarus* (nome «Scarta Carta», costo 3, tipo «Carte»), *Jet Pack* (nome «Annulla Bonus Warzone», debito di pesatura), *Furga 750* («Attacca Sempre Per Primo»), *AG-17 Panzer_Knacker* e *Il Cannone Automatico Nimrod* («Attacca Due Avversari»), *Rattlesnake* (tipo «Azione» → «Azioni»). |
 | `lotto_04e.json` | Lotto 4e: 5 voci, K68: gli Apostoli (*Algeroth-Apostolo della Guerra*, *Muawijhe-Signore dei Sogni*, *Demnogonis il Corruttore*, *Ilian-Signora del Vuoto*, *Semai-Signore dell'Odio*, tutti set Inquisition) passano da «Seguace di <se stesso>» alla keyword «Apostolo». Va insieme al codice `apostolo_di` / `e_seguace_di` (`regole_associazione.py`): da solo il dato toglie gli Apostoli dai mazzi con orientamento e 41 compatibilità. |
 | `lotto_04f.json` | Lotto 4f: 9 voci, 5.1.19, `valore_strategico` portato a 10 (decisione dell'utente): *Legionario Benedetto* [Base] (da 11, fuori dalla scala 0-10) e le 8 carte fondamentali con valore diverso da 10 (le Speciali *Nato Fortunato*, *Cambiamento Della Fortuna*, *Carma Positivo* [Base], *Corve*, *Ferocia*, *L'Ira Di Algeroth* [Inquisition], *Morte Istantanea* [Warzone] da 1; *Evocazione Oscura* [Inquisition] da 7). Per le 8 fondamentali il punteggio delle carte di supporto non cambia (fondamentale vale x100 al posto del fattore strategico); per *Legionario Benedetto* il fattore dei guerrieri passa da 5,4 a 5,0. |
+| `lotto_speciali_mod0.json` | Speciali con modificatore 0 (15/12/2026): 4 voci. *Senza Tregua* (valore «x3», bersaglio «Qualsiasi Guerriero»), *Impalato* (valore «+X»), *Bersaglio Errato* (condizioni: arma da fuoco o fuoco/corpo a corpo). |
+| `lotto_03e.json` | Lotto 3e (16/12/2026): 3 voci, dalla scansione semantica del 3d. *Hellblaster* [Inquisition]: 2ª abilità «Modifica Azione» → «Scarta Carta», tipo «Azioni» → «Carte» (come *Icarus*); *Elmetto Comando* [Warzone]: «Modifica Azione» → «Incrementa Azioni». Va dopo `lotto_03_tipi.json` (L3-T-10 porta il tipo dell'Hellblaster ad «Azioni»). |
 
 Le voci `W<nnn>` portano l'indice nel `correzioni_db.json` del wiki (generato il 2026-12-07,
 sola lettura). La `W057` (*Spada Violator*, «IMPERIALE») è scartata: superata dalla `W145`

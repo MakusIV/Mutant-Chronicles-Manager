@@ -1,0 +1,13 @@
+{
+ "voci": [
+  {"id": "L3E-01", "origine": "scansione semantica del Lotto 3d (1a)", "modulo": "Database_Equipaggiamento", "chiave": "Hellblaster",
+   "campo": "abilita_speciali[1].nome", "attuale": "Modifica Azione", "proposto": "Scarta Carta",
+   "motivo": "l'abilità è lo scarto di una Fortificazione in gioco spendendo un'Azione, come per Icarus e l'Unholy Carronade; «Modifica Azione» non è pertinente"},
+  {"id": "L3E-02", "origine": "scansione semantica del Lotto 3d (1a)", "modulo": "Database_Equipaggiamento", "chiave": "Hellblaster",
+   "campo": "abilita_speciali[1].tipo_attivazione", "attuale": "Azioni", "proposto": "Carte",
+   "motivo": "«Scarta Carta» sta sotto il tipo Carte del vocabolario (5.1.15: si corregge il tipo nel database), come per Icarus"},
+  {"id": "L3E-03", "origine": "scansione semantica del Lotto 3d (1a)", "modulo": "Database_Equipaggiamento", "chiave": "Elmetto Comando",
+   "campo": "abilita_speciali[0].nome", "attuale": "Modifica Azione", "proposto": "Incrementa Azioni",
+   "motivo": "la carta dà un'azione extra di combattimento ogni turno: è un incremento delle Azioni (tipo Azioni, invariato)"}
+ ]
+}

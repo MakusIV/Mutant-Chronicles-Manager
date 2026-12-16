@@ -1536,10 +1536,10 @@ DATABASE_EQUIPAGGIAMENTO = {
                 "limitazioni": []
             },
             {
-                "nome": "Modifica Azione",
+                "nome": "Scarta Carta",
                 "descrizione": "Spendendo un'Azione, puoi scartare una Fortificazione in gioco",
                 "costo_attivazione": 1,
-                "tipo_attivazione": "Azioni",
+                "tipo_attivazione": "Carte",
                 "limitazioni": []
             }
         ],
@@ -2457,7 +2457,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "modificatori_speciali": [],
         "abilita_speciali": [
             {
-                "nome": "Modifica Azione",
+                "nome": "Incrementa Azioni",
                 "descrizione": "Un guerriero può avere solo un Elmetto Comando. Questo guerriero può fare, ogni turno, un'azione extra di combattimento.",
                 "costo_attivazione": 0,
                 "tipo_attivazione": "Azioni",

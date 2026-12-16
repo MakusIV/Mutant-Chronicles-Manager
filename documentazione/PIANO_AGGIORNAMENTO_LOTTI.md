@@ -781,7 +781,7 @@ Suite finale: 2013 passati, 2 saltati, 4 xfail, 0 falliti. Golden e compatibilit
 ~~Da fare sul notebook: confermare con il wiki (`RAW/carte_MD/`) che nessuna delle 17 esiste. Se una esistesse, ripristinarla da `git show 0b9bb7d:source/data_base_cards/Database_Speciale.py` (o `Database_Arte.py`) e assegnarle il set. Da segnalare al wiki, se le cita.~~ **Fatto il 16/12/2026 sul notebook:** nessuna delle 17 ha immagine o scheda in `RAW/carte/` e `RAW/carte_MD/`; il wiki le elenca già tutte come «non è su nessun foglio di set: probabilmente inventata» (`wiki/_lavoro/confronto_db/RICONCILIAZIONE.md`, righe 108-128; `wiki/_lavoro/rarita/RARITA.md`). Nulla da ripristinare né da segnalare al wiki. Sul notebook anche: suite 2031 passati, 3 saltati, 4 xfail; `applica_voci --a-secco` su tutti i lotti 499 già applicate, 0 saltate; i testi del wiki di *Goffaggine*, *Bersaglio Errato!*, *Impalato* e *Senza Tregua* coincidono con le correzioni delle Speciali con modificatore 0.
 
 **Prossime attività, in ordine:**
-1. Lotto 3e (facoltativo).
+1. ~~Lotto 3e (facoltativo).~~ **Fatto il 16/12/2026** (vedi «Lotto 3e» in fondo).
 2. ~~Le 4 Speciali con modificatore 0.~~ **Fatto il 15/12/2026** (vedi sotto).
 3. Lotti 5, 8, 6, 7, 9, 10, 11, 12 (servono il wiki, quindi il notebook o una copia del wiki su osboxes) e voce 5.1.26.
 4. Lotto di bilanciamento dei valori.
@@ -836,3 +836,22 @@ Suite finale: 2013 passati, 2 saltati, 4 xfail, 0 falliti. Golden e compatibilit
 - valori vuoti: *Frenesia Dei Necromutanti*, *Baratro*.
 
 **Per il Lotto 5:** *Senza Tregua* («su un qualsiasi Mortificator») non ha ancora una restrizione «Solo Mortificator».
+
+## Lotto 3e (16/12/2026, notebook)
+
+**Voci** (`strumenti/correzioni/lotto_03e.json`, dalla scansione semantica del Lotto 3d, punto 1a; testi riletti sul wiki, `RAW/carte_MD/Equipaggiamento/`):
+- L3E-01: *Hellblaster* [Inquisition] `abilita_speciali[1].nome` «Modifica Azione» → «Scarta Carta» («Spendendo un'Azione, puoi scartare una Fortificazione in gioco», come *Icarus*);
+- L3E-02: *Hellblaster* `abilita_speciali[1].tipo_attivazione` «Azioni» → «Carte» (tipo sotto cui il vocabolario conosce «Scarta Carta», 5.1.15);
+- L3E-03: *Elmetto Comando* [Warzone] `abilita_speciali[0].nome` «Modifica Azione» → «Incrementa Azioni» («un'azione extra di combattimento ogni turno»; tipo Azioni invariato).
+
+Applicate 3, saltate 0. Decisione dell'utente: approvate le tre voci; lotto piccolo, senza revisione Opus (il flusso sviluppatore/revisore riprende dal Lotto 5).
+
+**Misure** (`~/Sviluppo/_misure_mutant/lotto_03e/`, copie prima/dopo):
+- `potenze`: cambiano solo *Hellblaster* 13,2 → 15,6 e *Elmetto Comando* 1,1 → 1,3; golden rigenerato su quelle due righe.
+- `compat` (istantanea, tutte le carte × tutti i guerrieri), `validate`, `punteggi`, `fascia1`, `redistrib`: identici.
+- Mazzi (`lotto_04g/mazzi.py`, 9 scenari × 20 semi, 80 carte): 2 su 180 cambiati (*tutte_fazioni_Mortificator* e *tutte_fazioni_Algeroth*, seme 3: una copia di *Hellblaster* al posto di *Nazgaroth*). *Hellblaster* era già in 180/180 mazzi (copie 358 → 360); *Elmetto Comando* in 0 mazzi prima e dopo («Solo Comandanti»).
+- **Suite:** 2031 passati, 3 saltati, 4 xfail, 0 falliti. `lotto_03e.json` aggiunto a `ORDINE_LOTTI` (`test/test_applica_voci.py`): senza, la rigiocata salta L3-T-10.
+
+**Non toccato:** la compatibilità di *Hellblaster* («Associabile a qualsiasi Veicolo dell'Oscura Legione») resta per il Lotto 5, come già annotato.
+
+**Prossime attività, in ordine:** Lotto 5 (5a, 5b, 5c), poi 8, 6, 7, 9, 10, 11, 12 e voce 5.1.26; lotto di bilanciamento dei valori; `Creatore_Collezione.py` e `requisiti_espansione`.
