@@ -8,7 +8,7 @@ from source.cards.Equipaggiamento import (
     Equipaggiamento, TipoEquipaggiamento, TipoArmatura, TipoVeicolo,
     ModificatoreEquipaggiamento, AbilitaSpeciale
 )
-from source.cards.Guerriero import Fazione, Rarity, DOOMTROOPER, Set_Espansione
+from source.cards.Guerriero import Fazione, Rarity, Set_Espansione
 
 
 DATABASE_EQUIPAGGIAMENTO = {
@@ -4165,6 +4165,7 @@ DATABASE_EQUIPAGGIAMENTO = {
         "quantita_minima_consigliata": 1,
         "fondamentale": False
     },
+
     "Armatura Benedetta": {
         "nome": "Armatura Benedetta",
         "valore": 0,
@@ -4952,7 +4953,7 @@ DATABASE_EQUIPAGGIAMENTO = {
             {
                 "nome": "Guarisce Guerriero",
                 "descrizione": "Metti tre Segnalini sulla Pistola quando la giochi. Può curare un qualsiasi altro guerriero al costo di un'Azione. Togli un Segnalino per ogni guarigione. Scarta la carta quando non ha più Segnalini. I Doomtrooper non possono curare guerrieri dell'Oscura Legione e viceversa.",
-                "costo_attivazione": 0,
+                "costo_attivazione": 1,
                 "tipo_attivazione": "Guarigione",
                 "limitazioni": ["I Doomtrooper non possono curare guerrieri dell'Oscura Legione e viceversa"]
             }

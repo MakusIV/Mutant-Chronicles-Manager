@@ -36,7 +36,7 @@ from source.cards.Guerriero import (
     Guerriero, Fazione, Set_Espansione, Rarity, TipoGuerriero, espansioni_effettive
 )
 from source.cards.Equipaggiamento import Equipaggiamento
-from source.cards.regole_associazione import e_seguace_di, apostoli_di, descrizione_seguace_di
+from source.cards.regole_associazione import e_seguace_di, apostoli_di, descrizione_seguace_di, fazioni_per_la_selezione
 from source.cards.Speciale import Speciale
 from source.cards.Fortificazione import Fortificazione
 from source.cards.Missione import Missione
@@ -762,6 +762,9 @@ def seleziona_carte_casuali_per_tipo(
             elif 'restrizioni' in dati: # Reliquia, Warzone     
                 fazioni_permesse = dati['restrizioni'].get('fazioni_permesse', [])            
             
+            # «Solo Doomtrooper» con fazioni_permesse vuota vale come le sette fazioni (5a-5)
+            fazioni_permesse = fazioni_per_la_selezione(fazioni_permesse, dati)
+
             if dati.get('fondamentale', False) and "Generica" in fazioni_permesse: # carte fondamentali valide per tutte le fazioni
                 carte_generiche_fondamentali[nome] = dati
             elif any(f.value in fazioni_permesse for f in fazioni_orientamento):

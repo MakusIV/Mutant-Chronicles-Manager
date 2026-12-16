@@ -42,7 +42,7 @@ from source.cards.Guerriero import (
     vale_come_doomtrooper
 )
 from source.cards.Equipaggiamento import Equipaggiamento
-from source.cards.regole_associazione import e_personalita, e_nefarita, e_seguace_di, apostolo_da_keywords, apostoli_della_carta, APOSTOLI
+from source.cards.regole_associazione import e_personalita, e_nefarita, e_seguace_di, apostolo_da_keywords, apostoli_della_carta, APOSTOLI, fazioni_per_la_selezione
 from source.cards.Speciale import Speciale
 from source.cards.Fortificazione import Fortificazione
 from source.cards.Missione import Missione
@@ -1529,6 +1529,8 @@ class CreatoreMazzo:
             # carta e, di riflesso, il blocco Fratellanza/Arte (guardato da `not
             # doomtrooper_dedicata`) non veniva mai eseguito. Il caso della carta marcata
             # "Doomtrooper" è già gestito più sotto, nel ramo BONUS_SPECIALIZZAZIONE.
+            # «Solo Doomtrooper» con fazioni_permesse vuota vale come le sette fazioni (5a-5)
+            fazioni = fazioni_per_la_selezione(fazioni, carta, come_enum=True)
             doomtrooper_dedicata = any(f in fazioni for f in FAZIONI_DOOMTROOPER)
             # `fazioni` contiene enum `Fazione`, `orientamento_doomtrooper` stringhe (la GUI e
             # `determina_orientamento_collezione` passano i `.value`): confrontarli senza

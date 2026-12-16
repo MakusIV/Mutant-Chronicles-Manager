@@ -137,6 +137,55 @@ def e_nefarita(guerriero: Any) -> bool:
     return bool(guerriero.keywords and "Nefarita" in guerriero.keywords)
 
 
+RESTRIZIONE_SOLO_DOOMTROOPER = "Solo Doomtrooper"
+
+
+def _campo(carta: Any, nome: str) -> Any:
+    """Il campo di una carta oggetto o di una carta del database (dizionario)."""
+    if isinstance(carta, dict):
+        return carta.get(nome)
+    return getattr(carta, nome, None)
+
+
+def restrizioni_della_carta(carta: Any) -> List[str]:
+    """
+    Le stringhe di restrizione sul guerriero di una carta, ovunque le tenga il suo tipo:
+    `restrizioni_guerriero` (Equipaggiamento), `restrizioni` come lista (Speciale, Missione, Warzone)
+    oppure `restrizioni.corporazioni_specifiche` (Reliquia, Warzone con oggetto). Accetta la carta
+    oggetto e la carta come dizionario del database.
+    """
+    trovate: List[str] = []
+    per_guerriero = _campo(carta, "restrizioni_guerriero")
+    if isinstance(per_guerriero, list):
+        trovate.extend(r for r in per_guerriero if isinstance(r, str))
+    restrizioni = _campo(carta, "restrizioni")
+    if isinstance(restrizioni, list):
+        trovate.extend(r for r in restrizioni if isinstance(r, str))
+    elif restrizioni is not None:
+        specifiche = _campo(restrizioni, "corporazioni_specifiche")
+        if isinstance(specifiche, list):
+            trovate.extend(r for r in specifiche if isinstance(r, str))
+    return trovate
+
+
+def riservata_ai_doomtrooper(carta: Any) -> bool:
+    """La carta ha la restrizione «Solo Doomtrooper» (forma esatta: «Solo Doomtrooper o Eretici» no)."""
+    return RESTRIZIONE_SOLO_DOOMTROOPER in restrizioni_della_carta(carta)
+
+
+def fazioni_per_la_selezione(fazioni: List[Any], carta: Any, come_enum: bool = False) -> List[Any]:
+    """
+    Le fazioni con cui la selezione di mazzi e collezioni pesa una carta di supporto. Una carta con
+    `fazioni_permesse` vuota e «Solo Doomtrooper» vale come una carta con le sette fazioni Doomtrooper
+    (la restrizione sta fuori da `fazioni_permesse`, che la selezione legge per prima: 5a-5, D9 rivista).
+    Ogni altra carta (con fazioni, o «Generica», o senza la restrizione) torna com'e'.
+    `come_enum`: le fazioni come `Fazione` (il mazzo) invece che come stringhe (le collezioni).
+    """
+    if fazioni or not riservata_ai_doomtrooper(carta):
+        return fazioni
+    return [Fazione(f) for f in DOOMTROOPER] if come_enum else list(DOOMTROOPER)
+
+
 def valuta_restrizioni(restrizioni: List[str], guerriero: Any) -> Dict[str, Any]:
     """
     Valuta una lista di stringhe di restrizione contro un guerriero.

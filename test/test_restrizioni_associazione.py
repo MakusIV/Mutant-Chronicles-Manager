@@ -386,12 +386,41 @@ def test_v_maggiore_o_uguale_ammette_il_limite_ed_esclude_il_precedente(nome_cla
 
 
 def test_v_maggiore_o_uguale_legge_il_v_stampato():
-    """E7a: la soglia si legge su `stats.valore` (il V stampato), non su un V gia' modificato."""
+    """E7a: la soglia si legge su `stats.valore` (il V stampato), non sul V modificato da carte o abilita'."""
     from source.cards.regole_associazione import valuta_restrizioni
+    restrizione = ["Assegnabile a guerrieri con V >= 6"]
     g = crea_guerriero("g", CAPITOL, valore=5)
-    assert not valuta_restrizioni(["Assegnabile a guerrieri con V >= 6"], g)["puo_assegnare"]
-    g.stats.valore = 6
-    assert valuta_restrizioni(["Assegnabile a guerrieri con V >= 6"], g)["puo_assegnare"]
+    g.applica_modificatore("valore", 3)          # V in gioco 8, V stampato 5
+    assert g.stats.valore == 5 and g.modificatori_attivi == {"valore": 3}
+    assert not valuta_restrizioni(restrizione, g)["puo_assegnare"]
+    h = crea_guerriero("h", CAPITOL, valore=6)
+    h.applica_modificatore("valore", -3)         # V in gioco 3, V stampato 6
+    assert valuta_restrizioni(restrizione, h)["puo_assegnare"]
+
+
+@pytest.mark.parametrize("nome_classe", CLASSI_CON_VOCABOLARIO)
+def test_v_maggiore_o_uguale_con_soglia_a_due_cifre(nome_classe):
+    """«V >= 10»: la soglia si legge intera (una lettura dell'ultima cifra la scambierebbe con «V >= 0»)."""
+    spec = SPEC_CARTE[nome_classe]
+    carta = spec.costruisci("Assegnabile a guerrieri con V >= 10")
+    assert spec.permesso(carta, crea_guerriero("dieci", CAPITOL, valore=10))
+    assert spec.permesso(carta, crea_guerriero("undici", CAPITOL, valore=11))
+    assert not spec.permesso(carta, crea_guerriero("nove", CAPITOL, valore=9))
+    assert not spec.permesso(carta, crea_guerriero("zero", CAPITOL, valore=0))
+
+
+@pytest.mark.parametrize("nome_classe", CLASSI_CON_VOCABOLARIO)
+@pytest.mark.parametrize("plurale", ["Solo Tutori", "Solo Arcangeli", "Solo Mortificators", "Solo Membri del Clan", "Solo tutore"])
+def test_il_plurale_o_la_minuscola_non_sono_una_keyword_di_gruppo(nome_classe, plurale):
+    """
+    D1: elenco chiuso, forma singolare e maiuscola come nel database. «Solo Tutori» non e' riconosciuta:
+    resta ignorata (come ogni «Solo X» fuori elenco), quindi non esclude nessuno. Se un domani va riconosciuta,
+    si aggiunge alla lista e questo test si cambia di proposito.
+    """
+    spec = SPEC_CARTE[nome_classe]
+    carta = spec.costruisci(plurale)
+    assert spec.permesso(carta, crea_guerriero("senza", CAPITOL, []))
+    assert spec.permesso(carta, crea_guerriero("con", CAPITOL, ["Tutore", "Arcangelo", "Mortificator", "Membro del Clan"]))
 
 
 @pytest.mark.parametrize("restrizione", ["Solo Doomtrooper", "Solo Tutore", "Assegnabile a guerrieri con V >= 6",

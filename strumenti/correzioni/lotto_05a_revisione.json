@@ -1,0 +1,14 @@
+{
+ "voci": [
+  {
+   "id": "L5A-R1",
+   "origine": "revisione del Lotto 5a (rilievo 3), decisione dell'utente 16/12/2026",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Pistola Coaugulante",
+   "campo": "abilita_speciali[0].costo_attivazione",
+   "attuale": 0,
+   "proposto": 1,
+   "motivo": "«Può curare un qualsiasi altro guerriero AL COSTO DI UN'AZIONE» (testo stampato): il costo di attivazione è 1. Il doppione tolto in 5a-4 (Pistola Coagulante) aveva già 1; D5 aveva portato sulla voce tenuta solo quantita e valore_strategico."
+  }
+ ]
+}

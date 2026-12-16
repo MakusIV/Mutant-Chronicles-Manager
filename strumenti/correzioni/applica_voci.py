@@ -240,11 +240,19 @@ def _risolvi(nodo: ast.expr, percorso: List[Tuple[str, Any]]) -> ast.expr:
 NOMI_NOTI = {"DOOMTROOPER": ["Bauhaus", "Mishima", "Cybertronic", "Imperiale", "Capitol", "Mercenario", "Fratellanza"]}
 
 
+class _SostituisciNomiNoti(ast.NodeTransformer):
+    """Sostituisce i nomi di NOMI_NOTI, ovunque stiano nel valore, con la lista di letterali che valgono."""
+
+    def visit_Name(self, nodo: ast.Name) -> ast.AST:
+        if nodo.id in NOMI_NOTI:
+            return ast.List(elts=[ast.Constant(v) for v in NOMI_NOTI[nodo.id]], ctx=ast.Load())
+        return nodo
+
+
 def _letterale_di(nodo: ast.expr) -> Any:
-    if isinstance(nodo, ast.Name) and nodo.id in NOMI_NOTI:
-        return list(NOMI_NOTI[nodo.id])
+    """Il valore del nodo; un nome di NOMI_NOTI, anche dentro una lista o un dizionario, vale la sua lista."""
     try:
-        return ast.literal_eval(nodo)
+        return ast.literal_eval(_SostituisciNomiNoti().visit(copy.deepcopy(nodo)))
     except (ValueError, SyntaxError):
         raise _NonTrovato(f"il valore non è un letterale semplice ({type(nodo).__name__})") from None
 
@@ -464,13 +472,14 @@ def _radice_come_atteso(prima: str, dopo: str, variabile: str, chiave: str, perc
     `_resto_invariato` guarda i campi di primo livello e lascia fuori quello toccato. Qui si
     controlla anche quello: letto prima e dopo come valore, deve differire solo nel punto del
     percorso (sostituito con `proposto`, con l'elemento tolto o con quello inserito). Dà il motivo della discordanza.
-    Se il campo contiene qualcosa che non è un letterale (un nome come DOOMTROOPER) il confronto
-    non è possibile e la verifica resta quella di `_resto_invariato` (limite documentato nel README).
+    I nomi di `NOMI_NOTI` (DOOMTROOPER) si leggono come in `_letterale_di`. Se il campo contiene qualcosa
+    che non è né un letterale né un nome noto il confronto non è possibile e la verifica resta quella
+    di `_resto_invariato` (limite documentato nel README).
     """
     radice = percorso[0][1]
     try:
-        vecchio = ast.literal_eval(_trova_valore(_carta(ast.parse(prima), variabile, chiave)[1], radice))
-        nuovo = ast.literal_eval(_trova_valore(_carta(ast.parse(dopo), variabile, chiave)[1], radice))
+        vecchio = _letterale_di(_trova_valore(_carta(ast.parse(prima), variabile, chiave)[1], radice))
+        nuovo = _letterale_di(_trova_valore(_carta(ast.parse(dopo), variabile, chiave)[1], radice))
     except (ValueError, SyntaxError, _NonTrovato, TypeError):
         return None
     atteso = copy.deepcopy(vecchio)

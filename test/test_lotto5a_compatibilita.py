@@ -136,3 +136,20 @@ def test_la_pistola_coaugulante_e_una_sola():
     from source.data_base_cards.Database_Equipaggiamento import DATABASE_EQUIPAGGIAMENTO as D
     assert "Pistola Coagulante" not in D and "Pistola Coaugulante" in D
     assert D["Pistola Coaugulante"]["quantita"] == 6 and D["Pistola Coaugulante"]["valore_strategico"] == 4
+
+
+def test_il_vaso_di_pandora_e_la_carta_stampata_nel_mortificator():
+    """La voce e' scritta a mano (nessun file di voci la protegge): set, tipo, rarita', fazione, quantita' e testo."""
+    from source.data_base_cards.Database_Equipaggiamento import DATABASE_EQUIPAGGIAMENTO, crea_equipaggiamento_da_database
+    d = DATABASE_EQUIPAGGIAMENTO["Il Vaso Di Pandora"]
+    assert d["nome"] == "Il Vaso Di Pandora"
+    assert d["set_espansione"] == "Mortificator" and d["rarity"] == "Common"
+    assert d["tipo"] == "Equipaggiamento" and d["categoria_arma"] == "Accessorio"
+    assert d["fazioni_permesse"] == ["Oscura Legione"] and d["restrizioni_guerriero"] == []
+    assert d["quantita"] == 0   # i set Mortificator e Golgotha hanno tutti quantita' 0: tema a parte, nel piano
+    assert d["testo_carta"].startswith("ASSEGNABILE A UN GUERRIERO DELL'OSCURA LEGIONE.")
+    assert "Oscura Simmetria" in d["testo_carta"] and "+1 in C e S" in d["testo_carta"]
+    carta = crea_equipaggiamento_da_database("Il Vaso Di Pandora")      # from_dict: nessun errore, la carta si carica
+    assert carta is not None and carta.nome == "Il Vaso Di Pandora"
+    assert getattr(carta.set_espansione, "value", carta.set_espansione) == "Mortificator"
+    assert [getattr(f, "value", f) for f in carta.fazioni_permesse] == ["Oscura Legione"]

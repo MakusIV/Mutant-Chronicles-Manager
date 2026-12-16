@@ -445,7 +445,7 @@ Tutte le 8 correzioni certe applicate ✅:
 
 ## 10. Database_Equipaggiamento.py
 
-Nessuna correzione applicata in questa sessione: l'unico refuso rilevato ("Pistola Coagulante") è **già corretto nel DB** (il refuso è sulla carta fisica originale, non va copiato) — nessuna azione richiesta. Gli altri 4 casi restano ⏳ **DA VERIFICARE** (sospetta classificazione di fazione errata per icona osservata vs `fazioni_permesse: ["Generica"]`): `"AC-40 Justifier"`, `"Lancia Castigator"`, `"Elmetto Comando"`, `"Computer Tattico"` — richiedono un controllo mirato ad alta risoluzione perché il testo di alcune carte potrebbe legittimare "Generica" nonostante l'icona.
+Nessuna correzione applicata in questa sessione: l'unico refuso rilevato ("Pistola Coagulante") è **già corretto nel DB** (il refuso è sulla carta fisica originale, non va copiato) — nessuna azione richiesta. **Nota del 16/12/2026 (Lotto 5a, K92/D5):** questa conclusione è superata. Si tiene *Pistola Coaugulante* [Inquisition], come stampato sulla carta e come il file immagine; il doppione *Pistola Coagulante* è stato tolto dal database (commit 5a-4). Gli altri 4 casi restano ⏳ **DA VERIFICARE** (sospetta classificazione di fazione errata per icona osservata vs `fazioni_permesse: ["Generica"]`): `"AC-40 Justifier"`, `"Lancia Castigator"`, `"Elmetto Comando"`, `"Computer Tattico"` — richiedono un controllo mirato ad alta risoluzione perché il testo di alcune carte potrebbe legittimare "Generica" nonostante l'icona.
 
 ---
 

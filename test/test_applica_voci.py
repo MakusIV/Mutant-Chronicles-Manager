@@ -1395,7 +1395,7 @@ def test_inserisci_una_voce_successiva_su_un_altra_carta_o_lista_non_conta(inser
 ORDINE_LOTTI = ["lotto_01.json", "lotto_01b.json", "lotto_01c.json", "lotto_02a.json", "lotto_02b.json",
                 "lotto_02d.json", "lotto_02c.json", "lotto_02f.json", "lotto_03.json", "lotto_03_tipi.json",
                 "lotto_03d.json", "lotto_04e.json", "lotto_04f.json", "lotto_speciali_mod0.json", "lotto_03e.json",
-                "lotto_05a.json", "lotto_05a_k88_k92.json"]
+                "lotto_05a.json", "lotto_05a_k88_k92.json", "lotto_05a_revisione.json"]
 CARTELLA_CORREZIONI = PERCORSO_SCRIPT.parent
 CARTELLA_DATABASE_REALE = PERCORSO_SCRIPT.parents[2] / "source" / "data_base_cards"
 
@@ -1500,3 +1500,43 @@ def test_la_voce_sul_nome_e_gia_applicata_alla_seconda_esecuzione(tmp_path):
     applica_voci.applica_voci([voce], tmp_path)
     applicate, gia, saltate = applica_voci.applica_voci([voce], tmp_path)
     assert not applicate and len(gia) == 1 and not saltate
+
+
+# --- il controllo «cambia solo il punto indicato» conosce i nomi noti (Lotto 5a-5) ----------------
+
+CARTA_CON_NOME = '''\
+DATABASE_RELIQUIE = {
+    "Armatura": {
+        "nome": "Armatura",
+        "restrizioni": {"fazioni_permesse": %s, "corporazioni_specifiche": %s},
+    },
+}
+'''
+
+
+def _radice(prima_fazioni, prima_corp, dopo_fazioni, dopo_corp, proposto=("Solo Doomtrooper",)):
+    return applica_voci._radice_come_atteso(
+        CARTA_CON_NOME % (prima_fazioni, prima_corp), CARTA_CON_NOME % (dopo_fazioni, dopo_corp),
+        "DATABASE_RELIQUIE", "Armatura", applica_voci._percorso("restrizioni.corporazioni_specifiche"),
+        "sostituisci", list(proposto))
+
+
+def test_la_radice_con_il_nome_doomtrooper_e_controllata():
+    """L5A-42: dentro `restrizioni` c'era `fazioni_permesse: DOOMTROOPER` e il controllo veniva saltato."""
+    motivo = _radice("DOOMTROOPER", "[]", "[]", '["Solo Doomtrooper"]')   # la voce ha cambiato anche fazioni_permesse
+    assert motivo and "fuori dal punto indicato" in motivo
+
+
+def test_la_radice_con_il_nome_doomtrooper_intatto_e_a_posto():
+    assert _radice("DOOMTROOPER", "[]", "DOOMTROOPER", '["Solo Doomtrooper"]') is None
+
+
+def test_la_radice_con_un_nome_non_noto_non_si_confronta():
+    """Un nome fuori da NOMI_NOTI non e' leggibile: nessun giudizio (resta il controllo sul resto della carta)."""
+    assert _radice("ALTRO_NOME", "[]", "[]", '["Solo Doomtrooper"]') is None
+
+
+def test_la_radice_con_il_nome_doomtrooper_dopo_la_modifica_e_controllata():
+    """Anche il testo DOPO la modifica contiene il nome: se il punto indicato non e' quello atteso, si vede."""
+    motivo = _radice("DOOMTROOPER", "[]", "DOOMTROOPER", "[]")   # la voce non ha cambiato nulla
+    assert motivo and "fuori dal punto indicato" in motivo
