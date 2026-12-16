@@ -25,7 +25,7 @@ ESPANSIONI = [s.value for s in Set_Espansione]
 
 # Carte reali che nel database ammettono la sola fazione indicata (nome, tipo di carta)
 CAPITOL = [
-    ("Il Cannone Automatico Nimrod", "Base"),   # Equipaggiamento
+    ("AH_UH-19 Mitraglia Guardiano", "Base"),   # Equipaggiamento (il Cannone Nimrod e' diventato Generica nel 5a)
     ("DPAT-9 Deuce", "Inquisition"),            # Equipaggiamento
     ("Spada Dell'Onore Capitol", "Base"),       # Equipaggiamento
 ]

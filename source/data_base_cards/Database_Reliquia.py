@@ -125,8 +125,8 @@ DATABASE_RELIQUIE = {
         "valore": 0,
         "rarity": "Uncommon",
         "restrizioni": {
-            "fazioni_permesse": DOOMTROOPER,
-            "corporazioni_specifiche": [],
+            "fazioni_permesse": [],
+            "corporazioni_specifiche": ["Solo Doomtrooper"],
             "tipi_guerriero": [],
             "keywords_richieste": [],
             "livello_minimo": 0
@@ -352,7 +352,7 @@ DATABASE_RELIQUIE = {
             "fazioni_permesse": ["Oscura Legione"],
             "corporazioni_specifiche": [],
             "tipi_guerriero": [],
-            "keywords_richieste": ["Carte Equipaggiamento non Assegnabili"],
+            "keywords_richieste": [],
             "livello_minimo": 0
         },
         "modificatori": [],
@@ -585,7 +585,7 @@ DATABASE_RELIQUIE = {
             "fazioni_permesse": ["Oscura Legione"],
             "corporazioni_specifiche": [],
             "tipi_guerriero": [],
-            "keywords_richieste": ["Carte delle Arti non Assegnabili", "Carte Doni degli Apostoli non Assegnabili"],
+            "keywords_richieste": [],
             "livello_minimo": 0
         },
         "modificatori": [
@@ -634,7 +634,7 @@ DATABASE_RELIQUIE = {
             "fazioni_permesse": ["Oscura Legione"],
             "corporazioni_specifiche": [],
             "tipi_guerriero": [],
-            "keywords_richieste": ["Carte delle Arti non Assegnabili", "Carte Doni degli Apostoli non Assegnabili"],
+            "keywords_richieste": [],
             "livello_minimo": 0
         },
         "modificatori": [],
@@ -666,9 +666,9 @@ DATABASE_RELIQUIE = {
         "rarity": "Uncommon",
         "restrizioni": {
             "fazioni_permesse": ["Fratellanza"],
-            "corporazioni_specifiche": ["Assegnabile a guerrieri con V <= 6"],
+            "corporazioni_specifiche": ["Assegnabile a guerrieri con V >= 6"],
             "tipi_guerriero": [],
-            "keywords_richieste": ["Eretici scartati", "Eretici non introducibili"],
+            "keywords_richieste": [],
             "livello_minimo": 6
         },
         "modificatori": [],
@@ -685,7 +685,7 @@ DATABASE_RELIQUIE = {
         ],
         "set_espansione": "Inquisition",
         "testo_carta": "ASSEGNABILE A QUALSIASI GUERRIERO DELLA FRATELLANZA DI VALORE 6 O MAGGIORE, SE SEI UN FAMOSO COLLEZIONISTA. Quando la carta è in gioco, tutti gli Eretici vengono scartati. Mentre è in gioco, non si possono introdurre Eretici, e i guerrieri convertiti Eretici, sono scartati senza guadagnare alcun punto.",
-        "keywords": ["Eretico"],
+        "keywords": [],
         "valore_strategico": 2,
         "quantita": 4,
         "quantita_minima_consigliata": 1,

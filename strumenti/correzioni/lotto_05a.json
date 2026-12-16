@@ -1,0 +1,653 @@
+{
+ "voci": [
+  {
+   "id": "L5A-01",
+   "origine": "wiki K59",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Fiore Di Loto",
+   "campo": "restrizioni_guerriero",
+   "attuale": [],
+   "proposto": [
+    "Solo Mortificator"
+   ],
+   "motivo": "«ASSEGNABILE A UN MORTIFICATOR» / «ASSOCIABILE ALL'ARMA DI UN MORTIFICATOR»: oggi nessuna restrizione (187 compatibili invece di 4)"
+  },
+  {
+   "id": "L5A-02",
+   "origine": "wiki K59",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Gocce Di Incenso",
+   "campo": "restrizioni_guerriero",
+   "attuale": [],
+   "proposto": [
+    "Solo Mortificator"
+   ],
+   "motivo": "«ASSEGNABILE A UN MORTIFICATOR» / «ASSOCIABILE ALL'ARMA DI UN MORTIFICATOR»: oggi nessuna restrizione (187 compatibili invece di 4)"
+  },
+  {
+   "id": "L5A-03",
+   "origine": "wiki K59",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Granata Paralizzante",
+   "campo": "restrizioni_guerriero",
+   "attuale": [],
+   "proposto": [
+    "Solo Mortificator"
+   ],
+   "motivo": "«ASSEGNABILE A UN MORTIFICATOR» / «ASSOCIABILE ALL'ARMA DI UN MORTIFICATOR»: oggi nessuna restrizione (187 compatibili invece di 4)"
+  },
+  {
+   "id": "L5A-04",
+   "origine": "wiki K59",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Il Sangue Del Cardinale",
+   "campo": "restrizioni_guerriero",
+   "attuale": [],
+   "proposto": [
+    "Solo Mortificator"
+   ],
+   "motivo": "«ASSEGNABILE A UN MORTIFICATOR» / «ASSOCIABILE ALL'ARMA DI UN MORTIFICATOR»: oggi nessuna restrizione (187 compatibili invece di 4)"
+  },
+  {
+   "id": "L5A-05",
+   "origine": "wiki K59",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Mindslayer",
+   "campo": "restrizioni_guerriero",
+   "attuale": [],
+   "proposto": [
+    "Solo Mortificator"
+   ],
+   "motivo": "«ASSEGNABILE A UN MORTIFICATOR» / «ASSOCIABILE ALL'ARMA DI UN MORTIFICATOR»: oggi nessuna restrizione (187 compatibili invece di 4)"
+  },
+  {
+   "id": "L5A-06",
+   "origine": "wiki K59",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Sogno Di Platino",
+   "campo": "restrizioni_guerriero",
+   "attuale": [],
+   "proposto": [
+    "Solo Mortificator"
+   ],
+   "motivo": "«ASSEGNABILE A UN MORTIFICATOR» / «ASSOCIABILE ALL'ARMA DI UN MORTIFICATOR»: oggi nessuna restrizione (187 compatibili invece di 4)"
+  },
+  {
+   "id": "L5A-07",
+   "origine": "wiki K59",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Spirale Di Morte",
+   "campo": "restrizioni_guerriero",
+   "attuale": [],
+   "proposto": [
+    "Solo Mortificator"
+   ],
+   "motivo": "«ASSEGNABILE A UN MORTIFICATOR» / «ASSOCIABILE ALL'ARMA DI UN MORTIFICATOR»: oggi nessuna restrizione (187 compatibili invece di 4)"
+  },
+  {
+   "id": "L5A-08",
+   "origine": "wiki K59",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Talismano Della Preveggenza",
+   "campo": "restrizioni_guerriero",
+   "attuale": [],
+   "proposto": [
+    "Solo Mortificator"
+   ],
+   "motivo": "«ASSEGNABILE A UN MORTIFICATOR» / «ASSOCIABILE ALL'ARMA DI UN MORTIFICATOR»: oggi nessuna restrizione (187 compatibili invece di 4)"
+  },
+  {
+   "id": "L5A-09",
+   "origine": "wiki K59",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Veleno Nero",
+   "campo": "restrizioni_guerriero",
+   "attuale": [],
+   "proposto": [
+    "Solo Mortificator"
+   ],
+   "motivo": "«ASSEGNABILE A UN MORTIFICATOR» / «ASSOCIABILE ALL'ARMA DI UN MORTIFICATOR»: oggi nessuna restrizione (187 compatibili invece di 4)"
+  },
+  {
+   "id": "L5A-10",
+   "origine": "wiki K59",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Icarus",
+   "campo": "restrizioni_guerriero",
+   "attuale": [
+    "Arcangelo"
+   ],
+   "proposto": [
+    "Solo Arcangelo"
+   ],
+   "motivo": "«ASSEGNABILE A QUALSIASI ARCANGELO»: la forma «Arcangelo» (nome nudo) e' ignorata (21 compatibili invece di 1)"
+  },
+  {
+   "id": "L5A-11",
+   "origine": "wiki K80",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Combat Coordinator",
+   "campo": "restrizioni_guerriero",
+   "attuale": [
+    "Tutore"
+   ],
+   "proposto": [
+    "Solo Tutore"
+   ],
+   "motivo": "«ASSEGNABILE A UN TUTORE»: la forma «Tutore» (nome nudo) e' ignorata (66 compatibili invece di 1)"
+  },
+  {
+   "id": "L5A-12",
+   "origine": "wiki K81",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Lanciafiamme Tormentor",
+   "campo": "restrizioni_guerriero",
+   "attuale": [],
+   "proposto": [
+    "Assegnabile a guerrieri con V <= 5"
+   ],
+   "motivo": "«OSCURA LEGIONE CON UNA CARATTERISTICA V DI 5 O MENO»: il limite di V non e' registrato (66 compatibili invece di 24)"
+  },
+  {
+   "id": "L5A-13",
+   "origine": "wiki K82",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Armatura Benedetta",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Fratellanza"
+   ],
+   "proposto": [],
+   "motivo": "«GIOCABILE SOLO SU UN DOOMTROOPER»: l'icona Fratellanza non limita chi la usa (5.1.7); 21 compatibili invece di 126"
+  },
+  {
+   "id": "L5A-14",
+   "origine": "wiki K82",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Armatura Benedetta",
+   "campo": "restrizioni_guerriero",
+   "attuale": [],
+   "proposto": [
+    "Solo Doomtrooper"
+   ],
+   "motivo": "«GIOCABILE SOLO SU UN DOOMTROOPER»"
+  },
+  {
+   "id": "L5A-15",
+   "origine": "wiki K83",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "HMG MK.XIXB Charger",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Imperiale"
+   ],
+   "proposto": [
+    "Generica"
+   ],
+   "motivo": "nessuna restrizione stampata: l'icona (Imperiale) non limita chi la usa (5.1.7); come Purple Shark, SMG Interceptor, Sherman Bolter"
+  },
+  {
+   "id": "L5A-16",
+   "origine": "wiki K83",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Southpaw Imperiale",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Imperiale"
+   ],
+   "proposto": [
+    "Generica"
+   ],
+   "motivo": "nessuna restrizione stampata: l'icona (Imperiale) non limita chi la usa (5.1.7); come Purple Shark, SMG Interceptor, Sherman Bolter"
+  },
+  {
+   "id": "L5A-17",
+   "origine": "wiki K83",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Il Cannone Automatico Nimrod",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Capitol"
+   ],
+   "proposto": [
+    "Generica"
+   ],
+   "motivo": "nessuna restrizione stampata: l'icona (Capitol) non limita chi la usa (5.1.7); come Purple Shark, SMG Interceptor, Sherman Bolter"
+  },
+  {
+   "id": "L5A-18",
+   "origine": "wiki K83",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Retine Cibernetiche",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Capitol"
+   ],
+   "proposto": [
+    "Generica"
+   ],
+   "motivo": "nessuna restrizione stampata: l'icona (Capitol) non limita chi la usa (5.1.7); come Purple Shark, SMG Interceptor, Sherman Bolter"
+  },
+  {
+   "id": "L5A-19",
+   "origine": "wiki K84",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Fuoristrada GT B52",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Bauhaus",
+    "Mishima",
+    "Cybertronic",
+    "Imperiale",
+    "Capitol",
+    "Mercenario",
+    "Fratellanza"
+   ],
+   "proposto": [],
+   "motivo": "«A UN DOOMTROOPER»: l'elenco delle sette fazioni lascia fuori i 5 Cultisti ed Erwin Stahler (120 invece di 126); come Autogyro e Giubbotto Antiproiettile"
+  },
+  {
+   "id": "L5A-20",
+   "origine": "wiki K84",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Fuoristrada GT B52",
+   "campo": "restrizioni_guerriero",
+   "attuale": [],
+   "proposto": [
+    "Solo Doomtrooper"
+   ],
+   "motivo": "«A UN DOOMTROOPER»"
+  },
+  {
+   "id": "L5A-21",
+   "origine": "wiki K84",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Necromower",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Bauhaus",
+    "Mishima",
+    "Cybertronic",
+    "Imperiale",
+    "Capitol",
+    "Mercenario",
+    "Fratellanza"
+   ],
+   "proposto": [],
+   "motivo": "«A UN DOOMTROOPER»: l'elenco delle sette fazioni lascia fuori i 5 Cultisti ed Erwin Stahler (120 invece di 126); come Autogyro e Giubbotto Antiproiettile"
+  },
+  {
+   "id": "L5A-22",
+   "origine": "wiki K84",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Necromower",
+   "campo": "restrizioni_guerriero",
+   "attuale": [],
+   "proposto": [
+    "Solo Doomtrooper"
+   ],
+   "motivo": "«A UN DOOMTROOPER»"
+  },
+  {
+   "id": "L5A-23",
+   "origine": "wiki K84",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Nimrod MK I",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Bauhaus",
+    "Mishima",
+    "Cybertronic",
+    "Imperiale",
+    "Capitol",
+    "Mercenario",
+    "Fratellanza"
+   ],
+   "proposto": [],
+   "motivo": "«A UN DOOMTROOPER»: l'elenco delle sette fazioni lascia fuori i 5 Cultisti ed Erwin Stahler (120 invece di 126); come Autogyro e Giubbotto Antiproiettile"
+  },
+  {
+   "id": "L5A-24",
+   "origine": "wiki K84",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Nimrod MK I",
+   "campo": "restrizioni_guerriero",
+   "attuale": [],
+   "proposto": [
+    "Solo Doomtrooper"
+   ],
+   "motivo": "«A UN DOOMTROOPER»"
+  },
+  {
+   "id": "L5A-25",
+   "origine": "wiki K84",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Spada E Pistola Punisher",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Bauhaus",
+    "Mishima",
+    "Cybertronic",
+    "Imperiale",
+    "Capitol",
+    "Mercenario",
+    "Fratellanza"
+   ],
+   "proposto": [],
+   "motivo": "«A UN DOOMTROOPER»: l'elenco delle sette fazioni lascia fuori i 5 Cultisti ed Erwin Stahler (120 invece di 126); come Autogyro e Giubbotto Antiproiettile"
+  },
+  {
+   "id": "L5A-26",
+   "origine": "wiki K84",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Spada E Pistola Punisher",
+   "campo": "restrizioni_guerriero",
+   "attuale": [],
+   "proposto": [
+    "Solo Doomtrooper"
+   ],
+   "motivo": "«A UN DOOMTROOPER»"
+  },
+  {
+   "id": "L5A-27",
+   "origine": "wiki K84",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Ticker",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Bauhaus",
+    "Mishima",
+    "Cybertronic",
+    "Imperiale",
+    "Capitol",
+    "Mercenario",
+    "Fratellanza"
+   ],
+   "proposto": [],
+   "motivo": "«A UN DOOMTROOPER»: l'elenco delle sette fazioni lascia fuori i 5 Cultisti ed Erwin Stahler (120 invece di 126); come Autogyro e Giubbotto Antiproiettile"
+  },
+  {
+   "id": "L5A-28",
+   "origine": "wiki K84",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Ticker",
+   "campo": "restrizioni_guerriero",
+   "attuale": [],
+   "proposto": [
+    "Solo Doomtrooper"
+   ],
+   "motivo": "«A UN DOOMTROOPER»"
+  },
+  {
+   "id": "L5A-29",
+   "origine": "wiki K85",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Klein Helitek Dragonfly",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Bauhaus",
+    "Mishima",
+    "Cybertronic",
+    "Imperiale",
+    "Capitol",
+    "Mercenario",
+    "Fratellanza"
+   ],
+   "proposto": [
+    "Bauhaus"
+   ],
+   "motivo": "trasporta solo guerrieri Bauhaus (come il Reaver Trasporto Truppe per l'Oscura Legione); oggi entra anche in mazzi senza Bauhaus"
+  },
+  {
+   "id": "L5A-30",
+   "origine": "wiki K86",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Bauhaus Great Infurior",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Bauhaus"
+   ],
+   "proposto": [
+    "Generica"
+   ],
+   "motivo": "si mette nella Squadra pagando 15 D, senza restrizione di affiliazione: l'icona Bauhaus non limita (5.1.7)"
+  },
+  {
+   "id": "L5A-31",
+   "origine": "wiki K87",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "AC-40 Justifier",
+   "campo": "tipo",
+   "attuale": "Arma da Corpo a Corpo",
+   "proposto": "Arma da Fuoco e da Corpo a Corpo",
+   "motivo": "«Arma da Corpo a Corpo e da Fuoco»"
+  },
+  {
+   "id": "L5A-32",
+   "origine": "wiki K87",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Granata Batteriologica",
+   "campo": "tipo",
+   "attuale": "Arma da Corpo a Corpo",
+   "proposto": "Arma da Fuoco e da Corpo a Corpo",
+   "motivo": "«ARMA DA CORPO A CORPO E DA FUOCO»"
+  },
+  {
+   "id": "L5A-33",
+   "origine": "wiki K87",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Pistola Punisher",
+   "campo": "tipo",
+   "attuale": "Arma da Corpo a Corpo",
+   "proposto": "Arma da Fuoco e da Corpo a Corpo",
+   "motivo": "«ARMA DA CORPO A CORPO E DA FUOCO»"
+  },
+  {
+   "id": "L5A-34",
+   "origine": "wiki K87",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Sherman.74 Modello 13 Bolter",
+   "campo": "tipo",
+   "attuale": "Arma da Corpo a Corpo",
+   "proposto": "Arma da Fuoco e da Corpo a Corpo",
+   "motivo": "«Arma da Corpo a Corpo e da Fuoco»"
+  },
+  {
+   "id": "L5A-35",
+   "origine": "wiki K87",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Paramenti Sacri",
+   "campo": "tipo",
+   "attuale": "Armatura",
+   "proposto": "Equipaggiamento",
+   "motivo": "«Questa carta non e' considerata un'Armatura»"
+  },
+  {
+   "id": "L5A-36",
+   "origine": "wiki K87",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Tenuta da Battaglia",
+   "campo": "tipo",
+   "attuale": "Armatura",
+   "proposto": "Equipaggiamento",
+   "motivo": "«Non e' considerata un'ARMATURA»"
+  },
+  {
+   "id": "L5A-37",
+   "origine": "wiki K87",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Jet Pack",
+   "campo": "tipo",
+   "attuale": "Equipaggiamento",
+   "proposto": "Veicolo",
+   "motivo": "«AERONAVE e VEICOLO» (tipo_veicolo gia' Aeronave)"
+  },
+  {
+   "id": "L5A-38",
+   "origine": "wiki K87",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Mandible_SA-SG 7200",
+   "campo": "tipo",
+   "attuale": "Arma da Corpo a Corpo",
+   "proposto": "Arma da Fuoco",
+   "motivo": "«Considerato un arma da FUOCO ma utilizzabile solo nei combattimenti Corpo a Corpo», come i fucili gemelli Airbrush M516 S e Hagelsturm M516 D"
+  },
+  {
+   "id": "L5A-39",
+   "origine": "wiki K87",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Lancia Granate",
+   "campo": "tipo",
+   "attuale": "Arma da Fuoco",
+   "proposto": "Equipaggiamento",
+   "motivo": "«ASSEGNABILE A QUALSIASI ARMA DA FUOCO»: e' un perfezionamento, come Mirino Telescopico e Baionetta"
+  },
+  {
+   "id": "L5A-40",
+   "origine": "wiki K140",
+   "modulo": "Database_Reliquia",
+   "chiave": "Liber Ereticus",
+   "campo": "restrizioni.corporazioni_specifiche",
+   "attuale": [
+    "Assegnabile a guerrieri con V <= 6"
+   ],
+   "proposto": [
+    "Assegnabile a guerrieri con V >= 6"
+   ],
+   "motivo": "stampato «DI VALORE 6 O MAGGIORE», registrato «V <= 6»: va ai 10 con V <= 5 invece che agli 11 con V >= 6"
+  },
+  {
+   "id": "L5A-41",
+   "origine": "wiki K140",
+   "modulo": "Database_Reliquia",
+   "chiave": "Liber Ereticus",
+   "campo": "keywords",
+   "attuale": [
+    "Eretico"
+   ],
+   "proposto": [],
+   "motivo": "la carta scarta gli Eretici (non e' una carta da Eretici): con l'orientamento Eretico oggi vale x2"
+  },
+  {
+   "id": "L5A-42",
+   "origine": "wiki K141",
+   "modulo": "Database_Reliquia",
+   "chiave": "Armatura Del Vero Assassino",
+   "campo": "restrizioni.fazioni_permesse",
+   "attuale": [
+    "Bauhaus",
+    "Mishima",
+    "Cybertronic",
+    "Imperiale",
+    "Capitol",
+    "Mercenario",
+    "Fratellanza"
+   ],
+   "proposto": [],
+   "motivo": "«ASSEGNABILE A OGNI DOOMTROOPER»: l'elenco delle sette fazioni lascia fuori i 5 Cultisti ed Erwin Stahler (120 invece di 126)"
+  },
+  {
+   "id": "L5A-43",
+   "origine": "wiki K141",
+   "modulo": "Database_Reliquia",
+   "chiave": "Armatura Del Vero Assassino",
+   "campo": "restrizioni.corporazioni_specifiche",
+   "attuale": [],
+   "proposto": [
+    "Solo Doomtrooper"
+   ],
+   "motivo": "«ASSEGNABILE A OGNI DOOMTROOPER»"
+  },
+  {
+   "id": "L5A-44",
+   "origine": "wiki K142",
+   "modulo": "Database_Reliquia",
+   "chiave": "Armatura Di Empieta",
+   "campo": "restrizioni.keywords_richieste",
+   "attuale": [
+    "Carte delle Arti non Assegnabili",
+    "Carte Doni degli Apostoli non Assegnabili"
+   ],
+   "proposto": [],
+   "motivo": "contiene effetti della carta, non requisiti del destinatario (oggi non bloccano; se il codice le leggesse nessun guerriero riceverebbe la carta); gli effetti stanno nelle abilita'"
+  },
+  {
+   "id": "L5A-45",
+   "origine": "wiki K142",
+   "modulo": "Database_Reliquia",
+   "chiave": "Pergamena D'Invocazione Sacrilega",
+   "campo": "restrizioni.keywords_richieste",
+   "attuale": [
+    "Carte delle Arti non Assegnabili",
+    "Carte Doni degli Apostoli non Assegnabili"
+   ],
+   "proposto": [],
+   "motivo": "contiene effetti della carta, non requisiti del destinatario (oggi non bloccano; se il codice le leggesse nessun guerriero riceverebbe la carta); gli effetti stanno nelle abilita'"
+  },
+  {
+   "id": "L5A-46",
+   "origine": "wiki K142",
+   "modulo": "Database_Reliquia",
+   "chiave": "Arsenale Infame",
+   "campo": "restrizioni.keywords_richieste",
+   "attuale": [
+    "Carte Equipaggiamento non Assegnabili"
+   ],
+   "proposto": [],
+   "motivo": "contiene effetti della carta, non requisiti del destinatario (oggi non bloccano; se il codice le leggesse nessun guerriero riceverebbe la carta); gli effetti stanno nelle abilita'"
+  },
+  {
+   "id": "L5A-47",
+   "origine": "wiki K142",
+   "modulo": "Database_Reliquia",
+   "chiave": "Liber Ereticus",
+   "campo": "restrizioni.keywords_richieste",
+   "attuale": [
+    "Eretici scartati",
+    "Eretici non introducibili"
+   ],
+   "proposto": [],
+   "motivo": "contiene effetti della carta, non requisiti del destinatario (oggi non bloccano; se il codice le leggesse nessun guerriero riceverebbe la carta); gli effetti stanno nelle abilita'"
+  },
+  {
+   "id": "L5A-48",
+   "origine": "fuori catalogo, decisione dell'utente 16/12/2026 (5a/D8)",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "Incrociatore Leggero Lancelot",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Bauhaus",
+    "Mishima",
+    "Cybertronic",
+    "Imperiale",
+    "Capitol",
+    "Mercenario",
+    "Fratellanza"
+   ],
+   "proposto": [
+    "Generica"
+   ],
+   "motivo": "come i Veicoli/Aeronavi non legati a una fazione (Great Infurior, HMG, Southpaw): l'elenco delle sette fazioni lascia fuori i 5 Cultisti ed Erwin Stahler (120 invece di 187); l'icona non limita chi puo' portare la carta (5.1.7)"
+  },
+  {
+   "id": "L5A-49",
+   "origine": "fuori catalogo, decisione dell'utente 16/12/2026 (5a/D8)",
+   "modulo": "Database_Equipaggiamento",
+   "chiave": "TA 6500 Cybermech",
+   "campo": "fazioni_permesse",
+   "attuale": [
+    "Bauhaus",
+    "Mishima",
+    "Cybertronic",
+    "Imperiale",
+    "Capitol",
+    "Mercenario",
+    "Fratellanza"
+   ],
+   "proposto": [
+    "Generica"
+   ],
+   "motivo": "come i Veicoli/Aeronavi non legati a una fazione (Great Infurior, HMG, Southpaw): l'elenco delle sette fazioni lascia fuori i 5 Cultisti ed Erwin Stahler (120 invece di 187); l'icona non limita chi puo' portare la carta (5.1.7)"
+  }
+ ]
+}
